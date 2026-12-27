@@ -745,7 +745,7 @@
      ],
      "lemma": "bir",
      "pos": "numeral",
-     "vocab_id": "bir#3"
+     "vocab_id": "bir#1"
     },
     {
      "id": 2,
@@ -1579,7 +1579,7 @@
      ],
      "lemma": "her",
      "pos": "determiner",
-     "vocab_id": "her#1"
+     "vocab_id": "her#2"
     },
     {
      "id": 4,

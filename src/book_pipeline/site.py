@@ -44,8 +44,15 @@ def build(source: Path, books_dir: Path, rules_dir: Path, out: Path) -> list[dic
             for name in ["index.json", *(p["file"] for p in index["paragraphs"] if p["file"])]:
                 shutil.copy(book_dir / language / name, target / name)
         first = next(iter(indexes.values()))
+        audio = sorted((book_dir / "audio").glob("p*.mp3"))
+        if audio:
+            target = out / "data" / slug / "audio"
+            target.mkdir(parents=True)
+            for mp3 in audio:
+                shutil.copy(mp3, target / mp3.name)
+                shutil.copy(mp3.with_suffix(".json"), target / f"{mp3.stem}.json")
         books.append({"slug": slug, "title": book_dir.name, "source_language": first["source_language"],
-                      "languages": list(indexes), "total": len(first["paragraphs"]),
+                      "languages": list(indexes), "total": len(first["paragraphs"]), "audio": [int(f.stem[1:]) for f in audio],
                       "ready": sum(bool(p["file"]) for p in first["paragraphs"])})
     write_json(out / "data" / "books.json", books)
 

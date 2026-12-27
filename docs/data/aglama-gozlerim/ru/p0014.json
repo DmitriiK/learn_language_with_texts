@@ -1,0 +1,886 @@
+{
+ "book": "Ağlama gözlerim",
+ "source_language": "tr",
+ "language": "ru",
+ "model": "gpt-6.1-terra",
+ "paragraph": 14,
+ "sentences": [
+  {
+   "id": "p0014.s01",
+   "paragraph": 14,
+   "section": 1,
+   "text": "Orta boylu, kumral, narin yapılı bir genç kız, hemen dikkatini çekti.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Orta",
+     "start": 0,
+     "end": 4,
+     "root": "Orta",
+     "root_span": [
+      0,
+      4
+     ],
+     "lemma": "orta",
+     "pos": "adjective",
+     "vocab_id": "orta#1"
+    },
+    {
+     "id": 1,
+     "text": "boylu",
+     "start": 5,
+     "end": 10,
+     "root": "boy",
+     "root_span": [
+      5,
+      8
+     ],
+     "lemma": "boylu",
+     "pos": "adjective",
+     "vocab_id": "boylu#1"
+    },
+    {
+     "id": 2,
+     "text": "kumral",
+     "start": 12,
+     "end": 18,
+     "root": "kumral",
+     "root_span": [
+      12,
+      18
+     ],
+     "lemma": "kumral",
+     "pos": "adjective",
+     "vocab_id": "kumral#1"
+    },
+    {
+     "id": 3,
+     "text": "narin",
+     "start": 20,
+     "end": 25,
+     "root": "narin",
+     "root_span": [
+      20,
+      25
+     ],
+     "lemma": "narin",
+     "pos": "adjective",
+     "vocab_id": "narin#1"
+    },
+    {
+     "id": 4,
+     "text": "yapılı",
+     "start": 26,
+     "end": 32,
+     "root": "yap",
+     "root_span": [
+      26,
+      29
+     ],
+     "lemma": "yapılı",
+     "pos": "adjective",
+     "vocab_id": "yapılı#1"
+    },
+    {
+     "id": 5,
+     "text": "bir",
+     "start": 33,
+     "end": 36,
+     "root": "bir",
+     "root_span": [
+      33,
+      36
+     ],
+     "lemma": "bir",
+     "pos": "determiner",
+     "vocab_id": "bir#1"
+    },
+    {
+     "id": 6,
+     "text": "genç",
+     "start": 37,
+     "end": 41,
+     "root": "genç",
+     "root_span": [
+      37,
+      41
+     ],
+     "lemma": "genç",
+     "pos": "adjective",
+     "vocab_id": "genç#2"
+    },
+    {
+     "id": 7,
+     "text": "kız",
+     "start": 42,
+     "end": 45,
+     "root": "kız",
+     "root_span": [
+      42,
+      45
+     ],
+     "lemma": "kız",
+     "pos": "noun",
+     "vocab_id": "kız#1"
+    },
+    {
+     "id": 8,
+     "text": "hemen",
+     "start": 47,
+     "end": 52,
+     "root": "hemen",
+     "root_span": [
+      47,
+      52
+     ],
+     "lemma": "hemen",
+     "pos": "adverb",
+     "vocab_id": "hemen#1"
+    },
+    {
+     "id": 9,
+     "text": "dikkatini",
+     "start": 53,
+     "end": 62,
+     "root": "dikkat",
+     "root_span": [
+      53,
+      59
+     ],
+     "lemma": "dikkat",
+     "pos": "noun",
+     "vocab_id": "dikkat#1"
+    },
+    {
+     "id": 10,
+     "text": "çekti",
+     "start": 63,
+     "end": 68,
+     "root": "çek",
+     "root_span": [
+      63,
+      66
+     ],
+     "lemma": "çekmek",
+     "pos": "verb",
+     "vocab_id": "çekmek#1"
+    }
+   ],
+   "translation": "среднего роста шатенка изящного сложения одна молодая девушка сразу привлекла его внимание",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "среднего",
+     "start": 0,
+     "end": 8
+    },
+    {
+     "id": 1,
+     "text": "роста",
+     "start": 9,
+     "end": 14
+    },
+    {
+     "id": 2,
+     "text": "шатенка",
+     "start": 15,
+     "end": 22
+    },
+    {
+     "id": 3,
+     "text": "изящного",
+     "start": 23,
+     "end": 31
+    },
+    {
+     "id": 4,
+     "text": "сложения",
+     "start": 32,
+     "end": 40
+    },
+    {
+     "id": 5,
+     "text": "одна",
+     "start": 41,
+     "end": 45
+    },
+    {
+     "id": 6,
+     "text": "молодая",
+     "start": 46,
+     "end": 53
+    },
+    {
+     "id": 7,
+     "text": "девушка",
+     "start": 54,
+     "end": 61
+    },
+    {
+     "id": 8,
+     "text": "сразу",
+     "start": 62,
+     "end": 67
+    },
+    {
+     "id": 9,
+     "text": "привлекла",
+     "start": 68,
+     "end": 77
+    },
+    {
+     "id": 10,
+     "text": "его",
+     "start": 78,
+     "end": 81
+    },
+    {
+     "id": 11,
+     "text": "внимание",
+     "start": 82,
+     "end": 90
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      0
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      1
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      2
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      3
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      4
+     ],
+     "tgt": [
+      4
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      5
+     ],
+     "tgt": [
+      5
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      6
+     ],
+     "tgt": [
+      6
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      7
+     ],
+     "tgt": [
+      7
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      8
+     ],
+     "tgt": [
+      8
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      9
+     ],
+     "tgt": [
+      10,
+      11
+     ],
+     "note": "Суффикс принадлежности передаёт «его»."
+    },
+    {
+     "tr": [
+      10
+     ],
+     "tgt": [
+      9
+     ],
+     "note": null
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "suffixes_li_and_siz",
+     "word_ids": [
+      1
+     ],
+     "form": "-lu"
+    },
+    {
+     "topic_id": "suffixes_li_and_siz",
+     "word_ids": [
+      4
+     ],
+     "form": "-lı"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      9
+     ],
+     "form": "-i"
+    },
+    {
+     "topic_id": "accusative_case",
+     "word_ids": [
+      9
+     ],
+     "form": "-ni"
+    },
+    {
+     "topic_id": "simple_past_tense",
+     "word_ids": [
+      10
+     ],
+     "form": "-ti"
+    }
+   ],
+   "comments": [],
+   "book_chunks": [
+    {
+     "word_ids": [
+      0,
+      1
+     ],
+     "text": "среднего роста"
+    },
+    {
+     "word_ids": [
+      2
+     ],
+     "text": "шатенка"
+    },
+    {
+     "word_ids": [
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "text": "изящного сложения одна молодая девушка"
+    },
+    {
+     "word_ids": [
+      8,
+      9,
+      10
+     ],
+     "text": "сразу привлекла его внимание"
+    }
+   ]
+  },
+  {
+   "id": "p0014.s02",
+   "paragraph": 14,
+   "section": 1,
+   "text": "Badem gibi çok güzel gözleri vardı kızın.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Badem",
+     "start": 0,
+     "end": 5,
+     "root": "Badem",
+     "root_span": [
+      0,
+      5
+     ],
+     "lemma": "badem",
+     "pos": "noun",
+     "vocab_id": "badem#1"
+    },
+    {
+     "id": 1,
+     "text": "gibi",
+     "start": 6,
+     "end": 10,
+     "root": "gibi",
+     "root_span": [
+      6,
+      10
+     ],
+     "lemma": "gibi",
+     "pos": "postposition",
+     "vocab_id": "gibi#1"
+    },
+    {
+     "id": 2,
+     "text": "çok",
+     "start": 11,
+     "end": 14,
+     "root": "çok",
+     "root_span": [
+      11,
+      14
+     ],
+     "lemma": "çok",
+     "pos": "adverb",
+     "vocab_id": "çok#1"
+    },
+    {
+     "id": 3,
+     "text": "güzel",
+     "start": 15,
+     "end": 20,
+     "root": "güzel",
+     "root_span": [
+      15,
+      20
+     ],
+     "lemma": "güzel",
+     "pos": "adjective",
+     "vocab_id": "güzel#1"
+    },
+    {
+     "id": 4,
+     "text": "gözleri",
+     "start": 21,
+     "end": 28,
+     "root": "göz",
+     "root_span": [
+      21,
+      24
+     ],
+     "lemma": "göz",
+     "pos": "noun",
+     "vocab_id": "göz#1"
+    },
+    {
+     "id": 5,
+     "text": "vardı",
+     "start": 29,
+     "end": 34,
+     "root": "var",
+     "root_span": [
+      29,
+      32
+     ],
+     "lemma": "var",
+     "pos": "adjective",
+     "vocab_id": "var#1"
+    },
+    {
+     "id": 6,
+     "text": "kızın",
+     "start": 35,
+     "end": 40,
+     "root": "kız",
+     "root_span": [
+      35,
+      38
+     ],
+     "lemma": "kız",
+     "pos": "noun",
+     "vocab_id": "kız#1"
+    }
+   ],
+   "translation": "миндалевидные: «миндаль словно» очень красивые глаза были у девушки",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "миндалевидные",
+     "start": 0,
+     "end": 13
+    },
+    {
+     "id": 1,
+     "text": "миндаль",
+     "start": 16,
+     "end": 23
+    },
+    {
+     "id": 2,
+     "text": "словно",
+     "start": 24,
+     "end": 30
+    },
+    {
+     "id": 3,
+     "text": "очень",
+     "start": 32,
+     "end": 37
+    },
+    {
+     "id": 4,
+     "text": "красивые",
+     "start": 38,
+     "end": 46
+    },
+    {
+     "id": 5,
+     "text": "глаза",
+     "start": 47,
+     "end": 52
+    },
+    {
+     "id": 6,
+     "text": "были",
+     "start": 53,
+     "end": 57
+    },
+    {
+     "id": 7,
+     "text": "у",
+     "start": 58,
+     "end": 59
+    },
+    {
+     "id": 8,
+     "text": "девушки",
+     "start": 60,
+     "end": 67
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0,
+      1
+     ],
+     "tgt": [
+      0,
+      1,
+      2
+     ],
+     "note": "Сравнение «как миндаль» передано прилагательным «миндалевидные»."
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      3
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      4
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      4
+     ],
+     "tgt": [
+      5
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      5
+     ],
+     "tgt": [
+      6
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      6
+     ],
+     "tgt": [
+      7,
+      8
+     ],
+     "note": null
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "plural_suffix",
+     "word_ids": [
+      4
+     ],
+     "form": "-ler"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      4
+     ],
+     "form": "-i"
+    },
+    {
+     "topic_id": "var_yok_gerek_lazim",
+     "word_ids": [
+      4,
+      5,
+      6
+     ],
+     "form": "-ın ... -leri vardı"
+    },
+    {
+     "topic_id": "past_copula",
+     "word_ids": [
+      5
+     ],
+     "form": "-dı"
+    },
+    {
+     "topic_id": "genitive_case",
+     "word_ids": [
+      6
+     ],
+     "form": "-ın"
+    }
+   ],
+   "comments": [],
+   "book_chunks": [
+    {
+     "word_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "text": "миндалевидные: «миндаль словно» очень красивые глаза были у девушки"
+    }
+   ]
+  },
+  {
+   "id": "p0014.s03",
+   "paragraph": 14,
+   "section": 1,
+   "text": "Arkadaşlarıyla şakalaşıyor gülüşüyorlardı.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Arkadaşlarıyla",
+     "start": 0,
+     "end": 14,
+     "root": "Arkadaş",
+     "root_span": [
+      0,
+      7
+     ],
+     "lemma": "arkadaş",
+     "pos": "noun",
+     "vocab_id": "arkadaş#1"
+    },
+    {
+     "id": 1,
+     "text": "şakalaşıyor",
+     "start": 15,
+     "end": 26,
+     "root": "şaka",
+     "root_span": [
+      15,
+      19
+     ],
+     "lemma": "şakalaşmak",
+     "pos": "verb",
+     "vocab_id": "şakalaşmak#1"
+    },
+    {
+     "id": 2,
+     "text": "gülüşüyorlardı",
+     "start": 27,
+     "end": 41,
+     "root": "gül",
+     "root_span": [
+      27,
+      30
+     ],
+     "lemma": "gülüşmek",
+     "pos": "verb",
+     "vocab_id": "gülüşmek#1"
+    }
+   ],
+   "translation": "они с подругами шутили и смеялись",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "они",
+     "start": 0,
+     "end": 3
+    },
+    {
+     "id": 1,
+     "text": "с",
+     "start": 4,
+     "end": 5
+    },
+    {
+     "id": 2,
+     "text": "подругами",
+     "start": 6,
+     "end": 15
+    },
+    {
+     "id": 3,
+     "text": "шутили",
+     "start": 16,
+     "end": 22
+    },
+    {
+     "id": 4,
+     "text": "и",
+     "start": 23,
+     "end": 24
+    },
+    {
+     "id": 5,
+     "text": "смеялись",
+     "start": 25,
+     "end": 33
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      1,
+      2
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      3
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      0,
+      4,
+      5
+     ],
+     "note": "Лицо и множественное число выражены окончанием глагола."
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "plural_suffix",
+     "word_ids": [
+      0
+     ],
+     "form": "-lar"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      0
+     ],
+     "form": "-ı"
+    },
+    {
+     "topic_id": "postposition_ile",
+     "word_ids": [
+      0
+     ],
+     "form": "-yla"
+    },
+    {
+     "topic_id": "derivational_suffixes_from_nouns",
+     "word_ids": [
+      1
+     ],
+     "form": "-laş"
+    },
+    {
+     "topic_id": "reciprocal_voice",
+     "word_ids": [
+      1
+     ],
+     "form": "-ş"
+    },
+    {
+     "topic_id": "present_continuous_tense",
+     "word_ids": [
+      1
+     ],
+     "form": "-ıyor"
+    },
+    {
+     "topic_id": "reciprocal_voice",
+     "word_ids": [
+      2
+     ],
+     "form": "-üş"
+    },
+    {
+     "topic_id": "past_continuous_tense",
+     "word_ids": [
+      2
+     ],
+     "form": "-üyorlardı"
+    }
+   ],
+   "comments": [],
+   "book_chunks": [
+    {
+     "word_ids": [
+      0,
+      1,
+      2
+     ],
+     "text": "они с подругами шутили и смеялись"
+    }
+   ]
+  }
+ ]
+}

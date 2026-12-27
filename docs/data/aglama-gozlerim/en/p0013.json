@@ -1,0 +1,622 @@
+{
+ "book": "Ağlama gözlerim",
+ "source_language": "tr",
+ "language": "en",
+ "model": "gpt-6.1-terra",
+ "paragraph": 13,
+ "sentences": [
+  {
+   "id": "p0013.s01",
+   "paragraph": 13,
+   "section": 1,
+   "text": "Adriyano, gelenlerin, odalarına yerleşmesine yardımcı olurken, bir taraftan da kafiledeki kızları incelemekten geri kalmıyordu.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Adriyano",
+     "start": 0,
+     "end": 8,
+     "root": "Adriyano",
+     "root_span": [
+      0,
+      8
+     ],
+     "lemma": "Adriyano",
+     "pos": "proper_noun",
+     "vocab_id": "adriyano#name#1"
+    },
+    {
+     "id": 1,
+     "text": "gelenlerin",
+     "start": 10,
+     "end": 20,
+     "root": "gel",
+     "root_span": [
+      10,
+      13
+     ],
+     "lemma": "gelmek",
+     "pos": "noun",
+     "vocab_id": "gelmek#1"
+    },
+    {
+     "id": 2,
+     "text": "odalarına",
+     "start": 22,
+     "end": 31,
+     "root": "oda",
+     "root_span": [
+      22,
+      25
+     ],
+     "lemma": "oda",
+     "pos": "noun",
+     "vocab_id": "oda#1"
+    },
+    {
+     "id": 3,
+     "text": "yerleşmesine",
+     "start": 32,
+     "end": 44,
+     "root": "yer",
+     "root_span": [
+      32,
+      35
+     ],
+     "lemma": "yerleşmek",
+     "pos": "noun",
+     "vocab_id": "yerleşmek#1"
+    },
+    {
+     "id": 4,
+     "text": "yardımcı",
+     "start": 45,
+     "end": 53,
+     "root": "yardım",
+     "root_span": [
+      45,
+      51
+     ],
+     "lemma": "yardımcı",
+     "pos": "adjective",
+     "vocab_id": "yardımcı#1"
+    },
+    {
+     "id": 5,
+     "text": "olurken",
+     "start": 54,
+     "end": 61,
+     "root": "ol",
+     "root_span": [
+      54,
+      56
+     ],
+     "lemma": "olmak",
+     "pos": "verb",
+     "vocab_id": "olmak#3"
+    },
+    {
+     "id": 6,
+     "text": "bir",
+     "start": 63,
+     "end": 66,
+     "root": "bir",
+     "root_span": [
+      63,
+      66
+     ],
+     "lemma": "bir",
+     "pos": "determiner",
+     "vocab_id": "bir#3"
+    },
+    {
+     "id": 7,
+     "text": "taraftan",
+     "start": 67,
+     "end": 75,
+     "root": "taraf",
+     "root_span": [
+      67,
+      72
+     ],
+     "lemma": "taraf",
+     "pos": "noun",
+     "vocab_id": "taraf#1"
+    },
+    {
+     "id": 8,
+     "text": "da",
+     "start": 76,
+     "end": 78,
+     "root": "da",
+     "root_span": [
+      76,
+      78
+     ],
+     "lemma": "da",
+     "pos": "particle",
+     "vocab_id": "da#1"
+    },
+    {
+     "id": 9,
+     "text": "kafiledeki",
+     "start": 79,
+     "end": 89,
+     "root": "kafile",
+     "root_span": [
+      79,
+      85
+     ],
+     "lemma": "kafile",
+     "pos": "adjective",
+     "vocab_id": "kafile#1"
+    },
+    {
+     "id": 10,
+     "text": "kızları",
+     "start": 90,
+     "end": 97,
+     "root": "kız",
+     "root_span": [
+      90,
+      93
+     ],
+     "lemma": "kız",
+     "pos": "noun",
+     "vocab_id": "kız#1"
+    },
+    {
+     "id": 11,
+     "text": "incelemekten",
+     "start": 98,
+     "end": 110,
+     "root": "ince",
+     "root_span": [
+      98,
+      102
+     ],
+     "lemma": "incelemek",
+     "pos": "noun",
+     "vocab_id": "incelemek#1"
+    },
+    {
+     "id": 12,
+     "text": "geri",
+     "start": 111,
+     "end": 115,
+     "root": "geri",
+     "root_span": [
+      111,
+      115
+     ],
+     "lemma": "geri",
+     "pos": "adverb",
+     "vocab_id": "geri#1"
+    },
+    {
+     "id": 13,
+     "text": "kalmıyordu",
+     "start": 116,
+     "end": 126,
+     "root": "kal",
+     "root_span": [
+      116,
+      119
+     ],
+     "lemma": "kalmak",
+     "pos": "verb",
+     "vocab_id": "kalmak#1"
+    }
+   ],
+   "translation": "While Adriyano was helping the arrivals settle into their rooms, at the same time he did not neglect to observe the girls in the group.",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "While",
+     "start": 0,
+     "end": 5
+    },
+    {
+     "id": 1,
+     "text": "Adriyano",
+     "start": 6,
+     "end": 14
+    },
+    {
+     "id": 2,
+     "text": "was",
+     "start": 15,
+     "end": 18
+    },
+    {
+     "id": 3,
+     "text": "helping",
+     "start": 19,
+     "end": 26
+    },
+    {
+     "id": 4,
+     "text": "the",
+     "start": 27,
+     "end": 30
+    },
+    {
+     "id": 5,
+     "text": "arrivals",
+     "start": 31,
+     "end": 39
+    },
+    {
+     "id": 6,
+     "text": "settle",
+     "start": 40,
+     "end": 46
+    },
+    {
+     "id": 7,
+     "text": "into",
+     "start": 47,
+     "end": 51
+    },
+    {
+     "id": 8,
+     "text": "their",
+     "start": 52,
+     "end": 57
+    },
+    {
+     "id": 9,
+     "text": "rooms",
+     "start": 58,
+     "end": 63
+    },
+    {
+     "id": 10,
+     "text": "at",
+     "start": 65,
+     "end": 67
+    },
+    {
+     "id": 11,
+     "text": "the",
+     "start": 68,
+     "end": 71
+    },
+    {
+     "id": 12,
+     "text": "same",
+     "start": 72,
+     "end": 76
+    },
+    {
+     "id": 13,
+     "text": "time",
+     "start": 77,
+     "end": 81
+    },
+    {
+     "id": 14,
+     "text": "he",
+     "start": 82,
+     "end": 84
+    },
+    {
+     "id": 15,
+     "text": "did",
+     "start": 85,
+     "end": 88
+    },
+    {
+     "id": 16,
+     "text": "not",
+     "start": 89,
+     "end": 92
+    },
+    {
+     "id": 17,
+     "text": "neglect",
+     "start": 93,
+     "end": 100
+    },
+    {
+     "id": 18,
+     "text": "to",
+     "start": 101,
+     "end": 103
+    },
+    {
+     "id": 19,
+     "text": "observe",
+     "start": 104,
+     "end": 111
+    },
+    {
+     "id": 20,
+     "text": "the",
+     "start": 112,
+     "end": 115
+    },
+    {
+     "id": 21,
+     "text": "girls",
+     "start": 116,
+     "end": 121
+    },
+    {
+     "id": 22,
+     "text": "in",
+     "start": 122,
+     "end": 124
+    },
+    {
+     "id": 23,
+     "text": "the",
+     "start": 125,
+     "end": 128
+    },
+    {
+     "id": 24,
+     "text": "group",
+     "start": 129,
+     "end": 134
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      1
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      4,
+      5
+     ],
+     "note": "Gelenlerin means 'of those who arrived'; the possessive links them to the act of settling."
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      7,
+      8,
+      9
+     ],
+     "note": "The suffixes express 'into their rooms'."
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      6
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      4,
+      5
+     ],
+     "tgt": [
+      0,
+      2,
+      3
+     ],
+     "note": "Yardımcı olmak means 'to help'; the suffix on olurken means 'while'."
+    },
+    {
+     "tr": [
+      6,
+      7,
+      8
+     ],
+     "tgt": [
+      10,
+      11,
+      12,
+      13
+     ],
+     "note": "Bir taraftan da means 'at the same time' or 'meanwhile'."
+    },
+    {
+     "tr": [
+      9
+     ],
+     "tgt": [
+      22,
+      23,
+      24
+     ],
+     "note": "The suffix -deki means 'in the' here."
+    },
+    {
+     "tr": [
+      10
+     ],
+     "tgt": [
+      20,
+      21
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      11
+     ],
+     "tgt": [
+      19
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      12,
+      13
+     ],
+     "tgt": [
+      15,
+      16,
+      17,
+      18
+     ],
+     "note": "Geri kalmamak means 'not to neglect' or 'not to miss the chance' to do something."
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "participles",
+     "word_ids": [
+      1
+     ],
+     "form": "-en"
+    },
+    {
+     "topic_id": "plural_suffix",
+     "word_ids": [
+      1
+     ],
+     "form": "-ler"
+    },
+    {
+     "topic_id": "genitive_case",
+     "word_ids": [
+      1
+     ],
+     "form": "-in"
+    },
+    {
+     "topic_id": "plural_suffix",
+     "word_ids": [
+      2
+     ],
+     "form": "-lar"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      2
+     ],
+     "form": "-ı"
+    },
+    {
+     "topic_id": "dative_case",
+     "word_ids": [
+      2
+     ],
+     "form": "-na"
+    },
+    {
+     "topic_id": "derivational_suffixes_from_nouns",
+     "word_ids": [
+      3
+     ],
+     "form": "-leş"
+    },
+    {
+     "topic_id": "verbal_nouns",
+     "word_ids": [
+      3
+     ],
+     "form": "-me"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      3
+     ],
+     "form": "-si"
+    },
+    {
+     "topic_id": "dative_case",
+     "word_ids": [
+      3
+     ],
+     "form": "-ne"
+    },
+    {
+     "topic_id": "converbs_of_time",
+     "word_ids": [
+      5
+     ],
+     "form": "-urken"
+    },
+    {
+     "topic_id": "ablative_case",
+     "word_ids": [
+      7
+     ],
+     "form": "-tan"
+    },
+    {
+     "topic_id": "locative_case",
+     "word_ids": [
+      9
+     ],
+     "form": "-de"
+    },
+    {
+     "topic_id": "plural_suffix",
+     "word_ids": [
+      10
+     ],
+     "form": "-lar"
+    },
+    {
+     "topic_id": "accusative_case",
+     "word_ids": [
+      10
+     ],
+     "form": "-ı"
+    },
+    {
+     "topic_id": "derivational_suffixes_from_nouns",
+     "word_ids": [
+      11
+     ],
+     "form": "-le"
+    },
+    {
+     "topic_id": "verbal_nouns",
+     "word_ids": [
+      11
+     ],
+     "form": "-mek"
+    },
+    {
+     "topic_id": "ablative_case",
+     "word_ids": [
+      11
+     ],
+     "form": "-ten"
+    },
+    {
+     "topic_id": "past_continuous_tense",
+     "word_ids": [
+      13
+     ],
+     "form": "-mıyordu"
+    }
+   ],
+   "comments": [
+    {
+     "word_ids": [
+      6,
+      7,
+      8
+     ],
+     "text": "This phrase emphasizes that he was doing both things at once.",
+     "source": "model"
+    }
+   ]
+  }
+ ]
+}

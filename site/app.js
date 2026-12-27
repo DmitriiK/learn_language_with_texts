@@ -9,6 +9,16 @@ const settings = { native: "en", side: "source", show: false };
 try { Object.assign(settings, JSON.parse(localStorage.getItem("reader") || "{}")); } catch {}
 const save = () => { try { localStorage.setItem("reader", JSON.stringify(settings)); } catch {} };
 
+/** A paragraph's audio held in memory: seeking then works even if the server lacks range requests. */
+async function getAudioURL(url) {
+  if (!cache.has(url)) {
+    const response = await fetch(url);
+    if (!response.ok) throw new Error(`${url}: HTTP ${response.status}`);
+    cache.set(url, URL.createObjectURL(await response.blob()));
+  }
+  return cache.get(url);
+}
+
 async function getJSON(url) {
   if (!cache.has(url)) {
     const response = await fetch(url);
@@ -45,6 +55,61 @@ async function showLibrary() {
 
 // ------------------------------------------------------------ reader
 
+// One player for the whole app, so that re-rendering the page does not interrupt playback.
+const audio = el("audio", { controls: true });
+const SPEEDS = [0.5, 0.65, 0.8, 0.9, 1, 1.15, 1.3, 1.5];
+let timeline = []; // words of the loaded paragraph: {sentence, word, start, end} in ms
+
+function setSpeed(speed) {
+  settings.speed = speed;
+  audio.defaultPlaybackRate = audio.playbackRate = speed; // loading a new file resets to the default
+}
+
+/** Reading cursor: mark the Turkish word being spoken. */
+function moveCursor() {
+  const now = audio.currentTime * 1000;
+  let current = null;
+  if (now > 0 && !audio.ended) {
+    for (const item of timeline) {
+      if (item.start > now) break;
+      current = item;
+    }
+  }
+  const span = current && app.querySelector(
+    `.sentence[data-id="${current.sentence}"] .word[data-side="source"][data-id="${current.word}"]`);
+  app.querySelectorAll(".word.spoken").forEach((w) => w !== span && w.classList.remove("spoken"));
+  span?.classList.add("spoken");
+}
+
+function follow() {
+  moveCursor();
+  if (!audio.paused) requestAnimationFrame(follow);
+}
+/** Move the audio to a word: playback continues from there, or starts there on the next play. */
+function seek(sentenceId, wordId) {
+  const item = timeline.find((t) => t.sentence === sentenceId && t.word === wordId);
+  if (!item) return;
+  audio.currentTime = (item.start + 1) / 1000; // just inside the word, so the cursor lands on it
+  moveCursor();
+}
+audio.addEventListener("play", follow);
+for (const event of ["pause", "seeked", "ended"]) audio.addEventListener(event, moveCursor);
+
+async function voiceover(book, slug, paragraph) {
+  timeline = [];
+  if (!book.audio?.includes(paragraph)) return null;
+  const base = `data/${slug}/audio/p${String(paragraph).padStart(4, "0")}`;
+  const timings = await getJSON(`${base}.json`);
+  timeline = timings.sentences.flatMap((s) => s.words.map(([word, start, end]) =>
+    ({ sentence: s.id, word, start, end })));
+  const src = await getAudioURL(`${base}.mp3`);
+  if (audio.getAttribute("src") !== src) audio.setAttribute("src", src);
+  setSpeed(settings.speed || 1);
+  return el("div", { className: "voiceover" }, audio,
+    el("select", { "aria-label": "Speed", onchange: (e) => { setSpeed(Number(e.target.value)); save(); } },
+      ...SPEEDS.map((v) => el("option", { value: v, selected: v === (settings.speed || 1) }, `${v}×`))));
+}
+
 /** Sentence text as DOM, one clickable span per word; roots are marked inside source words. */
 function renderText(text, words, side) {
   const out = el("p", { className: `text ${side}`, lang: side === "source" ? "tr" : settings.native });
@@ -58,7 +123,8 @@ function renderText(text, words, side) {
     if (side === "source" && settings.show && word.root) {
       span.append(el("b", { className: "root" }, surface.slice(0, word.root.length)), surface.slice(word.root.length));
     } else span.textContent = surface;
-    if (settings.show) { span.tabIndex = 0; span.setAttribute("role", "button"); }
+    // Turkish words are always clickable when there is audio; translations only show the mapping.
+    if (settings.show || (side === "source" && timeline.length)) { span.tabIndex = 0; span.setAttribute("role", "button"); }
     out.append(span);
     position = word.end;
   }
@@ -154,17 +220,18 @@ function sentenceCard(sentence, rules) {
   const ordered = settings.side === "source" ? [source, native] : [native, source];
   const card = el("article", { className: "sentence" }, ...(settings.show ? ordered : ordered.slice(0, 1)));
 
-  if (settings.show) {
-    const pick = (event) => {
-      const span = event.target.closest(".word");
-      if (!span || (event.type === "keydown" && !["Enter", " "].includes(event.key))) return;
-      event.preventDefault();
-      select(card, sentence, span, note);
-    };
-    card.addEventListener("click", pick);
-    card.addEventListener("keydown", pick);
-    card.append(note);
-  }
+  card.dataset.id = sentence.id;
+
+  const pick = (event) => {
+    const span = event.target.closest('.word[role="button"]');
+    if (!span || (event.type === "keydown" && !["Enter", " "].includes(event.key))) return;
+    event.preventDefault();
+    if (span.dataset.side === "source") seek(sentence.id, Number(span.dataset.id));
+    if (settings.show) select(card, sentence, span, note);
+  };
+  card.addEventListener("click", pick);
+  card.addEventListener("keydown", pick);
+  if (settings.show) card.append(note);
 
   const extras = el("div", { className: "extras" });
   const panel = (label, build) => {
@@ -204,6 +271,7 @@ async function showBook(slug, wanted) {
   const at = Math.max(0, ready.findIndex((p) => p.paragraph === wanted));
   const entry = ready[at];
   const data = await getJSON(`${base}/${entry.file}`);
+  const player = await voiceover(book, slug, entry.paragraph);
 
   const go = (i) => { location.hash = `${slug}/${ready[i].paragraph}`; };
   const change = (key, value) => { settings[key] = value; save(); route(); };
@@ -213,7 +281,7 @@ async function showBook(slug, wanted) {
       ...ready.map((p, i) => el("option", { value: i, selected: i === at }, `${p.paragraph}. ${p.preview}`))),
     el("button", { type: "button", disabled: at === ready.length - 1, onclick: () => go(at + 1) }, "Next →"));
 
-  app.replaceChildren(
+  const blocks = [
     el("p", {}, el("a", { href: "#" }, "← All texts")),
     el("h2", {}, book.title),
     el("div", { className: "controls" },
@@ -224,10 +292,13 @@ async function showBook(slug, wanted) {
       el("button", { type: "button", className: "primary", "aria-pressed": String(settings.show),
         onclick: () => change("show", !settings.show) },
         settings.show ? "Hide translation and roots" : "Show translation and roots")),
-    settings.show && el("p", { className: "muted" }, "Click a word in either language to see what it maps to."),
+    settings.show && el("p", { className: "muted" }, "Click a word in either language to see what it maps to. A Turkish word also moves the audio there."),
     nav(),
+    player,
     ...data.sentences.map((s) => sentenceCard(s, rules)),
-    nav());
+    nav()];
+  app.replaceChildren(...blocks.filter(Boolean));
+  moveCursor();
 }
 
 async function route() {

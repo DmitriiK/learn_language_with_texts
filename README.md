@@ -157,6 +157,16 @@ Fields of each sentence:
 | `comments` | `{word_ids, text, source}`; `source` is `book` or `model` |
 | `issues` | present only when something needs a manual look |
 
+## Voiceover
+
+```bash
+python -m src.book_pipeline.tts "data/output/Ağlama gözlerim"
+```
+
+One mp3 per processed paragraph, one voice per sentence: Ahmet narrates, and each speaker in direct speech
+gets another voice (`audio/cast.json`; edit it to recast). Word timings next to each mp3 drive the reading
+cursor on the site. Needs `SPEECH_KEY` and the Azure LLM settings in `.env`. Rebuild the site afterwards.
+
 ## Reader site (GitHub Pages)
 
 ```bash

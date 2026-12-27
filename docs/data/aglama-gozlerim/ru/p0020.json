@@ -1,0 +1,384 @@
+{
+ "book": "Ağlama gözlerim",
+ "source_language": "tr",
+ "language": "ru",
+ "model": "gpt-6.1-terra",
+ "paragraph": 20,
+ "sentences": [
+  {
+   "id": "p0020.s01",
+   "paragraph": 20,
+   "section": 1,
+   "text": "Adriyano onun cevabını beklemeden, yanlarından ayrıldı ve ortadan kayboldu.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Adriyano",
+     "start": 0,
+     "end": 8,
+     "root": "Adriyano",
+     "root_span": [
+      0,
+      8
+     ],
+     "lemma": "Adriyano",
+     "pos": "proper_noun",
+     "vocab_id": "adriyano#name#1"
+    },
+    {
+     "id": 1,
+     "text": "onun",
+     "start": 9,
+     "end": 13,
+     "root": "o",
+     "root_span": [
+      9,
+      10
+     ],
+     "lemma": "o",
+     "pos": "pronoun",
+     "vocab_id": "o#1"
+    },
+    {
+     "id": 2,
+     "text": "cevabını",
+     "start": 14,
+     "end": 22,
+     "root": "cevab",
+     "root_span": [
+      14,
+      19
+     ],
+     "lemma": "cevap",
+     "pos": "noun",
+     "vocab_id": "cevap#1"
+    },
+    {
+     "id": 3,
+     "text": "beklemeden",
+     "start": 23,
+     "end": 33,
+     "root": "bekle",
+     "root_span": [
+      23,
+      28
+     ],
+     "lemma": "beklemek",
+     "pos": "verb",
+     "vocab_id": "beklemek#1"
+    },
+    {
+     "id": 4,
+     "text": "yanlarından",
+     "start": 35,
+     "end": 46,
+     "root": "yan",
+     "root_span": [
+      35,
+      38
+     ],
+     "lemma": "yan",
+     "pos": "noun",
+     "vocab_id": "yan#1"
+    },
+    {
+     "id": 5,
+     "text": "ayrıldı",
+     "start": 47,
+     "end": 54,
+     "root": "ayrıl",
+     "root_span": [
+      47,
+      52
+     ],
+     "lemma": "ayrılmak",
+     "pos": "verb",
+     "vocab_id": "ayrılmak#1"
+    },
+    {
+     "id": 6,
+     "text": "ve",
+     "start": 55,
+     "end": 57,
+     "root": "ve",
+     "root_span": [
+      55,
+      57
+     ],
+     "lemma": "ve",
+     "pos": "conjunction",
+     "vocab_id": "ve#1"
+    },
+    {
+     "id": 7,
+     "text": "ortadan",
+     "start": 58,
+     "end": 65,
+     "root": "orta",
+     "root_span": [
+      58,
+      62
+     ],
+     "lemma": "orta",
+     "pos": "noun",
+     "vocab_id": "orta#2"
+    },
+    {
+     "id": 8,
+     "text": "kayboldu",
+     "start": 66,
+     "end": 74,
+     "root": "kaybol",
+     "root_span": [
+      66,
+      72
+     ],
+     "lemma": "kaybolmak",
+     "pos": "verb",
+     "vocab_id": "kaybolmak#1"
+    }
+   ],
+   "translation": "Адрияно, не ожидая ее ответа отошел от них и исчез",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "Адрияно",
+     "start": 0,
+     "end": 7
+    },
+    {
+     "id": 1,
+     "text": "не",
+     "start": 9,
+     "end": 11
+    },
+    {
+     "id": 2,
+     "text": "ожидая",
+     "start": 12,
+     "end": 18
+    },
+    {
+     "id": 3,
+     "text": "ее",
+     "start": 19,
+     "end": 21
+    },
+    {
+     "id": 4,
+     "text": "ответа",
+     "start": 22,
+     "end": 28
+    },
+    {
+     "id": 5,
+     "text": "отошел",
+     "start": 29,
+     "end": 35
+    },
+    {
+     "id": 6,
+     "text": "от",
+     "start": 36,
+     "end": 38
+    },
+    {
+     "id": 7,
+     "text": "них",
+     "start": 39,
+     "end": 42
+    },
+    {
+     "id": 8,
+     "text": "и",
+     "start": 43,
+     "end": 44
+    },
+    {
+     "id": 9,
+     "text": "исчез",
+     "start": 45,
+     "end": 50
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      0
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      3
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      4
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      1,
+      2
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      4
+     ],
+     "tgt": [
+      6,
+      7
+     ],
+     "note": "Буквально: «от их стороны»."
+    },
+    {
+     "tr": [
+      5
+     ],
+     "tgt": [
+      5
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      6
+     ],
+     "tgt": [
+      8
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      7,
+      8
+     ],
+     "tgt": [
+      9
+     ],
+     "note": "Ortadan kaybolmak — исчезнуть, буквально «пропасть из виду»."
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "genitive_case",
+     "word_ids": [
+      1
+     ],
+     "form": "-nun"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      2
+     ],
+     "form": "-ı"
+    },
+    {
+     "topic_id": "accusative_case",
+     "word_ids": [
+      2
+     ],
+     "form": "-nı"
+    },
+    {
+     "topic_id": "consonant_changes",
+     "word_ids": [
+      2
+     ],
+     "form": "p → b"
+    },
+    {
+     "topic_id": "converbs_of_manner",
+     "word_ids": [
+      3
+     ],
+     "form": "-meden"
+    },
+    {
+     "topic_id": "plural_suffix",
+     "word_ids": [
+      4
+     ],
+     "form": "-lar"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      4
+     ],
+     "form": "-ı"
+    },
+    {
+     "topic_id": "ablative_case",
+     "word_ids": [
+      4
+     ],
+     "form": "-ndan"
+    },
+    {
+     "topic_id": "simple_past_tense",
+     "word_ids": [
+      5
+     ],
+     "form": "-dı"
+    },
+    {
+     "topic_id": "ablative_case",
+     "word_ids": [
+      7
+     ],
+     "form": "-dan"
+    },
+    {
+     "topic_id": "simple_past_tense",
+     "word_ids": [
+      8
+     ],
+     "form": "-du"
+    }
+   ],
+   "comments": [],
+   "book_chunks": [
+    {
+     "word_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "text": "Адрияно, не ожидая ее ответа"
+    },
+    {
+     "word_ids": [
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "text": "отошел от них и исчез"
+    }
+   ]
+  }
+ ]
+}

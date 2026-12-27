@@ -53,3 +53,8 @@ legend { font-size: .8rem; color: var(--muted); padding: 0; }
 table { border-collapse: collapse; font-size: .92rem; }
 th, td { border: 1px solid var(--line); padding: 4px 10px; text-align: left; }
 code { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 1px 6px; }
+.voiceover { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 4px; padding: 8px 0;
+  position: sticky; top: 0; z-index: 1; background: var(--bg); }
+.word.spoken { background: var(--accent); color: var(--card); border-radius: 3px; }
+.word.spoken .root { color: inherit; }
+.voiceover audio { flex: 1; min-width: 220px; height: 40px; }
