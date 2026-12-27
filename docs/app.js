@@ -3,6 +3,7 @@
 const app = document.getElementById("app");
 const NATIVE = { en: "English", ru: "Русский" };
 const SOURCE = { tr: "Türkçe" };
+const LANGUAGE_NAMES = { ...SOURCE, ...NATIVE };
 const cache = new Map();
 
 const settings = { native: "en", side: "source", show: false };
@@ -39,6 +40,28 @@ function el(tag, props = {}, ...children) {
   return node;
 }
 
+/** Country flag as an image (emoji flags are not drawn on Windows). */
+const flag = (language) => el("img", {
+  className: "flag", src: `flags/${language}.svg`,
+  alt: LANGUAGE_NAMES[language], title: LANGUAGE_NAMES[language] });
+
+/** User preference in the header: the native language, used by every page. */
+function preferences(current) {
+  document.getElementById("preferences").replaceChildren(...Object.keys(NATIVE).map((language) =>
+    el("button", {
+      type: "button", className: "flag-button", "aria-pressed": String(language === current),
+      "aria-label": `Native language: ${NATIVE[language]}`,
+      onclick: () => {
+        settings.native = language;
+        save();
+        const [page, , topic] = location.hash.slice(1).split("/");
+        // Grammar pages carry the language in their address.
+        if (page === "grammar") location.hash = ["grammar", language, topic].filter(Boolean).join("/");
+        else route();
+      },
+    }, flag(language))));
+}
+
 // ------------------------------------------------------------ list of texts
 
 async function showLibrary() {
@@ -49,8 +72,8 @@ async function showLibrary() {
       el("a", { href: `#${b.slug}` },
         el("strong", {}, b.title),
         el("span", { className: "muted" },
-          `${SOURCE[b.source_language]} → ${b.languages.map((l) => NATIVE[l]).join(", ")} · ` +
-          `${b.ready} of ${b.total} paragraphs available`))))));
+          flag(b.source_language), " → ", ...b.languages.map(flag),
+          ` · ${b.ready} of ${b.total} paragraphs available`))))));
 }
 
 // ------------------------------------------------------------ reader
@@ -163,20 +186,12 @@ function grammarList(sentence, topics) {
 
 // ------------------------------------------------------------ grammar pages
 
-const languageToggle = (languages, current, topicId) => el("div", { className: "controls" },
-  toggle("Language", Object.fromEntries(languages.map((l) => [l, NATIVE[l]])), current, (language) => {
-    settings.native = language;
-    save();
-    location.hash = ["grammar", language, topicId].filter(Boolean).join("/");
-  }));
-
 async function showGrammarIndex(language) {
   const topics = await getJSON(`data/grammar/${language}/index.json`);
   const levels = [...new Set(topics.map((t) => t.level))];
   app.replaceChildren(
     el("p", {}, el("a", { href: "#" }, "← All texts")),
     el("h2", {}, "Grammar reference"),
-    languageToggle(Object.keys(NATIVE), language),
     ...levels.flatMap((level) => [
       el("h3", {}, level),
       el("ul", {}, ...topics.filter((t) => t.level === level).map((t) =>
@@ -194,7 +209,6 @@ async function showTopic(language, id) {
     el("p", {}, el("a", { href: `#grammar/${language}` }, "← All grammar topics")),
     el("h2", {}, topic.topic_name),
     el("p", { className: "muted" }, el("span", { lang: "tr" }, topic.topic_name_tr), ` · ${topic.level}`),
-    languageToggle(Object.keys(NATIVE), language, id),
     el("p", {}, topic.description),
     ...topic.rules.map((rule) => el("section", { className: "rule" },
       el("h3", {}, rule.title),
@@ -255,15 +269,21 @@ function sentenceCard(sentence, rules) {
   return card;
 }
 
-function toggle(label, options, current, onPick) {
-  return el("fieldset", {}, el("legend", {}, label), ...Object.entries(options).map(([value, text]) =>
-    el("button", { type: "button", "aria-pressed": String(value === current), onclick: () => onPick(value) }, text)));
+/** One button showing the reading direction; clicking swaps which language comes first. */
+function direction(source, native) {
+  const order = settings.side === "source" ? [source, native] : [native, source];
+  return el("button", {
+    type: "button", className: "direction",
+    "aria-label": `${LANGUAGE_NAMES[order[0]]} first, then ${LANGUAGE_NAMES[order[1]]}. Swap`,
+    onclick: () => { settings.side = settings.side === "source" ? "native" : "source"; save(); route(); },
+  }, flag(order[0]), " → ", flag(order[1]));
 }
 
 async function showBook(slug, wanted) {
   const book = (await getJSON("data/books.json")).find((b) => b.slug === slug);
   if (!book) return showLibrary();
   if (!book.languages.includes(settings.native)) settings.native = book.languages[0];
+  preferences(settings.native);
   const base = `data/${slug}/${settings.native}`;
   const [index, rules] = await Promise.all([
     getJSON(`${base}/index.json`), getJSON(`data/grammar/${settings.native}/index.json`)]);
@@ -285,10 +305,7 @@ async function showBook(slug, wanted) {
     el("p", {}, el("a", { href: "#" }, "← All texts")),
     el("h2", {}, book.title),
     el("div", { className: "controls" },
-      toggle("Read in", { source: SOURCE[book.source_language], native: NATIVE[settings.native] },
-        settings.side, (v) => change("side", v)),
-      toggle("Native language", Object.fromEntries(book.languages.map((l) => [l, NATIVE[l]])),
-        settings.native, (v) => change("native", v)),
+      direction(book.source_language, settings.native),
       el("button", { type: "button", className: "primary", "aria-pressed": String(settings.show),
         onclick: () => change("show", !settings.show) },
         settings.show ? "Hide translation and roots" : "Show translation and roots")),
@@ -306,8 +323,12 @@ async function route() {
   try {
     if (slug === "grammar") {
       const language = second in NATIVE ? second : settings.native;
+      preferences(language);
       await (third ? showTopic(language, third) : showGrammarIndex(language));
-    } else await (slug ? showBook(slug, Number(second)) : showLibrary());
+    } else {
+      preferences(settings.native);
+      await (slug ? showBook(slug, Number(second)) : showLibrary());
+    }
   } catch (error) {
     app.replaceChildren(el("p", { className: "error" }, `Could not load the data. ${error.message}`));
   }

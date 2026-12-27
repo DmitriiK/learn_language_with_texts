@@ -29,8 +29,12 @@ button { cursor: pointer; }
 button:disabled { opacity: .4; cursor: default; }
 button[aria-pressed="true"], button[aria-expanded="true"] { border-color: var(--accent); color: var(--accent); font-weight: 600; }
 .controls { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; }
-fieldset { border: 0; padding: 0; margin: 0; display: flex; gap: 4px; }
-legend { font-size: .8rem; color: var(--muted); padding: 0; }
+.site-nav, #preferences { display: flex; align-items: center; gap: 6px; }
+.site-nav { gap: 16px; }
+.flag { width: 24px; height: 16px; border-radius: 2px; vertical-align: middle; box-shadow: 0 0 0 1px var(--line); margin-right: 2px; }
+.flag-button { padding: 4px 6px; line-height: 1; opacity: .5; }
+.flag-button[aria-pressed="true"] { opacity: 1; }
+.direction { display: flex; align-items: center; gap: 6px; }
 .pager { display: flex; gap: 8px; margin: 16px 0; }
 .pager select { flex: 1; min-width: 0; }
 
