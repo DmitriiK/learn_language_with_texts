@@ -1,0 +1,938 @@
+{
+ "book": "Ağlama gözlerim",
+ "source_language": "tr",
+ "language": "ru",
+ "model": "gpt-6.1-terra",
+ "paragraph": 2,
+ "sentences": [
+  {
+   "id": "p0002.s01",
+   "paragraph": 2,
+   "section": 0,
+   "text": "Adriyano, iki yıl önce ailesinin ısrarı ile güzel bir kızla evlenmişti.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Adriyano",
+     "start": 0,
+     "end": 8,
+     "root": "Adriyano",
+     "root_span": [
+      0,
+      8
+     ],
+     "lemma": "Adriyano",
+     "pos": "proper_noun",
+     "vocab_id": "adriyano#name#1"
+    },
+    {
+     "id": 1,
+     "text": "iki",
+     "start": 10,
+     "end": 13,
+     "root": "iki",
+     "root_span": [
+      10,
+      13
+     ],
+     "lemma": "iki",
+     "pos": "numeral",
+     "vocab_id": "iki#1"
+    },
+    {
+     "id": 2,
+     "text": "yıl",
+     "start": 14,
+     "end": 17,
+     "root": "yıl",
+     "root_span": [
+      14,
+      17
+     ],
+     "lemma": "yıl",
+     "pos": "noun",
+     "vocab_id": "yıl#1"
+    },
+    {
+     "id": 3,
+     "text": "önce",
+     "start": 18,
+     "end": 22,
+     "root": "önce",
+     "root_span": [
+      18,
+      22
+     ],
+     "lemma": "önce",
+     "pos": "adverb",
+     "vocab_id": "önce#1"
+    },
+    {
+     "id": 4,
+     "text": "ailesinin",
+     "start": 23,
+     "end": 32,
+     "root": "aile",
+     "root_span": [
+      23,
+      27
+     ],
+     "lemma": "aile",
+     "pos": "noun",
+     "vocab_id": "aile#1"
+    },
+    {
+     "id": 5,
+     "text": "ısrarı",
+     "start": 33,
+     "end": 39,
+     "root": "ısrar",
+     "root_span": [
+      33,
+      38
+     ],
+     "lemma": "ısrar",
+     "pos": "noun",
+     "vocab_id": "ısrar#1"
+    },
+    {
+     "id": 6,
+     "text": "ile",
+     "start": 40,
+     "end": 43,
+     "root": "ile",
+     "root_span": [
+      40,
+      43
+     ],
+     "lemma": "ile",
+     "pos": "postposition",
+     "vocab_id": "ile#2"
+    },
+    {
+     "id": 7,
+     "text": "güzel",
+     "start": 44,
+     "end": 49,
+     "root": "güzel",
+     "root_span": [
+      44,
+      49
+     ],
+     "lemma": "güzel",
+     "pos": "adjective",
+     "vocab_id": "güzel#1"
+    },
+    {
+     "id": 8,
+     "text": "bir",
+     "start": 50,
+     "end": 53,
+     "root": "bir",
+     "root_span": [
+      50,
+      53
+     ],
+     "lemma": "bir",
+     "pos": "determiner",
+     "vocab_id": "bir#1"
+    },
+    {
+     "id": 9,
+     "text": "kızla",
+     "start": 54,
+     "end": 59,
+     "root": "kız",
+     "root_span": [
+      54,
+      57
+     ],
+     "lemma": "kız",
+     "pos": "noun",
+     "vocab_id": "kız#1"
+    },
+    {
+     "id": 10,
+     "text": "evlenmişti",
+     "start": 60,
+     "end": 70,
+     "root": "ev",
+     "root_span": [
+      60,
+      62
+     ],
+     "lemma": "evlenmek",
+     "pos": "verb",
+     "vocab_id": "evlenmek#1"
+    }
+   ],
+   "translation": "Адрияно два года назад по настоянию семьи женился на красивой девушке: «с красивой девушкой сочетался браком»",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "Адрияно",
+     "start": 0,
+     "end": 7
+    },
+    {
+     "id": 1,
+     "text": "два",
+     "start": 8,
+     "end": 11
+    },
+    {
+     "id": 2,
+     "text": "года",
+     "start": 12,
+     "end": 16
+    },
+    {
+     "id": 3,
+     "text": "назад",
+     "start": 17,
+     "end": 22
+    },
+    {
+     "id": 4,
+     "text": "по",
+     "start": 23,
+     "end": 25
+    },
+    {
+     "id": 5,
+     "text": "настоянию",
+     "start": 26,
+     "end": 35
+    },
+    {
+     "id": 6,
+     "text": "семьи",
+     "start": 36,
+     "end": 41
+    },
+    {
+     "id": 7,
+     "text": "женился",
+     "start": 42,
+     "end": 49
+    },
+    {
+     "id": 8,
+     "text": "на",
+     "start": 50,
+     "end": 52
+    },
+    {
+     "id": 9,
+     "text": "красивой",
+     "start": 53,
+     "end": 61
+    },
+    {
+     "id": 10,
+     "text": "девушке",
+     "start": 62,
+     "end": 69
+    },
+    {
+     "id": 11,
+     "text": "с",
+     "start": 72,
+     "end": 73
+    },
+    {
+     "id": 12,
+     "text": "красивой",
+     "start": 74,
+     "end": 82
+    },
+    {
+     "id": 13,
+     "text": "девушкой",
+     "start": 83,
+     "end": 91
+    },
+    {
+     "id": 14,
+     "text": "сочетался",
+     "start": 92,
+     "end": 101
+    },
+    {
+     "id": 15,
+     "text": "браком",
+     "start": 102,
+     "end": 108
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      0
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      1
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      2
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      3
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      4
+     ],
+     "tgt": [
+      6
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      5
+     ],
+     "tgt": [
+      5
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      6
+     ],
+     "tgt": [
+      4
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      7
+     ],
+     "tgt": [
+      9,
+      12
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      8
+     ],
+     "tgt": [],
+     "note": null
+    },
+    {
+     "tr": [
+      9
+     ],
+     "tgt": [
+      8,
+      10,
+      11,
+      13
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      10
+     ],
+     "tgt": [
+      7,
+      14,
+      15
+     ],
+     "note": null
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "numerals",
+     "word_ids": [
+      1,
+      2
+     ],
+     "form": "iki"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      4
+     ],
+     "form": "-si"
+    },
+    {
+     "topic_id": "genitive_case",
+     "word_ids": [
+      4
+     ],
+     "form": "-nin"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      5
+     ],
+     "form": "-ı"
+    },
+    {
+     "topic_id": "noun_compounds_izafet",
+     "word_ids": [
+      4,
+      5
+     ],
+     "form": "-nin -ı"
+    },
+    {
+     "topic_id": "postposition_ile",
+     "word_ids": [
+      5,
+      6
+     ],
+     "form": "ile"
+    },
+    {
+     "topic_id": "postposition_ile",
+     "word_ids": [
+      9
+     ],
+     "form": "-la"
+    },
+    {
+     "topic_id": "derivational_suffixes_from_nouns",
+     "word_ids": [
+      10
+     ],
+     "form": "-len"
+    },
+    {
+     "topic_id": "past_perfect_tense",
+     "word_ids": [
+      10
+     ],
+     "form": "-mişti"
+    }
+   ],
+   "comments": [],
+   "book_chunks": [
+    {
+     "word_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "text": "Адрияно два года назад"
+    },
+    {
+     "word_ids": [
+      4,
+      5,
+      6
+     ],
+     "text": "по настоянию семьи"
+    },
+    {
+     "word_ids": [
+      7,
+      8,
+      9,
+      10
+     ],
+     "text": "женился на красивой девушке: «с красивой девушкой сочетался браком»"
+    }
+   ]
+  },
+  {
+   "id": "p0002.s02",
+   "paragraph": 2,
+   "section": 0,
+   "text": "Karısı bu yıl üniversiteyi bitiriyordu.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Karısı",
+     "start": 0,
+     "end": 6,
+     "root": "Karı",
+     "root_span": [
+      0,
+      4
+     ],
+     "lemma": "karı",
+     "pos": "noun",
+     "vocab_id": "karı#1"
+    },
+    {
+     "id": 1,
+     "text": "bu",
+     "start": 7,
+     "end": 9,
+     "root": "bu",
+     "root_span": [
+      7,
+      9
+     ],
+     "lemma": "bu",
+     "pos": "determiner",
+     "vocab_id": "bu#1"
+    },
+    {
+     "id": 2,
+     "text": "yıl",
+     "start": 10,
+     "end": 13,
+     "root": "yıl",
+     "root_span": [
+      10,
+      13
+     ],
+     "lemma": "yıl",
+     "pos": "noun",
+     "vocab_id": "yıl#1"
+    },
+    {
+     "id": 3,
+     "text": "üniversiteyi",
+     "start": 14,
+     "end": 26,
+     "root": "üniversite",
+     "root_span": [
+      14,
+      24
+     ],
+     "lemma": "üniversite",
+     "pos": "noun",
+     "vocab_id": "üniversite#1"
+    },
+    {
+     "id": 4,
+     "text": "bitiriyordu",
+     "start": 27,
+     "end": 38,
+     "root": "bit",
+     "root_span": [
+      27,
+      30
+     ],
+     "lemma": "bitirmek",
+     "pos": "verb",
+     "vocab_id": "bitirmek#1"
+    }
+   ],
+   "translation": "его жена в этом году заканчивала университет",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "его",
+     "start": 0,
+     "end": 3
+    },
+    {
+     "id": 1,
+     "text": "жена",
+     "start": 4,
+     "end": 8
+    },
+    {
+     "id": 2,
+     "text": "в",
+     "start": 9,
+     "end": 10
+    },
+    {
+     "id": 3,
+     "text": "этом",
+     "start": 11,
+     "end": 15
+    },
+    {
+     "id": 4,
+     "text": "году",
+     "start": 16,
+     "end": 20
+    },
+    {
+     "id": 5,
+     "text": "заканчивала",
+     "start": 21,
+     "end": 32
+    },
+    {
+     "id": 6,
+     "text": "университет",
+     "start": 33,
+     "end": 44
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      0,
+      1
+     ],
+     "note": "Суффикс принадлежности передаёт «его»."
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      3
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      2,
+      4
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      6
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      4
+     ],
+     "tgt": [
+      5
+     ],
+     "note": null
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      0
+     ],
+     "form": "-sı"
+    },
+    {
+     "topic_id": "demonstrative_pronouns",
+     "word_ids": [
+      1,
+      2
+     ],
+     "form": "bu"
+    },
+    {
+     "topic_id": "accusative_case",
+     "word_ids": [
+      3
+     ],
+     "form": "-yi"
+    },
+    {
+     "topic_id": "causative_voice",
+     "word_ids": [
+      4
+     ],
+     "form": "-ir"
+    },
+    {
+     "topic_id": "past_continuous_tense",
+     "word_ids": [
+      4
+     ],
+     "form": "-iyordu"
+    }
+   ],
+   "comments": [],
+   "book_chunks": [
+    {
+     "word_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "text": "его жена в этом году заканчивала университет"
+    }
+   ]
+  },
+  {
+   "id": "p0002.s03",
+   "paragraph": 2,
+   "section": 0,
+   "text": "Karısını seviyordu.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Karısını",
+     "start": 0,
+     "end": 8,
+     "root": "Karı",
+     "root_span": [
+      0,
+      4
+     ],
+     "lemma": "karı",
+     "pos": "noun",
+     "vocab_id": "karı#1"
+    },
+    {
+     "id": 1,
+     "text": "seviyordu",
+     "start": 9,
+     "end": 18,
+     "root": "sev",
+     "root_span": [
+      9,
+      12
+     ],
+     "lemma": "sevmek",
+     "pos": "verb",
+     "vocab_id": "sevmek#1"
+    }
+   ],
+   "translation": "он любил свою жену",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "он",
+     "start": 0,
+     "end": 2
+    },
+    {
+     "id": 1,
+     "text": "любил",
+     "start": 3,
+     "end": 8
+    },
+    {
+     "id": 2,
+     "text": "свою",
+     "start": 9,
+     "end": 13
+    },
+    {
+     "id": 3,
+     "text": "жену",
+     "start": 14,
+     "end": 18
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      2,
+      3
+     ],
+     "note": "Суффикс принадлежности передаёт «свою»."
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      0,
+      1
+     ],
+     "note": null
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      0
+     ],
+     "form": "-sı"
+    },
+    {
+     "topic_id": "accusative_case",
+     "word_ids": [
+      0
+     ],
+     "form": "-nı"
+    },
+    {
+     "topic_id": "past_continuous_tense",
+     "word_ids": [
+      1
+     ],
+     "form": "-iyordu"
+    }
+   ],
+   "comments": [],
+   "book_chunks": [
+    {
+     "word_ids": [
+      0,
+      1
+     ],
+     "text": "он любил свою жену"
+    }
+   ]
+  },
+  {
+   "id": "p0002.s04",
+   "paragraph": 2,
+   "section": 0,
+   "text": "Ona âşıktı.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Ona",
+     "start": 0,
+     "end": 3,
+     "root": "O",
+     "root_span": [
+      0,
+      1
+     ],
+     "lemma": "o",
+     "pos": "pronoun",
+     "vocab_id": "o#1"
+    },
+    {
+     "id": 1,
+     "text": "âşıktı",
+     "start": 4,
+     "end": 10,
+     "root": "âşık",
+     "root_span": [
+      4,
+      8
+     ],
+     "lemma": "âşık",
+     "pos": "adjective",
+     "vocab_id": "âşık#1"
+    }
+   ],
+   "translation": "в нее он был влюблен",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "в",
+     "start": 0,
+     "end": 1
+    },
+    {
+     "id": 1,
+     "text": "нее",
+     "start": 2,
+     "end": 5
+    },
+    {
+     "id": 2,
+     "text": "он",
+     "start": 6,
+     "end": 8
+    },
+    {
+     "id": 3,
+     "text": "был",
+     "start": 9,
+     "end": 12
+    },
+    {
+     "id": 4,
+     "text": "влюблен",
+     "start": 13,
+     "end": 20
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      0,
+      1
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      2,
+      3,
+      4
+     ],
+     "note": null
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "personal_pronouns_and_to_be_suffixes",
+     "word_ids": [
+      0
+     ],
+     "form": "o"
+    },
+    {
+     "topic_id": "dative_case",
+     "word_ids": [
+      0
+     ],
+     "form": "-na"
+    },
+    {
+     "topic_id": "past_copula",
+     "word_ids": [
+      1
+     ],
+     "form": "-tı"
+    }
+   ],
+   "comments": [],
+   "book_chunks": [
+    {
+     "word_ids": [
+      0,
+      1
+     ],
+     "text": "в нее он был влюблен"
+    }
+   ]
+  }
+ ]
+}

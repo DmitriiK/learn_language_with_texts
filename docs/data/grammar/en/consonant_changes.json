@@ -1,0 +1,348 @@
+{
+ "topic_id": "consonant_changes",
+ "language": "en",
+ "topic_name": "Consonant changes and vowel dropping",
+ "topic_name_tr": "Ünsüz benzeşmesi, yumuşaması ve ünlü düşmesi",
+ "level": "A1",
+ "lessons": [
+  2
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders2"
+ ],
+ "description": "When suffixes are attached, sounds at the boundary can change: the suffix consonant hardens, the final consonant of the word softens, or a vowel drops out.",
+ "rules": [
+  {
+   "title": "Voiceless and voiced consonants",
+   "explanation": "The voiceless consonants are ç, f, h, k, p, s, ş, t (memory phrase: 'FıSTıKÇı ŞaHaP'). All other consonants are voiced.",
+   "pattern": null,
+   "table": {
+    "headers": [
+     "Group",
+     "Consonants"
+    ],
+    "rows": [
+     [
+      "Voiceless",
+      "ç f h k p s ş t"
+     ],
+     [
+      "Voiced",
+      "b c d g ğ j l m n r v y z"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "kitap",
+     "translation": "book (ends in a voiceless p)"
+    },
+    {
+     "tr": "ev",
+     "translation": "house (ends in a voiced v)"
+    }
+   ]
+  },
+  {
+   "title": "Consonant assimilation: d → t, c → ç, g → k",
+   "explanation": "If a word ends in a voiceless consonant, a suffix beginning with d, c or g changes it to t, ç or k.",
+   "pattern": "voiceless consonant + d/c/g → t/ç/k",
+   "table": {
+    "headers": [
+     "Word",
+     "Suffix",
+     "Result"
+    ],
+    "rows": [
+     [
+      "çiçek",
+      "-de",
+      "çiçekte"
+     ],
+     [
+      "sınıf",
+      "-da",
+      "sınıfta"
+     ],
+     [
+      "ağaç",
+      "-da",
+      "ağaçta"
+     ],
+     [
+      "Türk",
+      "-ce",
+      "Türkçe"
+     ],
+     [
+      "çalış",
+      "-gan",
+      "çalışkan"
+     ],
+     [
+      "meydan",
+      "-da",
+      "meydanda"
+     ],
+     [
+      "sahil",
+      "-de",
+      "sahilde"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Kuş ağaçta.",
+     "translation": "The bird is in the tree."
+    },
+    {
+     "tr": "Ahmet sınıfta.",
+     "translation": "Ahmet is in the classroom."
+    },
+    {
+     "tr": "Bu bir kitaptır.",
+     "translation": "This is a book."
+    }
+   ]
+  },
+  {
+   "title": "Softening of final p, ç, t, k",
+   "explanation": "Before a suffix that begins with a vowel, final p, ç, t often become b, c, d, and k becomes ğ (g after n). This mainly affects words of two or more syllables.",
+   "pattern": "p → b, ç → c, t → d, k → ğ, nk → ng",
+   "table": {
+    "headers": [
+     "Change",
+     "Word",
+     "With a vowel suffix"
+    ],
+    "rows": [
+     [
+      "p → b",
+      "mektup",
+      "mektubu"
+     ],
+     [
+      "ç → c",
+      "ağaç",
+      "ağacı"
+     ],
+     [
+      "t → d",
+      "yoğurt",
+      "yoğurdu"
+     ],
+     [
+      "k → ğ",
+      "köpek",
+      "köpeği"
+     ],
+     [
+      "nk → ng",
+      "renk",
+      "rengi"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "kitap → kitabım",
+     "translation": "book → my book"
+    },
+    {
+     "tr": "ekmek → ekmeğe",
+     "translation": "bread → to the bread"
+    },
+    {
+     "tr": "çocuk → çocuğum",
+     "translation": "child → my child / I am a child"
+    },
+    {
+     "tr": "kitapta, kitaplar",
+     "translation": "no softening before a consonant"
+    }
+   ]
+  },
+  {
+   "title": "Words that do not soften",
+   "explanation": "Most one-syllable words and many loanwords keep the voiceless consonant. In proper names the spelling never changes, although speech may soften the sound. Some one-syllable words do soften and must be memorised.",
+   "pattern": null,
+   "table": {
+    "headers": [
+     "No softening",
+     "Softening (memorise)"
+    ],
+    "rows": [
+     [
+      "sap → sapı",
+      "kap → kabı"
+     ],
+     [
+      "et → eti",
+      "but → budu"
+     ],
+     [
+      "ok → oku",
+      "çok → çoğu"
+     ],
+     [
+      "koç → koçu",
+      "uç → ucu"
+     ],
+     [
+      "millet → milleti",
+      "kurt → kurdu"
+     ],
+     [
+      "hukuk → hukuku",
+      "borç → borcu"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Turgut’a",
+     "translation": "to Turgut"
+    },
+    {
+     "tr": "saçı",
+     "translation": "his/her hair"
+    }
+   ]
+  },
+  {
+   "title": "Vowel dropping (hece düşmesi)",
+   "explanation": "A particular group of two-syllable words loses the close vowel (ı, i, u, ü) of the second syllable before a vowel suffix. Many are body parts or Arabic loans. It does not happen before a consonant, and most two-syllable words do not drop anything.",
+   "pattern": "stem without the close vowel + vowel suffix",
+   "table": {
+    "headers": [
+     "Word",
+     "With a vowel suffix",
+     "With a consonant suffix"
+    ],
+    "rows": [
+     [
+      "şehir",
+      "şehri",
+      "şehirde"
+     ],
+     [
+      "ağız",
+      "ağzı",
+      "ağızda"
+     ],
+     [
+      "burun",
+      "burnu",
+      "burunda"
+     ],
+     [
+      "oğul",
+      "oğlu",
+      "oğullar"
+     ],
+     [
+      "gönül",
+      "gönlü",
+      "gönülden"
+     ],
+     [
+      "isim",
+      "ismi",
+      "isimler"
+     ],
+     [
+      "fikir",
+      "fikri",
+      "fikirde"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Oğlum okulda.",
+     "translation": "My son is at school."
+    },
+    {
+     "tr": "İsmin ne?",
+     "translation": "What is your name?"
+    },
+    {
+     "tr": "deniz → denizi",
+     "translation": "sea: the vowel stays"
+    }
+   ]
+  },
+  {
+   "title": "Buffer letters between two vowels",
+   "explanation": "Turkish avoids two vowels in a row at a suffix boundary. Depending on the suffix, y, s, ş or n is inserted.",
+   "pattern": "vowel + y / s / ş / n + vowel",
+   "table": {
+    "headers": [
+     "Buffer",
+     "Where used",
+     "Example"
+    ],
+    "rows": [
+     [
+      "y",
+      "most suffixes: 'to be', dative, accusative, imperative",
+      "öğrenci-y-im"
+     ],
+     [
+      "s",
+      "3rd person possessive",
+      "araba-s-ı"
+     ],
+     [
+      "ş",
+      "distributive numerals",
+      "iki-ş-er"
+     ],
+     [
+      "n",
+      "genitive; after pronouns and 3rd person possessive",
+      "araba-n-ın"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Ben hastayım.",
+     "translation": "I am ill."
+    },
+    {
+     "tr": "arabası",
+     "translation": "his/her car"
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "Some Arabic loans double their final consonant before a vowel: hak → hakkı, his → hissi, af → affı.",
+  "su and ne are irregular with some suffixes: suyu, suyum; neyi, neyin.",
+  "Loanwords ending in -g soften to ğ: psikolog → psikoloğu."
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "kitapda",
+   "correct": "kitapta",
+   "explanation": "After voiceless p the suffix starts with t."
+  },
+  {
+   "wrong": "kitapım",
+   "correct": "kitabım",
+   "explanation": "Final p softens before a vowel."
+  },
+  {
+   "wrong": "şehiri",
+   "correct": "şehri",
+   "explanation": "This word drops the second vowel."
+  },
+  {
+   "wrong": "Ahmed’e (in writing)",
+   "correct": "Ahmet’e",
+   "explanation": "Proper names keep their spelling."
+  }
+ ]
+}

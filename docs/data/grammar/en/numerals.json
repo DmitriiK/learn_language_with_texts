@@ -1,0 +1,370 @@
+{
+ "topic_id": "numerals",
+ "language": "en",
+ "topic_name": "Numerals",
+ "topic_name_tr": "Sayılar (sayı sıfatları)",
+ "level": "A1",
+ "lessons": [
+  4
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders4"
+ ],
+ "description": "Cardinal, ordinal, fractional and distributive numbers, and the use of bir as an indefinite article.",
+ "rules": [
+  {
+   "title": "Cardinal numbers",
+   "explanation": "These basic words are enough to build any number.",
+   "pattern": null,
+   "table": {
+    "headers": [
+     "Number",
+     "Word",
+     "Number",
+     "Word"
+    ],
+    "rows": [
+     [
+      "0",
+      "sıfır",
+      "20",
+      "yirmi"
+     ],
+     [
+      "1",
+      "bir",
+      "30",
+      "otuz"
+     ],
+     [
+      "2",
+      "iki",
+      "40",
+      "kırk"
+     ],
+     [
+      "3",
+      "üç",
+      "50",
+      "elli"
+     ],
+     [
+      "4",
+      "dört",
+      "60",
+      "altmış"
+     ],
+     [
+      "5",
+      "beş",
+      "70",
+      "yetmiş"
+     ],
+     [
+      "6",
+      "altı",
+      "80",
+      "seksen"
+     ],
+     [
+      "7",
+      "yedi",
+      "90",
+      "doksan"
+     ],
+     [
+      "8",
+      "sekiz",
+      "100",
+      "yüz"
+     ],
+     [
+      "9",
+      "dokuz",
+      "1000",
+      "bin"
+     ],
+     [
+      "10",
+      "on",
+      "1 000 000",
+      "bir milyon"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "yedi",
+     "translation": "seven"
+    },
+    {
+     "tr": "seksen",
+     "translation": "eighty"
+    }
+   ]
+  },
+  {
+   "title": "Compound numbers",
+   "explanation": "Say the parts from the largest to the smallest with no 'and'. Say yüz and bin without bir (but bir milyon).",
+   "pattern": "thousands + hundreds + tens + units",
+   "table": null,
+   "examples": [
+    {
+     "tr": "on beş",
+     "translation": "15"
+    },
+    {
+     "tr": "yüz otuz yedi",
+     "translation": "137"
+    },
+    {
+     "tr": "üç bin beş yüz yetmiş dokuz",
+     "translation": "3579"
+    },
+    {
+     "tr": "bin dokuz yüz seksen bir",
+     "translation": "1981"
+    }
+   ]
+  },
+  {
+   "title": "The noun stays singular",
+   "explanation": "After a number the noun has no plural suffix. In speech the counting word tane is often added.",
+   "pattern": "number (+ tane) + singular noun",
+   "table": null,
+   "examples": [
+    {
+     "tr": "iki elma",
+     "translation": "two apples"
+    },
+    {
+     "tr": "üç tane kalem",
+     "translation": "three pens"
+    }
+   ]
+  },
+  {
+   "title": "Ordinal numbers",
+   "explanation": "Ordinals show order and answer Kaçıncı? Add -(I)ncI with four-way harmony; after a vowel the first vowel of the suffix is dropped. In digits they are written with a full stop (5.) or with an apostrophe (5’inci).",
+   "pattern": "number + (I)ncI",
+   "table": {
+    "headers": [
+     "Number",
+     "Ordinal"
+    ],
+    "rows": [
+     [
+      "1",
+      "birinci"
+     ],
+     [
+      "2",
+      "ikinci"
+     ],
+     [
+      "3",
+      "üçüncü"
+     ],
+     [
+      "4",
+      "dördüncü"
+     ],
+     [
+      "5",
+      "beşinci"
+     ],
+     [
+      "6",
+      "altıncı"
+     ],
+     [
+      "7",
+      "yedinci"
+     ],
+     [
+      "9",
+      "dokuzuncu"
+     ],
+     [
+      "10",
+      "onuncu"
+     ],
+     [
+      "20",
+      "yirminci"
+     ],
+     [
+      "40",
+      "kırkıncı"
+     ],
+     [
+      "100",
+      "yüzüncü"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Yedinci sınıftayım.",
+     "translation": "I am in the seventh grade."
+    },
+    {
+     "tr": "Eylül dokuzuncu ay.",
+     "translation": "September is the ninth month."
+    }
+   ]
+  },
+  {
+   "title": "Fractions, halves and percentages",
+   "explanation": "Name the denominator in the locative, then the numerator. 'Half' is yarım on its own or with a noun, but buçuk after a whole number. Percent is yüzde before the number.",
+   "pattern": "denominator-dA + numerator",
+   "table": {
+    "headers": [
+     "Written",
+     "Read"
+    ],
+    "rows": [
+     [
+      "1/3",
+      "üçte bir"
+     ],
+     [
+      "2/8",
+      "sekizde iki"
+     ],
+     [
+      "3/4",
+      "dörtte üç"
+     ],
+     [
+      "1/2",
+      "yarım / ikide bir"
+     ],
+     [
+      "1/4",
+      "çeyrek / dörtte bir"
+     ],
+     [
+      "2½",
+      "iki buçuk"
+     ],
+     [
+      "50 %",
+      "yüzde elli"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Yarım ekmek istiyorum.",
+     "translation": "I want half a loaf of bread."
+    },
+    {
+     "tr": "Ders iki buçuk saat sürüyor.",
+     "translation": "The lesson lasts two and a half hours."
+    }
+   ]
+  },
+  {
+   "title": "Distributive numbers",
+   "explanation": "Distributives mean 'so many each'. Add -Ar after a consonant and -şAr after a vowel. Doubling them means 'in groups of', 'one by one'.",
+   "pattern": "number + (ş)Ar",
+   "table": {
+    "headers": [
+     "Number",
+     "Distributive"
+    ],
+    "rows": [
+     [
+      "1",
+      "birer"
+     ],
+     [
+      "2",
+      "ikişer"
+     ],
+     [
+      "3",
+      "üçer"
+     ],
+     [
+      "4",
+      "dörder"
+     ],
+     [
+      "6",
+      "altışar"
+     ],
+     [
+      "10",
+      "onar"
+     ],
+     [
+      "100",
+      "yüzer"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Teker teker konuşun.",
+     "translation": "Speak one at a time."
+    },
+    {
+     "tr": "Onar kişilik gruplar yapın.",
+     "translation": "Form groups of ten."
+    },
+    {
+     "tr": "Çocuklara ikişer elma verdim.",
+     "translation": "I gave the children two apples each."
+    }
+   ]
+  },
+  {
+   "title": "bir as an indefinite article",
+   "explanation": "Bir can mean 'a / some' for something mentioned for the first time. With an adjective, the article usually stands between the adjective and the noun; bir before the adjective tends to sound like the number 'one'.",
+   "pattern": "adjective + bir + noun",
+   "table": null,
+   "examples": [
+    {
+     "tr": "güzel bir kız",
+     "translation": "a beautiful girl"
+    },
+    {
+     "tr": "bir güzel kız",
+     "translation": "one beautiful girl"
+    },
+    {
+     "tr": "Bir masaya oturdum.",
+     "translation": "I sat down at a table."
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "dört changes t to d before a vowel: dördüncü, dörder.",
+  "teker is used mainly in the doubled form teker teker ('one by one')."
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "iki elmalar",
+   "correct": "iki elma",
+   "explanation": "No plural after a number."
+  },
+  {
+   "wrong": "bir yüz, bir bin",
+   "correct": "yüz, bin",
+   "explanation": "Do not say bir before yüz or bin."
+  },
+  {
+   "wrong": "bir yarım saat",
+   "correct": "yarım saat",
+   "explanation": "'Half an hour' needs no bir."
+  },
+  {
+   "wrong": "iki yarım saat (meaning 2.5 hours)",
+   "correct": "iki buçuk saat",
+   "explanation": "After a whole number use buçuk."
+  }
+ ]
+}

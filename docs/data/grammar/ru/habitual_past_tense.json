@@ -1,0 +1,252 @@
+{
+ "topic_id": "habitual_past_tense",
+ "language": "ru",
+ "topic_name": "Прошедшее неопределённое время: -ardı",
+ "topic_name_tr": "Geniş zamanın hikâyesi (-erdi)",
+ "level": "B1",
+ "lessons": [
+  19
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders19"
+ ],
+ "description": "Форма настоящего-будущего времени с аффиксом прошедшего описывает привычки и типичное поведение в прошлом («бывало, обычно»). Она же используется в следствии нереального условия и в вежливых пожеланиях.",
+ "rules": [
+  {
+   "title": "Образование",
+   "explanation": "К основе настоящего-будущего времени (-r после гласного, -ar/-er после большинства односложных основ, -ır/-ir/-ur/-ür после многосложных) добавляются -dı/-di/-du/-dü и окончания прошедшего времени.",
+   "pattern": "verb stem + (a/e/ı/i/u/ü)r + dı + personal suffix",
+   "table": {
+    "headers": [
+     "Лицо",
+     "dinlemek",
+     "gitmek",
+     "gelmek"
+    ],
+    "rows": [
+     [
+      "ben",
+      "dinlerdim",
+      "giderdim",
+      "gelirdim"
+     ],
+     [
+      "sen",
+      "dinlerdin",
+      "giderdin",
+      "gelirdin"
+     ],
+     [
+      "o",
+      "dinlerdi",
+      "giderdi",
+      "gelirdi"
+     ],
+     [
+      "biz",
+      "dinlerdik",
+      "giderdik",
+      "gelirdik"
+     ],
+     [
+      "siz",
+      "dinlerdiniz",
+      "giderdiniz",
+      "gelirdiniz"
+     ],
+     [
+      "onlar",
+      "dinlerlerdi",
+      "giderlerdi",
+      "gelirlerdi"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Her akşam radyo dinlerdim.",
+     "translation": "Каждый вечер я слушал радио."
+    },
+    {
+     "tr": "Çarşamba günleri futbol oynardık.",
+     "translation": "По средам мы играли в футбол."
+    }
+   ]
+  },
+  {
+   "title": "Отрицательная форма",
+   "explanation": "Отрицательная форма: -maz / -mez и затем -dı. В отличие от настоящего времени, z сохраняется во всех лицах.",
+   "pattern": "verb stem + maz/mez + dı + personal suffix",
+   "table": {
+    "headers": [
+     "Лицо",
+     "dinlemek",
+     "almak"
+    ],
+    "rows": [
+     [
+      "ben",
+      "dinlemezdim",
+      "almazdım"
+     ],
+     [
+      "sen",
+      "dinlemezdin",
+      "almazdın"
+     ],
+     [
+      "o",
+      "dinlemezdi",
+      "almazdı"
+     ],
+     [
+      "biz",
+      "dinlemezdik",
+      "almazdık"
+     ],
+     [
+      "siz",
+      "dinlemezdiniz",
+      "almazdınız"
+     ],
+     [
+      "onlar",
+      "dinlemezlerdi",
+      "almazlardı"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Küçükken babam bana hiç bağırmazdı.",
+     "translation": "Когда я был маленьким, папа никогда на меня не кричал."
+    },
+    {
+     "tr": "Birbirlerini çok severlerdi, hiç ayrılmazlardı.",
+     "translation": "Они так любили друг друга, что никогда не расставались."
+    }
+   ]
+  },
+  {
+   "title": "Вопросительная форма",
+   "explanation": "Частица mı/mi ставится после формы на -r и принимает -ydı с окончаниями.",
+   "pattern": "verb stem + r + mı/mi + ydı + personal suffix",
+   "table": {
+    "headers": [
+     "Лицо",
+     "dinlemek"
+    ],
+    "rows": [
+     [
+      "ben",
+      "dinler miydim?"
+     ],
+     [
+      "sen",
+      "dinler miydin?"
+     ],
+     [
+      "o",
+      "dinler miydi?"
+     ],
+     [
+      "biz",
+      "dinler miydik?"
+     ],
+     [
+      "siz",
+      "dinler miydiniz?"
+     ],
+     [
+      "onlar",
+      "dinlerler miydi?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Kardeşin okuldayken çok ders çalışır mıydı?",
+     "translation": "Твой брат в школе много занимался?"
+    },
+    {
+     "tr": "Deden radyodan haber dinler miydi?",
+     "translation": "Твой дедушка слушал новости по радио?"
+    }
+   ]
+  },
+  {
+   "title": "Привычки и свойства в прошлом",
+   "explanation": "Часто с eskiden (раньше), her zaman (всегда), -ken (когда).",
+   "pattern": "eskiden / -ken + verb-(I)rdı",
+   "table": null,
+   "examples": [
+    {
+     "tr": "O gençken çok hızlı koşardı.",
+     "translation": "В молодости он очень быстро бегал."
+    },
+    {
+     "tr": "Eskiden buralara çok yağmur yağardı.",
+     "translation": "Раньше в этих местах часто шли дожди."
+    }
+   ]
+  },
+  {
+   "title": "Следствие нереального условия",
+   "explanation": "Условие оформляется с -saydı / -seydi, следствие с -(I)rdı и переводится сослагательным наклонением.",
+   "pattern": "verb-saydı, verb-(I)rdı",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Çok çalışsaydı başarılı olurdu.",
+     "translation": "Если бы он много работал, он добился бы успеха."
+    },
+    {
+     "tr": "Şemsiye alsaydık bu kadar ıslanmazdık.",
+     "translation": "Если бы мы взяли зонт, мы бы так не промокли."
+    }
+   ]
+  },
+  {
+   "title": "Пожелания и смягчённые высказывания",
+   "explanation": "isterdim значит «я бы хотел»; конструкция -sen iyi olurdu выражает мягкий совет.",
+   "pattern": "isterdim | verb-sA iyi olurdu",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Doğum gününe gelmek isterdim.",
+     "translation": "Я хотел бы прийти на твой день рождения."
+    },
+    {
+     "tr": "Biraz dinlensen iyi olurdu.",
+     "translation": "Тебе бы не помешало немного отдохнуть."
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "Эти односложные глаголы принимают -ır/-ir/-ur/-ür: almak, bilmek, bulmak, durmak, gelmek, görmek, kalmak, olmak, ölmek, sanmak, varmak, vermek, vurmak.",
+  "У git-, et-, tat- согласный t озвончается: giderdi, ederdi, tadardı."
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "O hep erken gelerdi.",
+   "correct": "O hep erken gelirdi.",
+   "explanation": "gelmek относится к глаголам с -ir."
+  },
+  {
+   "wrong": "Televizyon seyretmerdim.",
+   "correct": "Televizyon seyretmezdim.",
+   "explanation": "В отрицании используется -mez."
+  },
+  {
+   "wrong": "Her yaz köye gitirdik.",
+   "correct": "Her yaz köye giderdik.",
+   "explanation": "Настоящее-будущее от gitmek: gider."
+  },
+  {
+   "wrong": "Sever miydin mi?",
+   "correct": "Sever miydin?",
+   "explanation": "Вопросительная частица ставится один раз."
+  }
+ ]
+}

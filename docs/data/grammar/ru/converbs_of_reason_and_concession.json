@@ -1,0 +1,279 @@
+{
+ "topic_id": "converbs_of_reason_and_concession",
+ "language": "ru",
+ "topic_name": "Обороты причины и уступки",
+ "topic_name_tr": "Sebep ve karşıtlık zarf-fiilleri",
+ "level": "B1",
+ "lessons": [
+  23,
+  24
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders23",
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders24"
+ ],
+ "description": "Глагольные конструкции, соответствующие придаточным причины «так как, потому что» (-dığı için, -acağı için, -dığından dolayı) и уступки «хотя» (-dığı halde). Строятся из формы на -dık или -(y)acak и аффикса принадлежности, указывающего на действующее лицо.",
+ "rules": [
+  {
+   "title": "-dığı için: «так как» (прошлое и настоящее)",
+   "explanation": "-dık + аффикс принадлежности + için. Называет причину и относится как к прошлому, так и к настоящему; время уточняет главный глагол. Перед гласной k переходит в ğ, после глухой d → t, гласная изменяется по четырёхвариантной гармонии.",
+   "pattern": "основа + dık + аффикс принадлежности + için",
+   "table": {
+    "headers": [
+     "Лицо",
+     "Утверждение",
+     "Отрицание"
+    ],
+    "rows": [
+     [
+      "ben",
+      "geldiğim için",
+      "gelmediğim için"
+     ],
+     [
+      "sen",
+      "geldiğin için",
+      "gelmediğin için"
+     ],
+     [
+      "o",
+      "geldiği için",
+      "gelmediği için"
+     ],
+     [
+      "biz",
+      "geldiğimiz için",
+      "gelmediğimiz için"
+     ],
+     [
+      "siz",
+      "geldiğiniz için",
+      "gelmediğiniz için"
+     ],
+     [
+      "onlar",
+      "geldikleri için",
+      "gelmedikleri için"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Eve zayıf karne götürdüğüm için babam çok kızdı.",
+     "translation": "Отец очень рассердился, потому что я принёс домой плохой табель."
+    },
+    {
+     "tr": "Bu konuyu anlamadığım için öğretmene tekrar sordum.",
+     "translation": "Так как я не понял эту тему, я ещё раз спросил учителя."
+    }
+   ]
+  },
+  {
+   "title": "-(y)acağı için: «так как (предстоит)»",
+   "explanation": "Та же модель с -(y)acak, когда причина относится к будущему: -(y)acak + аффикс принадлежности + için. Перед гласной аффикса k переходит в ğ.",
+   "pattern": "основа + (y)acak + аффикс принадлежности + için",
+   "table": {
+    "headers": [
+     "Лицо",
+     "Утверждение",
+     "Отрицание"
+    ],
+    "rows": [
+     [
+      "ben",
+      "geleceğim için",
+      "gelmeyeceğim için"
+     ],
+     [
+      "sen",
+      "geleceğin için",
+      "gelmeyeceğin için"
+     ],
+     [
+      "o",
+      "geleceği için",
+      "gelmeyeceği için"
+     ],
+     [
+      "biz",
+      "geleceğimiz için",
+      "gelmeyeceğimiz için"
+     ],
+     [
+      "siz",
+      "geleceğiniz için",
+      "gelmeyeceğiniz için"
+     ],
+     [
+      "onlar",
+      "gelecekleri için",
+      "gelmeyecekleri için"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Yazın Antalya'ya gideceğim için çok heyecanlıyım.",
+     "translation": "Я очень волнуюсь, потому что летом поеду в Анталью."
+    },
+    {
+     "tr": "Toplantıya katılamayacağım için özür dilerim.",
+     "translation": "Прошу прощения, что не смогу участвовать в собрании."
+    }
+   ]
+  },
+  {
+   "title": "-dığından / -(y)acağından dolayı",
+   "explanation": "Более книжный синоним конструкций с için: форма получает аффикс принадлежности и исходный падеж, затем ставится dolayı («из-за, вследствие»). Причину может выражать и один исходный падеж: geldiğimden.",
+   "pattern": "основа + dık / (y)acak + аффикс принадлежности + dan + dolayı",
+   "table": {
+    "headers": [
+     "Лицо",
+     "Прошлое / настоящее",
+     "Будущее",
+     "Отрицание (прошлое / настоящее)"
+    ],
+    "rows": [
+     [
+      "ben",
+      "aldığımdan dolayı",
+      "alacağımdan dolayı",
+      "almadığımdan dolayı"
+     ],
+     [
+      "sen",
+      "aldığından dolayı",
+      "alacağından dolayı",
+      "almadığından dolayı"
+     ],
+     [
+      "o",
+      "aldığından dolayı",
+      "alacağından dolayı",
+      "almadığından dolayı"
+     ],
+     [
+      "biz",
+      "aldığımızdan dolayı",
+      "alacağımızdan dolayı",
+      "almadığımızdan dolayı"
+     ],
+     [
+      "siz",
+      "aldığınızdan dolayı",
+      "alacağınızdan dolayı",
+      "almadığınızdan dolayı"
+     ],
+     [
+      "onlar",
+      "aldıklarından dolayı",
+      "alacaklarından dolayı",
+      "almadıklarından dolayı"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Meşgul olduğumdan dolayı çay içemeyeceğim.",
+     "translation": "Я не смогу выпить чаю, потому что занят."
+    },
+    {
+     "tr": "Ailenle tanışacağımdan dolayı çok heyecanlıyım.",
+     "translation": "Я очень волнуюсь, потому что мне предстоит познакомиться с твоей семьёй."
+    }
+   ]
+  },
+  {
+   "title": "-dığı halde: «хотя, несмотря на то что»",
+   "explanation": "-dık + аффикс принадлежности + halde (hal «состояние» в местном падеже; всегда -de). Выражает то, что происходит вопреки ожиданию.",
+   "pattern": "основа + dık + аффикс принадлежности + halde",
+   "table": {
+    "headers": [
+     "Лицо",
+     "Утверждение",
+     "Отрицание"
+    ],
+    "rows": [
+     [
+      "ben",
+      "geldiğim halde",
+      "gelmediğim halde"
+     ],
+     [
+      "sen",
+      "geldiğin halde",
+      "gelmediğin halde"
+     ],
+     [
+      "o",
+      "geldiği halde",
+      "gelmediği halde"
+     ],
+     [
+      "biz",
+      "geldiğimiz halde",
+      "gelmediğimiz halde"
+     ],
+     [
+      "siz",
+      "geldiğiniz halde",
+      "gelmediğiniz halde"
+     ],
+     [
+      "onlar",
+      "geldikleri halde",
+      "gelmedikleri halde"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Çok fakir olduğu halde kardeşlerine yardım ediyordu.",
+     "translation": "Хотя он был очень беден, он помогал братьям и сёстрам."
+    },
+    {
+     "tr": "Fuat acıkmadığı halde yemek yiyor.",
+     "translation": "Фуат ест, хотя и не проголодался."
+    }
+   ]
+  },
+  {
+   "title": "Именные сказуемые: olduğu için, olduğu halde",
+   "explanation": "Существительное и прилагательное не принимают -dık напрямую: аффикс присоединяют к глаголу olmak (olduğu). var заменяется на olduğu, yok — на olmadığı. Собственное подлежащее оборота обычно стоит в основном падеже.",
+   "pattern": "имя / var / yok + olduğu için / halde",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Hava kötü olduğu halde pikniğe gittik.",
+     "translation": "Мы поехали на пикник, хотя погода была плохая."
+    },
+    {
+     "tr": "Vaktim olmadığı için gelemedim.",
+     "translation": "Я не смог прийти, потому что у меня не было времени."
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "В речи частый синоним -dığı halde — конструкция -mesine rağmen («несмотря на»).",
+  "-mek / -me + için выражает цель, а не причину: görmek için «чтобы увидеть», gördüğüm için «потому что увидел».",
+  "etmek → ettiğim, edeceğim; gitmek → gittiğim, gideceğim."
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "Hasta için gelmedim.",
+   "correct": "Hasta olduğum için gelmedim.",
+   "explanation": "Hasta için значит «для больного»; для причины нужно olduğum."
+  },
+  {
+   "wrong": "geldiğim halda",
+   "correct": "geldiğim halde",
+   "explanation": "Заимствованное слово hal принимает мягкие аффиксы: halde."
+  },
+  {
+   "wrong": "Yarın gittiğim için hazırlanıyorum.",
+   "correct": "Yarın gideceğim için hazırlanıyorum.",
+   "explanation": "Для будущей причины нужна форма на -(y)acak, а не -dık."
+  }
+ ]
+}

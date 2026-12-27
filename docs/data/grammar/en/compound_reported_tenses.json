@@ -1,0 +1,249 @@
+{
+ "topic_id": "compound_reported_tenses",
+ "language": "en",
+ "topic_name": "Compound reported tenses",
+ "topic_name_tr": "Rivayet birleşik zamanları",
+ "level": "B2",
+ "lessons": [
+  27
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders27"
+ ],
+ "description": "A simple tense (-yor, aorist, -(y)acak) combined with -mış reports information the speaker did not witness: hearsay, what others say, or a fact discovered only afterwards (\"apparently, they say, it turns out\").",
+ "rules": [
+  {
+   "title": "Reported present: -(ı)yormuş",
+   "explanation": "An action in progress (or a current habit) that the speaker knows about from others or has just found out. -mış is followed by the personal endings -ım, -sın, -, -ız, -sınız, -lar.",
+   "pattern": "verb stem + (ı)yor + muş + person",
+   "table": {
+    "headers": [
+     "Person",
+     "Affirmative",
+     "Negative",
+     "Question"
+    ],
+    "rows": [
+     [
+      "ben",
+      "ağlıyormuşum",
+      "ağlamıyormuşum",
+      "ağlıyor muymuşum?"
+     ],
+     [
+      "sen",
+      "ağlıyormuşsun",
+      "ağlamıyormuşsun",
+      "ağlıyor muymuşsun?"
+     ],
+     [
+      "o",
+      "ağlıyormuş",
+      "ağlamıyormuş",
+      "ağlıyor muymuş?"
+     ],
+     [
+      "biz",
+      "ağlıyormuşuz",
+      "ağlamıyormuşuz",
+      "ağlıyor muymuşuz?"
+     ],
+     [
+      "siz",
+      "ağlıyormuşsunuz",
+      "ağlamıyormuşsunuz",
+      "ağlıyor muymuşsunuz?"
+     ],
+     [
+      "onlar",
+      "ağlıyorlarmış",
+      "ağlamıyorlarmış",
+      "ağlıyorlar mıymış?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Uyurken horluyormuşum.",
+     "translation": "Apparently I snore in my sleep."
+    },
+    {
+     "tr": "Doğduğu şehri hiç özlemiyormuş.",
+     "translation": "He says he doesn't miss his home town at all."
+    },
+    {
+     "tr": "Sen uykunda konuşuyor muymuşsun?",
+     "translation": "Is it true that you talk in your sleep?"
+    }
+   ]
+  },
+  {
+   "title": "Reported aorist: -(a/ı)rmış",
+   "explanation": "Habits, abilities and general traits reported by others, including facts about one's own childhood that one does not remember. The negative uses -maz + mış.",
+   "pattern": "verb stem + (a/ı)r / maz + mış + person",
+   "table": {
+    "headers": [
+     "Person",
+     "Affirmative",
+     "Negative",
+     "Question"
+    ],
+    "rows": [
+     [
+      "ben",
+      "konuşurmuşum",
+      "konuşmazmışım",
+      "konuşur muymuşum?"
+     ],
+     [
+      "sen",
+      "konuşurmuşsun",
+      "konuşmazmışsın",
+      "konuşur muymuşsun?"
+     ],
+     [
+      "o",
+      "konuşurmuş",
+      "konuşmazmış",
+      "konuşur muymuş?"
+     ],
+     [
+      "biz",
+      "konuşurmuşuz",
+      "konuşmazmışız",
+      "konuşur muymuşuz?"
+     ],
+     [
+      "siz",
+      "konuşurmuşsunuz",
+      "konuşmazmışsınız",
+      "konuşur muymuşsunuz?"
+     ],
+     [
+      "onlar",
+      "konuşurlarmış",
+      "konuşmazlarmış",
+      "konuşurlar mıymış?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Çocukken gördüğüm her oyuncağı istermişim.",
+     "translation": "As a child, I'm told, I wanted every toy I saw."
+    },
+    {
+     "tr": "Duyduğuma göre sen hiç kopya çekmezmişsin.",
+     "translation": "I hear you never cheat."
+    },
+    {
+     "tr": "Ayşe lisede gitar çalar mıymış?",
+     "translation": "Did Ayşe really play the guitar at high school?"
+    }
+   ]
+  },
+  {
+   "title": "Reported future: -(y)acakmış",
+   "explanation": "Plans and forecasts heard from others.",
+   "pattern": "verb stem + (y)acak + mış + person",
+   "table": {
+    "headers": [
+     "Person",
+     "Affirmative",
+     "Negative",
+     "Question"
+    ],
+    "rows": [
+     [
+      "ben",
+      "gidecekmişim",
+      "gitmeyecekmişim",
+      "gidecek miymişim?"
+     ],
+     [
+      "sen",
+      "gidecekmişsin",
+      "gitmeyecekmişsin",
+      "gidecek miymişsin?"
+     ],
+     [
+      "o",
+      "gidecekmiş",
+      "gitmeyecekmiş",
+      "gidecek miymiş?"
+     ],
+     [
+      "biz",
+      "gidecekmişiz",
+      "gitmeyecekmişiz",
+      "gidecek miymişiz?"
+     ],
+     [
+      "siz",
+      "gidecekmişsiniz",
+      "gitmeyecekmişsiniz",
+      "gidecek miymişsiniz?"
+     ],
+     [
+      "onlar",
+      "gideceklermiş",
+      "gitmeyeceklermiş",
+      "gidecekler miymiş?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Selma üniversiteyi bitirince doktor olacakmış.",
+     "translation": "They say Selma will be a doctor when she finishes university."
+    },
+    {
+     "tr": "Ali ile Mehmet tatilde Uludağ'da kayak yapacaklarmış.",
+     "translation": "I hear Ali and Mehmet are going skiing on Uludağ during the holiday."
+    },
+    {
+     "tr": "Kemal ile Esra evlenecekler miymiş?",
+     "translation": "Is it true that Kemal and Esra are getting married?"
+    }
+   ]
+  },
+  {
+   "title": "Word order in questions and the 3rd person plural",
+   "explanation": "In questions the particle mı follows the tense form and takes -(y)mış and the person: gidiyor muymuşsun. In the 3rd person plural -lar usually comes before -mış (gidiyorlarmış, gideceklermiş), and in questions before mı (gidiyorlar mıymış).",
+   "pattern": "V-tense + mı + (y)mış + person",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Yarın sınav yok muymuş?",
+     "translation": "Is it true there's no exam tomorrow?"
+    },
+    {
+     "tr": "Onlar Ankara'ya taşınıyorlarmış.",
+     "translation": "I hear they are moving to Ankara."
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "-mış can express surprise at what the speaker has just noticed, not only hearsay: Sen ne güzel şarkı söylüyormuşsun!",
+  "The same forms are used in storytelling and can sound doubtful or ironic (\"supposedly\").",
+  "gitmek, etmek: gidiyormuş, gidermiş, gidecekmiş."
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "gelecek mimiş",
+   "correct": "gelecek miymiş",
+   "explanation": "The question particle is written separately and -mış follows it with the buffer y."
+  },
+  {
+   "wrong": "konuşmamışmış",
+   "correct": "konuşmazmış",
+   "explanation": "To report a negative habit use -maz + mış; konuşmamışmış would mean \"supposedly he did not speak\"."
+  },
+  {
+   "wrong": "yapıyormışım",
+   "correct": "yapıyormuşum",
+   "explanation": "After -yor the harmony is always rounded: -muş."
+  }
+ ]
+}

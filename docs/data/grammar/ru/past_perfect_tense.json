@@ -1,0 +1,183 @@
+{
+ "topic_id": "past_perfect_tense",
+ "language": "ru",
+ "topic_name": "Преждепрошедшее время: -mıştı",
+ "topic_name_tr": "Öğrenilen geçmiş zamanın hikâyesi (-mişti)",
+ "level": "B1",
+ "lessons": [
+  19
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders19"
+ ],
+ "description": "Преждепрошедшее время соединяет -mış и прошедшее -tı. Оно помещает действие раньше другого момента в прошлом, а также служит для воспоминания и напоминания.",
+ "rules": [
+  {
+   "title": "Образование",
+   "explanation": "Добавляется -mış (-miş, -muş, -müş), затем -tı (-ti, -tu, -tü): всегда с t, так как ş глухой. Далее окончания прошедшего времени. Несмотря на -mış, значения неочевидности нет.",
+   "pattern": "verb stem + mış + tı + personal suffix",
+   "table": {
+    "headers": [
+     "Лицо",
+     "Утверждение",
+     "Отрицание",
+     "Вопрос"
+    ],
+    "rows": [
+     [
+      "ben",
+      "gelmiştim",
+      "gelmemiştim",
+      "gelmiş miydim?"
+     ],
+     [
+      "sen",
+      "gelmiştin",
+      "gelmemiştin",
+      "gelmiş miydin?"
+     ],
+     [
+      "o",
+      "gelmişti",
+      "gelmemişti",
+      "gelmiş miydi?"
+     ],
+     [
+      "biz",
+      "gelmiştik",
+      "gelmemiştik",
+      "gelmiş miydik?"
+     ],
+     [
+      "siz",
+      "gelmiştiniz",
+      "gelmemiştiniz",
+      "gelmiş miydiniz?"
+     ],
+     [
+      "onlar",
+      "gelmişlerdi",
+      "gelmemişlerdi",
+      "gelmişler miydi?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Ben senden önce gelmiştim.",
+     "translation": "Я пришёл раньше тебя."
+    },
+    {
+     "tr": "Ahmetler dün akşam size gelmişler miydi?",
+     "translation": "Ахмет с семьёй вчера вечером к вам приходили?"
+    }
+   ]
+  },
+  {
+   "title": "Действие, предшествующее другому в прошлом",
+   "explanation": "Более раннее событие стоит в форме на -mıştı, более позднее обычно в форме на -di.",
+   "pattern": "... verb-dı. ... verb-mıştı.",
+   "table": null,
+   "examples": [
+    {
+     "tr": "İstasyona koşarak geldi ama tren kalkmıştı.",
+     "translation": "Он прибежал на вокзал, но поезд уже ушёл."
+    },
+    {
+     "tr": "Eve döndüğümde herkes uyumuştu.",
+     "translation": "Когда я вернулся домой, все уже уснули."
+    }
+   ]
+  },
+  {
+   "title": "Отрицание: ещё не, никогда раньше",
+   "explanation": "Часто с henüz (ещё), daha önce (раньше) и hiç (никогда).",
+   "pattern": "daha önce / hiç + verb-ma-mıştı",
+   "table": null,
+   "examples": [
+    {
+     "tr": "O güne kadar hiç deniz görmemiştim.",
+     "translation": "До того дня я ни разу не видел моря."
+    },
+    {
+     "tr": "Kışlık elbiselerimi giymemiştim, onun için üşüdüm.",
+     "translation": "Я не надел тёплую одежду, поэтому замёрз."
+    }
+   ]
+  },
+  {
+   "title": "Воспоминание",
+   "explanation": "Форма используется для воспоминаний о давних событиях, даже если второе действие не названо: она отодвигает их от настоящего.",
+   "pattern": null,
+   "table": null,
+   "examples": [
+    {
+     "tr": "Hatırlıyor musun? İki sene önce burada buluşmuştuk.",
+     "translation": "Помнишь? Два года назад мы здесь встречались."
+    },
+    {
+     "tr": "Sen bana bir hediye vermiştin, çok sevinmiştim.",
+     "translation": "Ты подарил мне подарок, и я очень обрадовался."
+    }
+   ]
+  },
+  {
+   "title": "Напоминание и упрёк",
+   "explanation": "Так напоминают о прежнем предупреждении или обещании.",
+   "pattern": "demiştim / söylemiştim",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Ben size «Bu sınava iyi çalışın» demiştim.",
+     "translation": "Я же говорил вам: «Хорошо готовьтесь к этому экзамену»."
+    },
+    {
+     "tr": "Bana söz vermiştin!",
+     "translation": "Ты же мне обещал!"
+    }
+   ]
+  },
+  {
+   "title": "Акцент на результате",
+   "explanation": "Форма может подчёркивать законченное достижение или опыт, важный для рассказа.",
+   "pattern": null,
+   "table": null,
+   "examples": [
+    {
+     "tr": "Bu kitabı bir haftada okumuştum.",
+     "translation": "Эту книгу я когда-то прочитал за неделю."
+    },
+    {
+     "tr": "Oğlum İstanbul sokaklarında gezerken kaybolmuştu.",
+     "translation": "Мой сын как-то потерялся, гуляя по улицам Стамбула."
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "При простой последовательности событий турецкий часто обходится формой на -di.",
+  "В 3-м лице множественного числа обычна форма gelmişlerdi; встречается и gelmiştiler."
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "Tren gitmişdi.",
+   "correct": "Tren gitmişti.",
+   "explanation": "После ş показатель прошедшего начинается с t."
+  },
+  {
+   "wrong": "Daha önce onu görmüşti.",
+   "correct": "Daha önce onu görmüştü.",
+   "explanation": "После ü суффикс имеет вид -tü."
+  },
+  {
+   "wrong": "Sen gelmiştin mi?",
+   "correct": "Sen gelmiş miydin?",
+   "explanation": "В вопросе частица стоит после -miş и принимает окончание прошедшего."
+  },
+  {
+   "wrong": "Siz yemiş mıydınız?",
+   "correct": "Siz yemiş miydiniz?",
+   "explanation": "Частица гармонирует: после -miş идёт mi."
+  }
+ ]
+}

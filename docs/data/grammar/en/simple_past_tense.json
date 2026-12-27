@@ -1,0 +1,298 @@
+{
+ "topic_id": "simple_past_tense",
+ "language": "en",
+ "topic_name": "Simple (witnessed) past tense -DI",
+ "topic_name_tr": "Görülen (belirli) geçmiş zaman",
+ "level": "A1",
+ "lessons": [
+  9
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders9"
+ ],
+ "description": "-DI describes completed past events that the speaker witnessed, did or regards as established fact, whether single or repeated.",
+ "rules": [
+  {
+   "title": "Forming the tense",
+   "explanation": "Verb stem + -DI + personal ending. The vowel follows four-way harmony; d becomes t after a voiceless consonant (f, s, t, k, ç, ş, h, p). The third person singular has no personal ending.",
+   "pattern": "stem + dı/di/du/dü/tı/ti/tu/tü + m, n, -, k, nIz, lAr",
+   "table": {
+    "headers": [
+     "Last vowel",
+     "Vowel or voiced consonant",
+     "Voiceless consonant"
+    ],
+    "rows": [
+     [
+      "a, ı",
+      "-dı: aldı",
+      "-tı: çalıştı"
+     ],
+     [
+      "e, i",
+      "-di: geldi",
+      "-ti: gitti"
+     ],
+     [
+      "o, u",
+      "-du: okudu",
+      "-tu: konuştu"
+     ],
+     [
+      "ö, ü",
+      "-dü: güldü",
+      "-tü: öptü"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Dün seni aradım.",
+     "translation": "I called you yesterday."
+    },
+    {
+     "tr": "Geçen hafta Antalya'ya gittim.",
+     "translation": "Last week I went to Antalya."
+    }
+   ]
+  },
+  {
+   "title": "Conjugation",
+   "explanation": "The personal endings are -m, -n, zero, -k, -nIz, -lAr.",
+   "pattern": "stem + DI + personal ending",
+   "table": {
+    "headers": [
+     "Person",
+     "çalışmak",
+     "gitmek",
+     "okumak",
+     "gülmek"
+    ],
+    "rows": [
+     [
+      "ben",
+      "çalıştım",
+      "gittim",
+      "okudum",
+      "güldüm"
+     ],
+     [
+      "sen",
+      "çalıştın",
+      "gittin",
+      "okudun",
+      "güldün"
+     ],
+     [
+      "o",
+      "çalıştı",
+      "gitti",
+      "okudu",
+      "güldü"
+     ],
+     [
+      "biz",
+      "çalıştık",
+      "gittik",
+      "okuduk",
+      "güldük"
+     ],
+     [
+      "siz",
+      "çalıştınız",
+      "gittiniz",
+      "okudunuz",
+      "güldünüz"
+     ],
+     [
+      "onlar",
+      "çalıştılar",
+      "gittiler",
+      "okudular",
+      "güldüler"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Dün iki saat ders çalıştık.",
+     "translation": "Yesterday we studied for two hours."
+    },
+    {
+     "tr": "Çocuklar futbol oynadılar.",
+     "translation": "The children played football."
+    }
+   ]
+  },
+  {
+   "title": "Negative",
+   "explanation": "Add -ma/-me to the stem, then -dı/-di (always with d, since -mA ends in a vowel).",
+   "pattern": "stem + mA + dI + personal ending",
+   "table": {
+    "headers": [
+     "Person",
+     "gitmek",
+     "oynamak"
+    ],
+    "rows": [
+     [
+      "ben",
+      "gitmedim",
+      "oynamadım"
+     ],
+     [
+      "sen",
+      "gitmedin",
+      "oynamadın"
+     ],
+     [
+      "o",
+      "gitmedi",
+      "oynamadı"
+     ],
+     [
+      "biz",
+      "gitmedik",
+      "oynamadık"
+     ],
+     [
+      "siz",
+      "gitmediniz",
+      "oynamadınız"
+     ],
+     [
+      "onlar",
+      "gitmediler",
+      "oynamadılar"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Ona gerçeği söylemedim.",
+     "translation": "I didn't tell him/her the truth."
+    },
+    {
+     "tr": "Annem daha gelmedi.",
+     "translation": "My mother hasn't come yet."
+    }
+   ]
+  },
+  {
+   "title": "Questions",
+   "explanation": "The particle mı/mi/mu/mü is written separately after the whole verb form, including the personal ending.",
+   "pattern": "stem + DI + personal ending + mI?",
+   "table": {
+    "headers": [
+     "Person",
+     "Question",
+     "Negative question"
+    ],
+    "rows": [
+     [
+      "ben",
+      "geldim mi?",
+      "gelmedim mi?"
+     ],
+     [
+      "sen",
+      "geldin mi?",
+      "gelmedin mi?"
+     ],
+     [
+      "o",
+      "geldi mi?",
+      "gelmedi mi?"
+     ],
+     [
+      "biz",
+      "geldik mi?",
+      "gelmedik mi?"
+     ],
+     [
+      "siz",
+      "geldiniz mi?",
+      "gelmediniz mi?"
+     ],
+     [
+      "onlar",
+      "geldiler mi?",
+      "gelmediler mi?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Pazara gittiniz mi?",
+     "translation": "Did you go to the market?"
+    },
+    {
+     "tr": "Sen kahvaltı yapmadın mı?",
+     "translation": "Haven't you had breakfast?"
+    }
+   ]
+  },
+  {
+   "title": "Question words and short answers",
+   "explanation": "With a question word no mI is used. Short answers repeat the verb.",
+   "pattern": "question word + stem + DI + ending?",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Tatilde ne yaptınız?",
+     "translation": "What did you do on holiday?"
+    },
+    {
+     "tr": "Bisikleti kim tamir etti?",
+     "translation": "Who repaired the bicycle?"
+    },
+    {
+     "tr": "Evet, yaptım.",
+     "translation": "Yes, I did."
+    }
+   ]
+  },
+  {
+   "title": "Uses",
+   "explanation": "Besides personal experience, -DI reports historical and generally accepted facts. For hearsay or a discovery, Turkish uses -mIş instead.",
+   "pattern": "stem + DI",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Cumhuriyet 1923 yılında kuruldu.",
+     "translation": "The Republic was founded in 1923."
+    },
+    {
+     "tr": "Nermin Amerika'da doğdu.",
+     "translation": "Nermin was born in America."
+    },
+    {
+     "tr": "Acıktım.",
+     "translation": "I'm hungry (I've got hungry)."
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "Unlike most suffixed forms, git and et keep t: gitti, etti (the suffix assimilates to the stem).",
+  "yemek and demek do not narrow their vowel here: yedim, dedim (compare yiyorum, diyorum).",
+  "Nouns and adjectives form the past with the copula idi: hastaydım, evdeydim, vardı, yoktu, değildi."
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "Gitdim.",
+   "correct": "Gittim.",
+   "explanation": "After a voiceless consonant use -tI."
+  },
+  {
+   "wrong": "Geldimi?",
+   "correct": "Geldi mi?",
+   "explanation": "The question particle is written separately."
+  },
+  {
+   "wrong": "Biz geldiz.",
+   "correct": "Biz geldik.",
+   "explanation": "The 1st person plural ending in this tense is -k."
+  }
+ ]
+}

@@ -1,0 +1,393 @@
+{
+ "topic_id": "alphabet_and_pronunciation",
+ "language": "en",
+ "topic_name": "Alphabet and pronunciation",
+ "topic_name_tr": "Türk alfabesi ve telaffuz",
+ "level": "A1",
+ "lessons": [
+  1
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders1"
+ ],
+ "description": "Turkish uses a Latin-based alphabet of 29 letters. Spelling is almost fully phonetic: each letter normally stands for one sound, and every letter is read.",
+ "rules": [
+  {
+   "title": "The 29 letters",
+   "explanation": "Turkish has no Q, W or X, but it has six letters that English lacks: Ç, Ğ, I/İ (a dotless and a dotted pair), Ö, Ş, Ü. The sound descriptions are approximations.",
+   "pattern": null,
+   "table": {
+    "headers": [
+     "Letter",
+     "Letter name",
+     "Approximate sound"
+    ],
+    "rows": [
+     [
+      "A a",
+      "a",
+      "a in 'father'"
+     ],
+     [
+      "B b",
+      "be",
+      "b"
+     ],
+     [
+      "C c",
+      "ce",
+      "j in 'jam'"
+     ],
+     [
+      "Ç ç",
+      "çe",
+      "ch in 'church'"
+     ],
+     [
+      "D d",
+      "de",
+      "d"
+     ],
+     [
+      "E e",
+      "e",
+      "e in 'bed'"
+     ],
+     [
+      "F f",
+      "fe",
+      "f"
+     ],
+     [
+      "G g",
+      "ge",
+      "g in 'go'"
+     ],
+     [
+      "Ğ ğ",
+      "yumuşak ge",
+      "no sound of its own; lengthens the preceding vowel"
+     ],
+     [
+      "H h",
+      "he",
+      "h in 'hat', always pronounced"
+     ],
+     [
+      "I ı",
+      "ı",
+      "like the a in 'sofa', with spread lips"
+     ],
+     [
+      "İ i",
+      "i",
+      "ee in 'see', shorter"
+     ],
+     [
+      "J j",
+      "je",
+      "s in 'measure' (mostly loanwords)"
+     ],
+     [
+      "K k",
+      "ke",
+      "k"
+     ],
+     [
+      "L l",
+      "le",
+      "l"
+     ],
+     [
+      "M m",
+      "me",
+      "m"
+     ],
+     [
+      "N n",
+      "ne",
+      "n"
+     ],
+     [
+      "O o",
+      "o",
+      "o in 'more', short"
+     ],
+     [
+      "Ö ö",
+      "ö",
+      "German ö, French eu"
+     ],
+     [
+      "P p",
+      "pe",
+      "p"
+     ],
+     [
+      "R r",
+      "re",
+      "tapped r"
+     ],
+     [
+      "S s",
+      "se",
+      "s in 'sun'"
+     ],
+     [
+      "Ş ş",
+      "şe",
+      "sh in 'ship'"
+     ],
+     [
+      "T t",
+      "te",
+      "t"
+     ],
+     [
+      "U u",
+      "u",
+      "oo in 'book'"
+     ],
+     [
+      "Ü ü",
+      "ü",
+      "German ü, French u"
+     ],
+     [
+      "V v",
+      "ve",
+      "v (close to w next to rounded vowels, e.g. tavuk)"
+     ],
+     [
+      "Y y",
+      "ye",
+      "y in 'yes'"
+     ],
+     [
+      "Z z",
+      "ze",
+      "z"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "cam",
+     "translation": "glass (read 'jam')"
+    },
+    {
+     "tr": "çam",
+     "translation": "pine"
+    },
+    {
+     "tr": "şehir",
+     "translation": "city"
+    }
+   ]
+  },
+  {
+   "title": "Vowels and consonants",
+   "explanation": "There are 8 vowels (a, e, ı, i, o, ö, u, ü) and 21 consonants (b, c, ç, d, f, g, ğ, h, j, k, l, m, n, p, r, s, ş, t, v, y, z). Each vowel forms one syllable, so a word has as many syllables as vowels. Unstressed vowels are not reduced: every o sounds like o.",
+   "pattern": null,
+   "table": null,
+   "examples": [
+    {
+     "tr": "araba (a-ra-ba)",
+     "translation": "car (three syllables)"
+    },
+    {
+     "tr": "öğretmen (öğ-ret-men)",
+     "translation": "teacher (three syllables)"
+    }
+   ]
+  },
+  {
+   "title": "I ı and İ i are different letters",
+   "explanation": "The dot is kept in both cases: lower-case i has the capital İ, and lower-case ı has the capital I. Mixing them up can change the meaning.",
+   "pattern": "i → İ, ı → I",
+   "table": null,
+   "examples": [
+    {
+     "tr": "İstanbul",
+     "translation": "Istanbul"
+    },
+    {
+     "tr": "kır / kir",
+     "translation": "countryside / dirt"
+    },
+    {
+     "tr": "sınır / sinir",
+     "translation": "border / nerve"
+    }
+   ]
+  },
+  {
+   "title": "The letter ğ (yumuşak ge)",
+   "explanation": "Ğ never begins a word. At the end of a word or before a consonant it lengthens the preceding vowel. Between back vowels it is practically silent; next to front vowels it may sound like a weak y.",
+   "pattern": null,
+   "table": null,
+   "examples": [
+    {
+     "tr": "dağ",
+     "translation": "mountain (long a)"
+    },
+    {
+     "tr": "öğretmen",
+     "translation": "teacher (long ö)"
+    },
+    {
+     "tr": "değil",
+     "translation": "not (sounds close to 'deyil')"
+    }
+   ]
+  },
+  {
+   "title": "Y next to vowels and consonants",
+   "explanation": "Y is always a consonant y. It combines with any vowel before or after it, and each letter keeps its own sound. A consonant directly before y may sound slightly softened.",
+   "pattern": "y + vowel / vowel + y",
+   "table": {
+    "headers": [
+     "y + vowel",
+     "vowel + y"
+    ],
+    "rows": [
+     [
+      "ya: yalan",
+      "ay: ayna"
+     ],
+     [
+      "ye: yemek",
+      "ey: geyik"
+     ],
+     [
+      "yı: yıl",
+      "ıy: kıyma"
+     ],
+     [
+      "yi: yirmi",
+      "iy: iyi"
+     ],
+     [
+      "yo: yok",
+      "oy: koy"
+     ],
+     [
+      "yö: yön",
+      "öy: köy"
+     ],
+     [
+      "yu: yudum",
+      "uy: huy"
+     ],
+     [
+      "yü: yük",
+      "üy: tüy"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "yıl",
+     "translation": "year"
+    },
+    {
+     "tr": "köy",
+     "translation": "village"
+    },
+    {
+     "tr": "İspanya",
+     "translation": "Spain (softened n)"
+    }
+   ]
+  },
+  {
+   "title": "Word stress",
+   "explanation": "Stress usually falls on the last syllable and moves to the end as suffixes are added. Common exceptions are many adverbs, place names and loanwords. Some elements do not take the stress: the question particle mi, the negative -ma/-me (stress falls just before it) and the personal 'to be' endings. In the examples the accent mark only shows stress and is not written in normal Turkish.",
+   "pattern": null,
+   "table": null,
+   "examples": [
+    {
+     "tr": "kitáp, kitaplár",
+     "translation": "book, books"
+    },
+    {
+     "tr": "Ánkara, Búrsa, İ́zmir",
+     "translation": "Ankara, Bursa, Izmir"
+    },
+    {
+     "tr": "sinéma, gazéte, násıl, dáima",
+     "translation": "cinema, newspaper, how, always"
+    },
+    {
+     "tr": "gélme",
+     "translation": "don't come"
+    }
+   ]
+  },
+  {
+   "title": "The circumflex (^)",
+   "explanation": "The circumflex appears in some Arabic and Persian loanwords. After g, k and l it shows that the consonant is soft (palatal) before a or u; it can also mark a long vowel, sometimes distinguishing two words.",
+   "pattern": "â, î, û",
+   "table": null,
+   "examples": [
+    {
+     "tr": "rüzgâr",
+     "translation": "wind"
+    },
+    {
+     "tr": "kâğıt",
+     "translation": "paper"
+    },
+    {
+     "tr": "âlem / alem",
+     "translation": "world / crescent finial on a mosque"
+    },
+    {
+     "tr": "hâlâ / hala",
+     "translation": "still / paternal aunt"
+    }
+   ]
+  },
+  {
+   "title": "The apostrophe",
+   "explanation": "An apostrophe separates inflectional suffixes (cases, possessives, 'to be' endings) from proper names, and also from numerals written as digits. The suffix is still chosen according to pronunciation.",
+   "pattern": "proper name + ’ + suffix",
+   "table": null,
+   "examples": [
+    {
+     "tr": "İstanbul’da",
+     "translation": "in Istanbul"
+    },
+    {
+     "tr": "Ahmet’in arabası",
+     "translation": "Ahmet's car"
+    },
+    {
+     "tr": "saat 5’te",
+     "translation": "at 5 o'clock"
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "In many loanwords the vowel is long or the consonant is soft even without any mark (e.g. saat, hayat).",
+  "E often sounds more open (close to the a in 'cat') before l, m, n, r in the same syllable: ben, gel."
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "Istanbul",
+   "correct": "İstanbul",
+   "explanation": "The capital of i keeps the dot."
+  },
+  {
+   "wrong": "cami read as 'kami'",
+   "correct": "cami [dʒaːmi]",
+   "explanation": "C is always like English j, never k or s."
+  },
+  {
+   "wrong": "dağ read with a hard g",
+   "correct": "dağ [daː]",
+   "explanation": "Ğ is not pronounced as g; it lengthens the vowel."
+  }
+ ]
+}

@@ -1,0 +1,214 @@
+{
+ "topic_id": "past_continuous_tense",
+ "language": "ru",
+ "topic_name": "Определённый имперфект: -yordu",
+ "topic_name_tr": "Şimdiki zamanın hikâyesi",
+ "level": "A2",
+ "lessons": [
+  18
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders18"
+ ],
+ "description": "Определённый имперфект соединяет -yor и прошедшее -du. Он показывает действие, длившееся в определённый момент прошлого, и соответствует русскому прошедшему несовершенного вида.",
+ "rules": [
+  {
+   "title": "Образование",
+   "explanation": "К форме настоящего времени на -yor добавляется -du и окончания прошедшего времени. После -yor гласный всегда u. В 3-м лице множественного числа -lar обычно стоит перед -dı: okuyorlardı.",
+   "pattern": "verb stem + (ı/i/u/ü)yor + du + personal suffix",
+   "table": {
+    "headers": [
+     "Лицо",
+     "Утверждение",
+     "Отрицание",
+     "Вопрос"
+    ],
+    "rows": [
+     [
+      "ben",
+      "okuyordum",
+      "okumuyordum",
+      "okuyor muydum?"
+     ],
+     [
+      "sen",
+      "okuyordun",
+      "okumuyordun",
+      "okuyor muydun?"
+     ],
+     [
+      "o",
+      "okuyordu",
+      "okumuyordu",
+      "okuyor muydu?"
+     ],
+     [
+      "biz",
+      "okuyorduk",
+      "okumuyorduk",
+      "okuyor muyduk?"
+     ],
+     [
+      "siz",
+      "okuyordunuz",
+      "okumuyordunuz",
+      "okuyor muydunuz?"
+     ],
+     [
+      "onlar",
+      "okuyorlardı",
+      "okumuyorlardı",
+      "okuyorlar mıydı?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Dün akşam ders çalışıyordum.",
+     "translation": "Вчера вечером я занимался."
+    },
+    {
+     "tr": "Hastayken hiç yemek yemiyordum.",
+     "translation": "Когда я болел, я совсем не ел."
+    }
+   ]
+  },
+  {
+   "title": "Изменения основы перед -yor",
+   "explanation": "Действуют те же изменения, что и в настоящем времени: конечные a/e сужаются, отрицание -ma/-me превращается в -mı/-mi/-mu/-mü, а git-, et- переходят в gid-, ed-.",
+   "pattern": null,
+   "table": {
+    "headers": [
+     "Глагол",
+     "Форма"
+    ],
+    "rows": [
+     [
+      "beklemek",
+      "bekliyordu"
+     ],
+     [
+      "istemek",
+      "istiyordu"
+     ],
+     [
+      "oynamak",
+      "oynuyordu"
+     ],
+     [
+      "gitmek",
+      "gidiyordu"
+     ],
+     [
+      "yemek",
+      "yiyordu"
+     ],
+     [
+      "gelmemek",
+      "gelmiyordu"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Dün bu saatlerde seni bekliyordum.",
+     "translation": "Вчера примерно в это время я тебя ждал."
+    },
+    {
+     "tr": "Çocuklar parkta oynuyorlardı.",
+     "translation": "Дети играли в парке."
+    }
+   ]
+  },
+  {
+   "title": "Фоновое действие: прерванное или параллельное",
+   "explanation": "Действие на -yordu служит фоном для другого события, часто с -ken («когда, пока») или -diğinde / zaman.",
+   "pattern": "... -(I)rken / -dığı zaman + verb-(I)yordu",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Babam gazete okurken annem kahvaltı hazırlıyordu.",
+     "translation": "Пока папа читал газету, мама готовила завтрак."
+    },
+    {
+     "tr": "Beni çağırdığınızda uyuyordum.",
+     "translation": "Когда вы меня позвали, я спал."
+    }
+   ]
+  },
+  {
+   "title": "Состояния, желания и повторяющиеся действия",
+   "explanation": "Это обычное прошедшее для глаголов вроде bilmek, istemek, sevmek в значении состояния; форма описывает и то, что регулярно происходило в определённый период.",
+   "pattern": null,
+   "table": null,
+   "examples": [
+    {
+     "tr": "Adresinizi bilmiyordum.",
+     "translation": "Я не знал вашего адреса."
+    },
+    {
+     "tr": "O yıl her gün yüzmeye gidiyordum.",
+     "translation": "В тот год я ходил плавать каждый день."
+    }
+   ]
+  },
+  {
+   "title": "Удивление",
+   "explanation": "Вопрос с -yor muydu может выражать удивление тому, чего говорящий не знал.",
+   "pattern": "verb + (I)yor + muydu?",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Sen sigara içiyor muydun?",
+     "translation": "Так ты курил?!"
+    },
+    {
+     "tr": "Tatilde televizyon izlemiyor muydun?",
+     "translation": "Разве на каникулах ты не смотрел телевизор?"
+    }
+   ]
+  },
+  {
+   "title": "«Чуть было не»: az kalsın, az daha",
+   "explanation": "С az kalsın или az daha форма означает, что событие чуть не произошло. В отличие от русского, отрицание не нужно.",
+   "pattern": "az kalsın / az daha + verb-(I)yordu",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Ayağım kaydı, az kalsın düşüyordum.",
+     "translation": "Я поскользнулся и чуть не упал."
+    },
+    {
+     "tr": "O kadar korktum ki az daha bayılıyordum.",
+     "translation": "Я так испугался, что чуть не упал в обморок."
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "В официальной письменной речи вместо -yordu используется -makta idi / -maktaydı.",
+  "Встречается и okuyordular, но предпочтительна форма okuyorlardı."
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "Ben okuyordım.",
+   "correct": "Ben okuyordum.",
+   "explanation": "После -yor показатель прошедшего всегда -du."
+  },
+  {
+   "wrong": "Okuyor mıydın?",
+   "correct": "Okuyor muydun?",
+   "explanation": "После -yor частица имеет вид mu."
+  },
+  {
+   "wrong": "Seni bekleyordum.",
+   "correct": "Seni bekliyordum.",
+   "explanation": "Конечный e перед -yor сужается."
+  },
+  {
+   "wrong": "Az kalsın düşmüyordum.",
+   "correct": "Az kalsın düşüyordum.",
+   "explanation": "В турецком «чуть не упал» выражается без отрицания."
+  }
+ ]
+}

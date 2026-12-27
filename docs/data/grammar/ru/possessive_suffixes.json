@@ -1,0 +1,309 @@
+{
+ "topic_id": "possessive_suffixes",
+ "language": "ru",
+ "topic_name": "Аффиксы принадлежности",
+ "topic_name_tr": "İyelik ekleri",
+ "level": "A1",
+ "lessons": [
+  4
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders4"
+ ],
+ "description": "Аффиксы принадлежности показывают, чей это предмет: defterim — «моя тетрадь». Они выполняют роль слов «мой, твой, его...».",
+ "rules": [
+  {
+   "title": "Притяжательные местоимения",
+   "explanation": "Местоимение (родительный падеж личного местоимения) необязательно, так как владельца показывает аффикс. Его ставят для выделения или противопоставления.",
+   "pattern": null,
+   "table": {
+    "headers": [
+     "По-турецки",
+     "Значение"
+    ],
+    "rows": [
+     [
+      "benim",
+      "мой"
+     ],
+     [
+      "senin",
+      "твой"
+     ],
+     [
+      "onun",
+      "его / её"
+     ],
+     [
+      "bizim",
+      "наш"
+     ],
+     [
+      "sizin",
+      "ваш / Ваш"
+     ],
+     [
+      "onların",
+      "их"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "benim defterim",
+     "translation": "моя тетрадь"
+    },
+    {
+     "tr": "onların evi",
+     "translation": "их дом"
+    }
+   ]
+  },
+  {
+   "title": "После согласного",
+   "explanation": "Узкий гласный подчиняется четырёхвариантной гармонии; -lArI — гармонии a/e.",
+   "pattern": "noun + (I)m, (I)n, (s)I, (I)mIz, (I)nIz, lArI",
+   "table": {
+    "headers": [
+     "Лицо",
+     "Аффикс",
+     "defter",
+     "sınıf",
+     "okul",
+     "göz"
+    ],
+    "rows": [
+     [
+      "benim",
+      "-ım / -im / -um / -üm",
+      "defterim",
+      "sınıfım",
+      "okulum",
+      "gözüm"
+     ],
+     [
+      "senin",
+      "-ın / -in / -un / -ün",
+      "defterin",
+      "sınıfın",
+      "okulun",
+      "gözün"
+     ],
+     [
+      "onun",
+      "-ı / -i / -u / -ü",
+      "defteri",
+      "sınıfı",
+      "okulu",
+      "gözü"
+     ],
+     [
+      "bizim",
+      "-ımız / -imiz / -umuz / -ümüz",
+      "defterimiz",
+      "sınıfımız",
+      "okulumuz",
+      "gözümüz"
+     ],
+     [
+      "sizin",
+      "-ınız / -iniz / -unuz / -ünüz",
+      "defteriniz",
+      "sınıfınız",
+      "okulunuz",
+      "gözünüz"
+     ],
+     [
+      "onların",
+      "-ları / -leri",
+      "defterleri",
+      "sınıfları",
+      "okulları",
+      "gözleri"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Benim okulum büyük.",
+     "translation": "Моя школа большая."
+    },
+    {
+     "tr": "Telefon numaranız kaç?",
+     "translation": "Какой у вас номер телефона?"
+    }
+   ]
+  },
+  {
+   "title": "После гласного",
+   "explanation": "Начальный гласный аффикса исчезает; в 3-м лице появляется -sI.",
+   "pattern": "noun + m, n, sI, mIz, nIz, lArI",
+   "table": {
+    "headers": [
+     "Лицо",
+     "çanta",
+     "kedi",
+     "kutu",
+     "ütü"
+    ],
+    "rows": [
+     [
+      "benim",
+      "çantam",
+      "kedim",
+      "kutum",
+      "ütüm"
+     ],
+     [
+      "senin",
+      "çantan",
+      "kedin",
+      "kutun",
+      "ütün"
+     ],
+     [
+      "onun",
+      "çantası",
+      "kedisi",
+      "kutusu",
+      "ütüsü"
+     ],
+     [
+      "bizim",
+      "çantamız",
+      "kedimiz",
+      "kutumuz",
+      "ütümüz"
+     ],
+     [
+      "sizin",
+      "çantanız",
+      "kediniz",
+      "kutunuz",
+      "ütünüz"
+     ],
+     [
+      "onların",
+      "çantaları",
+      "kedileri",
+      "kutuları",
+      "ütüleri"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Annem evde.",
+     "translation": "Моя мама дома."
+    },
+    {
+     "tr": "Onun arabası yeni.",
+     "translation": "Его/Её машина новая."
+    }
+   ]
+  },
+  {
+   "title": "Изменения в основе",
+   "explanation": "Перед гласным аффиксом конечный согласный может озвончаться, а в некоторых словах выпадает гласный.",
+   "pattern": null,
+   "table": null,
+   "examples": [
+    {
+     "tr": "kitap → kitabım",
+     "translation": "книга → моя книга"
+    },
+    {
+     "tr": "çocuk → çocuğunuz",
+     "translation": "ребёнок → ваш ребёнок"
+    },
+    {
+     "tr": "oğul → oğlum",
+     "translation": "сын → мой сын"
+    },
+    {
+     "tr": "şehir → şehrimiz",
+     "translation": "город → наш город"
+    }
+   ]
+  },
+  {
+   "title": "Их: -I или -lArI",
+   "explanation": "Если слово onların названо, предмет в единственном числе обычно получает только -(s)I (onların evi). -lArI используют, когда владелец не назван или когда предметов несколько.",
+   "pattern": "onların + noun + (s)I / lArI",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Onların evi büyük.",
+     "translation": "Их дом большой."
+    },
+    {
+     "tr": "Evleri büyük.",
+     "translation": "Их дом большой. / Их дома большие."
+    }
+   ]
+  },
+  {
+   "title": "Принадлежность и падеж",
+   "explanation": "Падежный аффикс ставится после аффикса принадлежности. После 3-го лица (-(s)I, -lArI) вставляется n.",
+   "pattern": "noun + (plural) + possessive + (n) + case",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Evimde bir kedi var.",
+     "translation": "У меня дома есть кошка."
+    },
+    {
+     "tr": "Odasında kimse yok.",
+     "translation": "В его/её комнате никого нет."
+    }
+   ]
+  },
+  {
+   "title": "Вопросы и отрицательные ответы",
+   "explanation": "Частица mi ставится после существительного с аффиксом принадлежности; в отрицательном ответе используется değil.",
+   "pattern": "noun + possessive + mI? / noun + possessive + değil",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Bu senin kalemin mi?",
+     "translation": "Это твоя ручка?"
+    },
+    {
+     "tr": "Hayır, benim kalemim değil.",
+     "translation": "Нет, это не моя ручка."
+    },
+    {
+     "tr": "Bu onların defterleri mi?",
+     "translation": "Это их тетради?"
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "Слово su получает y: suyum, suyun, suyu, suyumuz, suyunuz.",
+  "В разговорной речи после bizim и sizin аффикс иногда опускают: bizim ev.",
+  "Омонимия — обычное явление: evi — «его дом» или «дом» в винительном падеже; evin — «твой дом» или «дома» (родительный)."
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "benim defter",
+   "correct": "benim defterim",
+   "explanation": "В литературном языке существительному нужен аффикс."
+  },
+  {
+   "wrong": "onun çantai",
+   "correct": "onun çantası",
+   "explanation": "После гласного аффикс 3-го лица — -sI."
+  },
+  {
+   "wrong": "kitapım",
+   "correct": "kitabım",
+   "explanation": "p переходит в b."
+  },
+  {
+   "wrong": "arabasıda",
+   "correct": "arabasında",
+   "explanation": "Перед падежом после аффикса 3-го лица нужно n."
+  }
+ ]
+}

@@ -1,0 +1,419 @@
+{
+ "topic_id": "real_conditional",
+ "language": "ru",
+ "topic_name": "Реальное условие",
+ "topic_name_tr": "Gerçek koşul (şart kipi)",
+ "level": "B1",
+ "lessons": [
+  25,
+  26
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders25",
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders26"
+ ],
+ "description": "Условия возможные или такие, истинность которых неизвестна: «если пойдёт дождь», «если ты читаешь», «если прочитал». Аффикс -sa/-se ставится после аффикса времени, а у имён — в виде -(y)sa / ise. Слово eğer «если» необязательно. Само по себе наклонение на -sa выражает также желание и вежливое предложение.",
+ "rules": [
+  {
+   "title": "-sa / -se без аффикса времени: желание, предложение, условие",
+   "explanation": "Основа + -sa/-se + краткие личные окончания. С ah или keşke выражает желание, во 2-м лице — мягкую просьбу, в сложном предложении — предположительное условие.",
+   "pattern": "основа глагола + sa/se + m, n, -, k, nız, lar",
+   "table": {
+    "headers": [
+     "Лицо",
+     "Утверждение",
+     "Отрицание"
+    ],
+    "rows": [
+     [
+      "ben",
+      "yapsam",
+      "yapmasam"
+     ],
+     [
+      "sen",
+      "yapsan",
+      "yapmasan"
+     ],
+     [
+      "o",
+      "yapsa",
+      "yapmasa"
+     ],
+     [
+      "biz",
+      "yapsak",
+      "yapmasak"
+     ],
+     [
+      "siz",
+      "yapsanız",
+      "yapmasanız"
+     ],
+     [
+      "onlar",
+      "yapsalar",
+      "yapmasalar"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Ah, biraz yağmur yağsa!",
+     "translation": "Эх, пошёл бы хоть небольшой дождь!"
+    },
+    {
+     "tr": "Siz de kalsanız, beraber yemek yesek!",
+     "translation": "Остались бы и вы — поели бы вместе!"
+    },
+    {
+     "tr": "Acele etsen iyi olur.",
+     "translation": "Тебе бы поторопиться."
+    }
+   ]
+  },
+  {
+   "title": "-(a/i)rsa: основная форма «если»",
+   "explanation": "Аорист + -sa + лицо. Выражает общее или будущее условие; это самая частотная форма. Отрицательный вариант — -mazsa / -mezse.",
+   "pattern": "основа + (a/ı)r + sa + лицо | основа + maz + sa + лицо",
+   "table": {
+    "headers": [
+     "Лицо",
+     "Утверждение",
+     "Отрицание"
+    ],
+    "rows": [
+     [
+      "ben",
+      "söylersem",
+      "söylemezsem"
+     ],
+     [
+      "sen",
+      "söylersen",
+      "söylemezsen"
+     ],
+     [
+      "o",
+      "söylerse",
+      "söylemezse"
+     ],
+     [
+      "biz",
+      "söylersek",
+      "söylemezsek"
+     ],
+     [
+      "siz",
+      "söylerseniz",
+      "söylemezseniz"
+     ],
+     [
+      "onlar",
+      "söylerlerse",
+      "söylemezlerse"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Arabamı tamir edersem pikniğe gidebiliriz.",
+     "translation": "Если я починю машину, мы сможем поехать на пикник."
+    },
+    {
+     "tr": "Anne babamıza saygı göstermezsek çocuklarımız da bize saygı göstermez.",
+     "translation": "Если мы не будем уважать родителей, наши дети тоже не будут уважать нас."
+    },
+    {
+     "tr": "Ne kadar çok okursan o kadar çok şey öğrenirsin.",
+     "translation": "Чем больше читаешь, тем больше узнаёшь."
+    }
+   ]
+  },
+  {
+   "title": "-yorsa: условие в настоящем",
+   "explanation": "Настоящее время на -yor + -sa: речь о том, что происходит сейчас или регулярно.",
+   "pattern": "основа + (ı)yor + sa + лицо",
+   "table": {
+    "headers": [
+     "Лицо",
+     "Утверждение",
+     "Отрицание"
+    ],
+    "rows": [
+     [
+      "ben",
+      "yapıyorsam",
+      "yapmıyorsam"
+     ],
+     [
+      "sen",
+      "yapıyorsan",
+      "yapmıyorsan"
+     ],
+     [
+      "o",
+      "yapıyorsa",
+      "yapmıyorsa"
+     ],
+     [
+      "biz",
+      "yapıyorsak",
+      "yapmıyorsak"
+     ],
+     [
+      "siz",
+      "yapıyorsanız",
+      "yapmıyorsanız"
+     ],
+     [
+      "onlar",
+      "yapıyorlarsa",
+      "yapmıyorlarsa"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Annem evi temizliyorsa ona yardım edeceğim.",
+     "translation": "Если мама сейчас убирает дом, я ей помогу."
+    },
+    {
+     "tr": "Çocuk uyuyorsa gürültü yapmayalım.",
+     "translation": "Если ребёнок спит, давайте не шуметь."
+    }
+   ]
+  },
+  {
+   "title": "-dıysa: условие в прошлом",
+   "explanation": "Прошедшее на -dı + (y)sa + лицо. Говорящий не знает, произошло ли действие. Восемь вариантов (dı/di/du/dü, tı/ti/tu/tü). Встречается и порядок -dı + лицо + sa (geldimse, geldinse).",
+   "pattern": "основа + dı + (y)sa + лицо",
+   "table": {
+    "headers": [
+     "Лицо",
+     "Утверждение",
+     "Отрицание"
+    ],
+    "rows": [
+     [
+      "ben",
+      "yazdıysam",
+      "yazmadıysam"
+     ],
+     [
+      "sen",
+      "yazdıysan",
+      "yazmadıysan"
+     ],
+     [
+      "o",
+      "yazdıysa",
+      "yazmadıysa"
+     ],
+     [
+      "biz",
+      "yazdıysak",
+      "yazmadıysak"
+     ],
+     [
+      "siz",
+      "yazdıysanız",
+      "yazmadıysanız"
+     ],
+     [
+      "onlar",
+      "yazdılarsa",
+      "yazmadılarsa"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Kitabı okuduysan bana ver.",
+     "translation": "Если ты прочитал книгу, дай её мне."
+    },
+    {
+     "tr": "Konuyu anladıysanız başka konuya geçelim.",
+     "translation": "Если вы поняли тему, перейдём к другой."
+    }
+   ]
+  },
+  {
+   "title": "-mışsa: сомнительное условие по чужим словам",
+   "explanation": "Прошедшее на -mış + sa + лицо. Близко к -dıysa, но подчёркивает, что у говорящего нет достоверных сведений или он сомневается. Употребляется реже.",
+   "pattern": "основа + mış + sa + лицо",
+   "table": {
+    "headers": [
+     "Лицо",
+     "Утверждение",
+     "Отрицание"
+    ],
+    "rows": [
+     [
+      "ben",
+      "yazmışsam",
+      "yazmamışsam"
+     ],
+     [
+      "sen",
+      "yazmışsan",
+      "yazmamışsan"
+     ],
+     [
+      "o",
+      "yazmışsa",
+      "yazmamışsa"
+     ],
+     [
+      "biz",
+      "yazmışsak",
+      "yazmamışsak"
+     ],
+     [
+      "siz",
+      "yazmışsanız",
+      "yazmamışsanız"
+     ],
+     [
+      "onlar",
+      "yazmışlarsa",
+      "yazmamışlarsa"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Yemeklerini yemişlerse hemen işe başlasınlar.",
+     "translation": "Если они уже поели, пусть сразу приступают к работе."
+    },
+    {
+     "tr": "İyi çalışmamışsanız bu imtihanda zorlanırsınız.",
+     "translation": "Если вы плохо занимались, на этом экзамене вам будет трудно."
+    }
+   ]
+  },
+  {
+   "title": "-(y)acaksa: «если собираешься»",
+   "explanation": "Будущее время + -sa. Условие — намерение, план или ожидаемое событие: «если собираешься...». В главной части часто совет или просьба.",
+   "pattern": "основа + (y)acak + sa + лицо",
+   "table": {
+    "headers": [
+     "Лицо",
+     "Утверждение",
+     "Отрицание"
+    ],
+    "rows": [
+     [
+      "ben",
+      "okuyacaksam",
+      "okumayacaksam"
+     ],
+     [
+      "sen",
+      "okuyacaksan",
+      "okumayacaksan"
+     ],
+     [
+      "o",
+      "okuyacaksa",
+      "okumayacaksa"
+     ],
+     [
+      "biz",
+      "okuyacaksak",
+      "okumayacaksak"
+     ],
+     [
+      "siz",
+      "okuyacaksanız",
+      "okumayacaksanız"
+     ],
+     [
+      "onlar",
+      "okuyacaklarsa",
+      "okumayacaklarsa"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Uyuyacaksan ışığı kapatayım.",
+     "translation": "Если ты собираешься спать, я выключу свет."
+    },
+    {
+     "tr": "Eve gitmeyeceksen annene haber ver.",
+     "translation": "Если не пойдёшь домой, сообщи маме."
+    }
+   ]
+  },
+  {
+   "title": "Имена и var / yok / değil: -(y)sa или ise",
+   "explanation": "При именном сказуемом используется ise, обычно слитно: -(y)sa / -(y)se по гармонии гласных.",
+   "pattern": "имя / var / yok / değil + (y)sa + лицо",
+   "table": {
+    "headers": [
+     "Лицо",
+     "«если болен»"
+    ],
+    "rows": [
+     [
+      "ben",
+      "hastaysam"
+     ],
+     [
+      "sen",
+      "hastaysan"
+     ],
+     [
+      "o",
+      "hastaysa"
+     ],
+     [
+      "biz",
+      "hastaysak"
+     ],
+     [
+      "siz",
+      "hastaysanız"
+     ],
+     [
+      "onlar",
+      "hastaysalar"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Hastaysan evde kal.",
+     "translation": "Если ты болен, оставайся дома."
+    },
+    {
+     "tr": "Vaktin varsa bana uğra.",
+     "translation": "Если будет время, зайди ко мне."
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "В 3-м лице множественного числа обычно -larsa (gelirlerse, yazdılarsa); возможно и -salar, особенно у имён (hastaysalar / hastalarsa).",
+  "У gitmek и etmek: giderse, ederse, но gittiyse, gidiyorsa.",
+  "Вопросительная частица в обычном вопросе ставится не в условной части, а в главной: Gelirse gider misin?"
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "yazmadıylarsa",
+   "correct": "yazmadılarsa",
+   "explanation": "В 3-м лице множественного числа форма -dı-lar-sa, без y."
+  },
+  {
+   "wrong": "Eğer gelirsin, seni beklerim.",
+   "correct": "Eğer gelirsen seni beklerim.",
+   "explanation": "Слово eğer не заменяет аффикс -sa."
+  },
+  {
+   "wrong": "Yağmur yağırsa evde kalırız.",
+   "correct": "Yağmur yağarsa evde kalırız.",
+   "explanation": "В условной форме берётся аорист данного глагола: у yağmak это yağar."
+  }
+ ]
+}

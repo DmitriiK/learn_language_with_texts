@@ -1,0 +1,253 @@
+{
+ "topic_id": "locative_case",
+ "language": "ru",
+ "topic_name": "Местный падеж",
+ "topic_name_tr": "Bulunma hâli (-de hâli)",
+ "level": "A1",
+ "lessons": [
+  4
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders4"
+ ],
+ "description": "Местный падеж показывает, где находится предмет (в, на, у), у кого он есть и когда происходит действие. Аффиксы: -da / -de / -ta / -te.",
+ "rules": [
+  {
+   "title": "Образование",
+   "explanation": "Гласный выбирается по гармонии a/e; после ç, f, h, k, p, s, ş, t вместо d пишется t. Отвечает на вопросы Nerede? (где?) и Kimde? (у кого?).",
+   "pattern": "noun + dA / tA",
+   "table": {
+    "headers": [
+     "Последний гласный",
+     "После звонкого или гласного",
+     "После глухого"
+    ],
+    "rows": [
+     [
+      "a, ı, o, u",
+      "-da: okulda, odada",
+      "-ta: mutfakta, ağaçta"
+     ],
+     [
+      "e, i, ö, ü",
+      "-de: evde, müzede",
+      "-te: sepette, gökte"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Kitap masada.",
+     "translation": "Книга на столе."
+    },
+    {
+     "tr": "Kuş ağaçta.",
+     "translation": "Птица на дереве."
+    },
+    {
+     "tr": "Çocuklar parkta.",
+     "translation": "Дети в парке."
+    }
+   ]
+  },
+  {
+   "title": "Обладатель: у кого",
+   "explanation": "У слов, обозначающих людей, и у местоимений местный падеж означает «у кого-то».",
+   "pattern": "bende, sende, onda, bizde, sizde, onlarda",
+   "table": {
+    "headers": [
+     "Местоимение",
+     "Местный падеж"
+    ],
+    "rows": [
+     [
+      "ben",
+      "bende"
+     ],
+     [
+      "sen",
+      "sende"
+     ],
+     [
+      "o",
+      "onda"
+     ],
+     [
+      "biz",
+      "bizde"
+     ],
+     [
+      "siz",
+      "sizde"
+     ],
+     [
+      "onlar",
+      "onlarda"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Kimde kalem var?",
+     "translation": "У кого есть ручка?"
+    },
+    {
+     "tr": "Bende kalem var.",
+     "translation": "У меня есть ручка."
+    }
+   ]
+  },
+  {
+   "title": "Где я, где ты",
+   "explanation": "Для 1-го и 2-го лица после аффикса местного падежа ставят личные аффиксы.",
+   "pattern": "noun + dA + (y)Im / sIn / (y)Iz / sInIz",
+   "table": {
+    "headers": [
+     "Лицо",
+     "Утверждение",
+     "Вопрос"
+    ],
+    "rows": [
+     [
+      "ben",
+      "evdeyim",
+      "evde miyim?"
+     ],
+     [
+      "sen",
+      "evdesin",
+      "evde misin?"
+     ],
+     [
+      "o",
+      "evde",
+      "evde mi?"
+     ],
+     [
+      "biz",
+      "evdeyiz",
+      "evde miyiz?"
+     ],
+     [
+      "siz",
+      "evdesiniz",
+      "evde misiniz?"
+     ],
+     [
+      "onlar",
+      "evdeler",
+      "evdeler mi?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Sen neredesin? Mutfaktayım.",
+     "translation": "Где ты? Я на кухне."
+    },
+    {
+     "tr": "Siz fabrikada mısınız? Evet, fabrikadayız.",
+     "translation": "Вы на фабрике? Да, мы на фабрике."
+    }
+   ]
+  },
+  {
+   "title": "Имена собственные",
+   "explanation": "Аффикс отделяется апострофом.",
+   "pattern": "Name’ + dA / tA",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Ayşe İstanbul’da.",
+     "translation": "Айше в Стамбуле."
+    },
+    {
+     "tr": "Ahmet Amerika’da, Zeynep Sinop’ta.",
+     "translation": "Ахмет в Америке, Зейнеп в Синопе."
+    }
+   ]
+  },
+  {
+   "title": "После аффикса 3-го лица: вставочное n",
+   "explanation": "После аффикса принадлежности 3-го лица (и после местоимений bu, şu, o) перед аффиксом падежа вставляется n.",
+   "pattern": "noun + (s)I + n + dA",
+   "table": {
+    "headers": [
+     "Форма",
+     "Значение"
+    ],
+    "rows": [
+     [
+      "evinde",
+      "в его/её доме"
+     ],
+     [
+      "odasında",
+      "в его/её комнате"
+     ],
+     [
+      "otobüs durağında",
+      "на автобусной остановке"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Kalem çantasında.",
+     "translation": "Ручка в его/её сумке."
+    },
+    {
+     "tr": "Ali yatak odasında.",
+     "translation": "Али в спальне."
+    }
+   ]
+  },
+  {
+   "title": "Время и возраст",
+   "explanation": "Местный падеж употребляется с временем по часам, месяцами, годами, веками и возрастом.",
+   "pattern": "time word + dA",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Ders saat dokuzda.",
+     "translation": "Урок в девять часов."
+    },
+    {
+     "tr": "Ocakta tatil var.",
+     "translation": "В январе каникулы."
+    },
+    {
+     "tr": "On üç yaşındayım.",
+     "translation": "Мне тринадцать лет."
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "С днями недели местный падеж не используется: Pazartesi (günü) geliyorum.",
+  "Местный падеж отвечает на вопрос «где», а не «куда»; для направления нужен дательный: okula gidiyorum.",
+  "Частица de со значением «тоже» пишется отдельно (ben de), а падежный аффикс — слитно (bende)."
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "sınıfda",
+   "correct": "sınıfta",
+   "explanation": "После глухого согласного нужен -ta."
+  },
+  {
+   "wrong": "evide (в значении «в его доме»)",
+   "correct": "evinde",
+   "explanation": "После аффикса 3-го лица нужно n."
+  },
+  {
+   "wrong": "Okulda gidiyorum.",
+   "correct": "Okula gidiyorum.",
+   "explanation": "Направление выражается дательным падежом."
+  },
+  {
+   "wrong": "Pazartesida",
+   "correct": "Pazartesi günü",
+   "explanation": "Дни недели не принимают местный падеж."
+  }
+ ]
+}

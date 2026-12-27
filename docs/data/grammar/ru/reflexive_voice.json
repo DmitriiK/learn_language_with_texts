@@ -1,0 +1,128 @@
+{
+ "topic_id": "reflexive_voice",
+ "language": "ru",
+ "topic_name": "Возвратный залог",
+ "topic_name_tr": "Dönüşlü çatı",
+ "level": "B1",
+ "lessons": [
+  25
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders25"
+ ],
+ "description": "Возвратный залог показывает, что действие направлено на самого исполнителя: yıkamak «мыть» → yıkanmak «мыться». Часто он выражает и состояние или чувство, возникающее у самого субъекта.",
+ "rules": [
+  {
+   "title": "Образование: -n / -ın",
+   "explanation": "Основы на гласную принимают -n, основы на согласную — -ın, -in, -un, -ün.",
+   "pattern": "основа на гласную + n | основа на согласную + ın/in/un/ün",
+   "table": {
+    "headers": [
+     "Исходный глагол",
+     "Возвратная форма",
+     "Значение"
+    ],
+    "rows": [
+     [
+      "yıkamak",
+      "yıkanmak",
+      "мыться, купаться"
+     ],
+     [
+      "taramak",
+      "taranmak",
+      "причёсываться"
+     ],
+     [
+      "giymek",
+      "giyinmek",
+      "одеваться"
+     ],
+     [
+      "soymak",
+      "soyunmak",
+      "раздеваться"
+     ],
+     [
+      "sevmek",
+      "sevinmek",
+      "радоваться"
+     ],
+     [
+      "övmek",
+      "övünmek",
+      "хвалиться"
+     ],
+     [
+      "süslemek",
+      "süslenmek",
+      "наряжаться"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Sabah erken kalkıp yıkandım.",
+     "translation": "Я рано встал и умылся."
+    },
+    {
+     "tr": "Çabuk giyin, geç kalıyoruz.",
+     "translation": "Одевайся быстрее, мы опаздываем."
+    },
+    {
+     "tr": "Seni görünce çok sevindim.",
+     "translation": "Увидев тебя, я очень обрадовался."
+    }
+   ]
+  },
+  {
+   "title": "Дополнения при возвратных глаголах",
+   "explanation": "У возвратного глагола нет прямого дополнения со значением «себя». То, чему радуются, стоит в дательном падеже, чем хвалятся — с ile или в исходном. Глагол giyinmek не принимает название одежды как дополнение: для этого служит giymek.",
+   "pattern": "подлежащее + возвратный глагол (+ -(y)a / ile)",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Bu habere çok sevindim.",
+     "translation": "Я очень обрадовался этой новости."
+    },
+    {
+     "tr": "Paltomu giydim.",
+     "translation": "Я надел пальто."
+    }
+   ]
+  },
+  {
+   "title": "Возвратный аффикс или kendi?",
+   "explanation": "Аффикс возможен лишь у ограниченного круга глаголов. С другими глаголами или для противопоставления употребляют местоимение kendi с аффиксами принадлежности и падежа: kendimi, kendine.",
+   "pattern": "kendi + принадлежность + падеж + глагол",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Aynada kendime baktım.",
+     "translation": "Я посмотрел на себя в зеркало."
+    },
+    {
+     "tr": "Kendini iyi hissediyor musun?",
+     "translation": "Ты хорошо себя чувствуешь?"
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "Часть возвратных по смыслу глаголов имеет аффикс -Il: yorulmak (уставать), üzülmek (расстраиваться), sıkılmak (скучать), katılmak (присоединяться).",
+  "Возвратный аффикс часто совпадает со страдательным: taranmak — «причёсываться» или «быть причёсанным / прочёсанным».",
+  "Значение может смещаться: sevinmek — «радоваться», а не «любить себя»."
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "Gömleğimi giyindim.",
+   "correct": "Gömleğimi giydim.",
+   "explanation": "giyinmek не принимает прямого дополнения."
+  },
+  {
+   "wrong": "Kendimi yıkandım.",
+   "correct": "Yıkandım.",
+   "explanation": "yıkanmak уже содержит значение «себя»."
+  }
+ ]
+}

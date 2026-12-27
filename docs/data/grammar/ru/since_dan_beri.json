@@ -1,0 +1,220 @@
+{
+ "topic_id": "since_dan_beri",
+ "language": "ru",
+ "topic_name": "Конструкция «с, уже»: -dan / -den beri",
+ "topic_name_tr": "-den beri (-dığından beri)",
+ "level": "A2",
+ "lessons": [
+  15
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders15"
+ ],
+ "description": "Исходный падеж с послелогом beri показывает, с какого момента началось действие («с») или сколько времени оно длится («уже»).",
+ "rules": [
+  {
+   "title": "Начальный момент: «с»",
+   "explanation": "Момент времени ставится в исходном падеже, затем beri. Исходный падеж: -dan / -den, а после глухих согласных (ç, f, h, k, p, s, ş, t) -tan / -ten.",
+   "pattern": "time point + dan/den/tan/ten beri",
+   "table": {
+    "headers": [
+     "Слово",
+     "Форма",
+     "Значение"
+    ],
+    "rows": [
+     [
+      "sabah",
+      "sabahtan beri",
+      "с утра"
+     ],
+     [
+      "dün",
+      "dünden beri",
+      "со вчерашнего дня"
+     ],
+     [
+      "pazartesi",
+      "pazartesiden beri",
+      "с понедельника"
+     ],
+     [
+      "2020",
+      "2020'den beri",
+      "с 2020 года"
+     ],
+     [
+      "1995",
+      "1995'ten beri",
+      "с 1995 года"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Sabahtan beri yağmur yağıyor.",
+     "translation": "С утра идёт дождь."
+    },
+    {
+     "tr": "2020'den beri bu evde oturuyorum.",
+     "translation": "Я живу в этом доме с 2020 года."
+    }
+   ]
+  },
+  {
+   "title": "Длительность: «уже»",
+   "explanation": "С отрезком времени -den beri означает «уже (в течение)». То же значение имеет очень употребительный суффикс -dır / -dir при обозначении срока.",
+   "pattern": "duration + dan/den beri = duration + dır/dir/tır/tir",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Betül üç yıldan beri anaokuluna gidiyor.",
+     "translation": "Бетюль уже три года ходит в детский сад."
+    },
+    {
+     "tr": "Aslı'yı beş aydan beri tanıyorum.",
+     "translation": "Я знаю Аслы уже пять месяцев."
+    },
+    {
+     "tr": "İki saattir seni bekliyorum.",
+     "translation": "Я жду тебя уже два часа."
+    }
+   ]
+  },
+  {
+   "title": "Время глагола с beri",
+   "explanation": "Если действие продолжается, в турецком, как и в русском, используется настоящее время (-iyor).",
+   "pattern": "... den beri + verb (-iyor)",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Bir haftadan beri annemi görmüyorum.",
+     "translation": "Я уже неделю не вижу маму."
+    },
+    {
+     "tr": "Dünden beri midem ağrıyor.",
+     "translation": "Со вчерашнего дня у меня болит живот."
+    }
+   ]
+  },
+  {
+   "title": "Вопросы",
+   "explanation": "Спрашивают Ne zamandan beri? («с каких пор, как давно») или Kaç + единица времени + -dan beri?",
+   "pattern": "Ne zamandan beri ... ?",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Ne zamandan beri Türkçe öğreniyorsun?",
+     "translation": "Как давно ты учишь турецкий?"
+    },
+    {
+     "tr": "Kaç yıldan beri araba kullanıyorsunuz?",
+     "translation": "Сколько лет вы уже водите машину?"
+    }
+   ]
+  },
+  {
+   "title": "Глагол + -diğinden beri: «с тех пор как»",
+   "explanation": "К основе добавляется -dik (-dık, -duk, -dük; -tik, -tık, -tuk, -tük), затем аффикс принадлежности, указывающий на деятеля, затем исходный падеж и beri. Перед гласным аффикса принадлежности k переходит в ğ.",
+   "pattern": "verb stem + dik/tik + possessive + den/dan beri",
+   "table": {
+    "headers": [
+     "Лицо",
+     "gelmek",
+     "yapmak",
+     "görmek"
+    ],
+    "rows": [
+     [
+      "ben",
+      "geldiğimden beri",
+      "yaptığımdan beri",
+      "gördüğümden beri"
+     ],
+     [
+      "sen",
+      "geldiğinden beri",
+      "yaptığından beri",
+      "gördüğünden beri"
+     ],
+     [
+      "o",
+      "geldiğinden beri",
+      "yaptığından beri",
+      "gördüğünden beri"
+     ],
+     [
+      "biz",
+      "geldiğimizden beri",
+      "yaptığımızdan beri",
+      "gördüğümüzden beri"
+     ],
+     [
+      "siz",
+      "geldiğinizden beri",
+      "yaptığınızdan beri",
+      "gördüğünüzden beri"
+     ],
+     [
+      "onlar",
+      "geldiklerinden beri",
+      "yaptıklarından beri",
+      "gördüklerinden beri"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Geldiğinden beri iki saat geçti.",
+     "translation": "С тех пор как он пришёл, прошло два часа."
+    },
+    {
+     "tr": "Evlendiğimden beri balığa gidemiyorum.",
+     "translation": "С тех пор как я женился, я не могу выбраться на рыбалку."
+    }
+   ]
+  },
+  {
+   "title": "Деепричастие -(y)alı (beri)",
+   "explanation": "-(y)alı / -(y)eli тоже значит «с тех пор как» и не требует аффикса принадлежности; beri можно опустить. Другой субъект остаётся в основном падеже.",
+   "pattern": "verb stem + (y)alı/(y)eli (beri)",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Sen gideli beri ev çok sessiz.",
+     "translation": "С тех пор как ты уехал, в доме очень тихо."
+    },
+    {
+     "tr": "Buraya taşınalı bir yıl oldu.",
+     "translation": "Прошёл год с тех пор, как мы сюда переехали."
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "«Назад» выражается словом önce, а не beri: üç yıl önce «три года назад».",
+  "«С тех пор» передаётся как o zamandan beri или o günden beri."
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "Üç yıl beri Ankara'da yaşıyorum.",
+   "correct": "Üç yıldan beri Ankara'da yaşıyorum.",
+   "explanation": "beri требует исходного падежа."
+  },
+  {
+   "wrong": "Sabahdan beri çalışıyorum.",
+   "correct": "Sabahtan beri çalışıyorum.",
+   "explanation": "После глухого h исходный падеж имеет вид -tan."
+  },
+  {
+   "wrong": "Beş aydan beri Türkçe öğrendim.",
+   "correct": "Beş aydan beri Türkçe öğreniyorum.",
+   "explanation": "Продолжающееся действие выражается формой на -iyor."
+  },
+  {
+   "wrong": "Geldiğim beri onu görmedim.",
+   "correct": "Geldiğimden beri onu görmedim.",
+   "explanation": "После аффикса принадлежности нужен исходный падеж."
+  }
+ ]
+}

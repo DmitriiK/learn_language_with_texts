@@ -1,0 +1,386 @@
+{
+ "topic_id": "aorist_tense",
+ "language": "en",
+ "topic_name": "Aorist (simple present) tense",
+ "topic_name_tr": "Geniş zaman",
+ "level": "A2",
+ "lessons": [
+  11,
+  12
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders11",
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders12"
+ ],
+ "description": "The aorist expresses general truths, habits, permanent properties, polite requests and offers, promises and probable future events. It is common in proverbs.",
+ "rules": [
+  {
+   "title": "Affirmative: choosing the suffix",
+   "explanation": "Vowel stem: -r. Monosyllabic consonant stem: usually -ar/-er. Longer consonant stem: -ır/-ir/-ur/-ür.",
+   "pattern": "stem + r / Ar / Ir + personal ending",
+   "table": {
+    "headers": [
+     "Stem type",
+     "Suffix",
+     "Examples"
+    ],
+    "rows": [
+     [
+      "ends in a vowel",
+      "-r",
+      "söyle-r, oku-r, bekle-r, ye-r, de-r"
+     ],
+     [
+      "one syllable, consonant",
+      "-ar / -er",
+      "bak-ar, yaz-ar, çiz-er, gez-er"
+     ],
+     [
+      "two or more syllables, consonant",
+      "-ır / -ir / -ur / -ür",
+      "anlat-ır, bitir-ir, konuş-ur, görüş-ür"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Emre çok güzel futbol oynar.",
+     "translation": "Emre plays football very well."
+    },
+    {
+     "tr": "Babam her sabah saat yedide işe gider.",
+     "translation": "My father goes to work at seven every morning."
+    }
+   ]
+  },
+  {
+   "title": "The 13 monosyllabic exceptions",
+   "explanation": "These take -Ir instead of -Ar.",
+   "pattern": "stem + Ir",
+   "table": {
+    "headers": [
+     "Verb",
+     "Aorist",
+     "Meaning"
+    ],
+    "rows": [
+     [
+      "almak",
+      "alır",
+      "to take"
+     ],
+     [
+      "kalmak",
+      "kalır",
+      "to stay"
+     ],
+     [
+      "varmak",
+      "varır",
+      "to arrive"
+     ],
+     [
+      "sanmak",
+      "sanır",
+      "to suppose"
+     ],
+     [
+      "bilmek",
+      "bilir",
+      "to know"
+     ],
+     [
+      "vermek",
+      "verir",
+      "to give"
+     ],
+     [
+      "gelmek",
+      "gelir",
+      "to come"
+     ],
+     [
+      "bulmak",
+      "bulur",
+      "to find"
+     ],
+     [
+      "vurmak",
+      "vurur",
+      "to hit"
+     ],
+     [
+      "olmak",
+      "olur",
+      "to be, become"
+     ],
+     [
+      "durmak",
+      "durur",
+      "to stop, stand"
+     ],
+     [
+      "görmek",
+      "görür",
+      "to see"
+     ],
+     [
+      "ölmek",
+      "ölür",
+      "to die"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Ben Rusça ve İngilizce bilirim.",
+     "translation": "I know Russian and English."
+    },
+    {
+     "tr": "İki saat sonra gelirim.",
+     "translation": "I'll come in two hours."
+    }
+   ]
+  },
+  {
+   "title": "Conjugation",
+   "explanation": "Personal endings are the same as in the present continuous: -Im, -sIn, zero, -Iz, -sInIz, -lAr.",
+   "pattern": "stem + aorist suffix + personal ending",
+   "table": {
+    "headers": [
+     "Person",
+     "yazmak",
+     "bilmek",
+     "okumak"
+    ],
+    "rows": [
+     [
+      "ben",
+      "yazarım",
+      "bilirim",
+      "okurum"
+     ],
+     [
+      "sen",
+      "yazarsın",
+      "bilirsin",
+      "okursun"
+     ],
+     [
+      "o",
+      "yazar",
+      "bilir",
+      "okur"
+     ],
+     [
+      "biz",
+      "yazarız",
+      "biliriz",
+      "okuruz"
+     ],
+     [
+      "siz",
+      "yazarsınız",
+      "bilirsiniz",
+      "okursunuz"
+     ],
+     [
+      "onlar",
+      "yazarlar",
+      "bilirler",
+      "okurlar"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Her yemekten sonra dişlerimi fırçalarım.",
+     "translation": "I brush my teeth after every meal."
+    },
+    {
+     "tr": "Biz her hafta sonu tiyatroya gideriz.",
+     "translation": "We go to the theatre every weekend."
+    }
+   ]
+  },
+  {
+   "title": "Negative",
+   "explanation": "The negative is -mAz. In the 1st person singular and plural z disappears: -mAm, -mAyIz.",
+   "pattern": "stem + mAz (ben: -mAm, biz: -mAyIz)",
+   "table": {
+    "headers": [
+     "Person",
+     "yazmak",
+     "bilmek"
+    ],
+    "rows": [
+     [
+      "ben",
+      "yazmam",
+      "bilmem"
+     ],
+     [
+      "sen",
+      "yazmazsın",
+      "bilmezsin"
+     ],
+     [
+      "o",
+      "yazmaz",
+      "bilmez"
+     ],
+     [
+      "biz",
+      "yazmayız",
+      "bilmeyiz"
+     ],
+     [
+      "siz",
+      "yazmazsınız",
+      "bilmezsiniz"
+     ],
+     [
+      "onlar",
+      "yazmazlar",
+      "bilmezler"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Babam sigara içmez.",
+     "translation": "My father doesn't smoke."
+    },
+    {
+     "tr": "Ben hiç yalan söylemem.",
+     "translation": "I never lie."
+    }
+   ]
+  },
+  {
+   "title": "Questions",
+   "explanation": "mI is written separately and takes the personal ending; -lAr stays on the verb. The negative question keeps -mAz in all persons.",
+   "pattern": "stem + (Ar/Ir/mAz) + mI + personal ending?",
+   "table": {
+    "headers": [
+     "Person",
+     "Question",
+     "Negative question"
+    ],
+    "rows": [
+     [
+      "ben",
+      "yazar mıyım?",
+      "yazmaz mıyım?"
+     ],
+     [
+      "sen",
+      "yazar mısın?",
+      "yazmaz mısın?"
+     ],
+     [
+      "o",
+      "yazar mı?",
+      "yazmaz mı?"
+     ],
+     [
+      "biz",
+      "yazar mıyız?",
+      "yazmaz mıyız?"
+     ],
+     [
+      "siz",
+      "yazar mısınız?",
+      "yazmaz mısınız?"
+     ],
+     [
+      "onlar",
+      "yazarlar mı?",
+      "yazmazlar mı?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Annen hafta sonu kek yapar mı?",
+     "translation": "Does your mum bake a cake at weekends?"
+    },
+    {
+     "tr": "Çiçekleri sevmez misin?",
+     "translation": "Don't you like flowers?"
+    }
+   ]
+  },
+  {
+   "title": "General truths, habits, proverbs",
+   "explanation": "Actions not tied to a particular moment.",
+   "pattern": "aorist",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Güneş doğudan doğar.",
+     "translation": "The sun rises in the east."
+    },
+    {
+     "tr": "Bebekler çok ağlar.",
+     "translation": "Babies cry a lot."
+    },
+    {
+     "tr": "Ne ekersen onu biçersin.",
+     "translation": "You reap what you sow."
+    }
+   ]
+  },
+  {
+   "title": "Requests, offers, promises, guesses",
+   "explanation": "The question form is a polite request or offer. The statement can be a promise or a guess, often with belki or herhalde.",
+   "pattern": "aorist (+ mI?)",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Bana kalem verir misin?",
+     "translation": "Could you give me a pencil?"
+    },
+    {
+     "tr": "Bir fincan kahve içer misiniz?",
+     "translation": "Would you like a cup of coffee?"
+    },
+    {
+     "tr": "Seni yarın ararım.",
+     "translation": "I'll call you tomorrow."
+    },
+    {
+     "tr": "Belki akşam yağmur yağar.",
+     "translation": "It may rain in the evening."
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "git-, et-, tat-, güt- change t to d: gider, eder, tadar, güder.",
+  "Compounds with etmek and olmak follow the simple verb even when written as one word: affeder, seyreder, hisseder, kaybolur.",
+  "Fixed expressions: Teşekkür ederim, Rica ederim, Görüşürüz, Olur, Olmaz."
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "Gelerim.",
+   "correct": "Gelirim.",
+   "explanation": "gelmek is one of the 13 exceptions."
+  },
+  {
+   "wrong": "Ben içmezim.",
+   "correct": "Ben içmem.",
+   "explanation": "The 1st person negative is -mAm."
+  },
+  {
+   "wrong": "Biz bilmeziz.",
+   "correct": "Biz bilmeyiz.",
+   "explanation": "The 1st person plural negative is -mAyIz."
+  },
+  {
+   "wrong": "Şimdi ne yaparsın?",
+   "correct": "Şimdi ne yapıyorsun?",
+   "explanation": "For an action going on right now use -(I)yor, not the aorist."
+  }
+ ]
+}

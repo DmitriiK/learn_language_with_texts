@@ -1,0 +1,419 @@
+{
+ "topic_id": "real_conditional",
+ "language": "en",
+ "topic_name": "Real conditional",
+ "topic_name_tr": "Gerçek koşul (şart kipi)",
+ "level": "B1",
+ "lessons": [
+  25,
+  26
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders25",
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders26"
+ ],
+ "description": "Conditions that are possible or whose truth is unknown: \"if it rains\", \"if you are reading\", \"if you have read\". The suffix -sa/-se is added either after a tense suffix or, for nouns, as -(y)sa / ise. eğer \"if\" is optional. The bare -sa mood also expresses wishes and polite suggestions.",
+ "rules": [
+  {
+   "title": "-sa / -se alone: wish, suggestion, general condition",
+   "explanation": "Stem + -sa/-se + short personal endings. With ah or keşke it expresses a wish; in the 2nd person it can be a gentle request; in a two-part sentence it gives a hypothetical condition.",
+   "pattern": "verb stem + sa/se + m, n, -, k, nız, lar",
+   "table": {
+    "headers": [
+     "Person",
+     "Affirmative",
+     "Negative"
+    ],
+    "rows": [
+     [
+      "ben",
+      "yapsam",
+      "yapmasam"
+     ],
+     [
+      "sen",
+      "yapsan",
+      "yapmasan"
+     ],
+     [
+      "o",
+      "yapsa",
+      "yapmasa"
+     ],
+     [
+      "biz",
+      "yapsak",
+      "yapmasak"
+     ],
+     [
+      "siz",
+      "yapsanız",
+      "yapmasanız"
+     ],
+     [
+      "onlar",
+      "yapsalar",
+      "yapmasalar"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Ah, biraz yağmur yağsa!",
+     "translation": "Oh, if only it would rain a little!"
+    },
+    {
+     "tr": "Siz de kalsanız, beraber yemek yesek!",
+     "translation": "If only you would stay too and we could eat together!"
+    },
+    {
+     "tr": "Acele etsen iyi olur.",
+     "translation": "You had better hurry."
+    }
+   ]
+  },
+  {
+   "title": "-(a/i)rsa: the basic \"if\" form",
+   "explanation": "Aorist + -sa + person. It states a general or future condition and is by far the most frequent form. The negative is -mazsa or -mezse according to vowel harmony.",
+   "pattern": "verb stem + (a/ı)r + sa + person | stem + maz + sa + person",
+   "table": {
+    "headers": [
+     "Person",
+     "Affirmative",
+     "Negative"
+    ],
+    "rows": [
+     [
+      "ben",
+      "söylersem",
+      "söylemezsem"
+     ],
+     [
+      "sen",
+      "söylersen",
+      "söylemezsen"
+     ],
+     [
+      "o",
+      "söylerse",
+      "söylemezse"
+     ],
+     [
+      "biz",
+      "söylersek",
+      "söylemezsek"
+     ],
+     [
+      "siz",
+      "söylerseniz",
+      "söylemezseniz"
+     ],
+     [
+      "onlar",
+      "söylerlerse",
+      "söylemezlerse"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Arabamı tamir edersem pikniğe gidebiliriz.",
+     "translation": "If I repair my car, we can go on a picnic."
+    },
+    {
+     "tr": "Anne babamıza saygı göstermezsek çocuklarımız da bize saygı göstermez.",
+     "translation": "If we don't respect our parents, our children won't respect us either."
+    },
+    {
+     "tr": "Ne kadar çok okursan o kadar çok şey öğrenirsin.",
+     "translation": "The more you read, the more you learn."
+    }
+   ]
+  },
+  {
+   "title": "-yorsa: a condition happening now",
+   "explanation": "Present continuous + -sa: the speaker assumes something is going on right now or regularly.",
+   "pattern": "verb stem + (ı)yor + sa + person",
+   "table": {
+    "headers": [
+     "Person",
+     "Affirmative",
+     "Negative"
+    ],
+    "rows": [
+     [
+      "ben",
+      "yapıyorsam",
+      "yapmıyorsam"
+     ],
+     [
+      "sen",
+      "yapıyorsan",
+      "yapmıyorsan"
+     ],
+     [
+      "o",
+      "yapıyorsa",
+      "yapmıyorsa"
+     ],
+     [
+      "biz",
+      "yapıyorsak",
+      "yapmıyorsak"
+     ],
+     [
+      "siz",
+      "yapıyorsanız",
+      "yapmıyorsanız"
+     ],
+     [
+      "onlar",
+      "yapıyorlarsa",
+      "yapmıyorlarsa"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Annem evi temizliyorsa ona yardım edeceğim.",
+     "translation": "If my mother is cleaning the house, I'll help her."
+    },
+    {
+     "tr": "Çocuk uyuyorsa gürültü yapmayalım.",
+     "translation": "If the child is sleeping, let's not make noise."
+    }
+   ]
+  },
+  {
+   "title": "-dıysa: a condition in the past",
+   "explanation": "Past tense -dı + (y)sa + person. The speaker does not know whether the past event happened. The suffix has eight variants (dı/di/du/dü, tı/ti/tu/tü). The order -dı + m + sa (geldimse, geldinse) also occurs.",
+   "pattern": "verb stem + dı + (y)sa + person",
+   "table": {
+    "headers": [
+     "Person",
+     "Affirmative",
+     "Negative"
+    ],
+    "rows": [
+     [
+      "ben",
+      "yazdıysam",
+      "yazmadıysam"
+     ],
+     [
+      "sen",
+      "yazdıysan",
+      "yazmadıysan"
+     ],
+     [
+      "o",
+      "yazdıysa",
+      "yazmadıysa"
+     ],
+     [
+      "biz",
+      "yazdıysak",
+      "yazmadıysak"
+     ],
+     [
+      "siz",
+      "yazdıysanız",
+      "yazmadıysanız"
+     ],
+     [
+      "onlar",
+      "yazdılarsa",
+      "yazmadılarsa"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Kitabı okuduysan bana ver.",
+     "translation": "If you have read the book, give it to me."
+    },
+    {
+     "tr": "Konuyu anladıysanız başka konuya geçelim.",
+     "translation": "If you have understood the topic, let's move on to another."
+    }
+   ]
+  },
+  {
+   "title": "-mışsa: a doubtful or second-hand past condition",
+   "explanation": "Reported past -mış + sa + person. Close to -dıysa but stresses that the speaker has no first-hand information or doubts it. It is less frequent.",
+   "pattern": "verb stem + mış + sa + person",
+   "table": {
+    "headers": [
+     "Person",
+     "Affirmative",
+     "Negative"
+    ],
+    "rows": [
+     [
+      "ben",
+      "yazmışsam",
+      "yazmamışsam"
+     ],
+     [
+      "sen",
+      "yazmışsan",
+      "yazmamışsan"
+     ],
+     [
+      "o",
+      "yazmışsa",
+      "yazmamışsa"
+     ],
+     [
+      "biz",
+      "yazmışsak",
+      "yazmamışsak"
+     ],
+     [
+      "siz",
+      "yazmışsanız",
+      "yazmamışsanız"
+     ],
+     [
+      "onlar",
+      "yazmışlarsa",
+      "yazmamışlarsa"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Yemeklerini yemişlerse hemen işe başlasınlar.",
+     "translation": "If they have eaten, let them start work right away."
+    },
+    {
+     "tr": "İyi çalışmamışsanız bu imtihanda zorlanırsınız.",
+     "translation": "If you haven't studied well, you will find this exam hard."
+    }
+   ]
+  },
+  {
+   "title": "-(y)acaksa: \"if you are going to\"",
+   "explanation": "Future + -sa. The condition is an intention, plan or expected event: \"if you are going to ...\". The main clause often gives advice or a request.",
+   "pattern": "verb stem + (y)acak + sa + person",
+   "table": {
+    "headers": [
+     "Person",
+     "Affirmative",
+     "Negative"
+    ],
+    "rows": [
+     [
+      "ben",
+      "okuyacaksam",
+      "okumayacaksam"
+     ],
+     [
+      "sen",
+      "okuyacaksan",
+      "okumayacaksan"
+     ],
+     [
+      "o",
+      "okuyacaksa",
+      "okumayacaksa"
+     ],
+     [
+      "biz",
+      "okuyacaksak",
+      "okumayacaksak"
+     ],
+     [
+      "siz",
+      "okuyacaksanız",
+      "okumayacaksanız"
+     ],
+     [
+      "onlar",
+      "okuyacaklarsa",
+      "okumayacaklarsa"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Uyuyacaksan ışığı kapatayım.",
+     "translation": "If you are going to sleep, I'll turn off the light."
+    },
+    {
+     "tr": "Eve gitmeyeceksen annene haber ver.",
+     "translation": "If you aren't going home, let your mother know."
+    }
+   ]
+  },
+  {
+   "title": "Nouns, adjectives, var / yok / değil: -(y)sa or ise",
+   "explanation": "For non-verbal predicates use ise, usually attached as -(y)sa / -(y)se with vowel harmony.",
+   "pattern": "noun / adjective / var / yok / değil + (y)sa + person",
+   "table": {
+    "headers": [
+     "Person",
+     "\"if ... ill\""
+    ],
+    "rows": [
+     [
+      "ben",
+      "hastaysam"
+     ],
+     [
+      "sen",
+      "hastaysan"
+     ],
+     [
+      "o",
+      "hastaysa"
+     ],
+     [
+      "biz",
+      "hastaysak"
+     ],
+     [
+      "siz",
+      "hastaysanız"
+     ],
+     [
+      "onlar",
+      "hastaysalar"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Hastaysan evde kal.",
+     "translation": "If you are ill, stay at home."
+    },
+    {
+     "tr": "Vaktin varsa bana uğra.",
+     "translation": "If you have time, drop in."
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "The third person plural is usually -larsa (gelirlerse, yazdılarsa); -salar also occurs, mainly with nouns (hastaysalar / hastalarsa).",
+  "gitmek, etmek voice t: giderse, ederse; but gittiyse, gidiyorsa.",
+  "The question particle is not added to the conditional clause in an ordinary \"if\" question; it goes in the main clause: Gelirse gider misin?"
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "yazmadıylarsa",
+   "correct": "yazmadılarsa",
+   "explanation": "The third person plural is -dı-lar-sa, without y."
+  },
+  {
+   "wrong": "Eğer gelirsin, seni beklerim.",
+   "correct": "Eğer gelirsen seni beklerim.",
+   "explanation": "eğer does not replace the suffix -sa."
+  },
+  {
+   "wrong": "Yağmur yağırsa evde kalırız.",
+   "correct": "Yağmur yağarsa evde kalırız.",
+   "explanation": "The conditional uses the verb's own aorist: yağmak has yağar."
+  }
+ ]
+}

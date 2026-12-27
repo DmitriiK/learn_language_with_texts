@@ -1,0 +1,237 @@
+{
+ "topic_id": "optative_mood",
+ "language": "ru",
+ "topic_name": "Желательное наклонение: -(y)a / -(y)e",
+ "topic_name_tr": "İstek kipi",
+ "level": "A2",
+ "lessons": [
+  16
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders16"
+ ],
+ "description": "Желательное наклонение выражает намерение или предложение помощи («давай я...», «-ка»), призыв к совместному действию («давай...») и, в других лицах, пожелания. В живой речи чаще всего используются 1-е лицо единственного и множественного числа.",
+ "rules": [
+  {
+   "title": "Образование",
+   "explanation": "Добавляются -a / -e (после гласного -ya / -ye) и окончания -(y)ım, -sın, (без окончания), -lım, -sınız, -lar. Так, 1-е лицо множественного числа имеет вид -(y)alım / -(y)elim. Формы 2-го и 3-го лица встречаются в основном в устойчивых пожеланиях.",
+   "pattern": "verb stem + (y)a/(y)e + personal suffix",
+   "table": {
+    "headers": [
+     "Лицо",
+     "konuşmak",
+     "aramak",
+     "gelmek",
+     "beklemek"
+    ],
+    "rows": [
+     [
+      "ben",
+      "konuşayım",
+      "arayayım",
+      "geleyim",
+      "bekleyeyim"
+     ],
+     [
+      "sen",
+      "konuşasın",
+      "arayasın",
+      "gelesin",
+      "bekleyesin"
+     ],
+     [
+      "o",
+      "konuşa",
+      "araya",
+      "gele",
+      "bekleye"
+     ],
+     [
+      "biz",
+      "konuşalım",
+      "arayalım",
+      "gelelim",
+      "bekleyelim"
+     ],
+     [
+      "siz",
+      "konuşasınız",
+      "arayasınız",
+      "gelesiniz",
+      "bekleyesiniz"
+     ],
+     [
+      "onlar",
+      "konuşalar",
+      "arayalar",
+      "geleler",
+      "bekleyeler"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Biraz konuşalım.",
+     "translation": "Давай немного поговорим."
+    },
+    {
+     "tr": "Seni burada bekleyeyim.",
+     "translation": "Давай я подожду тебя здесь."
+    }
+   ]
+  },
+  {
+   "title": "1-е лицо ед. числа: намерение и предложение помощи",
+   "explanation": "-(y)ayım / -(y)eyim: говорящий решает что-то сделать или предлагает свою помощь.",
+   "pattern": "verb stem + (y)ayım/(y)eyim",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Salih bugün hasta. Onu arayayım.",
+     "translation": "Салих сегодня болеет. Позвоню-ка я ему."
+    },
+    {
+     "tr": "Çantanızı ben taşıyayım.",
+     "translation": "Давайте я понесу вашу сумку."
+    }
+   ]
+  },
+  {
+   "title": "1-е лицо мн. числа: призыв",
+   "explanation": "-(y)alım / -(y)elim значит «давай(те)». Часто предваряется словом haydi / hadi.",
+   "pattern": "(haydi) + verb stem + (y)alım/(y)elim",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Otobüs durağında buluşalım.",
+     "translation": "Давайте встретимся на автобусной остановке."
+    },
+    {
+     "tr": "Haydi pikniğe gidelim!",
+     "translation": "Давайте поедем на пикник!"
+    }
+   ]
+  },
+  {
+   "title": "Отрицательная форма",
+   "explanation": "Основа + ma/me + y + a/e + окончание.",
+   "pattern": "verb stem + ma/me + y + a/e + personal suffix",
+   "table": {
+    "headers": [
+     "Лицо",
+     "konuşmak",
+     "gitmek"
+    ],
+    "rows": [
+     [
+      "ben",
+      "konuşmayayım",
+      "gitmeyeyim"
+     ],
+     [
+      "sen",
+      "konuşmayasın",
+      "gitmeyesin"
+     ],
+     [
+      "o",
+      "konuşmaya",
+      "gitmeye"
+     ],
+     [
+      "biz",
+      "konuşmayalım",
+      "gitmeyelim"
+     ],
+     [
+      "siz",
+      "konuşmayasınız",
+      "gitmeyesiniz"
+     ],
+     [
+      "onlar",
+      "konuşmayalar",
+      "gitmeyeler"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Arkadaşlar, koridorda bağırmayalım.",
+     "translation": "Друзья, давайте не будем кричать в коридоре."
+    },
+    {
+     "tr": "Caddenin ortasında durmayayım.",
+     "translation": "Не буду-ка я останавливаться посреди улицы."
+    }
+   ]
+  },
+  {
+   "title": "Вопросы",
+   "explanation": "Вопросы употребляются практически только в 1-м лице: частица mı / mi ставится после всей формы. Так спрашивают разрешения или предлагают что-то сделать.",
+   "pattern": "verb stem + (y)ayım/(y)alım + mı/mi?",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Pencereyi açayım mı?",
+     "translation": "Открыть окно?"
+    },
+    {
+     "tr": "Öğle yemeğini lokantada yiyelim mi?",
+     "translation": "Пообедаем в ресторане?"
+    },
+    {
+     "tr": "Sabah kahvaltı yapmayalım mı?",
+     "translation": "Может, не будем утром завтракать?"
+    }
+   ]
+  },
+  {
+   "title": "Пожелания во 2-м и 3-м лице",
+   "explanation": "Эти формы звучат как благопожелания или проклятия. Обычное «пусть он (они) сделает» выражается повелительным -sin: gelsin, gelsinler.",
+   "pattern": "verb stem + (y)asın/(y)esin | (y)a/(y)e",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Kolay gele!",
+     "translation": "Пусть работа спорится!"
+    },
+    {
+     "tr": "Güle güle giyesin!",
+     "translation": "Носи на здоровье!"
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "У git-, et- согласный t озвончается: gideyim, gidelim, edelim.",
+  "de- и ye- переходят в di- и yi-: diyeyim, diyelim, yiyeyim, yiyelim."
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "Haydi sinemaya gitelim.",
+   "correct": "Haydi sinemaya gidelim.",
+   "explanation": "git- перед гласным переходит в gid-."
+  },
+  {
+   "wrong": "Biraz oturım.",
+   "correct": "Biraz oturayım.",
+   "explanation": "Перед окончанием нужен гласный a/e."
+  },
+  {
+   "wrong": "Onu arayım.",
+   "correct": "Onu arayayım.",
+   "explanation": "ara + y + ayım: пишутся и гласный основы, и гласный наклонения."
+  },
+  {
+   "wrong": "Yapalim.",
+   "correct": "Yapalım.",
+   "explanation": "После заднего гласного окончание -alım."
+  },
+  {
+   "wrong": "Geleyimmi?",
+   "correct": "Geleyim mi?",
+   "explanation": "Вопросительная частица пишется отдельно."
+  }
+ ]
+}

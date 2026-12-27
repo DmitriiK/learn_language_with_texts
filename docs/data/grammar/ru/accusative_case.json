@@ -1,0 +1,261 @@
+{
+ "topic_id": "accusative_case",
+ "language": "ru",
+ "topic_name": "Винительный падеж (оформленный)",
+ "topic_name_tr": "Belirtme durumu (-i hali)",
+ "level": "A1",
+ "lessons": [
+  7
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders7"
+ ],
+ "description": "Аффикс винительного падежа -(y)ı отмечает определённый, конкретный прямой объект. Неопределённый прямой объект аффикса не получает. Вопросы: Kimi? (кого?), Neyi? (что?).",
+ "rules": [
+  {
+   "title": "Варианты аффикса",
+   "explanation": "Четырёхвариантная гармония гласных. После гласного добавляется соединительная -y-.",
+   "pattern": "noun + (y)ı/i/u/ü",
+   "table": {
+    "headers": [
+     "Последний гласный",
+     "После согласного",
+     "После гласного"
+    ],
+    "rows": [
+     [
+      "a, ı",
+      "kitabı, kızı",
+      "masayı, kapıyı"
+     ],
+     [
+      "e, i",
+      "evi, defteri",
+      "pencereyi, kediyi"
+     ],
+     [
+      "o, u",
+      "okulu, topu",
+      "kutuyu, radyoyu"
+     ],
+     [
+      "ö, ü",
+      "gülü, gözü",
+      "ütüyü, köprüyü"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Pencereyi aç.",
+     "translation": "Открой окно."
+    },
+    {
+     "tr": "Tahtayı sil.",
+     "translation": "Вытри доску."
+    }
+   ]
+  },
+  {
+   "title": "Неоформленный винительный (неопределённый объект)",
+   "explanation": "Если объект не конкретный — «какая-то книга», «книги», «чай» вообще, — он не получает падежного аффикса и стоит непосредственно перед глаголом. bir указывает на один неопределённый предмет.",
+   "pattern": "(bir) + существительное + глагол",
+   "table": null,
+   "examples": [
+    {
+     "tr": "O bir kitap okuyor.",
+     "translation": "Он читает (какую-то) книгу."
+    },
+    {
+     "tr": "Her sabah çay içerim.",
+     "translation": "Каждое утро я пью чай."
+    },
+    {
+     "tr": "Gazete okuyorum.",
+     "translation": "Я читаю газету (газеты)."
+    }
+   ]
+  },
+  {
+   "title": "Когда винительный падеж обязателен",
+   "explanation": "Аффикс -(y)ı обязателен, если прямой объект: имя собственное; слово с аффиксом принадлежности или с обладателем; местоимение; слово с bu, şu, o; предмет, уже известный из контекста.",
+   "pattern": "object + (y)I + verb",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Dün Ahmet'i gördüm.",
+     "translation": "Вчера я видел Ахмета."
+    },
+    {
+     "tr": "İstanbul'u çok seviyorum.",
+     "translation": "Я очень люблю Стамбул."
+    },
+    {
+     "tr": "Şu kitabı istiyorum.",
+     "translation": "Я хочу вон ту книгу."
+    },
+    {
+     "tr": "Onu bekliyorum.",
+     "translation": "Я жду его (её)."
+    }
+   ]
+  },
+  {
+   "title": "Местоимения",
+   "explanation": "Обратите внимание на -n- в формах o, bu, şu.",
+   "pattern": null,
+   "table": {
+    "headers": [
+     "Местоимение",
+     "Форма"
+    ],
+    "rows": [
+     [
+      "ben",
+      "beni"
+     ],
+     [
+      "sen",
+      "seni"
+     ],
+     [
+      "o",
+      "onu"
+     ],
+     [
+      "biz",
+      "bizi"
+     ],
+     [
+      "siz",
+      "sizi"
+     ],
+     [
+      "onlar",
+      "onları"
+     ],
+     [
+      "bu",
+      "bunu"
+     ],
+     [
+      "şu",
+      "şunu"
+     ],
+     [
+      "kim",
+      "kimi"
+     ],
+     [
+      "ne",
+      "neyi"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Beni hatırlıyor musun?",
+     "translation": "Ты меня помнишь?"
+    },
+    {
+     "tr": "Ben sizi tanımıyorum.",
+     "translation": "Я вас не знаю."
+    }
+   ]
+  },
+  {
+   "title": "После аффикса принадлежности 3-го лица: -nı",
+   "explanation": "После -(s)ı и -ları перед падежным аффиксом вставляется -n-, а не -y-. Это относится и к изафету.",
+   "pattern": "noun-(s)I + n + I",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Arkadaşının evini gördüm.",
+     "translation": "Я видел дом твоего друга."
+    },
+    {
+     "tr": "Yemek odasını temizliyorum.",
+     "translation": "Я убираю столовую."
+    },
+    {
+     "tr": "Arkadaşlarını gördüm.",
+     "translation": "Я видел твоих (или его) друзей."
+    }
+   ]
+  },
+  {
+   "title": "Изменения основы перед аффиксом",
+   "explanation": "Конечные p, ç, t, k часто переходят в b, c, d, ğ (после n буква k переходит в g). У некоторых двусложных слов выпадает гласный. В именах собственных изменение на письме не отражается.",
+   "pattern": null,
+   "table": {
+    "headers": [
+     "Слово",
+     "Форма"
+    ],
+    "rows": [
+     [
+      "kitap",
+      "kitabı"
+     ],
+     [
+      "ağaç",
+      "ağacı"
+     ],
+     [
+      "renk",
+      "rengi"
+     ],
+     [
+      "ekmek",
+      "ekmeği"
+     ],
+     [
+      "burun",
+      "burnu"
+     ],
+     [
+      "şehir",
+      "şehri"
+     ],
+     [
+      "Ahmet",
+      "Ahmet'i"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Kitabı okudum.",
+     "translation": "Я прочитал эту книгу."
+    },
+    {
+     "tr": "Bu rengi sevmiyorum.",
+     "translation": "Мне не нравится этот цвет."
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "Многие односложные и некоторые заимствованные слова не озвончаются: topu, saçı, atı, sepeti, hukuku.",
+  "Некоторые заимствования принимают «мягкие» аффиксы вопреки гласному: saat — saati, hal — hali, rol — rolü.",
+  "su — suyu.",
+  "Управление глаголов может не совпадать с русским: sevmek, beklemek, aramak требуют винительного, yardım etmek — дательного, korkmak — исходного."
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "Ali arıyorum.",
+   "correct": "Ali'yi arıyorum.",
+   "explanation": "Имя собственное в роли объекта требует винительного падежа и соединительной -y-."
+  },
+  {
+   "wrong": "Bu kitap okuyorum.",
+   "correct": "Bu kitabı okuyorum.",
+   "explanation": "Слово с bu/şu/o является определённым."
+  },
+  {
+   "wrong": "Arabasıyı yıkadı.",
+   "correct": "Arabasını yıkadı.",
+   "explanation": "После аффикса принадлежности 3-го лица нужна -n-."
+  }
+ ]
+}

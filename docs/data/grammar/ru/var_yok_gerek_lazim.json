@@ -1,0 +1,246 @@
+{
+ "topic_id": "var_yok_gerek_lazim",
+ "language": "ru",
+ "topic_name": "Конструкции с var, yok, gerek, lâzım",
+ "topic_name_tr": "Var, yok, gerek, lâzım",
+ "level": "A1",
+ "lessons": [
+  3
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders3"
+ ],
+ "description": "Var (есть, имеется) и yok (нет, не имеется) выражают наличие, местонахождение и обладание. Gerek и lâzım выражают необходимость: «нужно, надо».",
+ "rules": [
+  {
+   "title": "Наличие предмета где-либо",
+   "explanation": "Сначала идёт место в местном падеже, затем предмет и в конце var или yok.",
+   "pattern": "место-dA + предмет + var / yok",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Masada kitap var.",
+     "translation": "На столе есть книга."
+    },
+    {
+     "tr": "Masada kitap yok.",
+     "translation": "На столе нет книги."
+    },
+    {
+     "tr": "Masada ne var? Bir kalem ve bir kitap var.",
+     "translation": "Что на столе? Ручка и книга."
+    }
+   ]
+  },
+  {
+   "title": "Наличие и местонахождение — разные вопросы",
+   "explanation": "Если предмет уже известен и вы говорите, где он, var не употребляется: сказуемым служит само обстоятельство места.",
+   "pattern": "известный предмет + место-dA",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Kitap nerede? Kitap masada.",
+     "translation": "Где книга? Книга на столе."
+    },
+    {
+     "tr": "Masada bir kitap var.",
+     "translation": "На столе (есть) книга."
+    }
+   ]
+  },
+  {
+   "title": "Обладание: «у меня есть»",
+   "explanation": "В турецком нет глагола «иметь». Предмет обладания получает аффикс принадлежности, после него ставится var или yok. Местоимение-обладатель можно опустить.",
+   "pattern": "(benim) + noun + possessive + var / yok",
+   "table": {
+    "headers": [
+     "Лицо",
+     "У меня есть ручка",
+     "У меня нет машины"
+    ],
+    "rows": [
+     [
+      "ben",
+      "kalemim var",
+      "arabam yok"
+     ],
+     [
+      "sen",
+      "kalemin var",
+      "araban yok"
+     ],
+     [
+      "o",
+      "kalemi var",
+      "arabası yok"
+     ],
+     [
+      "biz",
+      "kalemimiz var",
+      "arabamız yok"
+     ],
+     [
+      "siz",
+      "kaleminiz var",
+      "arabanız yok"
+     ],
+     [
+      "onlar",
+      "kalemleri var",
+      "arabaları yok"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Benim bir kız kardeşim var.",
+     "translation": "У меня есть сестра."
+    },
+    {
+     "tr": "Ali’nin arabası yok.",
+     "translation": "У Али нет машины."
+    }
+   ]
+  },
+  {
+   "title": "Наличие при себе: -dA var",
+   "explanation": "Местный падеж при обозначении человека показывает, что предмет сейчас у него (при нём), но не обязательно принадлежит ему.",
+   "pattern": "person-dA + thing + var / yok",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Bende kalem var.",
+     "translation": "У меня (с собой) есть ручка."
+    },
+    {
+     "tr": "Kimde sözlük var?",
+     "translation": "У кого есть словарь?"
+    }
+   ]
+  },
+  {
+   "title": "Вопросы и прошедшее время",
+   "explanation": "Вопрос: var mı / yok mu. Прошедшее время: vardı / yoktu.",
+   "pattern": "var mı? / yok mu? / vardı / yoktu",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Pazartesi günü Türkçe dersi var mı?",
+     "translation": "В понедельник есть урок турецкого?"
+    },
+    {
+     "tr": "Hiç paran yok mu?",
+     "translation": "У тебя совсем нет денег?"
+    },
+    {
+     "tr": "Dün ders yoktu.",
+     "translation": "Вчера урока не было."
+    }
+   ]
+  },
+  {
+   "title": "Нужен предмет: lâzım / gerek",
+   "explanation": "Нужный предмет является подлежащим, а тот, кому он нужен, стоит в дательном падеже. Lâzım и gerek здесь синонимы. Отрицание: «gerek yok» или «lâzım değil».",
+   "pattern": "person-(y)A + thing + lâzım / gerek",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Bana bir kalem lâzım.",
+     "translation": "Мне нужна ручка."
+    },
+    {
+     "tr": "Buna gerek yok.",
+     "translation": "В этом нет необходимости."
+    },
+    {
+     "tr": "Size yardım gerek mi?",
+     "translation": "Вам нужна помощь?"
+    }
+   ]
+  },
+  {
+   "title": "Нужно что-то сделать",
+   "explanation": "В обобщённом значении используют инфинитив: -mak lâzım. Если названо лицо — имя действия на -ma с аффиксом принадлежности. Очень употребителен и глагол gerekmek (gerekiyor, gerekmiyor).",
+   "pattern": "verb + mAk lâzım / verb + mA + possessive + lâzım",
+   "table": {
+    "headers": [
+     "Лицо",
+     "Форма",
+     "Значение"
+    ],
+    "rows": [
+     [
+      "benim",
+      "okumam lâzım",
+      "мне нужно читать"
+     ],
+     [
+      "senin",
+      "okuman lâzım",
+      "тебе нужно читать"
+     ],
+     [
+      "onun",
+      "okuması lâzım",
+      "ему/ей нужно читать"
+     ],
+     [
+      "bizim",
+      "okumamız lâzım",
+      "нам нужно читать"
+     ],
+     [
+      "sizin",
+      "okumanız lâzım",
+      "вам нужно читать"
+     ],
+     [
+      "onların",
+      "okumaları lâzım",
+      "им нужно читать"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Gitmek gerek.",
+     "translation": "Нужно идти."
+    },
+    {
+     "tr": "Benim çalışmam lâzım.",
+     "translation": "Мне нужно работать."
+    },
+    {
+     "tr": "Şimdi ellerini yıkaman gerekiyor.",
+     "translation": "Сейчас тебе нужно помыть руки."
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "Не путайте gerek с прилагательным gerekli («необходимый»): gerekli şeyler.",
+  "В повседневном письме часто пишут lazım без циркумфлекса."
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "Kitap masada var.",
+   "correct": "Kitap masada.",
+   "explanation": "Когда говорят, где известный предмет, var не нужен."
+  },
+  {
+   "wrong": "Ben bir araba var.",
+   "correct": "Benim bir arabam var.",
+   "explanation": "Предмет обладания должен иметь аффикс принадлежности."
+  },
+  {
+   "wrong": "Param var değil.",
+   "correct": "Param yok.",
+   "explanation": "Отрицание var — yok."
+  },
+  {
+   "wrong": "Ben gitmek lâzım.",
+   "correct": "Benim gitmem lâzım.",
+   "explanation": "Если названо лицо, нужна форма -mA с аффиксом принадлежности."
+  }
+ ]
+}

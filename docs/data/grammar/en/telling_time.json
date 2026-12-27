@@ -1,0 +1,303 @@
+{
+ "topic_id": "telling_time",
+ "language": "en",
+ "topic_name": "Telling the time",
+ "topic_name_tr": "Saatler (saati söyleme)",
+ "level": "A1",
+ "lessons": [
+  13
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders13"
+ ],
+ "description": "How to ask and say what time it is, and at what time something happens: full hours, half hours, minutes past and to the hour, and quarters.",
+ "rules": [
+  {
+   "title": "Asking the time",
+   "explanation": "Saat means both 'clock/watch' and 'hour'. Saat kaç? asks what time it is now; Saat kaçta? asks at what time something happens.",
+   "pattern": null,
+   "table": {
+    "headers": [
+     "Question",
+     "Meaning"
+    ],
+    "rows": [
+     [
+      "Saat kaç?",
+      "What time is it?"
+     ],
+     [
+      "Saatiniz var mı?",
+      "Do you have the time?"
+     ],
+     [
+      "Saat kaçta?",
+      "At what time?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Affedersiniz, saat kaç?",
+     "translation": "Excuse me, what time is it?"
+    },
+    {
+     "tr": "Ders saat kaçta başlıyor?",
+     "translation": "What time does the lesson start?"
+    }
+   ]
+  },
+  {
+   "title": "Full hours",
+   "explanation": "Say saat followed by the number.",
+   "pattern": "Saat + number",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Saat dokuz.",
+     "translation": "It is nine o'clock."
+    },
+    {
+     "tr": "Saat on iki.",
+     "translation": "It is twelve o'clock."
+    }
+   ]
+  },
+  {
+   "title": "Half hours: buçuk",
+   "explanation": "Name the hour that has already passed and add buçuk ('and a half'). On bir buçuk is 11:30, literally 'eleven and a half' (not Russian-style 'half of the eleventh'). 12:30 is usually called yarım.",
+   "pattern": "Saat + hour + buçuk",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Saat on bir buçuk.",
+     "translation": "It is half past eleven."
+    },
+    {
+     "tr": "Saat yarım.",
+     "translation": "It is half past twelve."
+    }
+   ]
+  },
+  {
+   "title": "Minutes past the hour: geçiyor",
+   "explanation": "From minute 1 to 29, put the hour that has passed in the accusative, then give the number of minutes and geçiyor ('is passing'). The word dakika (minute) is optional.",
+   "pattern": "Saat + hour (accusative) + minutes + geçiyor",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Saat on ikiyi on geçiyor.",
+     "translation": "It is ten past twelve (12:10)."
+    },
+    {
+     "tr": "Saat sekizi yirmi geçiyor.",
+     "translation": "It is twenty past eight (8:20)."
+    }
+   ]
+  },
+  {
+   "title": "Minutes to the hour: var",
+   "explanation": "From minute 31 to 59, put the coming hour in the dative, then give the number of minutes left and var ('there is').",
+   "pattern": "Saat + next hour (dative) + minutes + var",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Saat sekize yirmi var.",
+     "translation": "It is twenty to eight (7:40)."
+    },
+    {
+     "tr": "Saat on ikiye yirmi beş var.",
+     "translation": "It is twenty-five to twelve (11:35)."
+    }
+   ]
+  },
+  {
+   "title": "Accusative and dative of the numbers",
+   "explanation": "Note the change of dört to dörd- before a vowel and the buffer y after iki, altı and yedi.",
+   "pattern": null,
+   "table": {
+    "headers": [
+     "Hour",
+     "Number",
+     "Accusative (past)",
+     "Dative (to)"
+    ],
+    "rows": [
+     [
+      "1",
+      "bir",
+      "biri",
+      "bire"
+     ],
+     [
+      "2",
+      "iki",
+      "ikiyi",
+      "ikiye"
+     ],
+     [
+      "3",
+      "üç",
+      "üçü",
+      "üçe"
+     ],
+     [
+      "4",
+      "dört",
+      "dördü",
+      "dörde"
+     ],
+     [
+      "5",
+      "beş",
+      "beşi",
+      "beşe"
+     ],
+     [
+      "6",
+      "altı",
+      "altıyı",
+      "altıya"
+     ],
+     [
+      "7",
+      "yedi",
+      "yediyi",
+      "yediye"
+     ],
+     [
+      "8",
+      "sekiz",
+      "sekizi",
+      "sekize"
+     ],
+     [
+      "9",
+      "dokuz",
+      "dokuzu",
+      "dokuza"
+     ],
+     [
+      "10",
+      "on",
+      "onu",
+      "ona"
+     ],
+     [
+      "11",
+      "on bir",
+      "on biri",
+      "on bire"
+     ],
+     [
+      "12",
+      "on iki",
+      "on ikiyi",
+      "on ikiye"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Saat biri beş geçiyor.",
+     "translation": "It is five past one."
+    },
+    {
+     "tr": "Saat altıya on var.",
+     "translation": "It is ten to six."
+    }
+   ]
+  },
+  {
+   "title": "Quarters: çeyrek",
+   "explanation": "Çeyrek replaces 'fifteen minutes' in both constructions.",
+   "pattern": "hour (accusative) + çeyrek geçiyor / hour (dative) + çeyrek var",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Saat dördü çeyrek geçiyor.",
+     "translation": "It is a quarter past four."
+    },
+    {
+     "tr": "Saat yediye çeyrek var.",
+     "translation": "It is a quarter to seven."
+    }
+   ]
+  },
+  {
+   "title": "At what time: -de, geçe, kala",
+   "explanation": "For full and half hours add the locative (-de/-te, -da/-ta). With minutes, use geçe instead of geçiyor and kala instead of var.",
+   "pattern": "hour + -de | hour (acc.) + minutes + geçe | hour (dat.) + minutes + kala",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Saat üçte buluşalım.",
+     "translation": "Let's meet at three."
+    },
+    {
+     "tr": "Film yedi buçukta başlıyor.",
+     "translation": "The film starts at half past seven."
+    },
+    {
+     "tr": "Tren sekizi on geçe kalktı.",
+     "translation": "The train left at ten past eight."
+    },
+    {
+     "tr": "Dokuza beş kala evden çıktım.",
+     "translation": "I left home at five to nine."
+    }
+   ]
+  },
+  {
+   "title": "Time of day, timetables and duration",
+   "explanation": "In conversation the 12-hour clock is common, clarified with sabah (morning), öğleden sonra (afternoon), akşam (evening), gece (night). Timetables use the 24-hour clock. Word order matters: saat iki = two o'clock, iki saat = two hours.",
+   "pattern": null,
+   "table": null,
+   "examples": [
+    {
+     "tr": "Akşam saat sekizde evdeyim.",
+     "translation": "I am at home at eight in the evening."
+    },
+    {
+     "tr": "Uçak on dört otuzda kalkıyor.",
+     "translation": "The plane takes off at 14:30."
+    },
+    {
+     "tr": "Seni iki saat bekledim.",
+     "translation": "I waited for you for two hours."
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "12:30 is normally saat yarım.",
+  "In short answers the word saat is often omitted: Dokuzu beş geçiyor, Ona beş var."
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "Saat on iki on geçiyor.",
+   "correct": "Saat on ikiyi on geçiyor.",
+   "explanation": "With geçiyor the hour takes the accusative."
+  },
+  {
+   "wrong": "Saat sekizi yirmi var.",
+   "correct": "Saat sekize yirmi var.",
+   "explanation": "With var the hour takes the dative."
+  },
+  {
+   "wrong": "Saat üçde geleceğim.",
+   "correct": "Saat üçte geleceğim.",
+   "explanation": "After a voiceless consonant the locative is -te/-ta."
+  },
+  {
+   "wrong": "Saat dörti çeyrek geçiyor.",
+   "correct": "Saat dördü çeyrek geçiyor.",
+   "explanation": "dört becomes dörd- before a vowel and takes ü."
+  },
+  {
+   "wrong": "İki saatte buluşalım.",
+   "correct": "Saat ikide buluşalım.",
+   "explanation": "İki saatte means 'within two hours'; 'at two o'clock' is saat ikide."
+  }
+ ]
+}

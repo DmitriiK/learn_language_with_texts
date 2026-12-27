@@ -1,0 +1,1007 @@
+{
+ "book": "Ağlama gözlerim",
+ "source_language": "tr",
+ "language": "ru",
+ "model": "gpt-6.1-terra",
+ "paragraph": 4,
+ "sentences": [
+  {
+   "id": "p0004.s01",
+   "paragraph": 4,
+   "section": 0,
+   "text": "Gelen grup memleketine gidince, o da, evine dönüyor, birkaç gün yemeden içmeden kesiliyor, sonra yavaş yavaş eski haline geliyor, yine karısına âşık Adriyano olup çıkıyordu.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Gelen",
+     "start": 0,
+     "end": 5,
+     "root": "Gel",
+     "root_span": [
+      0,
+      3
+     ],
+     "lemma": "gelmek",
+     "pos": "verb",
+     "vocab_id": "gelmek#1"
+    },
+    {
+     "id": 1,
+     "text": "grup",
+     "start": 6,
+     "end": 10,
+     "root": "grup",
+     "root_span": [
+      6,
+      10
+     ],
+     "lemma": "grup",
+     "pos": "noun",
+     "vocab_id": "grup#1"
+    },
+    {
+     "id": 2,
+     "text": "memleketine",
+     "start": 11,
+     "end": 22,
+     "root": "memleket",
+     "root_span": [
+      11,
+      19
+     ],
+     "lemma": "memleket",
+     "pos": "noun",
+     "vocab_id": "memleket#1"
+    },
+    {
+     "id": 3,
+     "text": "gidince",
+     "start": 23,
+     "end": 30,
+     "root": "gid",
+     "root_span": [
+      23,
+      26
+     ],
+     "lemma": "gitmek",
+     "pos": "verb",
+     "vocab_id": "gitmek#1"
+    },
+    {
+     "id": 4,
+     "text": "o",
+     "start": 32,
+     "end": 33,
+     "root": "o",
+     "root_span": [
+      32,
+      33
+     ],
+     "lemma": "o",
+     "pos": "pronoun",
+     "vocab_id": "o#1"
+    },
+    {
+     "id": 5,
+     "text": "da",
+     "start": 34,
+     "end": 36,
+     "root": "da",
+     "root_span": [
+      34,
+      36
+     ],
+     "lemma": "da",
+     "pos": "particle",
+     "vocab_id": "da#1"
+    },
+    {
+     "id": 6,
+     "text": "evine",
+     "start": 38,
+     "end": 43,
+     "root": "ev",
+     "root_span": [
+      38,
+      40
+     ],
+     "lemma": "ev",
+     "pos": "noun",
+     "vocab_id": "ev#1"
+    },
+    {
+     "id": 7,
+     "text": "dönüyor",
+     "start": 44,
+     "end": 51,
+     "root": "dön",
+     "root_span": [
+      44,
+      47
+     ],
+     "lemma": "dönmek",
+     "pos": "verb",
+     "vocab_id": "dönmek#1"
+    },
+    {
+     "id": 8,
+     "text": "birkaç",
+     "start": 53,
+     "end": 59,
+     "root": "birkaç",
+     "root_span": [
+      53,
+      59
+     ],
+     "lemma": "birkaç",
+     "pos": "determiner",
+     "vocab_id": "birkaç#1"
+    },
+    {
+     "id": 9,
+     "text": "gün",
+     "start": 60,
+     "end": 63,
+     "root": "gün",
+     "root_span": [
+      60,
+      63
+     ],
+     "lemma": "gün",
+     "pos": "noun",
+     "vocab_id": "gün#1"
+    },
+    {
+     "id": 10,
+     "text": "yemeden",
+     "start": 64,
+     "end": 71,
+     "root": "ye",
+     "root_span": [
+      64,
+      66
+     ],
+     "lemma": "yemek",
+     "pos": "verb",
+     "vocab_id": "yemek#1"
+    },
+    {
+     "id": 11,
+     "text": "içmeden",
+     "start": 72,
+     "end": 79,
+     "root": "iç",
+     "root_span": [
+      72,
+      74
+     ],
+     "lemma": "içmek",
+     "pos": "verb",
+     "vocab_id": "içmek#1"
+    },
+    {
+     "id": 12,
+     "text": "kesiliyor",
+     "start": 80,
+     "end": 89,
+     "root": "kes",
+     "root_span": [
+      80,
+      83
+     ],
+     "lemma": "kesilmek",
+     "pos": "verb",
+     "vocab_id": "kesilmek#1"
+    },
+    {
+     "id": 13,
+     "text": "sonra",
+     "start": 91,
+     "end": 96,
+     "root": "sonra",
+     "root_span": [
+      91,
+      96
+     ],
+     "lemma": "sonra",
+     "pos": "adverb",
+     "vocab_id": "sonra#2"
+    },
+    {
+     "id": 14,
+     "text": "yavaş",
+     "start": 97,
+     "end": 102,
+     "root": "yavaş",
+     "root_span": [
+      97,
+      102
+     ],
+     "lemma": "yavaş",
+     "pos": "adverb",
+     "vocab_id": "yavaş#1"
+    },
+    {
+     "id": 15,
+     "text": "yavaş",
+     "start": 103,
+     "end": 108,
+     "root": "yavaş",
+     "root_span": [
+      103,
+      108
+     ],
+     "lemma": "yavaş",
+     "pos": "adverb",
+     "vocab_id": "yavaş#1"
+    },
+    {
+     "id": 16,
+     "text": "eski",
+     "start": 109,
+     "end": 113,
+     "root": "eski",
+     "root_span": [
+      109,
+      113
+     ],
+     "lemma": "eski",
+     "pos": "adjective",
+     "vocab_id": "eski#1"
+    },
+    {
+     "id": 17,
+     "text": "haline",
+     "start": 114,
+     "end": 120,
+     "root": "hal",
+     "root_span": [
+      114,
+      117
+     ],
+     "lemma": "hal",
+     "pos": "noun",
+     "vocab_id": "hal#1"
+    },
+    {
+     "id": 18,
+     "text": "geliyor",
+     "start": 121,
+     "end": 128,
+     "root": "gel",
+     "root_span": [
+      121,
+      124
+     ],
+     "lemma": "gelmek",
+     "pos": "verb",
+     "vocab_id": "gelmek#2"
+    },
+    {
+     "id": 19,
+     "text": "yine",
+     "start": 130,
+     "end": 134,
+     "root": "yine",
+     "root_span": [
+      130,
+      134
+     ],
+     "lemma": "yine",
+     "pos": "adverb",
+     "vocab_id": "yine#1"
+    },
+    {
+     "id": 20,
+     "text": "karısına",
+     "start": 135,
+     "end": 143,
+     "root": "karı",
+     "root_span": [
+      135,
+      139
+     ],
+     "lemma": "karı",
+     "pos": "noun",
+     "vocab_id": "karı#1"
+    },
+    {
+     "id": 21,
+     "text": "âşık",
+     "start": 144,
+     "end": 148,
+     "root": "âşık",
+     "root_span": [
+      144,
+      148
+     ],
+     "lemma": "âşık",
+     "pos": "adjective",
+     "vocab_id": "âşık#1"
+    },
+    {
+     "id": 22,
+     "text": "Adriyano",
+     "start": 149,
+     "end": 157,
+     "root": "Adriyano",
+     "root_span": [
+      149,
+      157
+     ],
+     "lemma": "Adriyano",
+     "pos": "proper_noun",
+     "vocab_id": "adriyano#name#1"
+    },
+    {
+     "id": 23,
+     "text": "olup",
+     "start": 158,
+     "end": 162,
+     "root": "ol",
+     "root_span": [
+      158,
+      160
+     ],
+     "lemma": "olmak",
+     "pos": "verb",
+     "vocab_id": "olmak#2"
+    },
+    {
+     "id": 24,
+     "text": "çıkıyordu",
+     "start": 163,
+     "end": 172,
+     "root": "çık",
+     "root_span": [
+      163,
+      166
+     ],
+     "lemma": "çıkmak",
+     "pos": "verb",
+     "vocab_id": "çıkmak#1"
+    }
+   ],
+   "translation": "когда приехавшая группа уезжала в свою страну он также возвращался к себе домой проводил несколько дней без еды и питья потом мало-помалу: «медленно-медленно» приходил в прежнее состояние снова становился Адрияно, влюбленным в свою жену",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "когда",
+     "start": 0,
+     "end": 5
+    },
+    {
+     "id": 1,
+     "text": "приехавшая",
+     "start": 6,
+     "end": 16
+    },
+    {
+     "id": 2,
+     "text": "группа",
+     "start": 17,
+     "end": 23
+    },
+    {
+     "id": 3,
+     "text": "уезжала",
+     "start": 24,
+     "end": 31
+    },
+    {
+     "id": 4,
+     "text": "в",
+     "start": 32,
+     "end": 33
+    },
+    {
+     "id": 5,
+     "text": "свою",
+     "start": 34,
+     "end": 38
+    },
+    {
+     "id": 6,
+     "text": "страну",
+     "start": 39,
+     "end": 45
+    },
+    {
+     "id": 7,
+     "text": "он",
+     "start": 46,
+     "end": 48
+    },
+    {
+     "id": 8,
+     "text": "также",
+     "start": 49,
+     "end": 54
+    },
+    {
+     "id": 9,
+     "text": "возвращался",
+     "start": 55,
+     "end": 66
+    },
+    {
+     "id": 10,
+     "text": "к",
+     "start": 67,
+     "end": 68
+    },
+    {
+     "id": 11,
+     "text": "себе",
+     "start": 69,
+     "end": 73
+    },
+    {
+     "id": 12,
+     "text": "домой",
+     "start": 74,
+     "end": 79
+    },
+    {
+     "id": 13,
+     "text": "проводил",
+     "start": 80,
+     "end": 88
+    },
+    {
+     "id": 14,
+     "text": "несколько",
+     "start": 89,
+     "end": 98
+    },
+    {
+     "id": 15,
+     "text": "дней",
+     "start": 99,
+     "end": 103
+    },
+    {
+     "id": 16,
+     "text": "без",
+     "start": 104,
+     "end": 107
+    },
+    {
+     "id": 17,
+     "text": "еды",
+     "start": 108,
+     "end": 111
+    },
+    {
+     "id": 18,
+     "text": "и",
+     "start": 112,
+     "end": 113
+    },
+    {
+     "id": 19,
+     "text": "питья",
+     "start": 114,
+     "end": 119
+    },
+    {
+     "id": 20,
+     "text": "потом",
+     "start": 120,
+     "end": 125
+    },
+    {
+     "id": 21,
+     "text": "мало",
+     "start": 126,
+     "end": 130
+    },
+    {
+     "id": 22,
+     "text": "помалу",
+     "start": 131,
+     "end": 137
+    },
+    {
+     "id": 23,
+     "text": "медленно",
+     "start": 140,
+     "end": 148
+    },
+    {
+     "id": 24,
+     "text": "медленно",
+     "start": 149,
+     "end": 157
+    },
+    {
+     "id": 25,
+     "text": "приходил",
+     "start": 159,
+     "end": 167
+    },
+    {
+     "id": 26,
+     "text": "в",
+     "start": 168,
+     "end": 169
+    },
+    {
+     "id": 27,
+     "text": "прежнее",
+     "start": 170,
+     "end": 177
+    },
+    {
+     "id": 28,
+     "text": "состояние",
+     "start": 178,
+     "end": 187
+    },
+    {
+     "id": 29,
+     "text": "снова",
+     "start": 188,
+     "end": 193
+    },
+    {
+     "id": 30,
+     "text": "становился",
+     "start": 194,
+     "end": 204
+    },
+    {
+     "id": 31,
+     "text": "Адрияно",
+     "start": 205,
+     "end": 212
+    },
+    {
+     "id": 32,
+     "text": "влюбленным",
+     "start": 214,
+     "end": 224
+    },
+    {
+     "id": 33,
+     "text": "в",
+     "start": 225,
+     "end": 226
+    },
+    {
+     "id": 34,
+     "text": "свою",
+     "start": 227,
+     "end": 231
+    },
+    {
+     "id": 35,
+     "text": "жену",
+     "start": 232,
+     "end": 236
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      1
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      2
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      4,
+      5,
+      6
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      0,
+      3
+     ],
+     "note": "Суффикс -ince передаёт значение «когда»."
+    },
+    {
+     "tr": [
+      4
+     ],
+     "tgt": [
+      7
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      5
+     ],
+     "tgt": [
+      8
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      6
+     ],
+     "tgt": [
+      10,
+      11,
+      12
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      7
+     ],
+     "tgt": [
+      9
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      8
+     ],
+     "tgt": [
+      14
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      9
+     ],
+     "tgt": [
+      15
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      10,
+      11,
+      12
+     ],
+     "tgt": [
+      13,
+      16,
+      17,
+      18,
+      19
+     ],
+     "note": "Yemeden içmeden kesilmek — перестать есть и пить."
+    },
+    {
+     "tr": [
+      13
+     ],
+     "tgt": [
+      20
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      14,
+      15
+     ],
+     "tgt": [
+      21,
+      22,
+      23,
+      24
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      16
+     ],
+     "tgt": [
+      27
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      17
+     ],
+     "tgt": [
+      26,
+      28
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      18
+     ],
+     "tgt": [
+      25
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      19
+     ],
+     "tgt": [
+      29
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      20
+     ],
+     "tgt": [
+      33,
+      34,
+      35
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      21
+     ],
+     "tgt": [
+      32
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      22
+     ],
+     "tgt": [
+      31
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      23,
+      24
+     ],
+     "tgt": [
+      30
+     ],
+     "note": "Olup çıkmak — в итоге стать кем-либо или чем-либо."
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "participles",
+     "word_ids": [
+      0
+     ],
+     "form": "-en"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      2
+     ],
+     "form": "-i"
+    },
+    {
+     "topic_id": "dative_case",
+     "word_ids": [
+      2
+     ],
+     "form": "-ne"
+    },
+    {
+     "topic_id": "converbs_of_time",
+     "word_ids": [
+      3
+     ],
+     "form": "-ince"
+    },
+    {
+     "topic_id": "consonant_changes",
+     "word_ids": [
+      3
+     ],
+     "form": "t → d"
+    },
+    {
+     "topic_id": "personal_pronouns_and_to_be_suffixes",
+     "word_ids": [
+      4
+     ],
+     "form": "o"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      6
+     ],
+     "form": "-i"
+    },
+    {
+     "topic_id": "dative_case",
+     "word_ids": [
+      6
+     ],
+     "form": "-ne"
+    },
+    {
+     "topic_id": "present_continuous_tense",
+     "word_ids": [
+      7
+     ],
+     "form": "-üyor"
+    },
+    {
+     "topic_id": "indefinite_pronouns_and_adjectives",
+     "word_ids": [
+      8,
+      9
+     ],
+     "form": "birkaç"
+    },
+    {
+     "topic_id": "converbs_of_manner",
+     "word_ids": [
+      10
+     ],
+     "form": "-meden"
+    },
+    {
+     "topic_id": "converbs_of_manner",
+     "word_ids": [
+      11
+     ],
+     "form": "-meden"
+    },
+    {
+     "topic_id": "passive_voice",
+     "word_ids": [
+      12
+     ],
+     "form": "-il"
+    },
+    {
+     "topic_id": "present_continuous_tense",
+     "word_ids": [
+      12
+     ],
+     "form": "-iyor"
+    },
+    {
+     "topic_id": "reduplication",
+     "word_ids": [
+      14,
+      15
+     ],
+     "form": "yavaş yavaş"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      17
+     ],
+     "form": "-i"
+    },
+    {
+     "topic_id": "dative_case",
+     "word_ids": [
+      17
+     ],
+     "form": "-ne"
+    },
+    {
+     "topic_id": "present_continuous_tense",
+     "word_ids": [
+      18
+     ],
+     "form": "-iyor"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      20
+     ],
+     "form": "-sı"
+    },
+    {
+     "topic_id": "dative_case",
+     "word_ids": [
+      20
+     ],
+     "form": "-na"
+    },
+    {
+     "topic_id": "converbs_of_manner",
+     "word_ids": [
+      23
+     ],
+     "form": "-up"
+    },
+    {
+     "topic_id": "past_continuous_tense",
+     "word_ids": [
+      24
+     ],
+     "form": "-ıyordu"
+    }
+   ],
+   "comments": [],
+   "book_chunks": [
+    {
+     "word_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "text": "когда приехавшая группа уезжала в свою страну"
+    },
+    {
+     "word_ids": [
+      4,
+      5,
+      6,
+      7
+     ],
+     "text": "он также возвращался к себе домой"
+    },
+    {
+     "word_ids": [
+      8,
+      9,
+      10,
+      11,
+      12
+     ],
+     "text": "проводил несколько дней без еды и питья"
+    },
+    {
+     "word_ids": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+     ],
+     "text": "потом мало-помалу: «медленно-медленно» приходил в прежнее состояние"
+    },
+    {
+     "word_ids": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+     ],
+     "text": "снова становился Адрияно, влюбленным в свою жену"
+    }
+   ]
+  }
+ ]
+}

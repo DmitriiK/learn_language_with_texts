@@ -1,0 +1,220 @@
+{
+ "topic_id": "since_dan_beri",
+ "language": "en",
+ "topic_name": "Since and for: -dan / -den beri",
+ "topic_name_tr": "-den beri (-dığından beri)",
+ "level": "A2",
+ "lessons": [
+  15
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders15"
+ ],
+ "description": "The ablative case plus the postposition beri shows when an action started (since) or how long it has been going on (for).",
+ "rules": [
+  {
+   "title": "Starting point: since",
+   "explanation": "Put the point in time in the ablative and add beri. The ablative is -dan / -den, or -tan / -ten after a voiceless consonant (ç, f, h, k, p, s, ş, t).",
+   "pattern": "time point + dan/den/tan/ten beri",
+   "table": {
+    "headers": [
+     "Word",
+     "Form",
+     "Meaning"
+    ],
+    "rows": [
+     [
+      "sabah",
+      "sabahtan beri",
+      "since morning"
+     ],
+     [
+      "dün",
+      "dünden beri",
+      "since yesterday"
+     ],
+     [
+      "pazartesi",
+      "pazartesiden beri",
+      "since Monday"
+     ],
+     [
+      "2020",
+      "2020'den beri",
+      "since 2020"
+     ],
+     [
+      "1995",
+      "1995'ten beri",
+      "since 1995"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Sabahtan beri yağmur yağıyor.",
+     "translation": "It has been raining since morning."
+    },
+    {
+     "tr": "2020'den beri bu evde oturuyorum.",
+     "translation": "I have lived in this house since 2020."
+    }
+   ]
+  },
+  {
+   "title": "Duration: for",
+   "explanation": "With a length of time, -den beri means 'for'. The suffix -dır / -dir on the time phrase has the same meaning and is very common.",
+   "pattern": "duration + dan/den beri = duration + dır/dir/tır/tir",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Betül üç yıldan beri anaokuluna gidiyor.",
+     "translation": "Betül has been going to nursery school for three years."
+    },
+    {
+     "tr": "Aslı'yı beş aydan beri tanıyorum.",
+     "translation": "I have known Aslı for five months."
+    },
+    {
+     "tr": "İki saattir seni bekliyorum.",
+     "translation": "I've been waiting for you for two hours."
+    }
+   ]
+  },
+  {
+   "title": "Tense with beri",
+   "explanation": "If the action is still going on, Turkish uses the present continuous (-iyor), where English uses the present perfect.",
+   "pattern": "... den beri + verb (-iyor)",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Bir haftadan beri annemi görmüyorum.",
+     "translation": "I haven't seen my mother for a week."
+    },
+    {
+     "tr": "Dünden beri midem ağrıyor.",
+     "translation": "My stomach has been aching since yesterday."
+    }
+   ]
+  },
+  {
+   "title": "Questions",
+   "explanation": "Ask with Ne zamandan beri? (since when / how long?) or with Kaç + unit + -dan beri?",
+   "pattern": "Ne zamandan beri ... ?",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Ne zamandan beri Türkçe öğreniyorsun?",
+     "translation": "How long have you been learning Turkish?"
+    },
+    {
+     "tr": "Kaç yıldan beri araba kullanıyorsunuz?",
+     "translation": "How many years have you been driving?"
+    }
+   ]
+  },
+  {
+   "title": "Verb + -diğinden beri: since (someone did)",
+   "explanation": "Add -dik (-dık, -duk, -dük; -tik, -tık, -tuk, -tük) to the stem, then a possessive suffix showing who did it, then the ablative and beri. Before a possessive vowel k becomes ğ.",
+   "pattern": "verb stem + dik/tik + possessive + den/dan beri",
+   "table": {
+    "headers": [
+     "Person",
+     "gelmek",
+     "yapmak",
+     "görmek"
+    ],
+    "rows": [
+     [
+      "ben",
+      "geldiğimden beri",
+      "yaptığımdan beri",
+      "gördüğümden beri"
+     ],
+     [
+      "sen",
+      "geldiğinden beri",
+      "yaptığından beri",
+      "gördüğünden beri"
+     ],
+     [
+      "o",
+      "geldiğinden beri",
+      "yaptığından beri",
+      "gördüğünden beri"
+     ],
+     [
+      "biz",
+      "geldiğimizden beri",
+      "yaptığımızdan beri",
+      "gördüğümüzden beri"
+     ],
+     [
+      "siz",
+      "geldiğinizden beri",
+      "yaptığınızdan beri",
+      "gördüğünüzden beri"
+     ],
+     [
+      "onlar",
+      "geldiklerinden beri",
+      "yaptıklarından beri",
+      "gördüklerinden beri"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Geldiğinden beri iki saat geçti.",
+     "translation": "Two hours have passed since he came."
+    },
+    {
+     "tr": "Evlendiğimden beri balığa gidemiyorum.",
+     "translation": "Since I got married I haven't been able to go fishing."
+    }
+   ]
+  },
+  {
+   "title": "The converb -(y)alı (beri)",
+   "explanation": "-(y)alı / -(y)eli also means 'since' and needs no possessive suffix; beri is optional. The subject, if different, stays in the basic form.",
+   "pattern": "verb stem + (y)alı/(y)eli (beri)",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Sen gideli beri ev çok sessiz.",
+     "translation": "The house has been very quiet since you left."
+    },
+    {
+     "tr": "Buraya taşınalı bir yıl oldu.",
+     "translation": "It's been a year since we moved here."
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "'Ago' is expressed with önce, not beri: üç yıl önce (three years ago).",
+  "'Since then' is o zamandan beri or o günden beri."
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "Üç yıl beri Ankara'da yaşıyorum.",
+   "correct": "Üç yıldan beri Ankara'da yaşıyorum.",
+   "explanation": "beri requires the ablative."
+  },
+  {
+   "wrong": "Sabahdan beri çalışıyorum.",
+   "correct": "Sabahtan beri çalışıyorum.",
+   "explanation": "After voiceless h the ablative is -tan."
+  },
+  {
+   "wrong": "Beş aydan beri Türkçe öğrendim.",
+   "correct": "Beş aydan beri Türkçe öğreniyorum.",
+   "explanation": "An action still going on takes -iyor."
+  },
+  {
+   "wrong": "Geldiğim beri onu görmedim.",
+   "correct": "Geldiğimden beri onu görmedim.",
+   "explanation": "The ablative must follow the possessive suffix."
+  }
+ ]
+}

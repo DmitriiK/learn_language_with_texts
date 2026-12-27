@@ -1,0 +1,199 @@
+{
+ "topic_id": "postposition_ile",
+ "language": "en",
+ "topic_name": "Postposition ile (with, by)",
+ "topic_name_tr": "İle edatı (-le / -yle)",
+ "level": "A1",
+ "lessons": [
+  7
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders7"
+ ],
+ "description": "ile expresses means of transport, instrument, company and manner, and can also join two nouns ('and'). It is written separately or as the suffix -(y)lA.",
+ "rules": [
+  {
+   "title": "Separate and attached forms",
+   "explanation": "The attached form is -la/-le after a consonant and -yla/-yle after a vowel. It follows two-way harmony.",
+   "pattern": "noun + ile = noun + (y)la/le",
+   "table": {
+    "headers": [
+     "Last vowel",
+     "After consonant",
+     "After vowel"
+    ],
+    "rows": [
+     [
+      "a, ı, o, u",
+      "uçakla, okulla",
+      "arabayla, boyayla"
+     ],
+     [
+      "e, i, ö, ü",
+      "trenle, gülle",
+      "gemiyle, silgiyle"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Okula otobüs ile gidiyorum.",
+     "translation": "I go to school by bus."
+    },
+    {
+     "tr": "Okula otobüsle gidiyorum.",
+     "translation": "I go to school by bus."
+    },
+    {
+     "tr": "Antalya'ya arabayla gidiyoruz.",
+     "translation": "We are going to Antalya by car."
+    }
+   ]
+  },
+  {
+   "title": "Instrument and means of transport",
+   "explanation": "Answers Ne ile? / Neyle? (with what?).",
+   "pattern": "noun + (y)lA",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Kalemle mektup yazıyorum.",
+     "translation": "I am writing a letter with a pen."
+    },
+    {
+     "tr": "Tahtayı silgiyle silin.",
+     "translation": "Wipe the board with the eraser."
+    },
+    {
+     "tr": "Babam yarın trenle tatile gidiyor.",
+     "translation": "My father is going on holiday by train tomorrow."
+    }
+   ]
+  },
+  {
+   "title": "Company",
+   "explanation": "Answers Kiminle? (with whom?). It is often strengthened by beraber or birlikte.",
+   "pattern": "noun + (y)lA (beraber / birlikte)",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Kiminle konuşuyorsun?",
+     "translation": "Who are you talking to?"
+    },
+    {
+     "tr": "Babamla konuşuyorum.",
+     "translation": "I am talking to my father."
+    },
+    {
+     "tr": "Arkadaşlarımla birlikte futbol oynamak istiyorum.",
+     "translation": "I want to play football with my friends."
+    }
+   ]
+  },
+  {
+   "title": "Pronouns",
+   "explanation": "Singular and 1st/2nd plural personal pronouns, as well as bu, şu, o and kim, take the genitive before -lA. onlar, bunlar do not.",
+   "pattern": "pronoun (genitive) + lA",
+   "table": {
+    "headers": [
+     "Pronoun",
+     "Form"
+    ],
+    "rows": [
+     [
+      "ben",
+      "benimle"
+     ],
+     [
+      "sen",
+      "seninle"
+     ],
+     [
+      "o",
+      "onunla"
+     ],
+     [
+      "biz",
+      "bizimle"
+     ],
+     [
+      "siz",
+      "sizinle"
+     ],
+     [
+      "onlar",
+      "onlarla"
+     ],
+     [
+      "bu",
+      "bununla"
+     ],
+     [
+      "şu",
+      "şununla"
+     ],
+     [
+      "kim",
+      "kiminle"
+     ],
+     [
+      "ne",
+      "neyle / ne ile"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Benimle gel.",
+     "translation": "Come with me."
+    },
+    {
+     "tr": "Sizinle biraz konuşmak istiyorum.",
+     "translation": "I would like to talk with you a little."
+    }
+   ]
+  },
+  {
+   "title": "'And' and manner",
+   "explanation": "ile can join two nouns. With abstract nouns it forms adverbs of manner.",
+   "pattern": "A ile B; abstract noun + (y)lA",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Ahmet ile Ayşe evleniyorlar.",
+     "translation": "Ahmet and Ayşe are getting married."
+    },
+    {
+     "tr": "Dikkatle dinle.",
+     "translation": "Listen carefully."
+    },
+    {
+     "tr": "Haberi sevinçle karşıladık.",
+     "translation": "We received the news with joy."
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "The attached -(y)lA is unstressed: the stress stays on the preceding syllable.",
+  "No consonant softening before -lA: kitapla. The buffer is -y-, even after the 3rd person possessive: annesiyle, not annesinle.",
+  "ile is written with no apostrophe on common nouns, but with one on proper names: Ali'yle."
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "sen ile",
+   "correct": "seninle",
+   "explanation": "In standard language pronouns take the genitive before ile; senle is colloquial."
+  },
+  {
+   "wrong": "arabala",
+   "correct": "arabayla",
+   "explanation": "After a vowel add -y-."
+  },
+  {
+   "wrong": "onlarınla (= with them)",
+   "correct": "onlarla",
+   "explanation": "onlar takes -la directly."
+  }
+ ]
+}

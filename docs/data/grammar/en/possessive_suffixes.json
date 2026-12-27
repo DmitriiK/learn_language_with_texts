@@ -1,0 +1,309 @@
+{
+ "topic_id": "possessive_suffixes",
+ "language": "en",
+ "topic_name": "Possessive suffixes",
+ "topic_name_tr": "İyelik ekleri",
+ "level": "A1",
+ "lessons": [
+  4
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders4"
+ ],
+ "description": "Possessive suffixes show whose something is: defterim = my notebook. They do the job of 'my, your, his...'.",
+ "rules": [
+  {
+   "title": "Possessive pronouns",
+   "explanation": "The pronoun (the genitive of the personal pronoun) is optional because the suffix already shows the owner. It is used for emphasis or contrast.",
+   "pattern": null,
+   "table": {
+    "headers": [
+     "Turkish",
+     "Meaning"
+    ],
+    "rows": [
+     [
+      "benim",
+      "my"
+     ],
+     [
+      "senin",
+      "your"
+     ],
+     [
+      "onun",
+      "his / her / its"
+     ],
+     [
+      "bizim",
+      "our"
+     ],
+     [
+      "sizin",
+      "your (plural, polite)"
+     ],
+     [
+      "onların",
+      "their"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "benim defterim",
+     "translation": "my notebook"
+    },
+    {
+     "tr": "onların evi",
+     "translation": "their house"
+    }
+   ]
+  },
+  {
+   "title": "After a consonant",
+   "explanation": "The close vowel follows four-way harmony; -lArI follows a/e harmony.",
+   "pattern": "noun + (I)m, (I)n, (s)I, (I)mIz, (I)nIz, lArI",
+   "table": {
+    "headers": [
+     "Person",
+     "Suffix",
+     "defter",
+     "sınıf",
+     "okul",
+     "göz"
+    ],
+    "rows": [
+     [
+      "benim",
+      "-ım / -im / -um / -üm",
+      "defterim",
+      "sınıfım",
+      "okulum",
+      "gözüm"
+     ],
+     [
+      "senin",
+      "-ın / -in / -un / -ün",
+      "defterin",
+      "sınıfın",
+      "okulun",
+      "gözün"
+     ],
+     [
+      "onun",
+      "-ı / -i / -u / -ü",
+      "defteri",
+      "sınıfı",
+      "okulu",
+      "gözü"
+     ],
+     [
+      "bizim",
+      "-ımız / -imiz / -umuz / -ümüz",
+      "defterimiz",
+      "sınıfımız",
+      "okulumuz",
+      "gözümüz"
+     ],
+     [
+      "sizin",
+      "-ınız / -iniz / -unuz / -ünüz",
+      "defteriniz",
+      "sınıfınız",
+      "okulunuz",
+      "gözünüz"
+     ],
+     [
+      "onların",
+      "-ları / -leri",
+      "defterleri",
+      "sınıfları",
+      "okulları",
+      "gözleri"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Benim okulum büyük.",
+     "translation": "My school is big."
+    },
+    {
+     "tr": "Telefon numaranız kaç?",
+     "translation": "What is your phone number?"
+    }
+   ]
+  },
+  {
+   "title": "After a vowel",
+   "explanation": "The first vowel of the suffix disappears; the 3rd person takes -sI.",
+   "pattern": "noun + m, n, sI, mIz, nIz, lArI",
+   "table": {
+    "headers": [
+     "Person",
+     "çanta",
+     "kedi",
+     "kutu",
+     "ütü"
+    ],
+    "rows": [
+     [
+      "benim",
+      "çantam",
+      "kedim",
+      "kutum",
+      "ütüm"
+     ],
+     [
+      "senin",
+      "çantan",
+      "kedin",
+      "kutun",
+      "ütün"
+     ],
+     [
+      "onun",
+      "çantası",
+      "kedisi",
+      "kutusu",
+      "ütüsü"
+     ],
+     [
+      "bizim",
+      "çantamız",
+      "kedimiz",
+      "kutumuz",
+      "ütümüz"
+     ],
+     [
+      "sizin",
+      "çantanız",
+      "kediniz",
+      "kutunuz",
+      "ütünüz"
+     ],
+     [
+      "onların",
+      "çantaları",
+      "kedileri",
+      "kutuları",
+      "ütüleri"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Annem evde.",
+     "translation": "My mother is at home."
+    },
+    {
+     "tr": "Onun arabası yeni.",
+     "translation": "His/Her car is new."
+    }
+   ]
+  },
+  {
+   "title": "Sound changes in the stem",
+   "explanation": "Before a vowel suffix, final consonants may soften and some words drop a vowel.",
+   "pattern": null,
+   "table": null,
+   "examples": [
+    {
+     "tr": "kitap → kitabım",
+     "translation": "book → my book"
+    },
+    {
+     "tr": "çocuk → çocuğunuz",
+     "translation": "child → your child"
+    },
+    {
+     "tr": "oğul → oğlum",
+     "translation": "son → my son"
+    },
+    {
+     "tr": "şehir → şehrimiz",
+     "translation": "city → our city"
+    }
+   ]
+  },
+  {
+   "title": "Their: -I or -lArI",
+   "explanation": "When onların is stated, the thing usually takes just -(s)I for one item (onların evi). -lArI is used when the owner is not named, or when there are several items.",
+   "pattern": "onların + noun + (s)I / lArI",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Onların evi büyük.",
+     "translation": "Their house is big."
+    },
+    {
+     "tr": "Evleri büyük.",
+     "translation": "Their house is big. / Their houses are big."
+    }
+   ]
+  },
+  {
+   "title": "Possessive plus case",
+   "explanation": "Case endings come after the possessive. After the 3rd person (-(s)I, -lArI) an n is inserted.",
+   "pattern": "noun + (plural) + possessive + (n) + case",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Evimde bir kedi var.",
+     "translation": "There is a cat in my house."
+    },
+    {
+     "tr": "Odasında kimse yok.",
+     "translation": "There is nobody in his/her room."
+    }
+   ]
+  },
+  {
+   "title": "Questions and negative answers",
+   "explanation": "The particle mi follows the possessed noun; a negative answer uses değil.",
+   "pattern": "noun + possessive + mI? / noun + possessive + değil",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Bu senin kalemin mi?",
+     "translation": "Is this your pen?"
+    },
+    {
+     "tr": "Hayır, benim kalemim değil.",
+     "translation": "No, it is not my pen."
+    },
+    {
+     "tr": "Bu onların defterleri mi?",
+     "translation": "Are these their notebooks?"
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "su takes y: suyum, suyun, suyu, suyumuz, suyunuz.",
+  "After bizim and sizin the suffix is sometimes omitted in colloquial speech: bizim ev.",
+  "Ambiguity is normal: 'evi' can be 'his/her house' or the accusative 'the house'; 'evin' can be 'your house' or 'of the house'."
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "benim defter",
+   "correct": "benim defterim",
+   "explanation": "In standard language the noun needs the suffix."
+  },
+  {
+   "wrong": "onun çantai",
+   "correct": "onun çantası",
+   "explanation": "After a vowel the 3rd person suffix is -sI."
+  },
+  {
+   "wrong": "kitapım",
+   "correct": "kitabım",
+   "explanation": "p softens to b."
+  },
+  {
+   "wrong": "arabasıda",
+   "correct": "arabasında",
+   "explanation": "Add n before a case after the 3rd person possessive."
+  }
+ ]
+}

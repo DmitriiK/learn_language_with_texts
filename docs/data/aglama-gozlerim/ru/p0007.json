@@ -1,0 +1,1265 @@
+{
+ "book": "Ağlama gözlerim",
+ "source_language": "tr",
+ "language": "ru",
+ "model": "gpt-6.1-terra",
+ "paragraph": 7,
+ "sentences": [
+  {
+   "id": "p0007.s01",
+   "paragraph": 7,
+   "section": 0,
+   "text": "Romen kızları, aslında onu çok beğeniyorlardı ama, evli olması onları, samimi ilişkiye girmekten alıkoyuyordu.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Romen",
+     "start": 0,
+     "end": 5,
+     "root": "Romen",
+     "root_span": [
+      0,
+      5
+     ],
+     "lemma": "Romen",
+     "pos": "adjective",
+     "vocab_id": "romen#1"
+    },
+    {
+     "id": 1,
+     "text": "kızları",
+     "start": 6,
+     "end": 13,
+     "root": "kız",
+     "root_span": [
+      6,
+      9
+     ],
+     "lemma": "kız",
+     "pos": "noun",
+     "vocab_id": "kız#1"
+    },
+    {
+     "id": 2,
+     "text": "aslında",
+     "start": 15,
+     "end": 22,
+     "root": "asl",
+     "root_span": [
+      15,
+      18
+     ],
+     "lemma": "asıl",
+     "pos": "noun",
+     "vocab_id": "asıl#1"
+    },
+    {
+     "id": 3,
+     "text": "onu",
+     "start": 23,
+     "end": 26,
+     "root": "o",
+     "root_span": [
+      23,
+      24
+     ],
+     "lemma": "o",
+     "pos": "pronoun",
+     "vocab_id": "o#1"
+    },
+    {
+     "id": 4,
+     "text": "çok",
+     "start": 27,
+     "end": 30,
+     "root": "çok",
+     "root_span": [
+      27,
+      30
+     ],
+     "lemma": "çok",
+     "pos": "adverb",
+     "vocab_id": "çok#1"
+    },
+    {
+     "id": 5,
+     "text": "beğeniyorlardı",
+     "start": 31,
+     "end": 45,
+     "root": "beğen",
+     "root_span": [
+      31,
+      36
+     ],
+     "lemma": "beğenmek",
+     "pos": "verb",
+     "vocab_id": "beğenmek#1"
+    },
+    {
+     "id": 6,
+     "text": "ama",
+     "start": 46,
+     "end": 49,
+     "root": "ama",
+     "root_span": [
+      46,
+      49
+     ],
+     "lemma": "ama",
+     "pos": "conjunction",
+     "vocab_id": "ama#1"
+    },
+    {
+     "id": 7,
+     "text": "evli",
+     "start": 51,
+     "end": 55,
+     "root": "ev",
+     "root_span": [
+      51,
+      53
+     ],
+     "lemma": "evli",
+     "pos": "adjective",
+     "vocab_id": "evli#1"
+    },
+    {
+     "id": 8,
+     "text": "olması",
+     "start": 56,
+     "end": 62,
+     "root": "ol",
+     "root_span": [
+      56,
+      58
+     ],
+     "lemma": "olmak",
+     "pos": "verb",
+     "vocab_id": "olmak#1"
+    },
+    {
+     "id": 9,
+     "text": "onları",
+     "start": 63,
+     "end": 69,
+     "root": "on",
+     "root_span": [
+      63,
+      65
+     ],
+     "lemma": "o",
+     "pos": "pronoun",
+     "vocab_id": "o#1"
+    },
+    {
+     "id": 10,
+     "text": "samimi",
+     "start": 71,
+     "end": 77,
+     "root": "samimi",
+     "root_span": [
+      71,
+      77
+     ],
+     "lemma": "samimi",
+     "pos": "adjective",
+     "vocab_id": "samimi#1"
+    },
+    {
+     "id": 11,
+     "text": "ilişkiye",
+     "start": 78,
+     "end": 86,
+     "root": "ilişki",
+     "root_span": [
+      78,
+      84
+     ],
+     "lemma": "ilişki",
+     "pos": "noun",
+     "vocab_id": "ilişki#1"
+    },
+    {
+     "id": 12,
+     "text": "girmekten",
+     "start": 87,
+     "end": 96,
+     "root": "gir",
+     "root_span": [
+      87,
+      90
+     ],
+     "lemma": "girmek",
+     "pos": "verb",
+     "vocab_id": "girmek#1"
+    },
+    {
+     "id": 13,
+     "text": "alıkoyuyordu",
+     "start": 97,
+     "end": 109,
+     "root": "alıkoy",
+     "root_span": [
+      97,
+      103
+     ],
+     "lemma": "alıkoymak",
+     "pos": "verb",
+     "vocab_id": "alıkoymak#1"
+    }
+   ],
+   "translation": "румынские девушки на самом деле его очень любили, но то, что он женат, их удерживало от того, чтобы войти в искренние отношения",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "румынские",
+     "start": 0,
+     "end": 9
+    },
+    {
+     "id": 1,
+     "text": "девушки",
+     "start": 10,
+     "end": 17
+    },
+    {
+     "id": 2,
+     "text": "на",
+     "start": 18,
+     "end": 20
+    },
+    {
+     "id": 3,
+     "text": "самом",
+     "start": 21,
+     "end": 26
+    },
+    {
+     "id": 4,
+     "text": "деле",
+     "start": 27,
+     "end": 31
+    },
+    {
+     "id": 5,
+     "text": "его",
+     "start": 32,
+     "end": 35
+    },
+    {
+     "id": 6,
+     "text": "очень",
+     "start": 36,
+     "end": 41
+    },
+    {
+     "id": 7,
+     "text": "любили",
+     "start": 42,
+     "end": 48
+    },
+    {
+     "id": 8,
+     "text": "но",
+     "start": 50,
+     "end": 52
+    },
+    {
+     "id": 9,
+     "text": "то",
+     "start": 53,
+     "end": 55
+    },
+    {
+     "id": 10,
+     "text": "что",
+     "start": 57,
+     "end": 60
+    },
+    {
+     "id": 11,
+     "text": "он",
+     "start": 61,
+     "end": 63
+    },
+    {
+     "id": 12,
+     "text": "женат",
+     "start": 64,
+     "end": 69
+    },
+    {
+     "id": 13,
+     "text": "их",
+     "start": 71,
+     "end": 73
+    },
+    {
+     "id": 14,
+     "text": "удерживало",
+     "start": 74,
+     "end": 84
+    },
+    {
+     "id": 15,
+     "text": "от",
+     "start": 85,
+     "end": 87
+    },
+    {
+     "id": 16,
+     "text": "того",
+     "start": 88,
+     "end": 92
+    },
+    {
+     "id": 17,
+     "text": "чтобы",
+     "start": 94,
+     "end": 99
+    },
+    {
+     "id": 18,
+     "text": "войти",
+     "start": 100,
+     "end": 105
+    },
+    {
+     "id": 19,
+     "text": "в",
+     "start": 106,
+     "end": 107
+    },
+    {
+     "id": 20,
+     "text": "искренние",
+     "start": 108,
+     "end": 117
+    },
+    {
+     "id": 21,
+     "text": "отношения",
+     "start": 118,
+     "end": 127
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      0
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      1
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      2,
+      3,
+      4
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      5
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      4
+     ],
+     "tgt": [
+      6
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      5
+     ],
+     "tgt": [
+      7
+     ],
+     "note": "Beğenmek — «нравиться», «восхищаться», здесь переведено как «любить»."
+    },
+    {
+     "tr": [
+      6
+     ],
+     "tgt": [
+      8
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      7,
+      8
+     ],
+     "tgt": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "note": "Evli olması — «то, что он женат»; субъект выражен притяжательным суффиксом."
+    },
+    {
+     "tr": [
+      9
+     ],
+     "tgt": [
+      13
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      10
+     ],
+     "tgt": [
+      20
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      11
+     ],
+     "tgt": [
+      19,
+      21
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      12
+     ],
+     "tgt": [
+      16,
+      17,
+      18
+     ],
+     "note": "Исходный падеж инфинитива передаётся оборотом «от того, чтобы»."
+    },
+    {
+     "tr": [
+      13
+     ],
+     "tgt": [
+      14,
+      15
+     ],
+     "note": null
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "plural_suffix",
+     "word_ids": [
+      1
+     ],
+     "form": "-lar"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      2
+     ],
+     "form": "-ı"
+    },
+    {
+     "topic_id": "locative_case",
+     "word_ids": [
+      2
+     ],
+     "form": "-nda"
+    },
+    {
+     "topic_id": "consonant_changes",
+     "word_ids": [
+      2
+     ],
+     "form": "asıl → asl"
+    },
+    {
+     "topic_id": "demonstrative_pronouns",
+     "word_ids": [
+      3
+     ],
+     "form": "o-nu"
+    },
+    {
+     "topic_id": "accusative_case",
+     "word_ids": [
+      3
+     ],
+     "form": "-nu"
+    },
+    {
+     "topic_id": "past_continuous_tense",
+     "word_ids": [
+      5
+     ],
+     "form": "-iyorlardı"
+    },
+    {
+     "topic_id": "suffixes_li_and_siz",
+     "word_ids": [
+      7
+     ],
+     "form": "-li"
+    },
+    {
+     "topic_id": "verbal_nouns",
+     "word_ids": [
+      8
+     ],
+     "form": "-ma"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      8
+     ],
+     "form": "-sı"
+    },
+    {
+     "topic_id": "demonstrative_pronouns",
+     "word_ids": [
+      9
+     ],
+     "form": "onları"
+    },
+    {
+     "topic_id": "plural_suffix",
+     "word_ids": [
+      9
+     ],
+     "form": "-lar"
+    },
+    {
+     "topic_id": "accusative_case",
+     "word_ids": [
+      9
+     ],
+     "form": "-ı"
+    },
+    {
+     "topic_id": "dative_case",
+     "word_ids": [
+      11
+     ],
+     "form": "-ye"
+    },
+    {
+     "topic_id": "verbal_nouns",
+     "word_ids": [
+      12
+     ],
+     "form": "-mek"
+    },
+    {
+     "topic_id": "ablative_case",
+     "word_ids": [
+      12
+     ],
+     "form": "-ten"
+    },
+    {
+     "topic_id": "past_continuous_tense",
+     "word_ids": [
+      13
+     ],
+     "form": "-uyordu"
+    }
+   ],
+   "comments": [],
+   "book_chunks": [
+    {
+     "word_ids": [
+      0,
+      1
+     ],
+     "text": "румынские девушки"
+    },
+    {
+     "word_ids": [
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "text": "на самом деле его очень любили, но"
+    },
+    {
+     "word_ids": [
+      7,
+      8,
+      9
+     ],
+     "text": "то, что он женат, их"
+    },
+    {
+     "word_ids": [
+      10,
+      11,
+      12,
+      13
+     ],
+     "text": "удерживало от того, чтобы войти в искренние отношения"
+    }
+   ]
+  },
+  {
+   "id": "p0007.s02",
+   "paragraph": 7,
+   "section": 0,
+   "text": "Geçen yıl, bir Polonyalı kızın peşine takılmış, Polonya'ya kadar gitmiş, on gün sonra perişan, eve dönmüştü.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Geçen",
+     "start": 0,
+     "end": 5,
+     "root": "Geç",
+     "root_span": [
+      0,
+      3
+     ],
+     "lemma": "geçmek",
+     "pos": "verb",
+     "vocab_id": "geçmek#1"
+    },
+    {
+     "id": 1,
+     "text": "yıl",
+     "start": 6,
+     "end": 9,
+     "root": "yıl",
+     "root_span": [
+      6,
+      9
+     ],
+     "lemma": "yıl",
+     "pos": "noun",
+     "vocab_id": "yıl#1"
+    },
+    {
+     "id": 2,
+     "text": "bir",
+     "start": 11,
+     "end": 14,
+     "root": "bir",
+     "root_span": [
+      11,
+      14
+     ],
+     "lemma": "bir",
+     "pos": "determiner",
+     "vocab_id": "bir#1"
+    },
+    {
+     "id": 3,
+     "text": "Polonyalı",
+     "start": 15,
+     "end": 24,
+     "root": "Polonya",
+     "root_span": [
+      15,
+      22
+     ],
+     "lemma": "Polonyalı",
+     "pos": "adjective",
+     "vocab_id": "polonyalı#1"
+    },
+    {
+     "id": 4,
+     "text": "kızın",
+     "start": 25,
+     "end": 30,
+     "root": "kız",
+     "root_span": [
+      25,
+      28
+     ],
+     "lemma": "kız",
+     "pos": "noun",
+     "vocab_id": "kız#1"
+    },
+    {
+     "id": 5,
+     "text": "peşine",
+     "start": 31,
+     "end": 37,
+     "root": "peş",
+     "root_span": [
+      31,
+      34
+     ],
+     "lemma": "peş",
+     "pos": "noun",
+     "vocab_id": "peş#1"
+    },
+    {
+     "id": 6,
+     "text": "takılmış",
+     "start": 38,
+     "end": 46,
+     "root": "tak",
+     "root_span": [
+      38,
+      41
+     ],
+     "lemma": "takılmak",
+     "pos": "verb",
+     "vocab_id": "takılmak#1"
+    },
+    {
+     "id": 7,
+     "text": "Polonya'ya",
+     "start": 48,
+     "end": 58,
+     "root": "Polonya",
+     "root_span": [
+      48,
+      55
+     ],
+     "lemma": "Polonya",
+     "pos": "proper_noun",
+     "vocab_id": "polonya#name#1"
+    },
+    {
+     "id": 8,
+     "text": "kadar",
+     "start": 59,
+     "end": 64,
+     "root": "kadar",
+     "root_span": [
+      59,
+      64
+     ],
+     "lemma": "kadar",
+     "pos": "postposition",
+     "vocab_id": "kadar#1"
+    },
+    {
+     "id": 9,
+     "text": "gitmiş",
+     "start": 65,
+     "end": 71,
+     "root": "git",
+     "root_span": [
+      65,
+      68
+     ],
+     "lemma": "gitmek",
+     "pos": "verb",
+     "vocab_id": "gitmek#1"
+    },
+    {
+     "id": 10,
+     "text": "on",
+     "start": 73,
+     "end": 75,
+     "root": "on",
+     "root_span": [
+      73,
+      75
+     ],
+     "lemma": "on",
+     "pos": "numeral",
+     "vocab_id": "on#1"
+    },
+    {
+     "id": 11,
+     "text": "gün",
+     "start": 76,
+     "end": 79,
+     "root": "gün",
+     "root_span": [
+      76,
+      79
+     ],
+     "lemma": "gün",
+     "pos": "noun",
+     "vocab_id": "gün#1"
+    },
+    {
+     "id": 12,
+     "text": "sonra",
+     "start": 80,
+     "end": 85,
+     "root": "sonra",
+     "root_span": [
+      80,
+      85
+     ],
+     "lemma": "sonra",
+     "pos": "postposition",
+     "vocab_id": "sonra#1"
+    },
+    {
+     "id": 13,
+     "text": "perişan",
+     "start": 86,
+     "end": 93,
+     "root": "perişan",
+     "root_span": [
+      86,
+      93
+     ],
+     "lemma": "perişan",
+     "pos": "adjective",
+     "vocab_id": "perişan#1"
+    },
+    {
+     "id": 14,
+     "text": "eve",
+     "start": 95,
+     "end": 98,
+     "root": "ev",
+     "root_span": [
+      95,
+      97
+     ],
+     "lemma": "ev",
+     "pos": "noun",
+     "vocab_id": "ev#1"
+    },
+    {
+     "id": 15,
+     "text": "dönmüştü",
+     "start": 99,
+     "end": 107,
+     "root": "dön",
+     "root_span": [
+      99,
+      102
+     ],
+     "lemma": "dönmek",
+     "pos": "verb",
+     "vocab_id": "dönmek#1"
+    }
+   ],
+   "translation": "в прошлом году он увязался за одной польской девушкой доехал до Польши через десять дней, печальный, вернулся домой",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "в",
+     "start": 0,
+     "end": 1
+    },
+    {
+     "id": 1,
+     "text": "прошлом",
+     "start": 2,
+     "end": 9
+    },
+    {
+     "id": 2,
+     "text": "году",
+     "start": 10,
+     "end": 14
+    },
+    {
+     "id": 3,
+     "text": "он",
+     "start": 15,
+     "end": 17
+    },
+    {
+     "id": 4,
+     "text": "увязался",
+     "start": 18,
+     "end": 26
+    },
+    {
+     "id": 5,
+     "text": "за",
+     "start": 27,
+     "end": 29
+    },
+    {
+     "id": 6,
+     "text": "одной",
+     "start": 30,
+     "end": 35
+    },
+    {
+     "id": 7,
+     "text": "польской",
+     "start": 36,
+     "end": 44
+    },
+    {
+     "id": 8,
+     "text": "девушкой",
+     "start": 45,
+     "end": 53
+    },
+    {
+     "id": 9,
+     "text": "доехал",
+     "start": 54,
+     "end": 60
+    },
+    {
+     "id": 10,
+     "text": "до",
+     "start": 61,
+     "end": 63
+    },
+    {
+     "id": 11,
+     "text": "Польши",
+     "start": 64,
+     "end": 70
+    },
+    {
+     "id": 12,
+     "text": "через",
+     "start": 71,
+     "end": 76
+    },
+    {
+     "id": 13,
+     "text": "десять",
+     "start": 77,
+     "end": 83
+    },
+    {
+     "id": 14,
+     "text": "дней",
+     "start": 84,
+     "end": 88
+    },
+    {
+     "id": 15,
+     "text": "печальный",
+     "start": 90,
+     "end": 99
+    },
+    {
+     "id": 16,
+     "text": "вернулся",
+     "start": 101,
+     "end": 109
+    },
+    {
+     "id": 17,
+     "text": "домой",
+     "start": 110,
+     "end": 115
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      1
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      0,
+      2
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      6
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      7
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      4
+     ],
+     "tgt": [
+      8
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      5,
+      6
+     ],
+     "tgt": [
+      3,
+      4,
+      5
+     ],
+     "note": "Peşine takılmak — «увязаться за кем-либо», буквально «прикрепиться позади»."
+    },
+    {
+     "tr": [
+      7
+     ],
+     "tgt": [
+      11
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      8
+     ],
+     "tgt": [
+      10
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      9
+     ],
+     "tgt": [
+      9
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      10
+     ],
+     "tgt": [
+      13
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      11
+     ],
+     "tgt": [
+      14
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      12
+     ],
+     "tgt": [
+      12
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      13
+     ],
+     "tgt": [
+      15
+     ],
+     "note": "Perişan — «измученный», «в плачевном состоянии»."
+    },
+    {
+     "tr": [
+      14
+     ],
+     "tgt": [
+      17
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      15
+     ],
+     "tgt": [
+      16
+     ],
+     "note": null
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "participles",
+     "word_ids": [
+      0
+     ],
+     "form": "-en"
+    },
+    {
+     "topic_id": "suffixes_li_and_siz",
+     "word_ids": [
+      3
+     ],
+     "form": "-lı"
+    },
+    {
+     "topic_id": "genitive_case",
+     "word_ids": [
+      4
+     ],
+     "form": "-ın"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      5
+     ],
+     "form": "-i"
+    },
+    {
+     "topic_id": "dative_case",
+     "word_ids": [
+      5
+     ],
+     "form": "-ne"
+    },
+    {
+     "topic_id": "postpositions_of_place",
+     "word_ids": [
+      4,
+      5
+     ],
+     "form": "-ın peşine"
+    },
+    {
+     "topic_id": "passive_voice",
+     "word_ids": [
+      6
+     ],
+     "form": "-ıl"
+    },
+    {
+     "topic_id": "reported_past_tense",
+     "word_ids": [
+      6
+     ],
+     "form": "-mış"
+    },
+    {
+     "topic_id": "dative_case",
+     "word_ids": [
+      7
+     ],
+     "form": "-ya"
+    },
+    {
+     "topic_id": "reported_past_tense",
+     "word_ids": [
+      9
+     ],
+     "form": "-miş"
+    },
+    {
+     "topic_id": "numerals",
+     "word_ids": [
+      10,
+      11
+     ],
+     "form": "on gün"
+    },
+    {
+     "topic_id": "dative_case",
+     "word_ids": [
+      14
+     ],
+     "form": "-e"
+    },
+    {
+     "topic_id": "past_perfect_tense",
+     "word_ids": [
+      15
+     ],
+     "form": "-müştü"
+    }
+   ],
+   "comments": [
+    {
+     "word_ids": [
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "text": "peşine takılmak — увязаться за кем-то",
+     "source": "book"
+    }
+   ],
+   "book_chunks": [
+    {
+     "word_ids": [
+      0,
+      1
+     ],
+     "text": "в прошлом году"
+    },
+    {
+     "word_ids": [
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "text": "он увязался за одной польской девушкой"
+    },
+    {
+     "word_ids": [
+      7,
+      8,
+      9
+     ],
+     "text": "доехал до Польши"
+    },
+    {
+     "word_ids": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ],
+     "text": "через десять дней, печальный, вернулся домой"
+    }
+   ]
+  }
+ ]
+}

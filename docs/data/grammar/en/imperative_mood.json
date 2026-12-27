@@ -1,0 +1,256 @@
+{
+ "topic_id": "imperative_mood",
+ "language": "en",
+ "topic_name": "Imperative mood",
+ "topic_name_tr": "Emir kipi",
+ "level": "A1",
+ "lessons": [
+  5
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders5"
+ ],
+ "description": "The imperative expresses commands, requests, advice and wishes addressed to 'you', or about a third person ('let him...').",
+ "rules": [
+  {
+   "title": "Finding the stem",
+   "explanation": "Dictionaries give verbs in the infinitive ending in -mak or -mek. Remove it to get the stem. A Turkish infinitive has no perfective/imperfective distinction.",
+   "pattern": "infinitive − mAk = stem",
+   "table": null,
+   "examples": [
+    {
+     "tr": "gelmek → gel",
+     "translation": "to come → stem 'come'"
+    },
+    {
+     "tr": "okumak → oku",
+     "translation": "to read → stem 'read'"
+    }
+   ]
+  },
+  {
+   "title": "Affirmative forms",
+   "explanation": "The bare stem is the informal singular command. There are no imperative forms for 'I' and 'we' (the optative is used instead). For siz there is a neutral form -(y)In and a more formal, official one -(y)InIz.",
+   "pattern": "stem (+ sIn / (y)In / (y)InIz / sInlAr)",
+   "table": {
+    "headers": [
+     "Person",
+     "Suffix",
+     "konuş",
+     "oku",
+     "gel",
+     "gör"
+    ],
+    "rows": [
+     [
+      "sen",
+      "—",
+      "konuş",
+      "oku",
+      "gel",
+      "gör"
+     ],
+     [
+      "o",
+      "-sın / -sin / -sun / -sün",
+      "konuşsun",
+      "okusun",
+      "gelsin",
+      "görsün"
+     ],
+     [
+      "siz",
+      "-(y)ın / -(y)in / -(y)un / -(y)ün",
+      "konuşun",
+      "okuyun",
+      "gelin",
+      "görün"
+     ],
+     [
+      "siz (formal)",
+      "-(y)ınız / -(y)iniz / -(y)unuz / -(y)ünüz",
+      "konuşunuz",
+      "okuyunuz",
+      "geliniz",
+      "görünüz"
+     ],
+     [
+      "onlar",
+      "-sınlar / -sinler / -sunlar / -sünler",
+      "konuşsunlar",
+      "okusunlar",
+      "gelsinler",
+      "görsünler"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Buraya gel!",
+     "translation": "Come here!"
+    },
+    {
+     "tr": "Lütfen oturun.",
+     "translation": "Please sit down."
+    },
+    {
+     "tr": "Ali içeri girsin.",
+     "translation": "Let Ali come in."
+    }
+   ]
+  },
+  {
+   "title": "Stem changes",
+   "explanation": "Before the vowel endings of siz a buffer y follows a vowel stem. Git, et and tat change t to d. Ye and de give yiyin and deyin.",
+   "pattern": null,
+   "table": null,
+   "examples": [
+    {
+     "tr": "Bekleyin!",
+     "translation": "Wait!"
+    },
+    {
+     "tr": "Hemen gidin.",
+     "translation": "Go at once."
+    },
+    {
+     "tr": "Bana yardım edin.",
+     "translation": "Help me."
+    },
+    {
+     "tr": "Afiyetle yiyin.",
+     "translation": "Enjoy your meal."
+    }
+   ]
+  },
+  {
+   "title": "Negative forms",
+   "explanation": "Put -mA after the stem, before the person ending. Only a/e harmony applies to -mA, so the endings have two variants each.",
+   "pattern": "stem + mA + (sIn / yIn / yInIz / sInlAr)",
+   "table": {
+    "headers": [
+     "Person",
+     "okumak",
+     "beklemek"
+    ],
+    "rows": [
+     [
+      "sen",
+      "okuma",
+      "bekleme"
+     ],
+     [
+      "o",
+      "okumasın",
+      "beklemesin"
+     ],
+     [
+      "siz",
+      "okumayın",
+      "beklemeyin"
+     ],
+     [
+      "siz (formal)",
+      "okumayınız",
+      "beklemeyiniz"
+     ],
+     [
+      "onlar",
+      "okumasınlar",
+      "beklemesinler"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Sigara içmeyin.",
+     "translation": "Don't smoke."
+    },
+    {
+     "tr": "Beni bekleme.",
+     "translation": "Don't wait for me."
+    },
+    {
+     "tr": "Kimse dışarı çıkmasın.",
+     "translation": "Nobody is to go outside."
+    }
+   ]
+  },
+  {
+   "title": "Questions (3rd person only)",
+   "explanation": "A question with mi asks whether someone should do something. It exists for the 3rd person only.",
+   "pattern": "stem + (mA) + sIn(lAr) + mI?",
+   "table": {
+    "headers": [
+     "Form",
+     "o",
+     "onlar"
+    ],
+    "rows": [
+     [
+      "Affirmative",
+      "okusun mu?",
+      "okusunlar mı?"
+     ],
+     [
+      "Negative",
+      "okumasın mı?",
+      "okumasınlar mı?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Çocuk uyusun mu?",
+     "translation": "Should the child sleep?"
+    },
+    {
+     "tr": "Onlar gelmesinler mi?",
+     "translation": "Shouldn't they come?"
+    }
+   ]
+  },
+  {
+   "title": "Softening a command",
+   "explanation": "Add lütfen (please). The colloquial -sAnA / -sAnIzA adds urging or impatience among familiar people.",
+   "pattern": "lütfen + imperative / stem + sAnA",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Lütfen tekrarlayın.",
+     "translation": "Please repeat."
+    },
+    {
+     "tr": "Baksana!",
+     "translation": "Look here, will you!"
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "Kolay gelsin, geçmiş olsun and similar set phrases use the 3rd person imperative as a wish.",
+  "'Let me / let's' is expressed by the optative: gideyim, gidelim."
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "okuun",
+   "correct": "okuyun",
+   "explanation": "A buffer y is needed."
+  },
+  {
+   "wrong": "gitin",
+   "correct": "gidin",
+   "explanation": "t changes to d before a vowel."
+  },
+  {
+   "wrong": "okumaın",
+   "correct": "okumayın",
+   "explanation": "The negative -mA also needs y."
+  },
+  {
+   "wrong": "Siz gel.",
+   "correct": "Siz gelin.",
+   "explanation": "Siz needs an ending."
+  }
+ ]
+}

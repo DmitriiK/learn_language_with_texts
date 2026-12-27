@@ -156,3 +156,13 @@ Fields of each sentence:
 | `grammar` | `{topic_id, word_ids, form}`; `topic_id` matches `grammer_rules/<topic_id>_<lang>.json` |
 | `comments` | `{word_ids, text, source}`; `source` is `book` or `model` |
 | `issues` | present only when something needs a manual look |
+
+## Reader site (GitHub Pages)
+
+```bash
+python -m src.book_pipeline.site            # site/ + data/output/ + grammer_rules/ -> docs/
+python -m http.server 8000 -d docs          # preview at http://localhost:8000
+```
+
+Edit the app in `site/`; `docs/` is generated and rebuilt from scratch. To publish, commit `docs/` and in the
+repository settings choose Pages → Deploy from a branch → the branch and `/docs`.

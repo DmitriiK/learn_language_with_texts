@@ -1,0 +1,1297 @@
+{
+ "book": "Ağlama gözlerim",
+ "source_language": "tr",
+ "language": "en",
+ "model": "gpt-6.1-terra",
+ "paragraph": 3,
+ "sentences": [
+  {
+   "id": "p0003.s01",
+   "paragraph": 3,
+   "section": 0,
+   "text": "Ama, Adriyano, otellerde çalışmaya başladıktan sonra, sanki huyunu değiştirmişti.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Ama",
+     "start": 0,
+     "end": 3,
+     "root": "Ama",
+     "root_span": [
+      0,
+      3
+     ],
+     "lemma": "ama",
+     "pos": "conjunction",
+     "vocab_id": "ama#1"
+    },
+    {
+     "id": 1,
+     "text": "Adriyano",
+     "start": 5,
+     "end": 13,
+     "root": "Adriyano",
+     "root_span": [
+      5,
+      13
+     ],
+     "lemma": "Adriyano",
+     "pos": "proper_noun",
+     "vocab_id": "adriyano#name#1"
+    },
+    {
+     "id": 2,
+     "text": "otellerde",
+     "start": 15,
+     "end": 24,
+     "root": "otel",
+     "root_span": [
+      15,
+      19
+     ],
+     "lemma": "otel",
+     "pos": "noun",
+     "vocab_id": "otel#1"
+    },
+    {
+     "id": 3,
+     "text": "çalışmaya",
+     "start": 25,
+     "end": 34,
+     "root": "çalış",
+     "root_span": [
+      25,
+      30
+     ],
+     "lemma": "çalışmak",
+     "pos": "verb",
+     "vocab_id": "çalışmak#1"
+    },
+    {
+     "id": 4,
+     "text": "başladıktan",
+     "start": 35,
+     "end": 46,
+     "root": "baş",
+     "root_span": [
+      35,
+      38
+     ],
+     "lemma": "başlamak",
+     "pos": "verb",
+     "vocab_id": "başlamak#1"
+    },
+    {
+     "id": 5,
+     "text": "sonra",
+     "start": 47,
+     "end": 52,
+     "root": "sonra",
+     "root_span": [
+      47,
+      52
+     ],
+     "lemma": "sonra",
+     "pos": "postposition",
+     "vocab_id": "sonra#1"
+    },
+    {
+     "id": 6,
+     "text": "sanki",
+     "start": 54,
+     "end": 59,
+     "root": "sanki",
+     "root_span": [
+      54,
+      59
+     ],
+     "lemma": "sanki",
+     "pos": "conjunction",
+     "vocab_id": "sanki#1"
+    },
+    {
+     "id": 7,
+     "text": "huyunu",
+     "start": 60,
+     "end": 66,
+     "root": "huy",
+     "root_span": [
+      60,
+      63
+     ],
+     "lemma": "huy",
+     "pos": "noun",
+     "vocab_id": "huy#1"
+    },
+    {
+     "id": 8,
+     "text": "değiştirmişti",
+     "start": 67,
+     "end": 80,
+     "root": "değiş",
+     "root_span": [
+      67,
+      72
+     ],
+     "lemma": "değiştirmek",
+     "pos": "verb",
+     "vocab_id": "değiştirmek#1"
+    }
+   ],
+   "translation": "But after Adriyano began working in hotels, it was as if he had changed his character.",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "But",
+     "start": 0,
+     "end": 3
+    },
+    {
+     "id": 1,
+     "text": "after",
+     "start": 4,
+     "end": 9
+    },
+    {
+     "id": 2,
+     "text": "Adriyano",
+     "start": 10,
+     "end": 18
+    },
+    {
+     "id": 3,
+     "text": "began",
+     "start": 19,
+     "end": 24
+    },
+    {
+     "id": 4,
+     "text": "working",
+     "start": 25,
+     "end": 32
+    },
+    {
+     "id": 5,
+     "text": "in",
+     "start": 33,
+     "end": 35
+    },
+    {
+     "id": 6,
+     "text": "hotels",
+     "start": 36,
+     "end": 42
+    },
+    {
+     "id": 7,
+     "text": "it",
+     "start": 44,
+     "end": 46
+    },
+    {
+     "id": 8,
+     "text": "was",
+     "start": 47,
+     "end": 50
+    },
+    {
+     "id": 9,
+     "text": "as",
+     "start": 51,
+     "end": 53
+    },
+    {
+     "id": 10,
+     "text": "if",
+     "start": 54,
+     "end": 56
+    },
+    {
+     "id": 11,
+     "text": "he",
+     "start": 57,
+     "end": 59
+    },
+    {
+     "id": 12,
+     "text": "had",
+     "start": 60,
+     "end": 63
+    },
+    {
+     "id": 13,
+     "text": "changed",
+     "start": 64,
+     "end": 71
+    },
+    {
+     "id": 14,
+     "text": "his",
+     "start": 72,
+     "end": 75
+    },
+    {
+     "id": 15,
+     "text": "character",
+     "start": 76,
+     "end": 85
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      0
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      2
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      5,
+      6
+     ],
+     "note": "The suffix -de means 'in'."
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      4
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      4,
+      5
+     ],
+     "tgt": [
+      1,
+      3
+     ],
+     "note": "Başladıktan sonra means 'after beginning'."
+    },
+    {
+     "tr": [
+      6
+     ],
+     "tgt": [
+      7,
+      8,
+      9,
+      10
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      7
+     ],
+     "tgt": [
+      14,
+      15
+     ],
+     "note": "The suffix marks 'his'."
+    },
+    {
+     "tr": [
+      8
+     ],
+     "tgt": [
+      11,
+      12,
+      13
+     ],
+     "note": null
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "plural_suffix",
+     "word_ids": [
+      2
+     ],
+     "form": "-ler"
+    },
+    {
+     "topic_id": "locative_case",
+     "word_ids": [
+      2
+     ],
+     "form": "-de"
+    },
+    {
+     "topic_id": "verbal_nouns",
+     "word_ids": [
+      3
+     ],
+     "form": "-ma"
+    },
+    {
+     "topic_id": "dative_case",
+     "word_ids": [
+      3
+     ],
+     "form": "-ya"
+    },
+    {
+     "topic_id": "converbs_of_time",
+     "word_ids": [
+      4,
+      5
+     ],
+     "form": "-dıktan sonra"
+    },
+    {
+     "topic_id": "derivational_suffixes_from_nouns",
+     "word_ids": [
+      4
+     ],
+     "form": "-la"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      7
+     ],
+     "form": "-u"
+    },
+    {
+     "topic_id": "accusative_case",
+     "word_ids": [
+      7
+     ],
+     "form": "-nu"
+    },
+    {
+     "topic_id": "causative_voice",
+     "word_ids": [
+      8
+     ],
+     "form": "-tir"
+    },
+    {
+     "topic_id": "past_perfect_tense",
+     "word_ids": [
+      8
+     ],
+     "form": "-mişti"
+    }
+   ],
+   "comments": []
+  },
+  {
+   "id": "p0003.s02",
+   "paragraph": 3,
+   "section": 0,
+   "text": "Her turizm mevsiminde birkaç defa yabancı bir kıza tutuluyor, oflayıp puflayarak, onlar olmadan yaşayamayacağını, bağıra çağıra söyleyerek, günlerce kendine işkence ediyordu.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Her",
+     "start": 0,
+     "end": 3,
+     "root": "Her",
+     "root_span": [
+      0,
+      3
+     ],
+     "lemma": "her",
+     "pos": "determiner",
+     "vocab_id": "her#1"
+    },
+    {
+     "id": 1,
+     "text": "turizm",
+     "start": 4,
+     "end": 10,
+     "root": "turizm",
+     "root_span": [
+      4,
+      10
+     ],
+     "lemma": "turizm",
+     "pos": "noun",
+     "vocab_id": "turizm#1"
+    },
+    {
+     "id": 2,
+     "text": "mevsiminde",
+     "start": 11,
+     "end": 21,
+     "root": "mevsim",
+     "root_span": [
+      11,
+      17
+     ],
+     "lemma": "mevsim",
+     "pos": "noun",
+     "vocab_id": "mevsim#1"
+    },
+    {
+     "id": 3,
+     "text": "birkaç",
+     "start": 22,
+     "end": 28,
+     "root": "birkaç",
+     "root_span": [
+      22,
+      28
+     ],
+     "lemma": "birkaç",
+     "pos": "determiner",
+     "vocab_id": "birkaç#1"
+    },
+    {
+     "id": 4,
+     "text": "defa",
+     "start": 29,
+     "end": 33,
+     "root": "defa",
+     "root_span": [
+      29,
+      33
+     ],
+     "lemma": "defa",
+     "pos": "noun",
+     "vocab_id": "defa#1"
+    },
+    {
+     "id": 5,
+     "text": "yabancı",
+     "start": 34,
+     "end": 41,
+     "root": "yabancı",
+     "root_span": [
+      34,
+      41
+     ],
+     "lemma": "yabancı",
+     "pos": "adjective",
+     "vocab_id": "yabancı#1"
+    },
+    {
+     "id": 6,
+     "text": "bir",
+     "start": 42,
+     "end": 45,
+     "root": "bir",
+     "root_span": [
+      42,
+      45
+     ],
+     "lemma": "bir",
+     "pos": "determiner",
+     "vocab_id": "bir#1"
+    },
+    {
+     "id": 7,
+     "text": "kıza",
+     "start": 46,
+     "end": 50,
+     "root": "kız",
+     "root_span": [
+      46,
+      49
+     ],
+     "lemma": "kız",
+     "pos": "noun",
+     "vocab_id": "kız#1"
+    },
+    {
+     "id": 8,
+     "text": "tutuluyor",
+     "start": 51,
+     "end": 60,
+     "root": "tut",
+     "root_span": [
+      51,
+      54
+     ],
+     "lemma": "tutulmak",
+     "pos": "verb",
+     "vocab_id": "tutulmak#1"
+    },
+    {
+     "id": 9,
+     "text": "oflayıp",
+     "start": 62,
+     "end": 69,
+     "root": "of",
+     "root_span": [
+      62,
+      64
+     ],
+     "lemma": "oflamak",
+     "pos": "verb",
+     "vocab_id": "oflamak#1"
+    },
+    {
+     "id": 10,
+     "text": "puflayarak",
+     "start": 70,
+     "end": 80,
+     "root": "puf",
+     "root_span": [
+      70,
+      73
+     ],
+     "lemma": "puflamak",
+     "pos": "verb",
+     "vocab_id": "puflamak#1"
+    },
+    {
+     "id": 11,
+     "text": "onlar",
+     "start": 82,
+     "end": 87,
+     "root": "on",
+     "root_span": [
+      82,
+      84
+     ],
+     "lemma": "o",
+     "pos": "pronoun",
+     "vocab_id": "o#1"
+    },
+    {
+     "id": 12,
+     "text": "olmadan",
+     "start": 88,
+     "end": 95,
+     "root": "ol",
+     "root_span": [
+      88,
+      90
+     ],
+     "lemma": "olmak",
+     "pos": "verb",
+     "vocab_id": "olmak#1"
+    },
+    {
+     "id": 13,
+     "text": "yaşayamayacağını",
+     "start": 96,
+     "end": 112,
+     "root": "yaşa",
+     "root_span": [
+      96,
+      100
+     ],
+     "lemma": "yaşamak",
+     "pos": "verb",
+     "vocab_id": "yaşamak#1"
+    },
+    {
+     "id": 14,
+     "text": "bağıra",
+     "start": 114,
+     "end": 120,
+     "root": "bağır",
+     "root_span": [
+      114,
+      119
+     ],
+     "lemma": "bağırmak",
+     "pos": "verb",
+     "vocab_id": "bağırmak#1"
+    },
+    {
+     "id": 15,
+     "text": "çağıra",
+     "start": 121,
+     "end": 127,
+     "root": "çağır",
+     "root_span": [
+      121,
+      126
+     ],
+     "lemma": "çağırmak",
+     "pos": "verb",
+     "vocab_id": "çağırmak#1"
+    },
+    {
+     "id": 16,
+     "text": "söyleyerek",
+     "start": 128,
+     "end": 138,
+     "root": "söy",
+     "root_span": [
+      128,
+      131
+     ],
+     "lemma": "söylemek",
+     "pos": "verb",
+     "vocab_id": "söylemek#1"
+    },
+    {
+     "id": 17,
+     "text": "günlerce",
+     "start": 140,
+     "end": 148,
+     "root": "gün",
+     "root_span": [
+      140,
+      143
+     ],
+     "lemma": "gün",
+     "pos": "noun",
+     "vocab_id": "gün#1"
+    },
+    {
+     "id": 18,
+     "text": "kendine",
+     "start": 149,
+     "end": 156,
+     "root": "kendi",
+     "root_span": [
+      149,
+      154
+     ],
+     "lemma": "kendi",
+     "pos": "pronoun",
+     "vocab_id": "kendi#1"
+    },
+    {
+     "id": 19,
+     "text": "işkence",
+     "start": 157,
+     "end": 164,
+     "root": "işkence",
+     "root_span": [
+      157,
+      164
+     ],
+     "lemma": "işkence",
+     "pos": "noun",
+     "vocab_id": "işkence#1"
+    },
+    {
+     "id": 20,
+     "text": "ediyordu",
+     "start": 165,
+     "end": 173,
+     "root": "ed",
+     "root_span": [
+      165,
+      167
+     ],
+     "lemma": "etmek",
+     "pos": "verb",
+     "vocab_id": "etmek#1"
+    }
+   ],
+   "translation": "Every tourist season, he fell in love with a foreign girl several times and tormented himself for days, sighing and moaning and shouting at the top of his lungs that he could not live without them.",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "Every",
+     "start": 0,
+     "end": 5
+    },
+    {
+     "id": 1,
+     "text": "tourist",
+     "start": 6,
+     "end": 13
+    },
+    {
+     "id": 2,
+     "text": "season",
+     "start": 14,
+     "end": 20
+    },
+    {
+     "id": 3,
+     "text": "he",
+     "start": 22,
+     "end": 24
+    },
+    {
+     "id": 4,
+     "text": "fell",
+     "start": 25,
+     "end": 29
+    },
+    {
+     "id": 5,
+     "text": "in",
+     "start": 30,
+     "end": 32
+    },
+    {
+     "id": 6,
+     "text": "love",
+     "start": 33,
+     "end": 37
+    },
+    {
+     "id": 7,
+     "text": "with",
+     "start": 38,
+     "end": 42
+    },
+    {
+     "id": 8,
+     "text": "a",
+     "start": 43,
+     "end": 44
+    },
+    {
+     "id": 9,
+     "text": "foreign",
+     "start": 45,
+     "end": 52
+    },
+    {
+     "id": 10,
+     "text": "girl",
+     "start": 53,
+     "end": 57
+    },
+    {
+     "id": 11,
+     "text": "several",
+     "start": 58,
+     "end": 65
+    },
+    {
+     "id": 12,
+     "text": "times",
+     "start": 66,
+     "end": 71
+    },
+    {
+     "id": 13,
+     "text": "and",
+     "start": 72,
+     "end": 75
+    },
+    {
+     "id": 14,
+     "text": "tormented",
+     "start": 76,
+     "end": 85
+    },
+    {
+     "id": 15,
+     "text": "himself",
+     "start": 86,
+     "end": 93
+    },
+    {
+     "id": 16,
+     "text": "for",
+     "start": 94,
+     "end": 97
+    },
+    {
+     "id": 17,
+     "text": "days",
+     "start": 98,
+     "end": 102
+    },
+    {
+     "id": 18,
+     "text": "sighing",
+     "start": 104,
+     "end": 111
+    },
+    {
+     "id": 19,
+     "text": "and",
+     "start": 112,
+     "end": 115
+    },
+    {
+     "id": 20,
+     "text": "moaning",
+     "start": 116,
+     "end": 123
+    },
+    {
+     "id": 21,
+     "text": "and",
+     "start": 124,
+     "end": 127
+    },
+    {
+     "id": 22,
+     "text": "shouting",
+     "start": 128,
+     "end": 136
+    },
+    {
+     "id": 23,
+     "text": "at",
+     "start": 137,
+     "end": 139
+    },
+    {
+     "id": 24,
+     "text": "the",
+     "start": 140,
+     "end": 143
+    },
+    {
+     "id": 25,
+     "text": "top",
+     "start": 144,
+     "end": 147
+    },
+    {
+     "id": 26,
+     "text": "of",
+     "start": 148,
+     "end": 150
+    },
+    {
+     "id": 27,
+     "text": "his",
+     "start": 151,
+     "end": 154
+    },
+    {
+     "id": 28,
+     "text": "lungs",
+     "start": 155,
+     "end": 160
+    },
+    {
+     "id": 29,
+     "text": "that",
+     "start": 161,
+     "end": 165
+    },
+    {
+     "id": 30,
+     "text": "he",
+     "start": 166,
+     "end": 168
+    },
+    {
+     "id": 31,
+     "text": "could",
+     "start": 169,
+     "end": 174
+    },
+    {
+     "id": 32,
+     "text": "not",
+     "start": 175,
+     "end": 178
+    },
+    {
+     "id": 33,
+     "text": "live",
+     "start": 179,
+     "end": 183
+    },
+    {
+     "id": 34,
+     "text": "without",
+     "start": 184,
+     "end": 191
+    },
+    {
+     "id": 35,
+     "text": "them",
+     "start": 192,
+     "end": 196
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      0
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      1
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      2
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      11
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      4
+     ],
+     "tgt": [
+      12
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      5
+     ],
+     "tgt": [
+      9
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      6
+     ],
+     "tgt": [
+      8
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      7
+     ],
+     "tgt": [
+      10
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      8
+     ],
+     "tgt": [
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "note": "Tutulmak means 'to fall in love with' here; the Turkish form describes a repeated past action."
+    },
+    {
+     "tr": [
+      9,
+      10
+     ],
+     "tgt": [
+      18,
+      19,
+      20
+     ],
+     "note": "Oflayıp puflayarak is a paired expression for sighing and moaning."
+    },
+    {
+     "tr": [
+      11
+     ],
+     "tgt": [
+      35
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      12
+     ],
+     "tgt": [
+      34
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      13
+     ],
+     "tgt": [
+      29,
+      30,
+      31,
+      32,
+      33
+     ],
+     "note": "The suffixes express inability and turn the verb into the content of what he says."
+    },
+    {
+     "tr": [
+      14,
+      15
+     ],
+     "tgt": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ],
+     "note": "Bağıra çağıra means 'at the top of one's lungs'."
+    },
+    {
+     "tr": [
+      16
+     ],
+     "tgt": [
+      21,
+      22
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      17
+     ],
+     "tgt": [
+      16,
+      17
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      18
+     ],
+     "tgt": [
+      15
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      19,
+      20
+     ],
+     "tgt": [
+      13,
+      14
+     ],
+     "note": "İşkence etmek literally means 'to inflict torture'."
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "indefinite_pronouns_and_adjectives",
+     "word_ids": [
+      0,
+      1,
+      2
+     ],
+     "form": "her"
+    },
+    {
+     "topic_id": "noun_compounds_izafet",
+     "word_ids": [
+      1,
+      2
+     ],
+     "form": "-i"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      2
+     ],
+     "form": "-i"
+    },
+    {
+     "topic_id": "locative_case",
+     "word_ids": [
+      2
+     ],
+     "form": "-nde"
+    },
+    {
+     "topic_id": "indefinite_pronouns_and_adjectives",
+     "word_ids": [
+      3,
+      4
+     ],
+     "form": "birkaç"
+    },
+    {
+     "topic_id": "dative_case",
+     "word_ids": [
+      7
+     ],
+     "form": "-a"
+    },
+    {
+     "topic_id": "passive_voice",
+     "word_ids": [
+      8
+     ],
+     "form": "-ul"
+    },
+    {
+     "topic_id": "present_continuous_tense",
+     "word_ids": [
+      8
+     ],
+     "form": "-uyor"
+    },
+    {
+     "topic_id": "converbs_of_manner",
+     "word_ids": [
+      9
+     ],
+     "form": "-yıp"
+    },
+    {
+     "topic_id": "converbs_of_manner",
+     "word_ids": [
+      10
+     ],
+     "form": "-arak"
+    },
+    {
+     "topic_id": "plural_suffix",
+     "word_ids": [
+      11
+     ],
+     "form": "-lar"
+    },
+    {
+     "topic_id": "converbs_of_manner",
+     "word_ids": [
+      12
+     ],
+     "form": "-madan"
+    },
+    {
+     "topic_id": "ability_and_possibility",
+     "word_ids": [
+      13
+     ],
+     "form": "-yama"
+    },
+    {
+     "topic_id": "participles",
+     "word_ids": [
+      13
+     ],
+     "form": "-yacağı"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      13
+     ],
+     "form": "-ı"
+    },
+    {
+     "topic_id": "accusative_case",
+     "word_ids": [
+      13
+     ],
+     "form": "-nı"
+    },
+    {
+     "topic_id": "consonant_changes",
+     "word_ids": [
+      13
+     ],
+     "form": "k → ğ"
+    },
+    {
+     "topic_id": "reduplication",
+     "word_ids": [
+      14,
+      15
+     ],
+     "form": "-a -a"
+    },
+    {
+     "topic_id": "converbs_of_manner",
+     "word_ids": [
+      16
+     ],
+     "form": "-yerek"
+    },
+    {
+     "topic_id": "plural_suffix",
+     "word_ids": [
+      17
+     ],
+     "form": "-ler"
+    },
+    {
+     "topic_id": "suffix_ca",
+     "word_ids": [
+      17
+     ],
+     "form": "-ce"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      18
+     ],
+     "form": "-i"
+    },
+    {
+     "topic_id": "dative_case",
+     "word_ids": [
+      18
+     ],
+     "form": "-ne"
+    },
+    {
+     "topic_id": "past_continuous_tense",
+     "word_ids": [
+      20
+     ],
+     "form": "-iyordu"
+    },
+    {
+     "topic_id": "consonant_changes",
+     "word_ids": [
+      20
+     ],
+     "form": "t → d"
+    }
+   ],
+   "comments": [
+    {
+     "word_ids": [
+      7,
+      11
+     ],
+     "text": "The sentence shifts from a singular girl to plural 'them', referring to the girls he falls for.",
+     "source": "model"
+    }
+   ]
+  }
+ ]
+}

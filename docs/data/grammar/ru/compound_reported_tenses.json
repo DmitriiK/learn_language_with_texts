@@ -1,0 +1,249 @@
+{
+ "topic_id": "compound_reported_tenses",
+ "language": "ru",
+ "topic_name": "Сложные пересказывательные времена",
+ "topic_name_tr": "Rivayet birleşik zamanları",
+ "level": "B2",
+ "lessons": [
+  27
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders27"
+ ],
+ "description": "Простое время (-yor, аорист, -(y)acak) в сочетании с -mış передаёт сведения, свидетелем которых говорящий не был: слухи, чужие слова или факт, обнаруженный задним числом («говорят, якобы, оказывается»).",
+ "rules": [
+  {
+   "title": "Пересказывательное настоящее: -(ı)yormuş",
+   "explanation": "Действие, происходящее сейчас (или нынешняя привычка), о котором говорящий знает от других или только что узнал. После -mış идут личные окончания.",
+   "pattern": "основа + (ı)yor + muş + лицо",
+   "table": {
+    "headers": [
+     "Лицо",
+     "Утверждение",
+     "Отрицание",
+     "Вопрос"
+    ],
+    "rows": [
+     [
+      "ben",
+      "ağlıyormuşum",
+      "ağlamıyormuşum",
+      "ağlıyor muymuşum?"
+     ],
+     [
+      "sen",
+      "ağlıyormuşsun",
+      "ağlamıyormuşsun",
+      "ağlıyor muymuşsun?"
+     ],
+     [
+      "o",
+      "ağlıyormuş",
+      "ağlamıyormuş",
+      "ağlıyor muymuş?"
+     ],
+     [
+      "biz",
+      "ağlıyormuşuz",
+      "ağlamıyormuşuz",
+      "ağlıyor muymuşuz?"
+     ],
+     [
+      "siz",
+      "ağlıyormuşsunuz",
+      "ağlamıyormuşsunuz",
+      "ağlıyor muymuşsunuz?"
+     ],
+     [
+      "onlar",
+      "ağlıyorlarmış",
+      "ağlamıyorlarmış",
+      "ağlıyorlar mıymış?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Uyurken horluyormuşum.",
+     "translation": "Оказывается, я храплю во сне."
+    },
+    {
+     "tr": "Doğduğu şehri hiç özlemiyormuş.",
+     "translation": "Говорят, он совсем не скучает по родному городу."
+    },
+    {
+     "tr": "Sen uykunda konuşuyor muymuşsun?",
+     "translation": "Это правда, что ты разговариваешь во сне?"
+    }
+   ]
+  },
+  {
+   "title": "Пересказывательный аорист: -(a/ı)rmış",
+   "explanation": "Привычки, способности и постоянные свойства, о которых известно с чужих слов, в том числе о собственном детстве, которое не помнишь. Отрицание — -maz + mış.",
+   "pattern": "основа + (a/ı)r / maz + mış + лицо",
+   "table": {
+    "headers": [
+     "Лицо",
+     "Утверждение",
+     "Отрицание",
+     "Вопрос"
+    ],
+    "rows": [
+     [
+      "ben",
+      "konuşurmuşum",
+      "konuşmazmışım",
+      "konuşur muymuşum?"
+     ],
+     [
+      "sen",
+      "konuşurmuşsun",
+      "konuşmazmışsın",
+      "konuşur muymuşsun?"
+     ],
+     [
+      "o",
+      "konuşurmuş",
+      "konuşmazmış",
+      "konuşur muymuş?"
+     ],
+     [
+      "biz",
+      "konuşurmuşuz",
+      "konuşmazmışız",
+      "konuşur muymuşuz?"
+     ],
+     [
+      "siz",
+      "konuşurmuşsunuz",
+      "konuşmazmışsınız",
+      "konuşur muymuşsunuz?"
+     ],
+     [
+      "onlar",
+      "konuşurlarmış",
+      "konuşmazlarmış",
+      "konuşurlar mıymış?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Çocukken gördüğüm her oyuncağı istermişim.",
+     "translation": "Говорят, в детстве я просил каждую игрушку, какую видел."
+    },
+    {
+     "tr": "Duyduğuma göre sen hiç kopya çekmezmişsin.",
+     "translation": "Я слышал, ты никогда не списываешь."
+    },
+    {
+     "tr": "Ayşe lisede gitar çalar mıymış?",
+     "translation": "Айше и правда играла в лицее на гитаре?"
+    }
+   ]
+  },
+  {
+   "title": "Пересказывательное будущее: -(y)acakmış",
+   "explanation": "Планы и прогнозы, известные с чужих слов.",
+   "pattern": "основа + (y)acak + mış + лицо",
+   "table": {
+    "headers": [
+     "Лицо",
+     "Утверждение",
+     "Отрицание",
+     "Вопрос"
+    ],
+    "rows": [
+     [
+      "ben",
+      "gidecekmişim",
+      "gitmeyecekmişim",
+      "gidecek miymişim?"
+     ],
+     [
+      "sen",
+      "gidecekmişsin",
+      "gitmeyecekmişsin",
+      "gidecek miymişsin?"
+     ],
+     [
+      "o",
+      "gidecekmiş",
+      "gitmeyecekmiş",
+      "gidecek miymiş?"
+     ],
+     [
+      "biz",
+      "gidecekmişiz",
+      "gitmeyecekmişiz",
+      "gidecek miymişiz?"
+     ],
+     [
+      "siz",
+      "gidecekmişsiniz",
+      "gitmeyecekmişsiniz",
+      "gidecek miymişsiniz?"
+     ],
+     [
+      "onlar",
+      "gideceklermiş",
+      "gitmeyeceklermiş",
+      "gidecekler miymiş?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Selma üniversiteyi bitirince doktor olacakmış.",
+     "translation": "Говорят, что после университета Сельма станет врачом."
+    },
+    {
+     "tr": "Ali ile Mehmet tatilde Uludağ'da kayak yapacaklarmış.",
+     "translation": "Говорят, Али и Мехмет будут на каникулах кататься на лыжах на Улудаге."
+    },
+    {
+     "tr": "Kemal ile Esra evlenecekler miymiş?",
+     "translation": "Правда, что Кемаль и Эсра поженятся?"
+    }
+   ]
+  },
+  {
+   "title": "Порядок аффиксов в вопросе и в 3-м лице множественного числа",
+   "explanation": "В вопросе частица mı стоит после формы времени и принимает -(y)mış и личное окончание: gidiyor muymuşsun. В 3-м лице множественного числа -lar обычно стоит перед -mış (gidiyorlarmış, gideceklermiş), а в вопросе — перед mı (gidiyorlar mıymış).",
+   "pattern": "V-время + mı + (y)mış + лицо",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Yarın sınav yok muymuş?",
+     "translation": "Говорят, завтра нет экзамена?"
+    },
+    {
+     "tr": "Onlar Ankara'ya taşınıyorlarmış.",
+     "translation": "Говорят, они переезжают в Анкару."
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "-mış выражает не только чужие слова, но и удивление только что замеченным: Sen ne güzel şarkı söylüyormuşsun!",
+  "Эти формы используются в рассказах и могут звучать с сомнением или иронией («якобы»).",
+  "gitmek, etmek: gidiyormuş, gidermiş, gidecekmiş."
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "gelecek mimiş",
+   "correct": "gelecek miymiş",
+   "explanation": "Вопросительная частица пишется отдельно, а -mış присоединяется к ней через y."
+  },
+  {
+   "wrong": "konuşmamışmış",
+   "correct": "konuşmazmış",
+   "explanation": "Для отрицательной привычки нужно -maz + mış; konuşmamışmış значило бы «якобы он не говорил»."
+  },
+  {
+   "wrong": "yapıyormışım",
+   "correct": "yapıyormuşum",
+   "explanation": "После -yor гармония всегда губная: -muş."
+  }
+ ]
+}

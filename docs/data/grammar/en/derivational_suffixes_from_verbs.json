@@ -1,0 +1,544 @@
+{
+ "topic_id": "derivational_suffixes_from_verbs",
+ "language": "en",
+ "topic_name": "Word-forming suffixes from verbs",
+ "topic_name_tr": "Fiilden türeten yapım ekleri",
+ "level": "B2",
+ "lessons": [
+  8,
+  11,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders8",
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders11",
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders20",
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders21",
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders22",
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders23",
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders24",
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders25"
+ ],
+ "description": "Suffixes that turn verb stems into nouns and adjectives: agents, results, tools, qualities and abstract ideas. Knowing them helps guess the meaning of new words.",
+ "rules": [
+  {
+   "title": "-(y)ıcı: doer and characteristic",
+   "explanation": "Names the person or thing that performs the action, or an adjective with that quality. Four-way harmony; buffer y after a vowel.",
+   "pattern": "verb stem + (y)ıcı/ici/ucu/ücü",
+   "table": {
+    "headers": [
+     "Verb",
+     "Derived word",
+     "Meaning"
+    ],
+    "rows": [
+     [
+      "satmak",
+      "satıcı",
+      "seller"
+     ],
+     [
+      "binmek",
+      "binici",
+      "rider"
+     ],
+     [
+      "dinlemek",
+      "dinleyici",
+      "listener"
+     ],
+     [
+      "almak",
+      "alıcı",
+      "buyer, receiver"
+     ],
+     [
+      "yüzmek",
+      "yüzücü",
+      "swimmer"
+     ],
+     [
+      "koşmak",
+      "koşucu",
+      "runner"
+     ],
+     [
+      "üzmek",
+      "üzücü",
+      "sad, upsetting"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Satıcı bize yardım etti.",
+     "translation": "The shop assistant helped us."
+    },
+    {
+     "tr": "Bu çok üzücü bir haber.",
+     "translation": "This is very sad news."
+    }
+   ]
+  },
+  {
+   "title": "-(ı)m: an action and its result",
+   "explanation": "A very productive suffix for names of processes and results. After a vowel only -m is added.",
+   "pattern": "verb stem + (ı/i/u/ü)m",
+   "table": {
+    "headers": [
+     "Verb",
+     "Derived word",
+     "Meaning"
+    ],
+    "rows": [
+     [
+      "bilmek",
+      "bilim",
+      "science"
+     ],
+     [
+      "durmak",
+      "durum",
+      "situation"
+     ],
+     [
+      "çizmek",
+      "çizim",
+      "drawing"
+     ],
+     [
+      "doğmak",
+      "doğum",
+      "birth"
+     ],
+     [
+      "ölmek",
+      "ölüm",
+      "death"
+     ],
+     [
+      "öğretmek",
+      "öğretim",
+      "teaching"
+     ],
+     [
+      "kurmak",
+      "kurum",
+      "institution"
+     ],
+     [
+      "anlamak",
+      "anlam",
+      "meaning"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Doğum günün kutlu olsun!",
+     "translation": "Happy birthday!"
+    },
+    {
+     "tr": "Bu kelimenin anlamı ne?",
+     "translation": "What is the meaning of this word?"
+    }
+   ]
+  },
+  {
+   "title": "-gın / -kın: a resulting state or quality",
+   "explanation": "Mostly adjectives, mainly from one-syllable stems. g becomes k after voiceless consonants; four-way harmony.",
+   "pattern": "verb stem + gın/gin/gun/gün (kın/kin/kun/kün)",
+   "table": {
+    "headers": [
+     "Verb",
+     "Derived word",
+     "Meaning"
+    ],
+    "rows": [
+     [
+      "kızmak",
+      "kızgın",
+      "angry"
+     ],
+     [
+      "bilmek",
+      "bilgin",
+      "scholar"
+     ],
+     [
+      "yormak",
+      "yorgun",
+      "tired"
+     ],
+     [
+      "üzmek",
+      "üzgün",
+      "sad"
+     ],
+     [
+      "bıkmak",
+      "bıkkın",
+      "fed up"
+     ],
+     [
+      "seçmek",
+      "seçkin",
+      "select, distinguished"
+     ],
+     [
+      "tutmak",
+      "tutkun",
+      "keen, infatuated"
+     ],
+     [
+      "düşmek",
+      "düşkün",
+      "devoted to; down on one's luck"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Bugün çok yorgunum.",
+     "translation": "I am very tired today."
+    },
+    {
+     "tr": "Bana kızgın mısın?",
+     "translation": "Are you angry with me?"
+    }
+   ]
+  },
+  {
+   "title": "-ı / -i / -u / -ü: thing or result",
+   "explanation": "Forms nouns, occasionally adjectives, with various meanings.",
+   "pattern": "verb stem + ı/i/u/ü",
+   "table": {
+    "headers": [
+     "Verb",
+     "Derived word",
+     "Meaning"
+    ],
+    "rows": [
+     [
+      "sormak",
+      "soru",
+      "question"
+     ],
+     [
+      "dizmek",
+      "dizi",
+      "row, series"
+     ],
+     [
+      "saymak",
+      "sayı",
+      "number"
+     ],
+     [
+      "gezmek",
+      "gezi",
+      "trip"
+     ],
+     [
+      "yazmak",
+      "yazı",
+      "writing, article"
+     ],
+     [
+      "örtmek",
+      "örtü",
+      "cover"
+     ],
+     [
+      "kokmak",
+      "koku",
+      "smell"
+     ],
+     [
+      "dolmak",
+      "dolu",
+      "full"
+     ],
+     [
+      "batmak",
+      "batı",
+      "west"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Bir soru sorabilir miyim?",
+     "translation": "May I ask a question?"
+    },
+    {
+     "tr": "Bardak süt dolu.",
+     "translation": "The glass is full of milk."
+    }
+   ]
+  },
+  {
+   "title": "-gan / -kan: a constant trait",
+   "explanation": "Adjectives for a tendency that shows itself all the time, mostly from stems of two syllables. Variants: -gan/-gen, -kan/-ken.",
+   "pattern": "verb stem + gan/gen (kan/ken)",
+   "table": {
+    "headers": [
+     "Verb",
+     "Derived word",
+     "Meaning"
+    ],
+    "rows": [
+     [
+      "çalışmak",
+      "çalışkan",
+      "hard-working"
+     ],
+     [
+      "unutmak",
+      "unutkan",
+      "forgetful"
+     ],
+     [
+      "yapışmak",
+      "yapışkan",
+      "sticky"
+     ],
+     [
+      "çekinmek",
+      "çekingen",
+      "shy"
+     ],
+     [
+      "konuşmak",
+      "konuşkan",
+      "talkative"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Kardeşim çok çalışkan bir öğrenci.",
+     "translation": "My brother is a very hard-working student."
+    },
+    {
+     "tr": "Yaşlandıkça unutkan oldu.",
+     "translation": "He became forgetful as he grew older."
+    }
+   ]
+  },
+  {
+   "title": "-gı / -kı: tools and abstract nouns",
+   "explanation": "Eight variants: -gı/-gi/-gu/-gü and -kı/-ki/-ku/-kü after voiceless consonants.",
+   "pattern": "verb stem + gı/gi/gu/gü (kı/ki/ku/kü)",
+   "table": {
+    "headers": [
+     "Verb",
+     "Derived word",
+     "Meaning"
+    ],
+    "rows": [
+     [
+      "bilmek",
+      "bilgi",
+      "knowledge, information"
+     ],
+     [
+      "çalmak",
+      "çalgı",
+      "musical instrument"
+     ],
+     [
+      "bitmek",
+      "bitki",
+      "plant"
+     ],
+     [
+      "basmak",
+      "baskı",
+      "printing; pressure"
+     ],
+     [
+      "saymak",
+      "saygı",
+      "respect"
+     ],
+     [
+      "sevmek",
+      "sevgi",
+      "love"
+     ],
+     [
+      "duymak",
+      "duygu",
+      "feeling"
+     ],
+     [
+      "asmak",
+      "askı",
+      "hanger"
+     ],
+     [
+      "silmek",
+      "silgi",
+      "eraser"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Büyüklere saygı göstermeliyiz.",
+     "translation": "We must show respect to our elders."
+    },
+    {
+     "tr": "Silgini ödünç alabilir miyim?",
+     "translation": "May I borrow your eraser?"
+    }
+   ]
+  },
+  {
+   "title": "-ın / -in / -un / -ün: a few nouns",
+   "explanation": "A not very productive suffix.",
+   "pattern": "verb stem + ın/in/un/ün",
+   "table": {
+    "headers": [
+     "Verb",
+     "Derived word",
+     "Meaning"
+    ],
+    "rows": [
+     [
+      "sormak",
+      "sorun",
+      "problem"
+     ],
+     [
+      "basmak",
+      "basın",
+      "the press"
+     ],
+     [
+      "tütmek",
+      "tütün",
+      "tobacco"
+     ],
+     [
+      "gelmek",
+      "gelin",
+      "bride, daughter-in-law"
+     ],
+     [
+      "yığmak",
+      "yığın",
+      "heap"
+     ],
+     [
+      "saymak",
+      "sayın",
+      "dear, esteemed"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Hiç sorun değil.",
+     "translation": "It's no problem at all."
+    },
+    {
+     "tr": "Sayın yolcular, lütfen dikkat!",
+     "translation": "Dear passengers, your attention please!"
+    }
+   ]
+  },
+  {
+   "title": "-k / -(ı)k: result and state",
+   "explanation": "Vowel stems take -k; consonant stems take -ık, -ik, -uk, -ük. The result is a noun or an adjective describing a state.",
+   "pattern": "vowel stem + k | consonant stem + ık/ik/uk/ük",
+   "table": {
+    "headers": [
+     "Verb",
+     "Derived word",
+     "Meaning"
+    ],
+    "rows": [
+     [
+      "istemek",
+      "istek",
+      "wish"
+     ],
+     [
+      "dilemek",
+      "dilek",
+      "wish, request"
+     ],
+     [
+      "bozmak",
+      "bozuk",
+      "broken"
+     ],
+     [
+      "yanmak",
+      "yanık",
+      "burnt; a burn"
+     ],
+     [
+      "karışmak",
+      "karışık",
+      "mixed, confused"
+     ],
+     [
+      "boğmak",
+      "boğuk",
+      "muffled, hoarse"
+     ],
+     [
+      "yıkmak",
+      "yıkık",
+      "ruined"
+     ],
+     [
+      "açmak",
+      "açık",
+      "open"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Telefonum bozuk.",
+     "translation": "My phone is broken."
+    },
+    {
+     "tr": "Pencere açık kalmış.",
+     "translation": "The window has been left open."
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "Final k of the derived word becomes ğ before a vowel: istek → isteği, açık → açığı.",
+  "These suffixes cannot be freely added to any verb; check the word in a dictionary.",
+  "Some derived words have drifted far from the verb: gelin (bride), batı (west)."
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "yorgan adam",
+   "correct": "yorgun adam",
+   "explanation": "\"Tired\" is yorgun; yorgan means a quilt."
+  },
+  {
+   "wrong": "unutgan",
+   "correct": "unutkan",
+   "explanation": "After a voiceless consonant the suffix begins with k."
+  },
+  {
+   "wrong": "dinleici",
+   "correct": "dinleyici",
+   "explanation": "A buffer y is needed after a vowel."
+  }
+ ]
+}

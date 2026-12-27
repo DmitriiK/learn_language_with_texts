@@ -1,0 +1,144 @@
+{
+ "topic_id": "plural_suffix",
+ "language": "en",
+ "topic_name": "Plural suffix -lar / -ler",
+ "topic_name_tr": "Çoğul eki",
+ "level": "A1",
+ "lessons": [
+  2
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders2"
+ ],
+ "description": "The plural is formed with -lar or -ler, chosen by vowel harmony. It is used less than the English plural: not after numbers or quantity words.",
+ "rules": [
+  {
+   "title": "Formation",
+   "explanation": "Add -lar if the last vowel is a, ı, o, u, and -ler if it is e, i, ö, ü. The suffix starts with a consonant, so the word itself does not change.",
+   "pattern": "noun + lar / ler",
+   "table": {
+    "headers": [
+     "Last vowel",
+     "Suffix",
+     "Examples"
+    ],
+    "rows": [
+     [
+      "a, ı, o, u",
+      "-lar",
+      "masalar, kapılar, okullar, kuzular"
+     ],
+     [
+      "e, i, ö, ü",
+      "-ler",
+      "çiçekler, şehirler, sözler, gözlükler"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "kitap → kitaplar",
+     "translation": "book → books"
+    },
+    {
+     "tr": "ağaç → ağaçlar",
+     "translation": "tree → trees"
+    },
+    {
+     "tr": "köpek → köpekler",
+     "translation": "dog → dogs"
+    }
+   ]
+  },
+  {
+   "title": "No plural after numbers and quantity words",
+   "explanation": "After a number or words like çok (many), az (few), birkaç (several), kaç (how many), her (every), the noun stays singular.",
+   "pattern": "number / quantity word + singular noun",
+   "table": null,
+   "examples": [
+    {
+     "tr": "iki elma",
+     "translation": "two apples"
+    },
+    {
+     "tr": "çok öğrenci",
+     "translation": "many students"
+    },
+    {
+     "tr": "Sınıfta kaç sandalye var?",
+     "translation": "How many chairs are in the classroom?"
+    }
+   ]
+  },
+  {
+   "title": "Order of suffixes",
+   "explanation": "The plural comes directly after the stem, before possessive, case and 'to be' endings.",
+   "pattern": "noun + plural + possessive + case",
+   "table": null,
+   "examples": [
+    {
+     "tr": "evlerimizde",
+     "translation": "in our houses"
+    },
+    {
+     "tr": "arkadaşlarından",
+     "translation": "from your friends"
+    }
+   ]
+  },
+  {
+   "title": "Singular with a general or indefinite meaning",
+   "explanation": "When speaking about something in general or about an unspecified quantity, Turkish often uses the singular.",
+   "pattern": null,
+   "table": null,
+   "examples": [
+    {
+     "tr": "Masada kitap var.",
+     "translation": "There is a book / are books on the table."
+    },
+    {
+     "tr": "Elma seviyorum.",
+     "translation": "I like apples."
+    }
+   ]
+  },
+  {
+   "title": "Families and politeness",
+   "explanation": "After a person's name the plural means 'the family of' or 'X and company' (written without an apostrophe). It is also used for respectful address to or about a person.",
+   "pattern": null,
+   "table": null,
+   "examples": [
+    {
+     "tr": "Bu akşam Ahmetlere gidiyoruz.",
+     "translation": "Tonight we are going to Ahmet's (family)."
+    },
+    {
+     "tr": "Müdür Bey geldiler.",
+     "translation": "The director has arrived (very formal)."
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "Some loanwords take -ler despite a back vowel: saatler, harfler, goller.",
+  "Some fixed names keep the plural after a number: Kırk Haramiler (the Forty Thieves).",
+  "With a 3rd person plural subject, the verb or predicate often stays singular, especially for things: Kitaplar masada."
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "iki elmalar",
+   "correct": "iki elma",
+   "explanation": "No plural after numbers."
+  },
+  {
+   "wrong": "çok insanlar var",
+   "correct": "çok insan var",
+   "explanation": "No plural after çok used as a quantity word."
+  },
+  {
+   "wrong": "güllar",
+   "correct": "güller",
+   "explanation": "Ü is a front vowel, so use -ler."
+  }
+ ]
+}

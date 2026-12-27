@@ -1,0 +1,297 @@
+{
+ "topic_id": "verbal_nouns",
+ "language": "en",
+ "topic_name": "Verbal nouns: -mak, -ma, -ış",
+ "topic_name_tr": "İsim-fiiller (mastar ekleri)",
+ "level": "B1",
+ "lessons": [
+  16
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders16"
+ ],
+ "description": "Verbal nouns name an action and behave like nouns: they can take plural, possessive and case suffixes. Turkish has three types: -mak / -mek, -ma / -me and -(y)ış.",
+ "rules": [
+  {
+   "title": "Three types",
+   "explanation": "-mak/-mek is the dictionary infinitive; -ma/-me is the 'short infinitive' that can be freely inflected; -(y)ış names the manner or a single instance of an action.",
+   "pattern": "verb stem + mak/mek | ma/me | (y)ış/(y)iş/(y)uş/(y)üş",
+   "table": {
+    "headers": [
+     "Verb",
+     "-mak/-mek",
+     "-ma/-me",
+     "-(y)ış"
+    ],
+    "rows": [
+     [
+      "oku-",
+      "okumak",
+      "okuma",
+      "okuyuş"
+     ],
+     [
+      "gel-",
+      "gelmek",
+      "gelme",
+      "geliş"
+     ],
+     [
+      "gül-",
+      "gülmek",
+      "gülme",
+      "gülüş"
+     ],
+     [
+      "yürü-",
+      "yürümek",
+      "yürüme",
+      "yürüyüş"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Yüzmek sağlığa iyidir.",
+     "translation": "Swimming is good for your health."
+    },
+    {
+     "tr": "Onun gülüşü çok güzel.",
+     "translation": "Her smile is very beautiful."
+    }
+   ]
+  },
+  {
+   "title": "-mak / -mek",
+   "explanation": "Used as subject or predicate and directly before verbs such as istemek. It takes locative and ablative (-makta, -maktan) but normally not accusative, dative, genitive or possessive suffixes.",
+   "pattern": "verb stem + mak/mek (+ istemek)",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Doktor olmak istiyorum.",
+     "translation": "I want to be a doctor."
+    },
+    {
+     "tr": "Artık sizi burada görmek istemiyorum.",
+     "translation": "I don't want to see you here any more."
+    }
+   ]
+  },
+  {
+   "title": "-ma / -me with case suffixes",
+   "explanation": "After -ma/-me a case suffix needs the buffer y before a vowel.",
+   "pattern": "verb stem + ma/me + case",
+   "table": {
+    "headers": [
+     "Case",
+     "çalışmak",
+     "gitmek"
+    ],
+    "rows": [
+     [
+      "Nominative",
+      "çalışma",
+      "gitme"
+     ],
+     [
+      "Accusative",
+      "çalışmayı",
+      "gitmeyi"
+     ],
+     [
+      "Dative",
+      "çalışmaya",
+      "gitmeye"
+     ],
+     [
+      "Locative",
+      "çalışmada",
+      "gitmede"
+     ],
+     [
+      "Ablative",
+      "çalışmadan",
+      "gitmeden"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Planlı çalışmayı severim.",
+     "translation": "I like working to a plan."
+    },
+    {
+     "tr": "Çalışmaya başlamadan önce plan yapmalısın.",
+     "translation": "Before starting to work you should make a plan."
+    }
+   ]
+  },
+  {
+   "title": "Which case does the main verb require?",
+   "explanation": "The verbal noun takes the case that the governing verb would require of any noun.",
+   "pattern": "-mayı / -maya / -maktan + verb",
+   "table": {
+    "headers": [
+     "Form",
+     "Typical verbs"
+    ],
+    "rows": [
+     [
+      "-mayı",
+      "sevmek, düşünmek, unutmak, bırakmak, öğrenmek"
+     ],
+     [
+      "-maya",
+      "başlamak, çalışmak, devam etmek, karar vermek"
+     ],
+     [
+      "-maktan / -madan",
+      "hoşlanmak, korkmak, vazgeçmek, bıkmak"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Ağlamayı bırak, çalışmaya başla.",
+     "translation": "Stop crying and start working."
+    },
+    {
+     "tr": "Tatilde Bursa'ya gitmeyi düşünüyorum.",
+     "translation": "I'm thinking of going to Bursa in the holidays."
+    },
+    {
+     "tr": "Yalnız kalmaktan korkuyor.",
+     "translation": "She is afraid of being alone."
+    }
+   ]
+  },
+  {
+   "title": "-ma / -me with possessive suffixes",
+   "explanation": "Possessive suffixes show who performs the action; the performer, if named, is in the genitive.",
+   "pattern": "(genitive) + verb stem + ma/me + possessive",
+   "table": {
+    "headers": [
+     "Person",
+     "okumak",
+     "gelmek"
+    ],
+    "rows": [
+     [
+      "benim",
+      "okumam",
+      "gelmem"
+     ],
+     [
+      "senin",
+      "okuman",
+      "gelmen"
+     ],
+     [
+      "onun",
+      "okuması",
+      "gelmesi"
+     ],
+     [
+      "bizim",
+      "okumamız",
+      "gelmemiz"
+     ],
+     [
+      "sizin",
+      "okumanız",
+      "gelmeniz"
+     ],
+     [
+      "onların",
+      "okumaları",
+      "gelmeleri"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Benim okumam iyi değil ama onun okuması mükemmel.",
+     "translation": "My reading isn't good, but hers is excellent."
+    },
+    {
+     "tr": "Öğretmenimizin ders anlatması çok ilgi çekici.",
+     "translation": "The way our teacher explains is very engaging."
+    }
+   ]
+  },
+  {
+   "title": "Wanting or asking someone to do something",
+   "explanation": "For English 'want someone to' (Russian 'want that...') use -ma/-me + possessive + accusative.",
+   "pattern": "verb stem + ma/me + possessive + (n)ı + istemek/söylemek",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Gelmeni istiyorum.",
+     "translation": "I want you to come."
+    },
+    {
+     "tr": "Annem odamı toplamamı söyledi.",
+     "translation": "My mother told me to tidy my room."
+    }
+   ]
+  },
+  {
+   "title": "-(y)ış",
+   "explanation": "Add -ış / -iş / -uş / -üş, with buffer y after a vowel. Many such words became ordinary nouns: giriş (entrance), çıkış (exit), dönüş (return), bakış (glance).",
+   "pattern": "verb stem + (y)ış/(y)iş/(y)uş/(y)üş",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Okulun girişi çok kalabalıktı.",
+     "translation": "The school entrance was very crowded."
+    },
+    {
+     "tr": "Dönüşte sana uğrarım.",
+     "translation": "I'll drop in on you on the way back."
+    }
+   ]
+  },
+  {
+   "title": "Negative verbal nouns",
+   "explanation": "Negate with -ma/-me before the suffix: -mamak, -mama, -mayış.",
+   "pattern": "verb stem + ma/me + mak | ma | yış",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Sigara içmemek en iyisi.",
+     "translation": "It is best not to smoke."
+    },
+    {
+     "tr": "Onun gelmemesi beni üzdü.",
+     "translation": "His not coming upset me."
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "Some -ma words are now concrete nouns: dondurma (ice cream), dolma (stuffed vegetables), kızartma (fried food), danışma (information desk).",
+  "The negative particle -ma and the noun suffix -ma differ in stress: GELme (don't come) vs gelME (coming)."
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "Yüzmek seviyorum.",
+   "correct": "Yüzmeyi seviyorum.",
+   "explanation": "sevmek takes an object in the accusative: -meyi."
+  },
+  {
+   "wrong": "Çalışmak başladım.",
+   "correct": "Çalışmaya başladım.",
+   "explanation": "başlamak requires the dative."
+  },
+  {
+   "wrong": "İstiyorum sen gel.",
+   "correct": "Gelmeni istiyorum.",
+   "explanation": "Use a verbal noun with a possessive suffix instead of a 'that' clause."
+  },
+  {
+   "wrong": "Her sabah yürüş yapıyorum.",
+   "correct": "Her sabah yürüyüş yapıyorum.",
+   "explanation": "After a vowel the suffix is -yüş."
+  }
+ ]
+}

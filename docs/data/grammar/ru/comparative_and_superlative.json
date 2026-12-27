@@ -1,0 +1,178 @@
+{
+ "topic_id": "comparative_and_superlative",
+ "language": "ru",
+ "topic_name": "Степени сравнения",
+ "topic_name_tr": "Karşılaştırma ve üstünlük (daha, en)",
+ "level": "A2",
+ "lessons": [
+  8
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders8"
+ ],
+ "description": "Прилагательные и наречия в турецком не меняют форму: сравнение строится с исходным падежом и словами daha (более) или az (менее), превосходная степень — со словом en (самый), равенство — с kadar.",
+ "rules": [
+  {
+   "title": "Сравнительная степень: -dan (daha) + прилагательное",
+   "explanation": "То, с чем сравнивают, стоит в исходном падеже. При нём слово daha необязательно и не означает «ещё».",
+   "pattern": "A + B-DAn + (daha) + adjective",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Uçak trenden hızlıdır.",
+     "translation": "Самолёт быстрее поезда."
+    },
+    {
+     "tr": "Uçak trenden daha hızlıdır.",
+     "translation": "Самолёт быстрее поезда."
+    },
+    {
+     "tr": "Ben senden on beş santim daha uzunum.",
+     "translation": "Я выше тебя на пятнадцать сантиметров."
+    }
+   ]
+  },
+  {
+   "title": "daha без объекта сравнения",
+   "explanation": "Если объект сравнения не назван, слово daha обязательно.",
+   "pattern": "daha + adjective / adverb",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Uçak daha hızlı.",
+     "translation": "Самолёт быстрее."
+    },
+    {
+     "tr": "Daha yavaş konuşun, lütfen.",
+     "translation": "Говорите, пожалуйста, медленнее."
+    }
+   ]
+  },
+  {
+   "title": "Усиление: çok daha",
+   "explanation": "çok daha — «гораздо, намного». daha da, daha bile — «ещё более».",
+   "pattern": "-DAn çok daha + adjective",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Uçak trenden çok daha hızlıdır.",
+     "translation": "Самолёт гораздо быстрее поезда."
+    },
+    {
+     "tr": "Bugün hava daha da soğuk.",
+     "translation": "Сегодня ещё холоднее."
+    }
+   ]
+  },
+  {
+   "title": "Меньшая степень: (daha) az",
+   "explanation": "az или daha az перед прилагательным означает «менее».",
+   "pattern": "-DAn (daha) az + adjective",
+   "table": null,
+   "examples": [
+    {
+     "tr": "O senden daha az çalışkandır.",
+     "translation": "Он менее старательный, чем ты."
+    },
+    {
+     "tr": "Bu araba daha az benzin yakıyor.",
+     "translation": "Эта машина расходует меньше бензина."
+    }
+   ]
+  },
+  {
+   "title": "Больше: daha çok / daha fazla",
+   "explanation": "С глаголами и существительными используют daha çok или daha fazla.",
+   "pattern": "daha çok / daha fazla + noun / verb",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Daha çok çalışmalısın.",
+     "translation": "Тебе нужно больше заниматься."
+    },
+    {
+     "tr": "Çayı kahveden daha çok severim.",
+     "translation": "Чай я люблю больше, чем кофе."
+    }
+   ]
+  },
+  {
+   "title": "Превосходная степень: en",
+   "explanation": "en ставится перед прилагательным или наречием. Группа, из которой выделяют, обычно стоит в местном или родительном падеже.",
+   "pattern": "(group-dA) en + adjective",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Bu en iyi ev.",
+     "translation": "Это лучший дом."
+    },
+    {
+     "tr": "En kalabalık şehir hangisi?",
+     "translation": "Какой город самый многолюдный?"
+    },
+    {
+     "tr": "Türkçeyi en iyi o biliyor.",
+     "translation": "Он лучше всех знает турецкий."
+    },
+    {
+     "tr": "Ahmet sınıfta en çalışkan öğrencidir.",
+     "translation": "Ахмет — самый старательный ученик в классе."
+    }
+   ]
+  },
+  {
+   "title": "«Один из самых», «больше всего»",
+   "explanation": "Полезные конструкции с en.",
+   "pattern": "en + adjective + noun-lArdAn biri; en çok / en az",
+   "table": null,
+   "examples": [
+    {
+     "tr": "İstanbul en güzel şehirlerden biri.",
+     "translation": "Стамбул — один из самых красивых городов."
+    },
+    {
+     "tr": "En çok hangi mevsimi seviyorsunuz?",
+     "translation": "Какое время года вы любите больше всего?"
+    }
+   ]
+  },
+  {
+   "title": "Равенство: kadar, gibi",
+   "explanation": "kadar — «такой же ... как», gibi — «как, подобно». Местоимения перед ними стоят в родительном падеже. Отрицание: kadar ... değil.",
+   "pattern": "B kadar + adjective",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Ali benim kadar uzun.",
+     "translation": "Али такой же высокий, как я."
+    },
+    {
+     "tr": "Tren uçak kadar hızlı değil.",
+     "translation": "Поезд не такой быстрый, как самолёт."
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "daha означает также «ещё не» (daha gelmedi) и «ещё один» (bir daha, bir çay daha).",
+  "Некоторые прилагательные имеют усилительные формы: bembeyaz, kıpkırmızı, masmavi.",
+  "yaşlı говорят о возрасте людей, eski — о старых предметах."
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "Uçak daha tren hızlı.",
+   "correct": "Uçak trenden daha hızlı.",
+   "explanation": "Объект сравнения стоит в исходном падеже перед daha."
+  },
+  {
+   "wrong": "en daha güzel",
+   "correct": "en güzel",
+   "explanation": "en и daha не сочетаются."
+  },
+  {
+   "wrong": "Sen kadar uzun.",
+   "correct": "Senin kadar uzun.",
+   "explanation": "Местоимения перед kadar стоят в родительном падеже."
+  }
+ ]
+}

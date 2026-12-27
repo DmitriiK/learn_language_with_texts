@@ -1,0 +1,286 @@
+{
+ "topic_id": "causative_voice",
+ "language": "en",
+ "topic_name": "Causative voice",
+ "topic_name_tr": "Ettirgen çatı",
+ "level": "B1",
+ "lessons": [
+  22
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders22"
+ ],
+ "description": "The causative means making, letting or having someone do something, or bringing about a change. Turkish expresses it with one verb formed by a suffix: ölmek \"die\" → öldürmek \"kill\".",
+ "rules": [
+  {
+   "title": "-dır / -tır: the most common suffix",
+   "explanation": "Used with most stems ending in a consonant, and with one-syllable vowel stems. The vowel follows four-way harmony; after a voiceless consonant (p, ç, t, k, f, h, s, ş) d becomes t.",
+   "pattern": "verb stem + dır/dir/dur/dür (tır/tir/tur/tür)",
+   "table": {
+    "headers": [
+     "Base verb",
+     "Causative",
+     "Meaning"
+    ],
+    "rows": [
+     [
+      "inanmak",
+      "inandırmak",
+      "to convince"
+     ],
+     [
+      "yemek",
+      "yedirmek",
+      "to feed"
+     ],
+     [
+      "iyileşmek",
+      "iyileştirmek",
+      "to heal, improve"
+     ],
+     [
+      "gülmek",
+      "güldürmek",
+      "to make laugh"
+     ],
+     [
+      "durmak",
+      "durdurmak",
+      "to stop (something)"
+     ],
+     [
+      "değişmek",
+      "değiştirmek",
+      "to change (something)"
+     ],
+     [
+      "yapmak",
+      "yaptırmak",
+      "to have done"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Bu film beni çok güldürdü.",
+     "translation": "This film made me laugh a lot."
+    },
+    {
+     "tr": "Polis arabayı durdurdu.",
+     "translation": "The police stopped the car."
+    }
+   ]
+  },
+  {
+   "title": "-t: polysyllabic stems ending in a vowel, r or l",
+   "explanation": "Stems of two or more syllables that end in a vowel, r or l simply add -t.",
+   "pattern": "stem (vowel / r / l) + t",
+   "table": {
+    "headers": [
+     "Base verb",
+     "Causative",
+     "Meaning"
+    ],
+    "rows": [
+     [
+      "beklemek",
+      "bekletmek",
+      "to keep waiting"
+     ],
+     [
+      "okumak",
+      "okutmak",
+      "to have read, to teach"
+     ],
+     [
+      "oturmak",
+      "oturtmak",
+      "to seat"
+     ],
+     [
+      "çıkarmak",
+      "çıkartmak",
+      "to have taken out"
+     ],
+     [
+      "düzelmek",
+      "düzeltmek",
+      "to correct, fix"
+     ],
+     [
+      "anlamak",
+      "anlatmak",
+      "to explain, tell"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Sizi çok beklettim, özür dilerim.",
+     "translation": "I'm sorry I kept you waiting so long."
+    },
+    {
+     "tr": "Öğretmen yanlışlarımı düzeltti.",
+     "translation": "The teacher corrected my mistakes."
+    }
+   ]
+  },
+  {
+   "title": "-ır / -ir / -ur / -ür and -ar / -er: a closed group",
+   "explanation": "A limited set of mostly one-syllable verbs takes these suffixes. They have to be memorised.",
+   "pattern": "stem + ır/ir/ur/ür | ar/er",
+   "table": {
+    "headers": [
+     "Base verb",
+     "Causative",
+     "Meaning"
+    ],
+    "rows": [
+     [
+      "batmak",
+      "batırmak",
+      "to sink (something)"
+     ],
+     [
+      "doğmak",
+      "doğurmak",
+      "to give birth"
+     ],
+     [
+      "düşmek",
+      "düşürmek",
+      "to drop"
+     ],
+     [
+      "içmek",
+      "içirmek",
+      "to give to drink"
+     ],
+     [
+      "bitmek",
+      "bitirmek",
+      "to finish (something)"
+     ],
+     [
+      "pişmek",
+      "pişirmek",
+      "to cook (something)"
+     ],
+     [
+      "çıkmak",
+      "çıkarmak",
+      "to take out"
+     ],
+     [
+      "kopmak",
+      "koparmak",
+      "to tear off"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Ödevimi akşam bitirdim.",
+     "translation": "I finished my homework in the evening."
+    },
+    {
+     "tr": "Annem çorba pişiriyor.",
+     "translation": "My mother is cooking soup."
+    }
+   ]
+  },
+  {
+   "title": "-ıt / -it / -ut / -üt",
+   "explanation": "A few one-syllable stems, mostly ending in k or a few other consonants, take -It.",
+   "pattern": "stem + ıt/it/ut/üt",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Köpek çocuğu korkuttu.",
+     "translation": "The dog frightened the child."
+    },
+    {
+     "tr": "Gözyaşı akıtma.",
+     "translation": "Don't shed tears."
+    }
+   ]
+  },
+  {
+   "title": "Who is made to do it: accusative or dative",
+   "explanation": "If the base verb has no direct object, the person affected takes the accusative. If the base verb already has a direct object, the person who performs the action takes the dative and the object stays in the accusative (or unmarked).",
+   "pattern": "X-(y)ı + causative | X-(y)a + Y-(y)ı + causative",
+   "table": {
+    "headers": [
+     "Base sentence",
+     "Causative sentence"
+    ],
+    "rows": [
+     [
+      "Çocuk uyudu.",
+      "Annesi çocuğu uyuttu."
+     ],
+     [
+      "Kardeşim süt içti.",
+      "Annem kardeşime süt içirdi."
+     ],
+     [
+      "Berber saçımı kesti.",
+      "Saçımı berbere kestirdim."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Annesi çocuğu uyuttu.",
+     "translation": "The mother put the child to sleep."
+    },
+    {
+     "tr": "Öğretmen öğrencilere bir metin okuttu.",
+     "translation": "The teacher had the students read a text."
+    },
+    {
+     "tr": "Saçımı kestirdim.",
+     "translation": "I had my hair cut."
+    }
+   ]
+  },
+  {
+   "title": "Double causative",
+   "explanation": "A causative verb can take a second causative suffix (-t and -dır alternate): \"to make someone make someone do something\".",
+   "pattern": "causative stem + t / dır",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Annem babama duvarı boyattırdı.",
+     "translation": "My mother got my father to have the wall painted."
+    },
+    {
+     "tr": "Müdür raporu asistanına hazırlattırdı.",
+     "translation": "The director had the report prepared through his assistant."
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "Irregular or suppletive pairs: görmek → göstermek (show), gelmek → getirmek (bring), gitmek → götürmek (take away), kalkmak → kaldırmak (lift).",
+  "Vowel-final one-syllable verbs take -dir, not -t: yemek → yedirmek, demek → dedirtmek (two suffixes).",
+  "Some causatives have a special meaning: öğrenmek → öğretmek (teach), doymak → doyurmak (feed to fullness)."
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "bekledirmek",
+   "correct": "bekletmek",
+   "explanation": "A vowel-final two-syllable stem takes -t, not -dır."
+  },
+  {
+   "wrong": "Annem kardeşimi süt içirdi.",
+   "correct": "Annem kardeşime süt içirdi.",
+   "explanation": "With a direct object (süt) the performer takes the dative."
+  },
+  {
+   "wrong": "Bu film beni çok güldü.",
+   "correct": "Bu film beni çok güldürdü.",
+   "explanation": "gülmek has no object; to make someone laugh you need the causative güldürmek."
+  }
+ ]
+}

@@ -1,0 +1,1209 @@
+{
+ "book": "Ağlama gözlerim",
+ "source_language": "tr",
+ "language": "en",
+ "model": "gpt-6.1-terra",
+ "paragraph": 9,
+ "sentences": [
+  {
+   "id": "p0009.s01",
+   "paragraph": 9,
+   "section": 0,
+   "text": "Adriyano onları hiç sevmiyordu.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Adriyano",
+     "start": 0,
+     "end": 8,
+     "root": "Adriyano",
+     "root_span": [
+      0,
+      8
+     ],
+     "lemma": "Adriyano",
+     "pos": "proper_noun",
+     "vocab_id": "adriyano#name#1"
+    },
+    {
+     "id": 1,
+     "text": "onları",
+     "start": 9,
+     "end": 15,
+     "root": "on",
+     "root_span": [
+      9,
+      11
+     ],
+     "lemma": "o",
+     "pos": "pronoun",
+     "vocab_id": "o#1"
+    },
+    {
+     "id": 2,
+     "text": "hiç",
+     "start": 16,
+     "end": 19,
+     "root": "hiç",
+     "root_span": [
+      16,
+      19
+     ],
+     "lemma": "hiç",
+     "pos": "adverb",
+     "vocab_id": "hiç#1"
+    },
+    {
+     "id": 3,
+     "text": "sevmiyordu",
+     "start": 20,
+     "end": 30,
+     "root": "sev",
+     "root_span": [
+      20,
+      23
+     ],
+     "lemma": "sevmek",
+     "pos": "verb",
+     "vocab_id": "sevmek#1"
+    }
+   ],
+   "translation": "Adriyano did not like them at all.",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "Adriyano",
+     "start": 0,
+     "end": 8
+    },
+    {
+     "id": 1,
+     "text": "did",
+     "start": 9,
+     "end": 12
+    },
+    {
+     "id": 2,
+     "text": "not",
+     "start": 13,
+     "end": 16
+    },
+    {
+     "id": 3,
+     "text": "like",
+     "start": 17,
+     "end": 21
+    },
+    {
+     "id": 4,
+     "text": "them",
+     "start": 22,
+     "end": 26
+    },
+    {
+     "id": 5,
+     "text": "at",
+     "start": 27,
+     "end": 29
+    },
+    {
+     "id": 6,
+     "text": "all",
+     "start": 30,
+     "end": 33
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      0
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      4
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      5,
+      6
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      1,
+      2,
+      3
+     ],
+     "note": "The negative and past continuous are expressed in the verb suffixes."
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "demonstrative_pronouns",
+     "word_ids": [
+      1
+     ],
+     "form": "onları"
+    },
+    {
+     "topic_id": "plural_suffix",
+     "word_ids": [
+      1
+     ],
+     "form": "-lar"
+    },
+    {
+     "topic_id": "accusative_case",
+     "word_ids": [
+      1
+     ],
+     "form": "-ı"
+    },
+    {
+     "topic_id": "past_continuous_tense",
+     "word_ids": [
+      3
+     ],
+     "form": "-miyordu"
+    }
+   ],
+   "comments": []
+  },
+  {
+   "id": "p0009.s02",
+   "paragraph": 9,
+   "section": 0,
+   "text": "Çünkü gelirken, çocuklarının oturaklarını bile getiriyorlar, oteli perişan ediyorlardı.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Çünkü",
+     "start": 0,
+     "end": 5,
+     "root": "Çünkü",
+     "root_span": [
+      0,
+      5
+     ],
+     "lemma": "çünkü",
+     "pos": "conjunction",
+     "vocab_id": "çünkü#1"
+    },
+    {
+     "id": 1,
+     "text": "gelirken",
+     "start": 6,
+     "end": 14,
+     "root": "gel",
+     "root_span": [
+      6,
+      9
+     ],
+     "lemma": "gelmek",
+     "pos": "verb",
+     "vocab_id": "gelmek#1"
+    },
+    {
+     "id": 2,
+     "text": "çocuklarının",
+     "start": 16,
+     "end": 28,
+     "root": "çocuk",
+     "root_span": [
+      16,
+      21
+     ],
+     "lemma": "çocuk",
+     "pos": "noun",
+     "vocab_id": "çocuk#1"
+    },
+    {
+     "id": 3,
+     "text": "oturaklarını",
+     "start": 29,
+     "end": 41,
+     "root": "otur",
+     "root_span": [
+      29,
+      33
+     ],
+     "lemma": "oturak",
+     "pos": "noun",
+     "vocab_id": "oturak#1"
+    },
+    {
+     "id": 4,
+     "text": "bile",
+     "start": 42,
+     "end": 46,
+     "root": "bile",
+     "root_span": [
+      42,
+      46
+     ],
+     "lemma": "bile",
+     "pos": "particle",
+     "vocab_id": "bile#1"
+    },
+    {
+     "id": 5,
+     "text": "getiriyorlar",
+     "start": 47,
+     "end": 59,
+     "root": "getir",
+     "root_span": [
+      47,
+      52
+     ],
+     "lemma": "getirmek",
+     "pos": "verb",
+     "vocab_id": "getirmek#1"
+    },
+    {
+     "id": 6,
+     "text": "oteli",
+     "start": 61,
+     "end": 66,
+     "root": "otel",
+     "root_span": [
+      61,
+      65
+     ],
+     "lemma": "otel",
+     "pos": "noun",
+     "vocab_id": "otel#1"
+    },
+    {
+     "id": 7,
+     "text": "perişan",
+     "start": 67,
+     "end": 74,
+     "root": "perişan",
+     "root_span": [
+      67,
+      74
+     ],
+     "lemma": "perişan",
+     "pos": "adjective",
+     "vocab_id": "perişan#2"
+    },
+    {
+     "id": 8,
+     "text": "ediyorlardı",
+     "start": 75,
+     "end": 86,
+     "root": "ed",
+     "root_span": [
+      75,
+      77
+     ],
+     "lemma": "etmek",
+     "pos": "verb",
+     "vocab_id": "etmek#2"
+    }
+   ],
+   "translation": "Because when they came, they even brought their children's potties and made a mess of the hotel.",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "Because",
+     "start": 0,
+     "end": 7
+    },
+    {
+     "id": 1,
+     "text": "when",
+     "start": 8,
+     "end": 12
+    },
+    {
+     "id": 2,
+     "text": "they",
+     "start": 13,
+     "end": 17
+    },
+    {
+     "id": 3,
+     "text": "came",
+     "start": 18,
+     "end": 22
+    },
+    {
+     "id": 4,
+     "text": "they",
+     "start": 24,
+     "end": 28
+    },
+    {
+     "id": 5,
+     "text": "even",
+     "start": 29,
+     "end": 33
+    },
+    {
+     "id": 6,
+     "text": "brought",
+     "start": 34,
+     "end": 41
+    },
+    {
+     "id": 7,
+     "text": "their",
+     "start": 42,
+     "end": 47
+    },
+    {
+     "id": 8,
+     "text": "children's",
+     "start": 48,
+     "end": 58
+    },
+    {
+     "id": 9,
+     "text": "potties",
+     "start": 59,
+     "end": 66
+    },
+    {
+     "id": 10,
+     "text": "and",
+     "start": 67,
+     "end": 70
+    },
+    {
+     "id": 11,
+     "text": "made",
+     "start": 71,
+     "end": 75
+    },
+    {
+     "id": 12,
+     "text": "a",
+     "start": 76,
+     "end": 77
+    },
+    {
+     "id": 13,
+     "text": "mess",
+     "start": 78,
+     "end": 82
+    },
+    {
+     "id": 14,
+     "text": "of",
+     "start": 83,
+     "end": 85
+    },
+    {
+     "id": 15,
+     "text": "the",
+     "start": 86,
+     "end": 89
+    },
+    {
+     "id": 16,
+     "text": "hotel",
+     "start": 90,
+     "end": 95
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      0
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      1,
+      2,
+      3
+     ],
+     "note": "The suffix -ken means 'when' or 'while'; the subject is understood."
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      7,
+      8
+     ],
+     "note": "The possessive suffix indicates 'their'."
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      9
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      4
+     ],
+     "tgt": [
+      5
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      5
+     ],
+     "tgt": [
+      4,
+      6
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      6
+     ],
+     "tgt": [
+      15,
+      16
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      7,
+      8
+     ],
+     "tgt": [
+      11,
+      12,
+      13,
+      14
+     ],
+     "note": "Perişan etmek means to make a mess of or ruin something."
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "converbs_of_time",
+     "word_ids": [
+      1
+     ],
+     "form": "-irken"
+    },
+    {
+     "topic_id": "plural_suffix",
+     "word_ids": [
+      2
+     ],
+     "form": "-lar"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      2
+     ],
+     "form": "-ı"
+    },
+    {
+     "topic_id": "genitive_case",
+     "word_ids": [
+      2
+     ],
+     "form": "-nın"
+    },
+    {
+     "topic_id": "plural_suffix",
+     "word_ids": [
+      3
+     ],
+     "form": "-lar"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      3
+     ],
+     "form": "-ı"
+    },
+    {
+     "topic_id": "accusative_case",
+     "word_ids": [
+      3
+     ],
+     "form": "-nı"
+    },
+    {
+     "topic_id": "derivational_suffixes_from_verbs",
+     "word_ids": [
+      3
+     ],
+     "form": "-ak"
+    },
+    {
+     "topic_id": "present_continuous_tense",
+     "word_ids": [
+      5
+     ],
+     "form": "-iyorlar"
+    },
+    {
+     "topic_id": "accusative_case",
+     "word_ids": [
+      6
+     ],
+     "form": "-i"
+    },
+    {
+     "topic_id": "past_continuous_tense",
+     "word_ids": [
+      8
+     ],
+     "form": "-iyorlardı"
+    },
+    {
+     "topic_id": "consonant_changes",
+     "word_ids": [
+      8
+     ],
+     "form": "t → d"
+    }
+   ],
+   "comments": []
+  },
+  {
+   "id": "p0009.s03",
+   "paragraph": 9,
+   "section": 0,
+   "text": "Ama yurttaşlarıydı, çaresiz katlanıyordu.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Ama",
+     "start": 0,
+     "end": 3,
+     "root": "Ama",
+     "root_span": [
+      0,
+      3
+     ],
+     "lemma": "ama",
+     "pos": "conjunction",
+     "vocab_id": "ama#1"
+    },
+    {
+     "id": 1,
+     "text": "yurttaşlarıydı",
+     "start": 4,
+     "end": 18,
+     "root": "yurt",
+     "root_span": [
+      4,
+      8
+     ],
+     "lemma": "yurttaş",
+     "pos": "noun",
+     "vocab_id": "yurttaş#1"
+    },
+    {
+     "id": 2,
+     "text": "çaresiz",
+     "start": 20,
+     "end": 27,
+     "root": "çare",
+     "root_span": [
+      20,
+      24
+     ],
+     "lemma": "çaresiz",
+     "pos": "adverb",
+     "vocab_id": "çaresiz#1"
+    },
+    {
+     "id": 3,
+     "text": "katlanıyordu",
+     "start": 28,
+     "end": 40,
+     "root": "kat",
+     "root_span": [
+      28,
+      31
+     ],
+     "lemma": "katlanmak",
+     "pos": "verb",
+     "vocab_id": "katlanmak#1"
+    }
+   ],
+   "translation": "But they were his compatriots, so he had no choice but to put up with them.",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "But",
+     "start": 0,
+     "end": 3
+    },
+    {
+     "id": 1,
+     "text": "they",
+     "start": 4,
+     "end": 8
+    },
+    {
+     "id": 2,
+     "text": "were",
+     "start": 9,
+     "end": 13
+    },
+    {
+     "id": 3,
+     "text": "his",
+     "start": 14,
+     "end": 17
+    },
+    {
+     "id": 4,
+     "text": "compatriots",
+     "start": 18,
+     "end": 29
+    },
+    {
+     "id": 5,
+     "text": "so",
+     "start": 31,
+     "end": 33
+    },
+    {
+     "id": 6,
+     "text": "he",
+     "start": 34,
+     "end": 36
+    },
+    {
+     "id": 7,
+     "text": "had",
+     "start": 37,
+     "end": 40
+    },
+    {
+     "id": 8,
+     "text": "no",
+     "start": 41,
+     "end": 43
+    },
+    {
+     "id": 9,
+     "text": "choice",
+     "start": 44,
+     "end": 50
+    },
+    {
+     "id": 10,
+     "text": "but",
+     "start": 51,
+     "end": 54
+    },
+    {
+     "id": 11,
+     "text": "to",
+     "start": 55,
+     "end": 57
+    },
+    {
+     "id": 12,
+     "text": "put",
+     "start": 58,
+     "end": 61
+    },
+    {
+     "id": 13,
+     "text": "up",
+     "start": 62,
+     "end": 64
+    },
+    {
+     "id": 14,
+     "text": "with",
+     "start": 65,
+     "end": 69
+    },
+    {
+     "id": 15,
+     "text": "them",
+     "start": 70,
+     "end": 74
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      0
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "note": "The suffixes express possession and past tense; the subject 'they' is understood."
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      7,
+      8,
+      9,
+      10,
+      11
+     ],
+     "note": "Çaresiz means being without a remedy or choice."
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      6,
+      12,
+      13,
+      14,
+      15
+     ],
+     "note": "Katlanmak means 'to put up with'; the subject and object are understood."
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "plural_suffix",
+     "word_ids": [
+      1
+     ],
+     "form": "-lar"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      1
+     ],
+     "form": "-ı"
+    },
+    {
+     "topic_id": "past_copula",
+     "word_ids": [
+      1
+     ],
+     "form": "-ydı"
+    },
+    {
+     "topic_id": "suffixes_li_and_siz",
+     "word_ids": [
+      2
+     ],
+     "form": "-siz"
+    },
+    {
+     "topic_id": "derivational_suffixes_from_nouns",
+     "word_ids": [
+      3
+     ],
+     "form": "-lan"
+    },
+    {
+     "topic_id": "past_continuous_tense",
+     "word_ids": [
+      3
+     ],
+     "form": "-ıyordu"
+    }
+   ],
+   "comments": [
+    {
+     "word_ids": [
+      2,
+      3
+     ],
+     "text": "katlanmak — to submit, reconcile oneself, endure",
+     "source": "book"
+    }
+   ]
+  },
+  {
+   "id": "p0009.s04",
+   "paragraph": 9,
+   "section": 0,
+   "text": "Bu tesislerde tatil yapmak onların da hakkıydı.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Bu",
+     "start": 0,
+     "end": 2,
+     "root": "Bu",
+     "root_span": [
+      0,
+      2
+     ],
+     "lemma": "bu",
+     "pos": "determiner",
+     "vocab_id": "bu#1"
+    },
+    {
+     "id": 1,
+     "text": "tesislerde",
+     "start": 3,
+     "end": 13,
+     "root": "tesis",
+     "root_span": [
+      3,
+      8
+     ],
+     "lemma": "tesis",
+     "pos": "noun",
+     "vocab_id": "tesis#1"
+    },
+    {
+     "id": 2,
+     "text": "tatil",
+     "start": 14,
+     "end": 19,
+     "root": "tatil",
+     "root_span": [
+      14,
+      19
+     ],
+     "lemma": "tatil",
+     "pos": "noun",
+     "vocab_id": "tatil#1"
+    },
+    {
+     "id": 3,
+     "text": "yapmak",
+     "start": 20,
+     "end": 26,
+     "root": "yap",
+     "root_span": [
+      20,
+      23
+     ],
+     "lemma": "yapmak",
+     "pos": "verb",
+     "vocab_id": "yapmak#2"
+    },
+    {
+     "id": 4,
+     "text": "onların",
+     "start": 27,
+     "end": 34,
+     "root": "on",
+     "root_span": [
+      27,
+      29
+     ],
+     "lemma": "o",
+     "pos": "pronoun",
+     "vocab_id": "o#1"
+    },
+    {
+     "id": 5,
+     "text": "da",
+     "start": 35,
+     "end": 37,
+     "root": "da",
+     "root_span": [
+      35,
+      37
+     ],
+     "lemma": "da",
+     "pos": "particle",
+     "vocab_id": "da#1"
+    },
+    {
+     "id": 6,
+     "text": "hakkıydı",
+     "start": 38,
+     "end": 46,
+     "root": "hakk",
+     "root_span": [
+      38,
+      42
+     ],
+     "lemma": "hak",
+     "pos": "noun",
+     "vocab_id": "hak#1"
+    }
+   ],
+   "translation": "They too had the right to take a vacation at these facilities.",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "They",
+     "start": 0,
+     "end": 4
+    },
+    {
+     "id": 1,
+     "text": "too",
+     "start": 5,
+     "end": 8
+    },
+    {
+     "id": 2,
+     "text": "had",
+     "start": 9,
+     "end": 12
+    },
+    {
+     "id": 3,
+     "text": "the",
+     "start": 13,
+     "end": 16
+    },
+    {
+     "id": 4,
+     "text": "right",
+     "start": 17,
+     "end": 22
+    },
+    {
+     "id": 5,
+     "text": "to",
+     "start": 23,
+     "end": 25
+    },
+    {
+     "id": 6,
+     "text": "take",
+     "start": 26,
+     "end": 30
+    },
+    {
+     "id": 7,
+     "text": "a",
+     "start": 31,
+     "end": 32
+    },
+    {
+     "id": 8,
+     "text": "vacation",
+     "start": 33,
+     "end": 41
+    },
+    {
+     "id": 9,
+     "text": "at",
+     "start": 42,
+     "end": 44
+    },
+    {
+     "id": 10,
+     "text": "these",
+     "start": 45,
+     "end": 50
+    },
+    {
+     "id": 11,
+     "text": "facilities",
+     "start": 51,
+     "end": 61
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      10
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      9,
+      11
+     ],
+     "note": "The suffix -lerde means 'at' or 'in' the facilities."
+    },
+    {
+     "tr": [
+      2,
+      3
+     ],
+     "tgt": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "note": "Tatil yapmak means 'to take a vacation'."
+    },
+    {
+     "tr": [
+      4
+     ],
+     "tgt": [
+      0
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      5
+     ],
+     "tgt": [
+      1
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      6
+     ],
+     "tgt": [
+      2,
+      3,
+      4
+     ],
+     "note": "The possessive and past suffixes convey 'had the right'."
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "demonstrative_pronouns",
+     "word_ids": [
+      0
+     ],
+     "form": "Bu"
+    },
+    {
+     "topic_id": "plural_suffix",
+     "word_ids": [
+      1
+     ],
+     "form": "-ler"
+    },
+    {
+     "topic_id": "locative_case",
+     "word_ids": [
+      1
+     ],
+     "form": "-de"
+    },
+    {
+     "topic_id": "verbal_nouns",
+     "word_ids": [
+      3
+     ],
+     "form": "-mak"
+    },
+    {
+     "topic_id": "demonstrative_pronouns",
+     "word_ids": [
+      4
+     ],
+     "form": "onların"
+    },
+    {
+     "topic_id": "plural_suffix",
+     "word_ids": [
+      4
+     ],
+     "form": "-lar"
+    },
+    {
+     "topic_id": "genitive_case",
+     "word_ids": [
+      4
+     ],
+     "form": "-ın"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      6
+     ],
+     "form": "-ı"
+    },
+    {
+     "topic_id": "past_copula",
+     "word_ids": [
+      6
+     ],
+     "form": "-ydı"
+    },
+    {
+     "topic_id": "consonant_changes",
+     "word_ids": [
+      6
+     ],
+     "form": "k → kk"
+    }
+   ],
+   "comments": [
+    {
+     "word_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "text": "facility",
+     "source": "book"
+    },
+    {
+     "word_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "text": "— structure",
+     "source": "book"
+    }
+   ]
+  }
+ ]
+}

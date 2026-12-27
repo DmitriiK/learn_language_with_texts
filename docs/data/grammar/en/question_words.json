@@ -1,0 +1,233 @@
+{
+ "topic_id": "question_words",
+ "language": "en",
+ "topic_name": "Question words",
+ "topic_name_tr": "Soru sözcükleri",
+ "level": "A1",
+ "lessons": [
+  2,
+  5
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders2",
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders5"
+ ],
+ "description": "Question words such as kim (who), ne (what), nerede (where), nasıl (how), hangi (which) and kaç (how many) ask for specific information. No mi particle is needed.",
+ "rules": [
+  {
+   "title": "The main question words",
+   "explanation": "These are the words needed most often.",
+   "pattern": null,
+   "table": {
+    "headers": [
+     "Turkish",
+     "Meaning"
+    ],
+    "rows": [
+     [
+      "kim?",
+      "who?"
+     ],
+     [
+      "ne?",
+      "what?"
+     ],
+     [
+      "nerede? / nereye? / nereden?",
+      "where? / where to? / where from?"
+     ],
+     [
+      "ne zaman?",
+      "when?"
+     ],
+     [
+      "neden? / niçin? / niye?",
+      "why?"
+     ],
+     [
+      "nasıl?",
+      "how? what kind of?"
+     ],
+     [
+      "hangi?",
+      "which?"
+     ],
+     [
+      "kaç?",
+      "how many?"
+     ],
+     [
+      "ne kadar?",
+      "how much?"
+     ],
+     [
+      "kaçıncı?",
+      "which in order?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Ne zaman geliyorsun?",
+     "translation": "When are you coming?"
+    },
+    {
+     "tr": "Niçin ağlıyorsun?",
+     "translation": "Why are you crying?"
+    }
+   ]
+  },
+  {
+   "title": "The question word stays where the answer would be",
+   "explanation": "Turkish does not move the question word to the start. Replace the unknown part of the sentence with it, usually right before the verb.",
+   "pattern": "subject + question word + verb?",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Sen ne okuyorsun?",
+     "translation": "What are you reading?"
+    },
+    {
+     "tr": "Ahmet nereye gidiyor?",
+     "translation": "Where is Ahmet going?"
+    }
+   ]
+  },
+  {
+   "title": "kim and ne",
+   "explanation": "Kim is used for people, ne for things (and usually animals). They can take plural, case and personal endings.",
+   "pattern": "Bu / şu / o + kim / ne?",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Bu kim? Bu Ali.",
+     "translation": "Who is this? This is Ali."
+    },
+    {
+     "tr": "Bu ne? Bu masa.",
+     "translation": "What is this? This is a table."
+    },
+    {
+     "tr": "Sen kimsin?",
+     "translation": "Who are you?"
+    },
+    {
+     "tr": "Bu kalem kimin?",
+     "translation": "Whose pen is this?"
+    }
+   ]
+  },
+  {
+   "title": "nasıl and hangi",
+   "explanation": "Both can be rendered as 'what / which', but hangi asks you to choose from a known set, while nasıl asks about a quality or the manner of an action. When hangi stands without a noun it takes a possessive ending: hangisi, hangimiz.",
+   "pattern": "hangi + noun / nasıl (+ bir) + noun",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Hangi araba büyük? Kırmızı araba.",
+     "translation": "Which car is big? The red car."
+    },
+    {
+     "tr": "Nasıl bir ev? Büyük bir ev.",
+     "translation": "What kind of house? A big house."
+    },
+    {
+     "tr": "Rusçayı nasıl konuşuyor?",
+     "translation": "How does he/she speak Russian?"
+    },
+    {
+     "tr": "Hangisi senin?",
+     "translation": "Which one is yours?"
+    }
+   ]
+  },
+  {
+   "title": "kaç and ne kadar",
+   "explanation": "Kaç asks for a number and is followed by a singular noun. Ne kadar asks about an amount or a price.",
+   "pattern": "kaç + singular noun",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Kaç yaşındasın?",
+     "translation": "How old are you?"
+    },
+    {
+     "tr": "Bir yılda kaç mevsim var?",
+     "translation": "How many seasons are there in a year?"
+    },
+    {
+     "tr": "Bu ne kadar?",
+     "translation": "How much is this?"
+    },
+    {
+     "tr": "Bugün ayın kaçı?",
+     "translation": "What is the date today?"
+    }
+   ]
+  },
+  {
+   "title": "Where: place words with case endings",
+   "explanation": "The stem nere- takes case and personal endings.",
+   "pattern": "nere + de / ye / den / si",
+   "table": {
+    "headers": [
+     "Form",
+     "Meaning"
+    ],
+    "rows": [
+     [
+      "nerede",
+      "where (at)"
+     ],
+     [
+      "nereye",
+      "where to"
+     ],
+     [
+      "nereden",
+      "where from"
+     ],
+     [
+      "neresi",
+      "which place"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Neredesin?",
+     "translation": "Where are you?"
+    },
+    {
+     "tr": "Nerelisin?",
+     "translation": "Where are you from?"
+    },
+    {
+     "tr": "Burası neresi?",
+     "translation": "What place is this?"
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "Ne takes y in some forms: neyi, neye, neyin var? ('what's the matter with you?').",
+  "'Why' can be neden, niçin or niye; niye is more colloquial."
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "Sen nerede misin?",
+   "correct": "Sen neredesin?",
+   "explanation": "No mi with a question word."
+  },
+  {
+   "wrong": "Kaç kardeşler var?",
+   "correct": "Kaç kardeşin var?",
+   "explanation": "Use the singular after kaç."
+  },
+  {
+   "wrong": "Hangi bu kitap? (meaning 'What kind of book is this?')",
+   "correct": "Bu nasıl bir kitap?",
+   "explanation": "Use nasıl to ask about quality."
+  }
+ ]
+}

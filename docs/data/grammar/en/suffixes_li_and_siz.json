@@ -1,0 +1,229 @@
+{
+ "topic_id": "suffixes_li_and_siz",
+ "language": "en",
+ "topic_name": "Suffixes -lI (with) and -sIz (without)",
+ "topic_name_tr": "-lı ve -sız ekleri",
+ "level": "A1",
+ "lessons": [
+  6
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders6"
+ ],
+ "description": "-lI forms adjectives meaning 'having, with, containing' and words for where someone is from. -sIz is its opposite, 'without'.",
+ "rules": [
+  {
+   "title": "-lI: having / containing something",
+   "explanation": "Added to a noun, it forms an adjective. It follows four-way vowel harmony and has no consonant variants.",
+   "pattern": "noun + lı/li/lu/lü",
+   "table": {
+    "headers": [
+     "Last vowel",
+     "Suffix",
+     "Example"
+    ],
+    "rows": [
+     [
+      "a, ı",
+      "-lı",
+      "sakallı"
+     ],
+     [
+      "e, i",
+      "-li",
+      "şekerli"
+     ],
+     [
+      "o, u",
+      "-lu",
+      "tuzlu"
+     ],
+     [
+      "ö, ü",
+      "-lü",
+      "gözlüklü"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "şekerli çay",
+     "translation": "tea with sugar"
+    },
+    {
+     "tr": "gözlüklü adam",
+     "translation": "a man with glasses"
+    },
+    {
+     "tr": "başarılı bir öğrenci",
+     "translation": "a successful student"
+    },
+    {
+     "tr": "çamurlu yol",
+     "translation": "a muddy road"
+    }
+   ]
+  },
+  {
+   "title": "-lI: origin",
+   "explanation": "With names of cities, countries and regions, -lI means 'a person from'. It is derivational, so no apostrophe is written. Ask with 'nereli'.",
+   "pattern": "place name + lI",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Nerelisiniz?",
+     "translation": "Where are you from?"
+    },
+    {
+     "tr": "Ben İstanbulluyum.",
+     "translation": "I am from Istanbul."
+    },
+    {
+     "tr": "Ankaralı sporcu",
+     "translation": "an athlete from Ankara"
+    },
+    {
+     "tr": "Avrupalı gençler",
+     "translation": "young people from Europe"
+    }
+   ]
+  },
+  {
+   "title": "-lI with numbers and phrases",
+   "explanation": "-lI can attach to a whole phrase to describe what something has.",
+   "pattern": "number / adjective + noun + lI",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Eviniz kaç odalı?",
+     "translation": "How many rooms does your house have?"
+    },
+    {
+     "tr": "dört odalı bir ev",
+     "translation": "a four-room house"
+    },
+    {
+     "tr": "mavi gözlü kız",
+     "translation": "a blue-eyed girl"
+    }
+   ]
+  },
+  {
+   "title": "-sIz: without",
+   "explanation": "Forms adjectives and adverbs meaning 'without'. It follows the same four-way harmony.",
+   "pattern": "noun + sız/siz/suz/süz",
+   "table": {
+    "headers": [
+     "Last vowel",
+     "Suffix",
+     "Example"
+    ],
+    "rows": [
+     [
+      "a, ı",
+      "-sız",
+      "parasız, arkadaşsız"
+     ],
+     [
+      "e, i",
+      "-siz",
+      "şekersiz, bahçesiz"
+     ],
+     [
+      "o, u",
+      "-suz",
+      "susuz"
+     ],
+     [
+      "ö, ü",
+      "-süz",
+      "sütsüz"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Kahveyi şekersiz içerim.",
+     "translation": "I drink coffee without sugar."
+    },
+    {
+     "tr": "bahçesiz bir ev",
+     "translation": "a house without a garden"
+    },
+    {
+     "tr": "Parasız kaldım.",
+     "translation": "I was left without money."
+    }
+   ]
+  },
+  {
+   "title": "-sIz with pronouns",
+   "explanation": "-sIz also attaches to pronouns.",
+   "pattern": "pronoun + sIz",
+   "table": {
+    "headers": [
+     "Pronoun",
+     "Without..."
+    ],
+    "rows": [
+     [
+      "ben",
+      "bensiz"
+     ],
+     [
+      "sen",
+      "sensiz"
+     ],
+     [
+      "o",
+      "onsuz"
+     ],
+     [
+      "biz",
+      "bizsiz"
+     ],
+     [
+      "siz",
+      "sizsiz"
+     ],
+     [
+      "onlar",
+      "onlarsız"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Sensiz gitmem.",
+     "translation": "I won't go without you."
+    },
+    {
+     "tr": "Onsuz yapamam.",
+     "translation": "I can't do without him/her/it."
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "Some -lI words have their own meanings: akıllı (clever), saygılı (respectful), belli (clear, obvious), evli (married).",
+  "The final consonant of the stem does not soften, because both suffixes start with a consonant: kitaplı, kitapsız.",
+  "Not every -lI word has a natural -sIz opposite, and place-name -lI has none."
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "sütli kahve",
+   "correct": "sütlü kahve",
+   "explanation": "After ü the suffix is -lü."
+  },
+  {
+   "wrong": "Ankara'lı",
+   "correct": "Ankaralı",
+   "explanation": "No apostrophe before the derivational -lI."
+  },
+  {
+   "wrong": "şeker olmadan çay",
+   "correct": "şekersiz çay",
+   "explanation": "'Without' is expressed with -sIz."
+  }
+ ]
+}

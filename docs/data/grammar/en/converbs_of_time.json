@@ -1,0 +1,460 @@
+{
+ "topic_id": "converbs_of_time",
+ "language": "en",
+ "topic_name": "Converbs of time",
+ "topic_name_tr": "Zaman zarf-fiilleri",
+ "level": "B1",
+ "lessons": [
+  21,
+  22,
+  23,
+  24
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders21",
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders22",
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders23",
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders24"
+ ],
+ "description": "Forms that correspond to time clauses with \"when\", \"while\", \"as\", \"as soon as\" and \"since\": -ınca, -ken, -dıkça, -ar ... -maz, -alı, -dığından beri, -dığı zaman / -dığında and -acağı zaman.",
+ "rules": [
+  {
+   "title": "-(y)ınca: \"when, once\"",
+   "explanation": "Names an action after which the main action follows. It can refer to a single event or a repeated one, and its subject may differ from that of the main clause. -ıncaya kadar means \"until\".",
+   "pattern": "verb stem + (y)ınca/ince/unca/ünce",
+   "table": {
+    "headers": [
+     "Infinitive",
+     "Converb"
+    ],
+    "rows": [
+     [
+      "almak",
+      "alınca"
+     ],
+     [
+      "gelmek",
+      "gelince"
+     ],
+     [
+      "konuşmak",
+      "konuşunca"
+     ],
+     [
+      "görmek",
+      "görünce"
+     ],
+     [
+      "okumak",
+      "okuyunca"
+     ],
+     [
+      "demek",
+      "deyince"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Yağmur yağınca yollar çamur oldu.",
+     "translation": "When it rained, the roads turned to mud."
+    },
+    {
+     "tr": "Söz verince mutlaka yerine getirmelisin.",
+     "translation": "Once you give your word, you must keep it."
+    },
+    {
+     "tr": "Sen gelinceye kadar bekleyeceğim.",
+     "translation": "I will wait until you come."
+    }
+   ]
+  },
+  {
+   "title": "-(y)ken with nouns and adjectives: \"when / while being\"",
+   "explanation": "-ken comes from i-ken (\"while being\") and never changes by vowel harmony. After a noun, adjective or locative it means \"when / while (someone) was or is ...\". After a vowel it becomes -yken.",
+   "pattern": "noun / adjective + (y)ken",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Kardeşim küçükken çok ağlardı.",
+     "translation": "When my brother was little, he cried a lot."
+    },
+    {
+     "tr": "Ben evdeyken telefon çalmadı.",
+     "translation": "The phone didn't ring while I was at home."
+    }
+   ]
+  },
+  {
+   "title": "-ken with verbs: \"while doing\"",
+   "explanation": "With verbs -ken is added to a tense stem, most often the aorist (-ır/-er, negative -mez), and also to -yor, -mış and -(y)acak. It names a background action that is not finished when the main action happens.",
+   "pattern": "verb stem + tense suffix + ken",
+   "table": {
+    "headers": [
+     "Form",
+     "Meaning"
+    ],
+    "rows": [
+     [
+      "gelirken",
+      "while coming"
+     ],
+     [
+      "gelmezken",
+      "while not coming"
+     ],
+     [
+      "çalışıyorken",
+      "while working right now"
+     ],
+     [
+      "gelmişken",
+      "now that (one) has come"
+     ],
+     [
+      "gelecekken",
+      "when about to come"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Yağmur yağarken ben dışarıdaydım.",
+     "translation": "I was outside while it was raining."
+    },
+    {
+     "tr": "Tam çıkacakken telefon çaldı.",
+     "translation": "Just as I was about to leave, the phone rang."
+    }
+   ]
+  },
+  {
+   "title": "-dıkça: \"as, the more, whenever\"",
+   "explanation": "Names a lasting or repeated action in step with which the main action develops. The suffix has eight variants: the vowel follows four-way harmony and d becomes t after a voiceless consonant. In the negative (-medikçe) it means \"as long as ... not, unless\".",
+   "pattern": "verb stem + dıkça/dikçe/dukça/dükçe (tıkça...)",
+   "table": {
+    "headers": [
+     "Vowels",
+     "After voiced / vowel",
+     "After voiceless"
+    ],
+    "rows": [
+     [
+      "a, ı",
+      "anladıkça",
+      "baktıkça"
+     ],
+     [
+      "e, i",
+      "geldikçe",
+      "gittikçe"
+     ],
+     [
+      "o, u",
+      "okudukça",
+      "koştukça"
+     ],
+     [
+      "ö, ü",
+      "gördükçe",
+      "düştükçe"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "O anlattıkça merakımız artıyordu.",
+     "translation": "The more he told, the more curious we became."
+    },
+    {
+     "tr": "Bir işi sevmedikçe başarılı olamazsın.",
+     "translation": "Unless you love a job, you cannot succeed at it."
+    },
+    {
+     "tr": "Pratik yaptıkça Türkçeyi daha iyi öğreniyoruz.",
+     "translation": "The more we practise, the better we learn Turkish."
+    }
+   ]
+  },
+  {
+   "title": "-dıkça + the same verb, gittikçe, oldukça",
+   "explanation": "Using the same verb with -dıkça and then in a finite form stresses that the action goes on and on. Two forms have become adverbs: gittikçe (\"more and more, gradually\") and oldukça (\"quite, rather\").",
+   "pattern": "V-dıkça + V",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Bu şarkıyı söyledikçe söylüyor.",
+     "translation": "He just keeps on singing this song."
+    },
+    {
+     "tr": "Ayak sesleri gittikçe yaklaşıyordu.",
+     "translation": "The footsteps were getting closer and closer."
+    },
+    {
+     "tr": "Sınav oldukça zordu.",
+     "translation": "The exam was quite difficult."
+    }
+   ]
+  },
+  {
+   "title": "-(a/i)r ... -maz: \"as soon as\"",
+   "explanation": "The same verb is repeated: first the affirmative aorist, then the negative aorist. The aorist vowel is whatever the verb normally takes (-ar/-er or -ır/-ir/-ur/-ür, -r after a vowel). The form has no person endings and shows that one event follows another instantly.",
+   "pattern": "V-(a/i)r V-maz",
+   "table": {
+    "headers": [
+     "Infinitive",
+     "Form"
+    ],
+    "rows": [
+     [
+      "çalmak",
+      "çalar çalmaz"
+     ],
+     [
+      "gelmek",
+      "gelir gelmez"
+     ],
+     [
+      "görmek",
+      "görür görmez"
+     ],
+     [
+      "duymak",
+      "duyar duymaz"
+     ],
+     [
+      "uyanmak",
+      "uyanır uyanmaz"
+     ],
+     [
+      "okumak",
+      "okur okumaz"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Zil çalar çalmaz kapıya koştum.",
+     "translation": "As soon as the bell rang, I ran to the door."
+    },
+    {
+     "tr": "Onu görür görmez tanıdım.",
+     "translation": "I recognised him the moment I saw him."
+    }
+   ]
+  },
+  {
+   "title": "-(y)alı: \"since\"",
+   "explanation": "Added directly to the verb stem, with no personal suffix. The main clause tells how much time has passed or what has been happening since. -(y)alı beri is also used.",
+   "pattern": "verb stem + (y)alı/eli",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Buraya geleli iki ay oldu.",
+     "translation": "It has been two months since I came here."
+    },
+    {
+     "tr": "Maç başlayalı hiç gol olmadı.",
+     "translation": "There has not been a single goal since the match began."
+    }
+   ]
+  },
+  {
+   "title": "-dığından beri: \"since\"",
+   "explanation": "Has the same meaning as -(y)alı but marks the person: -dık + possessive suffix + ablative + beri. k becomes ğ before a vowel; d becomes t after voiceless consonants (gittiğimden beri). The table shows gelmek.",
+   "pattern": "verb stem + dık + possessive + dan + beri",
+   "table": {
+    "headers": [
+     "Person",
+     "Affirmative",
+     "Negative"
+    ],
+    "rows": [
+     [
+      "ben",
+      "geldiğimden beri",
+      "gelmediğimden beri"
+     ],
+     [
+      "sen",
+      "geldiğinden beri",
+      "gelmediğinden beri"
+     ],
+     [
+      "o",
+      "geldiğinden beri",
+      "gelmediğinden beri"
+     ],
+     [
+      "biz",
+      "geldiğimizden beri",
+      "gelmediğimizden beri"
+     ],
+     [
+      "siz",
+      "geldiğinizden beri",
+      "gelmediğinizden beri"
+     ],
+     [
+      "onlar",
+      "geldiklerinden beri",
+      "gelmediklerinden beri"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Ailemden ayrıldığımdan beri onları hiç aramadım.",
+     "translation": "I have not called my family once since I parted from them."
+    },
+    {
+     "tr": "Sana mektup yazmadığımdan beri altı ay geçti.",
+     "translation": "It has been six months since I last wrote to you."
+    }
+   ]
+  },
+  {
+   "title": "-dığı zaman / -dığında: \"when\"",
+   "explanation": "-dık + possessive suffix + zaman, or -dık + possessive suffix + locative with the same meaning. It refers to the past or to general, repeated situations.",
+   "pattern": "verb stem + dık + possessive + zaman / + da",
+   "table": {
+    "headers": [
+     "Person",
+     "With zaman",
+     "Locative",
+     "Negative"
+    ],
+    "rows": [
+     [
+      "ben",
+      "geldiğim zaman",
+      "geldiğimde",
+      "gelmediğimde"
+     ],
+     [
+      "sen",
+      "geldiğin zaman",
+      "geldiğinde",
+      "gelmediğinde"
+     ],
+     [
+      "o",
+      "geldiği zaman",
+      "geldiğinde",
+      "gelmediğinde"
+     ],
+     [
+      "biz",
+      "geldiğimiz zaman",
+      "geldiğimizde",
+      "gelmediğimizde"
+     ],
+     [
+      "siz",
+      "geldiğiniz zaman",
+      "geldiğinizde",
+      "gelmediğinizde"
+     ],
+     [
+      "onlar",
+      "geldikleri zaman",
+      "geldiklerinde",
+      "gelmediklerinde"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Hastanede yattığım zaman beni ziyaret etmediniz.",
+     "translation": "You didn't visit me when I was in hospital."
+    },
+    {
+     "tr": "Akşam eve geldiğimde sen uyuyordun.",
+     "translation": "When I got home in the evening, you were asleep."
+    }
+   ]
+  },
+  {
+   "title": "-(y)acağı zaman: \"when (in the future), when about to\"",
+   "explanation": "Used when the action of the time clause is still ahead at the moment of the main action. It often means \"before you ..., when you are going to ...\". Unlike -dığında, a short locative form is not normally used.",
+   "pattern": "verb stem + (y)acak + possessive + zaman",
+   "table": {
+    "headers": [
+     "Person",
+     "Affirmative",
+     "Negative"
+    ],
+    "rows": [
+     [
+      "ben",
+      "geleceğim zaman",
+      "gelmeyeceğim zaman"
+     ],
+     [
+      "sen",
+      "geleceğin zaman",
+      "gelmeyeceğin zaman"
+     ],
+     [
+      "o",
+      "geleceği zaman",
+      "gelmeyeceği zaman"
+     ],
+     [
+      "biz",
+      "geleceğimiz zaman",
+      "gelmeyeceğimiz zaman"
+     ],
+     [
+      "siz",
+      "geleceğiniz zaman",
+      "gelmeyeceğiniz zaman"
+     ],
+     [
+      "onlar",
+      "gelecekleri zaman",
+      "gelmeyecekleri zaman"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Okula gideceğiniz zaman haber verin, beraber gidelim.",
+     "translation": "Let me know when you are about to go to school, and we'll go together."
+    },
+    {
+     "tr": "Bursa'ya geleceğin zaman önceden haber ver.",
+     "translation": "When you are coming to Bursa, let me know in advance."
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "Before vowel-initial suffixes some stems voice their final t: gitmek → gidince, giderken; etmek → edince. It stays in gittikçe, gittiğimde.",
+  "demek and yemek: deyince, yiyince, derken, yerken, dedikçe, yedikçe.",
+  "geldiğinde can mean \"when you came\" or \"when he/she came\"; add sen or o if the context is not clear.",
+  "-ken never becomes -kan."
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "küçükkan",
+   "correct": "küçükken",
+   "explanation": "-ken does not obey vowel harmony."
+  },
+  {
+   "wrong": "Ben gelirkenim.",
+   "correct": "Ben gelirken",
+   "explanation": "A converb takes no personal ending; the person is shown by a separate pronoun or the main verb."
+  },
+  {
+   "wrong": "gelar gelmez",
+   "correct": "gelir gelmez",
+   "explanation": "Use the verb's own aorist form; gelmek has gelir."
+  },
+  {
+   "wrong": "Sen gideli beri iki yıl önce.",
+   "correct": "Sen gideli iki yıl oldu.",
+   "explanation": "Elapsed time is expressed with oldu / geçti."
+  }
+ ]
+}

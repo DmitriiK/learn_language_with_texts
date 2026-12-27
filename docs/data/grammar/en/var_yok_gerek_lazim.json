@@ -1,0 +1,246 @@
+{
+ "topic_id": "var_yok_gerek_lazim",
+ "language": "en",
+ "topic_name": "Var, yok, gerek and lazım",
+ "topic_name_tr": "Var, yok, gerek, lâzım",
+ "level": "A1",
+ "lessons": [
+  3
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders3"
+ ],
+ "description": "Var (there is) and yok (there is not) express existence, presence and possession. Gerek and lâzım express need: 'it is necessary'.",
+ "rules": [
+  {
+   "title": "Existence in a place",
+   "explanation": "The place comes first in the locative, then the thing, then var or yok.",
+   "pattern": "place-dA + thing + var / yok",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Masada kitap var.",
+     "translation": "There is a book on the table."
+    },
+    {
+     "tr": "Masada kitap yok.",
+     "translation": "There is no book on the table."
+    },
+    {
+     "tr": "Masada ne var? Bir kalem ve bir kitap var.",
+     "translation": "What is on the table? A pen and a book."
+    }
+   ]
+  },
+  {
+   "title": "Existence versus location",
+   "explanation": "When the thing is already known and you say where it is, var is not used: the location is the predicate.",
+   "pattern": "known thing + place-dA",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Kitap nerede? Kitap masada.",
+     "translation": "Where is the book? The book is on the table."
+    },
+    {
+     "tr": "Masada bir kitap var.",
+     "translation": "There is a book on the table."
+    }
+   ]
+  },
+  {
+   "title": "Possession: 'I have'",
+   "explanation": "Turkish has no verb 'to have'. The owned item takes a possessive ending and is followed by var or yok. The possessor pronoun is optional.",
+   "pattern": "(benim) + noun + possessive + var / yok",
+   "table": {
+    "headers": [
+     "Person",
+     "I have a pen",
+     "I have no car"
+    ],
+    "rows": [
+     [
+      "ben",
+      "kalemim var",
+      "arabam yok"
+     ],
+     [
+      "sen",
+      "kalemin var",
+      "araban yok"
+     ],
+     [
+      "o",
+      "kalemi var",
+      "arabası yok"
+     ],
+     [
+      "biz",
+      "kalemimiz var",
+      "arabamız yok"
+     ],
+     [
+      "siz",
+      "kaleminiz var",
+      "arabanız yok"
+     ],
+     [
+      "onlar",
+      "kalemleri var",
+      "arabaları yok"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Benim bir kız kardeşim var.",
+     "translation": "I have a sister."
+    },
+    {
+     "tr": "Ali’nin arabası yok.",
+     "translation": "Ali has no car."
+    }
+   ]
+  },
+  {
+   "title": "Having something with you: -dA var",
+   "explanation": "With the locative of a person the meaning is that the item is with that person right now, not necessarily owned.",
+   "pattern": "person-dA + thing + var / yok",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Bende kalem var.",
+     "translation": "I have a pen on me."
+    },
+    {
+     "tr": "Kimde sözlük var?",
+     "translation": "Who has a dictionary?"
+    }
+   ]
+  },
+  {
+   "title": "Questions and past forms",
+   "explanation": "Questions use var mı / yok mu. The past is vardı / yoktu.",
+   "pattern": "var mı? / yok mu? / vardı / yoktu",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Pazartesi günü Türkçe dersi var mı?",
+     "translation": "Is there a Turkish class on Monday?"
+    },
+    {
+     "tr": "Hiç paran yok mu?",
+     "translation": "Don't you have any money at all?"
+    },
+    {
+     "tr": "Dün ders yoktu.",
+     "translation": "There was no class yesterday."
+    }
+   ]
+  },
+  {
+   "title": "Needing a thing: lâzım / gerek",
+   "explanation": "The needed thing is the subject and the person who needs it takes the dative. Lâzım and gerek are synonyms here. The common negative of need is 'gerek yok' or 'lâzım değil'.",
+   "pattern": "person-(y)A + thing + lâzım / gerek",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Bana bir kalem lâzım.",
+     "translation": "I need a pen."
+    },
+    {
+     "tr": "Buna gerek yok.",
+     "translation": "There is no need for this."
+    },
+    {
+     "tr": "Size yardım gerek mi?",
+     "translation": "Do you need help?"
+    }
+   ]
+  },
+  {
+   "title": "Needing to do something",
+   "explanation": "For a general statement use the infinitive: -mak lâzım. For a particular person use the verbal noun -ma with a possessive ending. The verb gerekmek (gerekiyor, gerekmiyor) is also very common.",
+   "pattern": "verb + mAk lâzım / verb + mA + possessive + lâzım",
+   "table": {
+    "headers": [
+     "Person",
+     "Form",
+     "Meaning"
+    ],
+    "rows": [
+     [
+      "benim",
+      "okumam lâzım",
+      "I need to read"
+     ],
+     [
+      "senin",
+      "okuman lâzım",
+      "you need to read"
+     ],
+     [
+      "onun",
+      "okuması lâzım",
+      "he/she needs to read"
+     ],
+     [
+      "bizim",
+      "okumamız lâzım",
+      "we need to read"
+     ],
+     [
+      "sizin",
+      "okumanız lâzım",
+      "you need to read"
+     ],
+     [
+      "onların",
+      "okumaları lâzım",
+      "they need to read"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Gitmek gerek.",
+     "translation": "It is necessary to go."
+    },
+    {
+     "tr": "Benim çalışmam lâzım.",
+     "translation": "I have to work."
+    },
+    {
+     "tr": "Şimdi ellerini yıkaman gerekiyor.",
+     "translation": "You need to wash your hands now."
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "Do not confuse gerek with the adjective gerekli ('necessary'): gerekli şeyler.",
+  "Also spelled lazım, without the circumflex, very often in everyday writing."
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "Kitap masada var.",
+   "correct": "Kitap masada.",
+   "explanation": "Var is not used to state where a known item is."
+  },
+  {
+   "wrong": "Ben bir araba var.",
+   "correct": "Benim bir arabam var.",
+   "explanation": "The owned item needs a possessive ending."
+  },
+  {
+   "wrong": "Param var değil.",
+   "correct": "Param yok.",
+   "explanation": "The negative of var is yok."
+  },
+  {
+   "wrong": "Ben gitmek lâzım.",
+   "correct": "Benim gitmem lâzım.",
+   "explanation": "With a named person use -mA plus a possessive."
+  }
+ ]
+}

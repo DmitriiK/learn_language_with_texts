@@ -1,0 +1,460 @@
+{
+ "topic_id": "converbs_of_time",
+ "language": "ru",
+ "topic_name": "Деепричастия и обороты времени",
+ "topic_name_tr": "Zaman zarf-fiilleri",
+ "level": "B1",
+ "lessons": [
+  21,
+  22,
+  23,
+  24
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders21",
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders22",
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders23",
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders24"
+ ],
+ "description": "Формы, соответствующие придаточным времени с союзами «когда», «пока», «по мере того как», «как только», «с тех пор как»: -ınca, -ken, -dıkça, -ar ... -maz, -alı, -dığından beri, -dığı zaman / -dığında и -acağı zaman.",
+ "rules": [
+  {
+   "title": "-(y)ınca: «когда, как только»",
+   "explanation": "Называет действие, вслед за которым наступает главное. Может обозначать как однократное, так и повторяющееся событие; подлежащее может отличаться от подлежащего главной части. -ıncaya kadar значит «до тех пор пока не».",
+   "pattern": "основа глагола + (y)ınca/ince/unca/ünce",
+   "table": {
+    "headers": [
+     "Инфинитив",
+     "Деепричастие"
+    ],
+    "rows": [
+     [
+      "almak",
+      "alınca"
+     ],
+     [
+      "gelmek",
+      "gelince"
+     ],
+     [
+      "konuşmak",
+      "konuşunca"
+     ],
+     [
+      "görmek",
+      "görünce"
+     ],
+     [
+      "okumak",
+      "okuyunca"
+     ],
+     [
+      "demek",
+      "deyince"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Yağmur yağınca yollar çamur oldu.",
+     "translation": "Когда пошёл дождь, дороги покрылись грязью."
+    },
+    {
+     "tr": "Söz verince mutlaka yerine getirmelisin.",
+     "translation": "Раз дал слово — обязательно сдержи его."
+    },
+    {
+     "tr": "Sen gelinceye kadar bekleyeceğim.",
+     "translation": "Я буду ждать, пока ты не придёшь."
+    }
+   ]
+  },
+  {
+   "title": "-(y)ken после имён: «когда был, будучи»",
+   "explanation": "-ken восходит к i-ken («будучи») и не подчиняется гармонии гласных. После существительного, прилагательного или местного падежа значит «когда (кто-то) был / есть...». После гласной имеет вид -yken.",
+   "pattern": "имя + (y)ken",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Kardeşim küçükken çok ağlardı.",
+     "translation": "Когда мой брат был маленьким, он много плакал."
+    },
+    {
+     "tr": "Ben evdeyken telefon çalmadı.",
+     "translation": "Пока я был дома, телефон не звонил."
+    }
+   ]
+  },
+  {
+   "title": "-ken после глаголов: «когда, в то время как»",
+   "explanation": "У глаголов -ken присоединяется к временной основе — чаще всего настоящего-будущего времени (-ır/-er, отрицание -mez), а также к формам на -yor, -mış и -(y)acak. Называет фоновое, незавершённое действие.",
+   "pattern": "основа глагола + аффикс времени + ken",
+   "table": {
+    "headers": [
+     "Форма",
+     "Значение"
+    ],
+    "rows": [
+     [
+      "gelirken",
+      "когда идёт / шёл сюда"
+     ],
+     [
+      "gelmezken",
+      "когда не приходит"
+     ],
+     [
+      "çalışıyorken",
+      "когда как раз работает"
+     ],
+     [
+      "gelmişken",
+      "раз уж пришёл"
+     ],
+     [
+      "gelecekken",
+      "когда собирался прийти"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Yağmur yağarken ben dışarıdaydım.",
+     "translation": "Когда шёл дождь, я был на улице."
+    },
+    {
+     "tr": "Tam çıkacakken telefon çaldı.",
+     "translation": "Только я собрался выйти, как зазвонил телефон."
+    }
+   ]
+  },
+  {
+   "title": "-dıkça: «по мере того как, чем..., тем..., всякий раз когда»",
+   "explanation": "Называет длительное или повторяющееся действие, вместе с которым развивается главное. Восемь вариантов: гласная по четырёхвариантной гармонии, d переходит в t после глухой согласной. В отрицательной форме (-medikçe) значит «пока не».",
+   "pattern": "основа глагола + dıkça/dikçe/dukça/dükçe (tıkça...)",
+   "table": {
+    "headers": [
+     "Гласные",
+     "После звонкой / гласной",
+     "После глухой"
+    ],
+    "rows": [
+     [
+      "a, ı",
+      "anladıkça",
+      "baktıkça"
+     ],
+     [
+      "e, i",
+      "geldikçe",
+      "gittikçe"
+     ],
+     [
+      "o, u",
+      "okudukça",
+      "koştukça"
+     ],
+     [
+      "ö, ü",
+      "gördükçe",
+      "düştükçe"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "O anlattıkça merakımız artıyordu.",
+     "translation": "По мере того как он рассказывал, наше любопытство росло."
+    },
+    {
+     "tr": "Bir işi sevmedikçe başarılı olamazsın.",
+     "translation": "Пока не полюбишь дело, успеха в нём не добьёшься."
+    },
+    {
+     "tr": "Pratik yaptıkça Türkçeyi daha iyi öğreniyoruz.",
+     "translation": "Чем больше мы практикуемся, тем лучше усваиваем турецкий."
+    }
+   ]
+  },
+  {
+   "title": "Повтор глагола с -dıkça, формы gittikçe и oldukça",
+   "explanation": "Один и тот же глагол с -dıkça и затем в личной форме подчёркивает, что действие продолжается без конца. Две формы стали наречиями: gittikçe («постепенно, всё больше») и oldukça («довольно»).",
+   "pattern": "V-dıkça + V",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Bu şarkıyı söyledikçe söylüyor.",
+     "translation": "Он поёт эту песню без конца."
+    },
+    {
+     "tr": "Ayak sesleri gittikçe yaklaşıyordu.",
+     "translation": "Шаги всё приближались."
+    },
+    {
+     "tr": "Sınav oldukça zordu.",
+     "translation": "Экзамен был довольно трудным."
+    }
+   ]
+  },
+  {
+   "title": "-(a/i)r ... -maz: «как только, едва»",
+   "explanation": "Один и тот же глагол повторяется: сначала утвердительное настоящее-будущее (аорист), затем отрицательное. Аффикс берётся тот, который свойствен глаголу (-ar/-er или -ır/-ir/-ur/-ür, после гласной -r). Личных окончаний нет; форма показывает мгновенную смену событий.",
+   "pattern": "V-(a/i)r V-maz",
+   "table": {
+    "headers": [
+     "Инфинитив",
+     "Форма"
+    ],
+    "rows": [
+     [
+      "çalmak",
+      "çalar çalmaz"
+     ],
+     [
+      "gelmek",
+      "gelir gelmez"
+     ],
+     [
+      "görmek",
+      "görür görmez"
+     ],
+     [
+      "duymak",
+      "duyar duymaz"
+     ],
+     [
+      "uyanmak",
+      "uyanır uyanmaz"
+     ],
+     [
+      "okumak",
+      "okur okumaz"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Zil çalar çalmaz kapıya koştum.",
+     "translation": "Как только раздался звонок, я побежал к двери."
+    },
+    {
+     "tr": "Onu görür görmez tanıdım.",
+     "translation": "Я узнал его, едва увидев."
+    }
+   ]
+  },
+  {
+   "title": "-(y)alı: «с тех пор как»",
+   "explanation": "Присоединяется прямо к основе глагола, без личных аффиксов. Главная часть сообщает, сколько прошло времени или что происходит с того момента. Встречается и вариант -(y)alı beri.",
+   "pattern": "основа глагола + (y)alı/eli",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Buraya geleli iki ay oldu.",
+     "translation": "Прошло два месяца с тех пор, как я сюда приехал."
+    },
+    {
+     "tr": "Maç başlayalı hiç gol olmadı.",
+     "translation": "С начала матча не забито ни одного гола."
+    }
+   ]
+  },
+  {
+   "title": "-dığından beri: «с тех пор как»",
+   "explanation": "По значению равна форме на -(y)alı, но указывает лицо: -dık + аффикс принадлежности + исходный падеж + beri. Перед гласной k переходит в ğ; после глухой согласной d переходит в t (gittiğimden beri). В таблице — глагол gelmek.",
+   "pattern": "основа + dık + аффикс принадлежности + dan + beri",
+   "table": {
+    "headers": [
+     "Лицо",
+     "Утверждение",
+     "Отрицание"
+    ],
+    "rows": [
+     [
+      "ben",
+      "geldiğimden beri",
+      "gelmediğimden beri"
+     ],
+     [
+      "sen",
+      "geldiğinden beri",
+      "gelmediğinden beri"
+     ],
+     [
+      "o",
+      "geldiğinden beri",
+      "gelmediğinden beri"
+     ],
+     [
+      "biz",
+      "geldiğimizden beri",
+      "gelmediğimizden beri"
+     ],
+     [
+      "siz",
+      "geldiğinizden beri",
+      "gelmediğinizden beri"
+     ],
+     [
+      "onlar",
+      "geldiklerinden beri",
+      "gelmediklerinden beri"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Ailemden ayrıldığımdan beri onları hiç aramadım.",
+     "translation": "С тех пор как я расстался с семьёй, я ни разу им не звонил."
+    },
+    {
+     "tr": "Sana mektup yazmadığımdan beri altı ay geçti.",
+     "translation": "Уже полгода, как я не пишу тебе писем."
+    }
+   ]
+  },
+  {
+   "title": "-dığı zaman / -dığında: «когда»",
+   "explanation": "-dık + аффикс принадлежности + zaman; равнозначный вариант — -dık + аффикс принадлежности + местный падеж. Относится к прошлому или к общим, повторяющимся ситуациям.",
+   "pattern": "основа + dık + аффикс принадлежности + zaman / + da",
+   "table": {
+    "headers": [
+     "Лицо",
+     "С zaman",
+     "С местным падежом",
+     "Отрицание"
+    ],
+    "rows": [
+     [
+      "ben",
+      "geldiğim zaman",
+      "geldiğimde",
+      "gelmediğimde"
+     ],
+     [
+      "sen",
+      "geldiğin zaman",
+      "geldiğinde",
+      "gelmediğinde"
+     ],
+     [
+      "o",
+      "geldiği zaman",
+      "geldiğinde",
+      "gelmediğinde"
+     ],
+     [
+      "biz",
+      "geldiğimiz zaman",
+      "geldiğimizde",
+      "gelmediğimizde"
+     ],
+     [
+      "siz",
+      "geldiğiniz zaman",
+      "geldiğinizde",
+      "gelmediğinizde"
+     ],
+     [
+      "onlar",
+      "geldikleri zaman",
+      "geldiklerinde",
+      "gelmediklerinde"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Hastanede yattığım zaman beni ziyaret etmediniz.",
+     "translation": "Когда я лежал в больнице, вы меня не навестили."
+    },
+    {
+     "tr": "Akşam eve geldiğimde sen uyuyordun.",
+     "translation": "Когда я вечером пришёл домой, ты спал."
+    }
+   ]
+  },
+  {
+   "title": "-(y)acağı zaman: «когда будешь, когда соберёшься»",
+   "explanation": "Употребляется, когда действие придаточной части к моменту главного ещё только предстоит: «когда соберёшься...». В отличие от -dığında, краткая форма с местным падежом обычно не используется.",
+   "pattern": "основа + (y)acak + аффикс принадлежности + zaman",
+   "table": {
+    "headers": [
+     "Лицо",
+     "Утверждение",
+     "Отрицание"
+    ],
+    "rows": [
+     [
+      "ben",
+      "geleceğim zaman",
+      "gelmeyeceğim zaman"
+     ],
+     [
+      "sen",
+      "geleceğin zaman",
+      "gelmeyeceğin zaman"
+     ],
+     [
+      "o",
+      "geleceği zaman",
+      "gelmeyeceği zaman"
+     ],
+     [
+      "biz",
+      "geleceğimiz zaman",
+      "gelmeyeceğimiz zaman"
+     ],
+     [
+      "siz",
+      "geleceğiniz zaman",
+      "gelmeyeceğiniz zaman"
+     ],
+     [
+      "onlar",
+      "gelecekleri zaman",
+      "gelmeyecekleri zaman"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Okula gideceğiniz zaman haber verin, beraber gidelim.",
+     "translation": "Когда соберётесь в школу, сообщите — пойдём вместе."
+    },
+    {
+     "tr": "Bursa'ya geleceğin zaman önceden haber ver.",
+     "translation": "Когда будешь ехать в Бурсу, предупреди заранее."
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "Перед аффиксом на гласную у некоторых основ t озвончается: gitmek → gidince, giderken; etmek → edince. Но: gittikçe, gittiğimde.",
+  "Глаголы demek и yemek: deyince, yiyince, derken, yerken, dedikçe, yedikçe.",
+  "Форма geldiğinde может значить и «когда ты пришёл», и «когда он пришёл»; при необходимости добавляют sen или o.",
+  "Аффикс -ken никогда не принимает вид -kan."
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "küçükkan",
+   "correct": "küçükken",
+   "explanation": "-ken не подчиняется гармонии гласных."
+  },
+  {
+   "wrong": "Ben gelirkenim.",
+   "correct": "Ben gelirken",
+   "explanation": "Деепричастие не принимает личных окончаний: лицо выражается отдельным местоимением или главным глаголом."
+  },
+  {
+   "wrong": "gelar gelmez",
+   "correct": "gelir gelmez",
+   "explanation": "Нужна та форма аориста, которая есть у данного глагола: gelir."
+  },
+  {
+   "wrong": "Sen gideli beri iki yıl önce.",
+   "correct": "Sen gideli iki yıl oldu.",
+   "explanation": "Прошедший срок выражается глаголами oldu / geçti."
+  }
+ ]
+}

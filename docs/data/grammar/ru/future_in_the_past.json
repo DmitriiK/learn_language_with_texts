@@ -1,0 +1,234 @@
+{
+ "topic_id": "future_in_the_past",
+ "language": "ru",
+ "topic_name": "Будущее-прошедшее время: -acaktı / -ecekti",
+ "topic_name_tr": "Gelecek zamanın hikâyesi (-ecekti)",
+ "level": "B1",
+ "lessons": [
+  20
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders20"
+ ],
+ "description": "Форма соединяет будущее -(y)acak и прошедшее -tı: то, что должно было произойти. Очень часто это так и не случилось («собирался, должен был»).",
+ "rules": [
+  {
+   "title": "Образование",
+   "explanation": "Добавляется -(y)acak / -(y)ecek, затем -tı / -ti (после k всегда t) и окончания прошедшего времени. k здесь не переходит в ğ, так как дальше идёт согласный.",
+   "pattern": "verb stem + (y)acak/(y)ecek + tı/ti + personal suffix",
+   "table": {
+    "headers": [
+     "Лицо",
+     "Утверждение",
+     "Отрицание",
+     "Вопрос"
+    ],
+    "rows": [
+     [
+      "ben",
+      "yapacaktım",
+      "yapmayacaktım",
+      "yapacak mıydım?"
+     ],
+     [
+      "sen",
+      "yapacaktın",
+      "yapmayacaktın",
+      "yapacak mıydın?"
+     ],
+     [
+      "o",
+      "yapacaktı",
+      "yapmayacaktı",
+      "yapacak mıydı?"
+     ],
+     [
+      "biz",
+      "yapacaktık",
+      "yapmayacaktık",
+      "yapacak mıydık?"
+     ],
+     [
+      "siz",
+      "yapacaktınız",
+      "yapmayacaktınız",
+      "yapacak mıydınız?"
+     ],
+     [
+      "onlar",
+      "yapacaklardı",
+      "yapmayacaklardı",
+      "yapacaklar mıydı?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Bunu yarın yapacaktım.",
+     "translation": "Я собирался сделать это завтра."
+    },
+    {
+     "tr": "Hafta sonu İzmir'e gidecek miydiniz?",
+     "translation": "Вы собирались в выходные поехать в Измир?"
+    }
+   ]
+  },
+  {
+   "title": "Изменения основы",
+   "explanation": "Как в будущем времени: после гласного y, у git-/et- озвончение, у de-/ye- сужение. Отрицание пишется -mayacak / -meyecek.",
+   "pattern": null,
+   "table": {
+    "headers": [
+     "Глагол",
+     "Форма"
+    ],
+    "rows": [
+     [
+      "başlamak",
+      "başlayacaktı"
+     ],
+     [
+      "gitmek",
+      "gidecekti"
+     ],
+     [
+      "etmek",
+      "edecekti"
+     ],
+     [
+      "yemek",
+      "yiyecekti"
+     ],
+     [
+      "demek",
+      "diyecekti"
+     ],
+     [
+      "gelmemek",
+      "gelmeyecekti"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "İpek o yıl okula başlayacaktı.",
+     "translation": "Ипек должна была в тот год пойти в школу."
+    },
+    {
+     "tr": "Ben de tam onu diyecektim.",
+     "translation": "Я как раз это и хотел сказать."
+    }
+   ]
+  },
+  {
+   "title": "Неосуществлённое намерение",
+   "explanation": "Причина, помешавшая действию, обычно вводится словами ama / fakat («но»).",
+   "pattern": "verb-(y)acaktı ama ...",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Gazete okuyacaktım ama misafir geldi.",
+     "translation": "Я собирался почитать газету, но пришёл гость."
+    },
+    {
+     "tr": "Sigara içmeyecektim ama arkadaşım çok ısrar etti.",
+     "translation": "Я не собирался курить, но друг очень настаивал."
+    },
+    {
+     "tr": "Dün pikniğe gidecektik ama yağmur yağdı.",
+     "translation": "Вчера мы собирались на пикник, но пошёл дождь."
+    }
+   ]
+  },
+  {
+   "title": "«Как раз собирался»: tam ... -(y)acaktım",
+   "explanation": "С tam форма значит «как раз собирался».",
+   "pattern": "tam + verb-(y)acaktı",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Tam çıkacaktım, siz geldiniz.",
+     "translation": "Я как раз собирался выходить, а тут пришли вы."
+    },
+    {
+     "tr": "Tam seni arayacaktım.",
+     "translation": "Я как раз хотел тебе позвонить."
+    }
+   ]
+  },
+  {
+   "title": "Планы и ожидания",
+   "explanation": "Называет то, что было запланировано или ожидалось, даже если исход неизвестен.",
+   "pattern": null,
+   "table": null,
+   "examples": [
+    {
+     "tr": "Coğrafya sınavı cuma günü olacaktı.",
+     "translation": "Экзамен по географии должен был быть в пятницу."
+    },
+    {
+     "tr": "Annemle babam ziyaretime geleceklerdi.",
+     "translation": "Родители собирались меня навестить."
+    }
+   ]
+  },
+  {
+   "title": "Упрёк: «ты же должен был»",
+   "explanation": "Во 2-м лице часто напоминает о невыполненном обещании или обязанности.",
+   "pattern": "verb-(y)acaktın",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Bana haber verecektin!",
+     "translation": "Ты же должен был мне сообщить!"
+    },
+    {
+     "tr": "Bir daha kavga etmeyecektiniz.",
+     "translation": "Вы же обещали больше не ссориться."
+    }
+   ]
+  },
+  {
+   "title": "Нереальное условие",
+   "explanation": "В следствии нереального условия переводится сослагательным наклонением. Близко к -(I)rdı, но подчёркивает намерение или неминуемость.",
+   "pattern": "verb-saydı, verb-(y)acaktı",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Bilseydim sana yardım edecektim.",
+     "translation": "Если бы я знал, я бы тебе помог."
+    },
+    {
+     "tr": "Sen tutmasaydın düşecektim.",
+     "translation": "Если бы ты меня не удержал, я бы упал."
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "В 3-м лице множественного числа встречаются yapacaklardı и yapacaktılar; первая форма употребительнее.",
+  "Для пересказа чужого намерения используется -(y)acakmış (Gelecekmiş «говорят, он придёт»), а не -(y)acaktı."
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "Ben gidecekdim.",
+   "correct": "Ben gidecektim.",
+   "explanation": "После k показатель прошедшего имеет вид -ti."
+  },
+  {
+   "wrong": "Sen gidecek mıydın?",
+   "correct": "Sen gidecek miydin?",
+   "explanation": "После -ecek частица имеет вид mi."
+  },
+  {
+   "wrong": "Okula gitecektim.",
+   "correct": "Okula gidecektim.",
+   "explanation": "git- перед гласным переходит в gid-."
+  },
+  {
+   "wrong": "Seni arayacağdım.",
+   "correct": "Seni arayacaktım.",
+   "explanation": "k озвончается только перед гласным, но не перед -tım."
+  }
+ ]
+}

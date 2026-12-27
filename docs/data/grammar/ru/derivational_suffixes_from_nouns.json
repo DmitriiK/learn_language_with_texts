@@ -1,0 +1,295 @@
+{
+ "topic_id": "derivational_suffixes_from_nouns",
+ "language": "ru",
+ "topic_name": "Словообразовательные аффиксы от имён",
+ "topic_name_tr": "İsimden türeten yapım ekleri",
+ "level": "B1",
+ "lessons": [
+  12,
+  14,
+  16
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders12",
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders14",
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders16"
+ ],
+ "description": "Аффиксы, образующие новые слова от существительных, прилагательных и других имён: существительные с -lık, глаголы с -la и -lan.",
+ "rules": [
+  {
+   "title": "-lık / -lik / -luk / -lük: отвлечённые понятия и занятия",
+   "explanation": "Очень продуктивный аффикс с четырёхвариантной гармонией. От прилагательных и существительных образует названия качеств, состояний и занятий.",
+   "pattern": "имя + lık/lik/luk/lük",
+   "table": {
+    "headers": [
+     "Основа",
+     "Производное слово",
+     "Значение"
+    ],
+    "rows": [
+     [
+      "güzel",
+      "güzellik",
+      "красота"
+     ],
+     [
+      "genç",
+      "gençlik",
+      "молодость"
+     ],
+     [
+      "arkadaş",
+      "arkadaşlık",
+      "дружба"
+     ],
+     [
+      "iyi",
+      "iyilik",
+      "доброта, доброе дело"
+     ],
+     [
+      "öğretmen",
+      "öğretmenlik",
+      "профессия учителя"
+     ],
+     [
+      "çocuk",
+      "çocukluk",
+      "детство"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Gençliğimde çok spor yapardım.",
+     "translation": "В молодости я много занимался спортом."
+    },
+    {
+     "tr": "Öğretmenlik zor ama güzel bir meslek.",
+     "translation": "Учитель — трудная, но прекрасная профессия."
+    }
+   ]
+  },
+  {
+   "title": "-lık: вместилища, предметы, одежда, назначение",
+   "explanation": "Тот же аффикс обозначает место или вместилище для чего-либо, предмет, одежду или то, что предназначено для определённого времени или количества.",
+   "pattern": "имя + lık/lik/luk/lük",
+   "table": {
+    "headers": [
+     "Основа",
+     "Производное слово",
+     "Значение"
+    ],
+    "rows": [
+     [
+      "kitap",
+      "kitaplık",
+      "книжный шкаф, полка"
+     ],
+     [
+      "tuz",
+      "tuzluk",
+      "солонка"
+     ],
+     [
+      "göz",
+      "gözlük",
+      "очки"
+     ],
+     [
+      "yağmur",
+      "yağmurluk",
+      "плащ"
+     ],
+     [
+      "gelin",
+      "gelinlik",
+      "свадебное платье"
+     ],
+     [
+      "yaz",
+      "yazlık",
+      "дача; летняя (одежда)"
+     ],
+     [
+      "beş lira",
+      "beş liralık",
+      "на пять лир"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Gözlüğümü bulamıyorum.",
+     "translation": "Не могу найти очки."
+    },
+    {
+     "tr": "Masadaki tuzluğu uzatır mısın?",
+     "translation": "Передай, пожалуйста, солонку со стола."
+    }
+   ]
+  },
+  {
+   "title": "-la / -le: глаголы от имён",
+   "explanation": "Присоединяясь к существительным, прилагательным и некоторым числительным, образует глаголы: действовать с помощью X, применять X, делать каким-то.",
+   "pattern": "имя + la/le + mak/mek",
+   "table": {
+    "headers": [
+     "Основа",
+     "Глагол",
+     "Значение"
+    ],
+    "rows": [
+     [
+      "temiz",
+      "temizlemek",
+      "чистить"
+     ],
+     [
+      "hazır",
+      "hazırlamak",
+      "готовить"
+     ],
+     [
+      "su",
+      "sulamak",
+      "поливать"
+     ],
+     [
+      "ütü",
+      "ütülemek",
+      "гладить"
+     ],
+     [
+      "kilit",
+      "kilitlemek",
+      "запирать"
+     ],
+     [
+      "tuz",
+      "tuzlamak",
+      "солить"
+     ],
+     [
+      "zayıf",
+      "zayıflamak",
+      "худеть"
+     ],
+     [
+      "kötü",
+      "kötülemek",
+      "хулить, порочить"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Annem çiçekleri suluyor.",
+     "translation": "Мама поливает цветы."
+    },
+    {
+     "tr": "Kapıyı kilitlemeyi unutma.",
+     "translation": "Не забудь запереть дверь."
+    }
+   ]
+  },
+  {
+   "title": "-lan / -len: «становиться, приобретать»",
+   "explanation": "Сочетание -la и возвратно-страдательного -n образует от имён непереходные глаголы: приобрести чувство, свойство или состояние.",
+   "pattern": "имя + lan/len + mak/mek",
+   "table": {
+    "headers": [
+     "Основа",
+     "Глагол",
+     "Значение"
+    ],
+    "rows": [
+     [
+      "merak",
+      "meraklanmak",
+      "беспокоиться"
+     ],
+     [
+      "heyecan",
+      "heyecanlanmak",
+      "волноваться"
+     ],
+     [
+      "öfke",
+      "öfkelenmek",
+      "разгневаться"
+     ],
+     [
+      "yaş",
+      "yaşlanmak",
+      "стареть"
+     ],
+     [
+      "ev",
+      "evlenmek",
+      "жениться, выйти замуж"
+     ],
+     [
+      "hasta",
+      "hastalanmak",
+      "заболеть"
+     ],
+     [
+      "hava",
+      "havalanmak",
+      "взлетать; проветриваться"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Geç kaldığım için annem meraklandı.",
+     "translation": "Мама забеспокоилась, потому что я задержался."
+    },
+    {
+     "tr": "Kışın sık sık hastalanırım.",
+     "translation": "Зимой я часто болею."
+    }
+   ]
+  },
+  {
+   "title": "-lan у глаголов на -la: страдательное или возвратное значение",
+   "explanation": "Если уже есть глагол на -la, добавление -n даёт его страдательную или возвратную форму.",
+   "pattern": "глагол на -la/-le + n",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Sınava hazırlanıyorum.",
+     "translation": "Я готовлюсь к экзамену."
+    },
+    {
+     "tr": "Kapı kilitlendi.",
+     "translation": "Дверь заперли."
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "Конечный k перед гласной переходит в ğ: gençlik → gençliğim, gözlük → gözlüğü.",
+  "başlanmak не значит «начинаться»: говорят Film başladı. Форма başlanmak — безличный пассив: İşe başlandı («к работе приступили»).",
+  "Родственный аффикс -laş значит «становиться»: güzelleşmek, iyileşmek.",
+  "Не от всякого имени можно образовать такие слова; производные следует запоминать как лексику."
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "gözlükim",
+   "correct": "gözlüğüm",
+   "explanation": "Перед аффиксом на гласную k переходит в ğ."
+  },
+  {
+   "wrong": "Film başlanıyor.",
+   "correct": "Film başlıyor.",
+   "explanation": "başlamak и так непереходный."
+  },
+  {
+   "wrong": "Ali ile evledi.",
+   "correct": "Ali ile evlendi.",
+   "explanation": "«Жениться, выйти замуж» — evlenmek."
+  }
+ ]
+}

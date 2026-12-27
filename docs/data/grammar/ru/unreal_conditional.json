@@ -1,0 +1,143 @@
+{
+ "topic_id": "unreal_conditional",
+ "language": "ru",
+ "topic_name": "Нереальное условие",
+ "topic_name_tr": "Gerçek dışı koşul (-seydi)",
+ "level": "B2",
+ "lessons": [
+  26
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders26"
+ ],
+ "description": "Условия, которые не выполнились или невыполнимы: «если бы я сдал (но не сдал)». К глаголу присоединяются -sa/-se и прошедшее -(y)dı.",
+ "rules": [
+  {
+   "title": "Образование -saydı / -seydi",
+   "explanation": "Основа + -sa/-se + y + -dı/-di + личные окончания. В отрицании перед -sa стоит -ma/-me.",
+   "pattern": "основа + (ma) + sa/se + y + dı/di + лицо",
+   "table": {
+    "headers": [
+     "Лицо",
+     "Утверждение",
+     "Отрицание"
+    ],
+    "rows": [
+     [
+      "ben",
+      "arasaydım",
+      "aramasaydım"
+     ],
+     [
+      "sen",
+      "arasaydın",
+      "aramasaydın"
+     ],
+     [
+      "o",
+      "arasaydı",
+      "aramasaydı"
+     ],
+     [
+      "biz",
+      "arasaydık",
+      "aramasaydık"
+     ],
+     [
+      "siz",
+      "arasaydınız",
+      "aramasaydınız"
+     ],
+     [
+      "onlar",
+      "arasalardı",
+      "aramasalardı"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Beni arasaydın gelirdim.",
+     "translation": "Если бы ты мне позвонил, я бы пришёл."
+    },
+    {
+     "tr": "Taksiye binmeseydim geç kalırdım.",
+     "translation": "Если бы я не взял такси, я бы опоздал."
+    }
+   ]
+  },
+  {
+   "title": "Главная часть предложения",
+   "explanation": "Следствие обычно выражается прошедшим от аориста (-(a/ı)rdı), будущим в прошедшем (-(y)acaktı) или формой возможности (-(y)abilirdi).",
+   "pattern": "...-saydı, ...-(a/ı)rdı / -(y)acaktı / -(y)abilirdi",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Sınıfımı geçseydim babam bana bisiklet alacaktı.",
+     "translation": "Если бы я перешёл в следующий класс, отец купил бы мне велосипед."
+    },
+    {
+     "tr": "Hava açsaydı pikniğe gidecektik.",
+     "translation": "Если бы распогодилось, мы бы поехали на пикник."
+    },
+    {
+     "tr": "Taksiye binseydin işine zamanında yetişebilirdin.",
+     "translation": "Если бы ты сел на такси, ты успел бы на работу вовремя."
+    }
+   ]
+  },
+  {
+   "title": "keşke: сожаление и желание",
+   "explanation": "keşke + -saydı выражает сожаление о прошлом («надо было, лучше бы»). keşke + -sa — желание, относящееся к настоящему или будущему.",
+   "pattern": "keşke + глагол-saydı / глагол-sa",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Keşke doğum günü partisine onu da çağırsaydım.",
+     "translation": "Жаль, что я не позвал на день рождения и его."
+    },
+    {
+     "tr": "Keşke yanımda olsan.",
+     "translation": "Вот бы ты был рядом."
+    }
+   ]
+  },
+  {
+   "title": "Нереальное настоящее и имена: -sa, olsa, olsaydı",
+   "explanation": "Для воображаемого настоящего или маловероятного будущего часто достаточно -sa; -saydı тоже может относиться к настоящему. С именами, var и yok используют olsa / olsaydı.",
+   "pattern": "имя / var + ol-sa(ydı)",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Zamanım olsaydı seninle gelirdim.",
+     "translation": "Будь у меня время, я бы пошёл с тобой."
+    },
+    {
+     "tr": "Zengin olsam dünyayı gezerim.",
+     "translation": "Был бы я богат, объездил бы весь мир."
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "3-е лицо множественного числа: обычно -salardı (arasalardı); встречается и -saydılar.",
+  "Составная форма -mış olsaydı (gelmiş olsaydın) подчёркивает завершённость действия."
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "Zengin idisem yardım ederim.",
+   "correct": "Zengin olsaydım yardım ederdim.",
+   "explanation": "Нереальное условие требует -saydı и соответствующей формы в главной части."
+  },
+  {
+   "wrong": "Bilsedim söylerdim.",
+   "correct": "Bilseydim söylerdim.",
+   "explanation": "Между -se и -di обязателен соединительный y."
+  },
+  {
+   "wrong": "Çalışsaydım zayıf almadım.",
+   "correct": "Çalışsaydım zayıf almazdım.",
+   "explanation": "Следствие нереального условия нельзя выражать простым прошедшим временем."
+  }
+ ]
+}

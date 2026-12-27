@@ -1,0 +1,812 @@
+{
+ "book": "Ağlama gözlerim",
+ "source_language": "tr",
+ "language": "en",
+ "model": "gpt-6.1-terra",
+ "paragraph": 5,
+ "sentences": [
+  {
+   "id": "p0005.s01",
+   "paragraph": 5,
+   "section": 0,
+   "text": "Zavallı güzel karısı buna önceleri çok üzülüyordu, ama sonunda gene süklüm püklüm kendisine döndüğü için, bir süre sonra bu durumuna alışmıştı.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Zavallı",
+     "start": 0,
+     "end": 7,
+     "root": "Zaval",
+     "root_span": [
+      0,
+      5
+     ],
+     "lemma": "zavallı",
+     "pos": "adjective",
+     "vocab_id": "zavallı#1"
+    },
+    {
+     "id": 1,
+     "text": "güzel",
+     "start": 8,
+     "end": 13,
+     "root": "güzel",
+     "root_span": [
+      8,
+      13
+     ],
+     "lemma": "güzel",
+     "pos": "adjective",
+     "vocab_id": "güzel#1"
+    },
+    {
+     "id": 2,
+     "text": "karısı",
+     "start": 14,
+     "end": 20,
+     "root": "karı",
+     "root_span": [
+      14,
+      18
+     ],
+     "lemma": "karı",
+     "pos": "noun",
+     "vocab_id": "karı#1"
+    },
+    {
+     "id": 3,
+     "text": "buna",
+     "start": 21,
+     "end": 25,
+     "root": "bu",
+     "root_span": [
+      21,
+      23
+     ],
+     "lemma": "bu",
+     "pos": "pronoun",
+     "vocab_id": "bu#2"
+    },
+    {
+     "id": 4,
+     "text": "önceleri",
+     "start": 26,
+     "end": 34,
+     "root": "önce",
+     "root_span": [
+      26,
+      30
+     ],
+     "lemma": "önce",
+     "pos": "adverb",
+     "vocab_id": "önce#1"
+    },
+    {
+     "id": 5,
+     "text": "çok",
+     "start": 35,
+     "end": 38,
+     "root": "çok",
+     "root_span": [
+      35,
+      38
+     ],
+     "lemma": "çok",
+     "pos": "adverb",
+     "vocab_id": "çok#1"
+    },
+    {
+     "id": 6,
+     "text": "üzülüyordu",
+     "start": 39,
+     "end": 49,
+     "root": "üz",
+     "root_span": [
+      39,
+      41
+     ],
+     "lemma": "üzülmek",
+     "pos": "verb",
+     "vocab_id": "üzülmek#1"
+    },
+    {
+     "id": 7,
+     "text": "ama",
+     "start": 51,
+     "end": 54,
+     "root": "ama",
+     "root_span": [
+      51,
+      54
+     ],
+     "lemma": "ama",
+     "pos": "conjunction",
+     "vocab_id": "ama#1"
+    },
+    {
+     "id": 8,
+     "text": "sonunda",
+     "start": 55,
+     "end": 62,
+     "root": "son",
+     "root_span": [
+      55,
+      58
+     ],
+     "lemma": "son",
+     "pos": "noun",
+     "vocab_id": "son#1"
+    },
+    {
+     "id": 9,
+     "text": "gene",
+     "start": 63,
+     "end": 67,
+     "root": "gene",
+     "root_span": [
+      63,
+      67
+     ],
+     "lemma": "gene",
+     "pos": "adverb",
+     "vocab_id": "gene#1"
+    },
+    {
+     "id": 10,
+     "text": "süklüm",
+     "start": 68,
+     "end": 74,
+     "root": "süklüm",
+     "root_span": [
+      68,
+      74
+     ],
+     "lemma": "süklüm",
+     "pos": "adverb",
+     "vocab_id": "süklüm#1"
+    },
+    {
+     "id": 11,
+     "text": "püklüm",
+     "start": 75,
+     "end": 81,
+     "root": "püklüm",
+     "root_span": [
+      75,
+      81
+     ],
+     "lemma": "püklüm",
+     "pos": "adverb",
+     "vocab_id": "püklüm#1"
+    },
+    {
+     "id": 12,
+     "text": "kendisine",
+     "start": 82,
+     "end": 91,
+     "root": "kendi",
+     "root_span": [
+      82,
+      87
+     ],
+     "lemma": "kendi",
+     "pos": "pronoun",
+     "vocab_id": "kendi#1"
+    },
+    {
+     "id": 13,
+     "text": "döndüğü",
+     "start": 92,
+     "end": 99,
+     "root": "dön",
+     "root_span": [
+      92,
+      95
+     ],
+     "lemma": "dönmek",
+     "pos": "verb",
+     "vocab_id": "dönmek#1"
+    },
+    {
+     "id": 14,
+     "text": "için",
+     "start": 100,
+     "end": 104,
+     "root": "için",
+     "root_span": [
+      100,
+      104
+     ],
+     "lemma": "için",
+     "pos": "postposition",
+     "vocab_id": "için#1"
+    },
+    {
+     "id": 15,
+     "text": "bir",
+     "start": 106,
+     "end": 109,
+     "root": "bir",
+     "root_span": [
+      106,
+      109
+     ],
+     "lemma": "bir",
+     "pos": "determiner",
+     "vocab_id": "bir#1"
+    },
+    {
+     "id": 16,
+     "text": "süre",
+     "start": 110,
+     "end": 114,
+     "root": "süre",
+     "root_span": [
+      110,
+      114
+     ],
+     "lemma": "süre",
+     "pos": "noun",
+     "vocab_id": "süre#1"
+    },
+    {
+     "id": 17,
+     "text": "sonra",
+     "start": 115,
+     "end": 120,
+     "root": "sonra",
+     "root_span": [
+      115,
+      120
+     ],
+     "lemma": "sonra",
+     "pos": "postposition",
+     "vocab_id": "sonra#1"
+    },
+    {
+     "id": 18,
+     "text": "bu",
+     "start": 121,
+     "end": 123,
+     "root": "bu",
+     "root_span": [
+      121,
+      123
+     ],
+     "lemma": "bu",
+     "pos": "determiner",
+     "vocab_id": "bu#1"
+    },
+    {
+     "id": 19,
+     "text": "durumuna",
+     "start": 124,
+     "end": 132,
+     "root": "dur",
+     "root_span": [
+      124,
+      127
+     ],
+     "lemma": "durum",
+     "pos": "noun",
+     "vocab_id": "durum#1"
+    },
+    {
+     "id": 20,
+     "text": "alışmıştı",
+     "start": 133,
+     "end": 142,
+     "root": "alış",
+     "root_span": [
+      133,
+      137
+     ],
+     "lemma": "alışmak",
+     "pos": "verb",
+     "vocab_id": "alışmak#1"
+    }
+   ],
+   "translation": "His poor, beautiful wife was very upset about this at first, but because he eventually came back to her looking sheepish again, after a while she had grown used to this situation.",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "His",
+     "start": 0,
+     "end": 3
+    },
+    {
+     "id": 1,
+     "text": "poor",
+     "start": 4,
+     "end": 8
+    },
+    {
+     "id": 2,
+     "text": "beautiful",
+     "start": 10,
+     "end": 19
+    },
+    {
+     "id": 3,
+     "text": "wife",
+     "start": 20,
+     "end": 24
+    },
+    {
+     "id": 4,
+     "text": "was",
+     "start": 25,
+     "end": 28
+    },
+    {
+     "id": 5,
+     "text": "very",
+     "start": 29,
+     "end": 33
+    },
+    {
+     "id": 6,
+     "text": "upset",
+     "start": 34,
+     "end": 39
+    },
+    {
+     "id": 7,
+     "text": "about",
+     "start": 40,
+     "end": 45
+    },
+    {
+     "id": 8,
+     "text": "this",
+     "start": 46,
+     "end": 50
+    },
+    {
+     "id": 9,
+     "text": "at",
+     "start": 51,
+     "end": 53
+    },
+    {
+     "id": 10,
+     "text": "first",
+     "start": 54,
+     "end": 59
+    },
+    {
+     "id": 11,
+     "text": "but",
+     "start": 61,
+     "end": 64
+    },
+    {
+     "id": 12,
+     "text": "because",
+     "start": 65,
+     "end": 72
+    },
+    {
+     "id": 13,
+     "text": "he",
+     "start": 73,
+     "end": 75
+    },
+    {
+     "id": 14,
+     "text": "eventually",
+     "start": 76,
+     "end": 86
+    },
+    {
+     "id": 15,
+     "text": "came",
+     "start": 87,
+     "end": 91
+    },
+    {
+     "id": 16,
+     "text": "back",
+     "start": 92,
+     "end": 96
+    },
+    {
+     "id": 17,
+     "text": "to",
+     "start": 97,
+     "end": 99
+    },
+    {
+     "id": 18,
+     "text": "her",
+     "start": 100,
+     "end": 103
+    },
+    {
+     "id": 19,
+     "text": "looking",
+     "start": 104,
+     "end": 111
+    },
+    {
+     "id": 20,
+     "text": "sheepish",
+     "start": 112,
+     "end": 120
+    },
+    {
+     "id": 21,
+     "text": "again",
+     "start": 121,
+     "end": 126
+    },
+    {
+     "id": 22,
+     "text": "after",
+     "start": 128,
+     "end": 133
+    },
+    {
+     "id": 23,
+     "text": "a",
+     "start": 134,
+     "end": 135
+    },
+    {
+     "id": 24,
+     "text": "while",
+     "start": 136,
+     "end": 141
+    },
+    {
+     "id": 25,
+     "text": "she",
+     "start": 142,
+     "end": 145
+    },
+    {
+     "id": 26,
+     "text": "had",
+     "start": 146,
+     "end": 149
+    },
+    {
+     "id": 27,
+     "text": "grown",
+     "start": 150,
+     "end": 155
+    },
+    {
+     "id": 28,
+     "text": "used",
+     "start": 156,
+     "end": 160
+    },
+    {
+     "id": 29,
+     "text": "to",
+     "start": 161,
+     "end": 163
+    },
+    {
+     "id": 30,
+     "text": "this",
+     "start": 164,
+     "end": 168
+    },
+    {
+     "id": 31,
+     "text": "situation",
+     "start": 169,
+     "end": 178
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      1
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      2
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      0,
+      3
+     ],
+     "note": "The possessive suffix means 'his'."
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      7,
+      8
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      4
+     ],
+     "tgt": [
+      9,
+      10
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      5
+     ],
+     "tgt": [
+      5
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      6
+     ],
+     "tgt": [
+      4,
+      6
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      7
+     ],
+     "tgt": [
+      11
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      8
+     ],
+     "tgt": [
+      14
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      9
+     ],
+     "tgt": [
+      21
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      10,
+      11
+     ],
+     "tgt": [
+      19,
+      20
+     ],
+     "note": "This paired expression means sheepishly or guiltily."
+    },
+    {
+     "tr": [
+      12
+     ],
+     "tgt": [
+      17,
+      18
+     ],
+     "note": "The reflexive pronoun refers to his wife."
+    },
+    {
+     "tr": [
+      13,
+      14
+     ],
+     "tgt": [
+      12,
+      13,
+      15,
+      16
+     ],
+     "note": "The verb form with için expresses 'because he came back'; the subject is implicit in Turkish."
+    },
+    {
+     "tr": [
+      15,
+      16,
+      17
+     ],
+     "tgt": [
+      22,
+      23,
+      24
+     ],
+     "note": "Literally 'after a period of time'."
+    },
+    {
+     "tr": [
+      18
+     ],
+     "tgt": [
+      30
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      19
+     ],
+     "tgt": [
+      31
+     ],
+     "note": "The possessive suffix refers to her situation."
+    },
+    {
+     "tr": [
+      20
+     ],
+     "tgt": [
+      25,
+      26,
+      27,
+      28,
+      29
+     ],
+     "note": "The subject 'she' is implicit in the verb ending."
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      2
+     ],
+     "form": "-sı"
+    },
+    {
+     "topic_id": "demonstrative_pronouns",
+     "word_ids": [
+      3
+     ],
+     "form": "bu"
+    },
+    {
+     "topic_id": "dative_case",
+     "word_ids": [
+      3
+     ],
+     "form": "-na"
+    },
+    {
+     "topic_id": "reflexive_voice",
+     "word_ids": [
+      6
+     ],
+     "form": "-ül"
+    },
+    {
+     "topic_id": "past_continuous_tense",
+     "word_ids": [
+      6
+     ],
+     "form": "-üyordu"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      8
+     ],
+     "form": "-u"
+    },
+    {
+     "topic_id": "locative_case",
+     "word_ids": [
+      8
+     ],
+     "form": "-nda"
+    },
+    {
+     "topic_id": "reduplication",
+     "word_ids": [
+      10,
+      11
+     ],
+     "form": "süklüm püklüm"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      12
+     ],
+     "form": "-si"
+    },
+    {
+     "topic_id": "dative_case",
+     "word_ids": [
+      12
+     ],
+     "form": "-ne"
+    },
+    {
+     "topic_id": "converbs_of_reason_and_concession",
+     "word_ids": [
+      13,
+      14
+     ],
+     "form": "-düğü için"
+    },
+    {
+     "topic_id": "demonstrative_pronouns",
+     "word_ids": [
+      18
+     ],
+     "form": "bu"
+    },
+    {
+     "topic_id": "derivational_suffixes_from_verbs",
+     "word_ids": [
+      19
+     ],
+     "form": "-um"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      19
+     ],
+     "form": "-u"
+    },
+    {
+     "topic_id": "dative_case",
+     "word_ids": [
+      19
+     ],
+     "form": "-na"
+    },
+    {
+     "topic_id": "past_perfect_tense",
+     "word_ids": [
+      20
+     ],
+     "form": "-mıştı"
+    }
+   ],
+   "comments": [
+    {
+     "word_ids": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "text": "süklüm püklüm — sheepishly, guiltily",
+     "source": "book"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,303 @@
+{
+ "topic_id": "telling_time",
+ "language": "ru",
+ "topic_name": "Обозначение времени по часам",
+ "topic_name_tr": "Saatler (saati söyleme)",
+ "level": "A1",
+ "lessons": [
+  13
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders13"
+ ],
+ "description": "Как спросить и назвать время и сказать, в котором часу что-то происходит: ровные часы, половины, минуты после часа и до часа, четверти.",
+ "rules": [
+  {
+   "title": "Как спросить время",
+   "explanation": "Saat означает и «часы», и «час». Saat kaç? спрашивает, который сейчас час; Saat kaçta? спрашивает, во сколько что-то происходит.",
+   "pattern": null,
+   "table": {
+    "headers": [
+     "Вопрос",
+     "Значение"
+    ],
+    "rows": [
+     [
+      "Saat kaç?",
+      "Который час?"
+     ],
+     [
+      "Saatiniz var mı?",
+      "У вас есть часы? (Не подскажете время?)"
+     ],
+     [
+      "Saat kaçta?",
+      "Во сколько?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Affedersiniz, saat kaç?",
+     "translation": "Извините, который час?"
+    },
+    {
+     "tr": "Ders saat kaçta başlıyor?",
+     "translation": "Во сколько начинается урок?"
+    }
+   ]
+  },
+  {
+   "title": "Ровный час",
+   "explanation": "Говорят saat и число.",
+   "pattern": "Saat + number",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Saat dokuz.",
+     "translation": "Девять часов."
+    },
+    {
+     "tr": "Saat on iki.",
+     "translation": "Двенадцать часов."
+    }
+   ]
+  },
+  {
+   "title": "Половина: buçuk",
+   "explanation": "Называется уже прошедший (полный) час и добавляется buçuk («с половиной»). On bir buçuk означает 11:30, буквально «одиннадцать с половиной», то есть «половина двенадцатого», а не «половина одиннадцатого». 12:30 обычно называют yarım.",
+   "pattern": "Saat + hour + buçuk",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Saat on bir buçuk.",
+     "translation": "Половина двенадцатого (11:30)."
+    },
+    {
+     "tr": "Saat yarım.",
+     "translation": "Половина первого (12:30)."
+    }
+   ]
+  },
+  {
+   "title": "Минуты после часа: geçiyor",
+   "explanation": "С 1-й по 29-ю минуту прошедший час ставится в винительном падеже, затем называется число минут и глагол geçiyor («проходит»). Слово dakika (минута) можно опускать.",
+   "pattern": "Saat + hour (accusative) + minutes + geçiyor",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Saat on ikiyi on geçiyor.",
+     "translation": "Десять минут первого (12:10)."
+    },
+    {
+     "tr": "Saat sekizi yirmi geçiyor.",
+     "translation": "Двадцать минут девятого (8:20)."
+    }
+   ]
+  },
+  {
+   "title": "Минуты до часа: var",
+   "explanation": "С 31-й по 59-ю минуту наступающий час ставится в дательном падеже, затем называется число оставшихся минут и var («есть»).",
+   "pattern": "Saat + next hour (dative) + minutes + var",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Saat sekize yirmi var.",
+     "translation": "Без двадцати восемь (7:40)."
+    },
+    {
+     "tr": "Saat on ikiye yirmi beş var.",
+     "translation": "Без двадцати пяти двенадцать (11:35)."
+    }
+   ]
+  },
+  {
+   "title": "Числа в винительном и дательном падежах",
+   "explanation": "Обратите внимание на переход dört в dörd- перед гласным и соединительное y после iki, altı и yedi.",
+   "pattern": null,
+   "table": {
+    "headers": [
+     "Час",
+     "Число",
+     "Винительный (после часа)",
+     "Дательный (до часа)"
+    ],
+    "rows": [
+     [
+      "1",
+      "bir",
+      "biri",
+      "bire"
+     ],
+     [
+      "2",
+      "iki",
+      "ikiyi",
+      "ikiye"
+     ],
+     [
+      "3",
+      "üç",
+      "üçü",
+      "üçe"
+     ],
+     [
+      "4",
+      "dört",
+      "dördü",
+      "dörde"
+     ],
+     [
+      "5",
+      "beş",
+      "beşi",
+      "beşe"
+     ],
+     [
+      "6",
+      "altı",
+      "altıyı",
+      "altıya"
+     ],
+     [
+      "7",
+      "yedi",
+      "yediyi",
+      "yediye"
+     ],
+     [
+      "8",
+      "sekiz",
+      "sekizi",
+      "sekize"
+     ],
+     [
+      "9",
+      "dokuz",
+      "dokuzu",
+      "dokuza"
+     ],
+     [
+      "10",
+      "on",
+      "onu",
+      "ona"
+     ],
+     [
+      "11",
+      "on bir",
+      "on biri",
+      "on bire"
+     ],
+     [
+      "12",
+      "on iki",
+      "on ikiyi",
+      "on ikiye"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Saat biri beş geçiyor.",
+     "translation": "Пять минут второго."
+    },
+    {
+     "tr": "Saat altıya on var.",
+     "translation": "Без десяти шесть."
+    }
+   ]
+  },
+  {
+   "title": "Четверть: çeyrek",
+   "explanation": "Çeyrek заменяет «пятнадцать минут» в обеих конструкциях.",
+   "pattern": "hour (accusative) + çeyrek geçiyor / hour (dative) + çeyrek var",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Saat dördü çeyrek geçiyor.",
+     "translation": "Четверть пятого (4:15)."
+    },
+    {
+     "tr": "Saat yediye çeyrek var.",
+     "translation": "Без четверти семь (6:45)."
+    }
+   ]
+  },
+  {
+   "title": "Во сколько: -de, geçe, kala",
+   "explanation": "С ровными часами и половинами используется местный падеж (-de/-te, -da/-ta). С минутами вместо geçiyor говорят geçe, а вместо var говорят kala.",
+   "pattern": "hour + -de | hour (acc.) + minutes + geçe | hour (dat.) + minutes + kala",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Saat üçte buluşalım.",
+     "translation": "Давай встретимся в три."
+    },
+    {
+     "tr": "Film yedi buçukta başlıyor.",
+     "translation": "Фильм начинается в половине восьмого."
+    },
+    {
+     "tr": "Tren sekizi on geçe kalktı.",
+     "translation": "Поезд отправился в десять минут девятого."
+    },
+    {
+     "tr": "Dokuza beş kala evden çıktım.",
+     "translation": "Я вышел из дома без пяти девять."
+    }
+   ]
+  },
+  {
+   "title": "Время суток, расписания и продолжительность",
+   "explanation": "В разговоре обычно используют 12-часовой счёт, уточняя: sabah (утро), öğleden sonra (после полудня), akşam (вечер), gece (ночь). В расписаниях принят 24-часовой формат. Важен порядок слов: saat iki «два часа (время)», iki saat «два часа (длительность)».",
+   "pattern": null,
+   "table": null,
+   "examples": [
+    {
+     "tr": "Akşam saat sekizde evdeyim.",
+     "translation": "В восемь вечера я дома."
+    },
+    {
+     "tr": "Uçak on dört otuzda kalkıyor.",
+     "translation": "Самолёт вылетает в 14:30."
+    },
+    {
+     "tr": "Seni iki saat bekledim.",
+     "translation": "Я ждал тебя два часа."
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "12:30 обычно звучит как saat yarım.",
+  "В кратком ответе слово saat часто опускают: Dokuzu beş geçiyor, Ona beş var."
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "Saat on iki on geçiyor.",
+   "correct": "Saat on ikiyi on geçiyor.",
+   "explanation": "С geçiyor час ставится в винительном падеже."
+  },
+  {
+   "wrong": "Saat sekizi yirmi var.",
+   "correct": "Saat sekize yirmi var.",
+   "explanation": "С var час ставится в дательном падеже."
+  },
+  {
+   "wrong": "Saat üçde geleceğim.",
+   "correct": "Saat üçte geleceğim.",
+   "explanation": "После глухого согласного местный падеж имеет вид -te/-ta."
+  },
+  {
+   "wrong": "Saat dörti çeyrek geçiyor.",
+   "correct": "Saat dördü çeyrek geçiyor.",
+   "explanation": "dört перед гласным переходит в dörd- и получает ü."
+  },
+  {
+   "wrong": "İki saatte buluşalım.",
+   "correct": "Saat ikide buluşalım.",
+   "explanation": "İki saatte значит «за два часа»; «в два часа» будет saat ikide."
+  }
+ ]
+}

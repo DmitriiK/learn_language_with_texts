@@ -1,0 +1,322 @@
+{
+ "topic_id": "reported_past_tense",
+ "language": "ru",
+ "topic_name": "Прошедшее субъективное (неочевидное) время на -mış",
+ "topic_name_tr": "Öğrenilen (duyulan) geçmiş zaman",
+ "level": "A2",
+ "lessons": [
+  13
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders13"
+ ],
+ "description": "Прошедшее на -mış сообщает о событиях, свидетелем которых говорящий не был: об услышанном от других, о выводах по видимым результатам и о только что обнаруженном. Оно противопоставлено прошедшему на -di, которым говорят о том, что видели сами или знают достоверно.",
+ "rules": [
+  {
+   "title": "Образование",
+   "explanation": "К основе глагола по четырёхвариантной гармонии гласных присоединяется -mış / -miş / -muş / -müş, затем личные окончания -(I)m, -sIn, (без окончания), -(I)z, -sInIz, -lAr. Суффикс начинается с согласного, поэтому конечное t основы не озвончается (gitmiş, etmiş).",
+   "pattern": "verb stem + mış/miş/muş/müş + personal suffix",
+   "table": {
+    "headers": [
+     "Лицо",
+     "almak",
+     "gelmek",
+     "konuşmak",
+     "görmek"
+    ],
+    "rows": [
+     [
+      "ben",
+      "almışım",
+      "gelmişim",
+      "konuşmuşum",
+      "görmüşüm"
+     ],
+     [
+      "sen",
+      "almışsın",
+      "gelmişsin",
+      "konuşmuşsun",
+      "görmüşsün"
+     ],
+     [
+      "o",
+      "almış",
+      "gelmiş",
+      "konuşmuş",
+      "görmüş"
+     ],
+     [
+      "biz",
+      "almışız",
+      "gelmişiz",
+      "konuşmuşuz",
+      "görmüşüz"
+     ],
+     [
+      "siz",
+      "almışsınız",
+      "gelmişsiniz",
+      "konuşmuşsunuz",
+      "görmüşsünüz"
+     ],
+     [
+      "onlar",
+      "almışlar",
+      "gelmişler",
+      "konuşmuşlar",
+      "görmüşler"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Babam yeni bir araba almış.",
+     "translation": "Оказывается, папа купил новую машину."
+    },
+    {
+     "tr": "Misafirler gelmiş.",
+     "translation": "Похоже, гости приехали."
+    }
+   ]
+  },
+  {
+   "title": "Употребление: информация с чужих слов",
+   "explanation": "-mış употребляется, когда вы передаёте то, что услышали или прочитали, но сами не видели. По-русски это часто передаётся словами «говорят», «оказывается», «якобы».",
+   "pattern": null,
+   "table": null,
+   "examples": [
+    {
+     "tr": "Ahmet dün İzmir'e gitmiş.",
+     "translation": "Говорят, Ахмет вчера уехал в Измир."
+    },
+    {
+     "tr": "Deprem yedi saniye sürmüş.",
+     "translation": "Сообщают, что землетрясение длилось семь секунд."
+    }
+   ]
+  },
+  {
+   "title": "Употребление: вывод по результату",
+   "explanation": "Само событие вы не видели, но видите его результат и делаете вывод.",
+   "pattern": null,
+   "table": null,
+   "examples": [
+    {
+     "tr": "Bak, kar yağmış!",
+     "translation": "Смотри, снег выпал!"
+    },
+    {
+     "tr": "Gözleri kızarmış. Çok ağlamış.",
+     "translation": "У неё глаза покраснели. Она, видно, много плакала."
+    }
+   ]
+  },
+  {
+   "title": "Употребление: неожиданное открытие, удивление, впечатление",
+   "explanation": "-mış обозначает и то, что вы только что заметили, в том числе собственные неосознанные действия. Оно часто встречается в комплиментах о результате, который вы видите впервые.",
+   "pattern": null,
+   "table": null,
+   "examples": [
+    {
+     "tr": "Eyvah, anahtarı evde unutmuşum!",
+     "translation": "Ой, я, оказывается, забыл ключ дома!"
+    },
+    {
+     "tr": "Ellerine sağlık, çorba çok güzel olmuş.",
+     "translation": "Спасибо, суп получился очень вкусный."
+    },
+    {
+     "tr": "Ne kadar büyümüşsün!",
+     "translation": "Как же ты вырос!"
+    }
+   ]
+  },
+  {
+   "title": "Употребление: сказки и анекдоты",
+   "explanation": "Сказки, легенды и анекдоты рассказываются в форме на -mış. Традиционный зачин: Bir varmış, bir yokmuş («Жил-был»).",
+   "pattern": null,
+   "table": null,
+   "examples": [
+    {
+     "tr": "Bir varmış, bir yokmuş.",
+     "translation": "Жили-были."
+    },
+    {
+     "tr": "Padişah çocuğa hediyeler vermiş.",
+     "translation": "Падишах подарил ребёнку подарки."
+    }
+   ]
+  },
+  {
+   "title": "Отрицательная форма",
+   "explanation": "Между основой и показателем времени ставится -ma / -me. После -ma всегда идёт -mış, после -me всегда -miş.",
+   "pattern": "verb stem + ma/me + mış/miş + personal suffix",
+   "table": {
+    "headers": [
+     "Лицо",
+     "almak",
+     "gelmek"
+    ],
+    "rows": [
+     [
+      "ben",
+      "almamışım",
+      "gelmemişim"
+     ],
+     [
+      "sen",
+      "almamışsın",
+      "gelmemişsin"
+     ],
+     [
+      "o",
+      "almamış",
+      "gelmemiş"
+     ],
+     [
+      "biz",
+      "almamışız",
+      "gelmemişiz"
+     ],
+     [
+      "siz",
+      "almamışsınız",
+      "gelmemişsiniz"
+     ],
+     [
+      "onlar",
+      "almamışlar",
+      "gelmemişler"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Öğrenciler öğretmeni görmemişler.",
+     "translation": "Оказывается, ученики не видели учителя."
+    },
+    {
+     "tr": "Haberi duymamışsın galiba.",
+     "translation": "Ты, похоже, не слышал новость."
+    }
+   ]
+  },
+  {
+   "title": "Вопросительная форма",
+   "explanation": "Частица mı / mi / mu / mü пишется отдельно и принимает личное окончание. В 3-м лице множественного числа -lAr остаётся при глаголе.",
+   "pattern": "verb stem + mış + mı/mi/mu/mü + personal suffix",
+   "table": {
+    "headers": [
+     "Лицо",
+     "almak",
+     "gelmek",
+     "konuşmak",
+     "görmek"
+    ],
+    "rows": [
+     [
+      "ben",
+      "almış mıyım?",
+      "gelmiş miyim?",
+      "konuşmuş muyum?",
+      "görmüş müyüm?"
+     ],
+     [
+      "sen",
+      "almış mısın?",
+      "gelmiş misin?",
+      "konuşmuş musun?",
+      "görmüş müsün?"
+     ],
+     [
+      "o",
+      "almış mı?",
+      "gelmiş mi?",
+      "konuşmuş mu?",
+      "görmüş mü?"
+     ],
+     [
+      "biz",
+      "almış mıyız?",
+      "gelmiş miyiz?",
+      "konuşmuş muyuz?",
+      "görmüş müyüz?"
+     ],
+     [
+      "siz",
+      "almış mısınız?",
+      "gelmiş misiniz?",
+      "konuşmuş musunuz?",
+      "görmüş müsünüz?"
+     ],
+     [
+      "onlar",
+      "almışlar mı?",
+      "gelmişler mi?",
+      "konuşmuşlar mı?",
+      "görmüşler mi?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Maç başlamış mı?",
+     "translation": "Матч уже начался, не знаешь?"
+    },
+    {
+     "tr": "Ahmet Kemal ile konuşmuş mu?",
+     "translation": "Ахмет поговорил с Кемалем, не слышал?"
+    }
+   ]
+  },
+  {
+   "title": "-mıştır: официальные сообщения и предположения",
+   "explanation": "С суффиксом -dır / -tır в 3-м лице форма теряет оттенок пересказа. В письменной речи она констатирует установленные факты, в устной выражает уверенное предположение.",
+   "pattern": "verb stem + mış + tır/tir/tur/tür",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Atatürk 1881 yılında Selanik'te doğmuştur.",
+     "translation": "Ататюрк родился в Салониках в 1881 году."
+    },
+    {
+     "tr": "Şimdi eve varmıştır.",
+     "translation": "Он, должно быть, уже добрался домой."
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "У глаголов demek и yemek гласный основы перед -mış не меняется: demiş, yemiş (не dimiş, yimiş).",
+  "Форма demiş используется для пересказа чужих слов: 'Gelmeyeceğim' demiş («Он, говорят, сказал, что не придёт»).",
+  "-mış образует и причастие (yanmış ekmek «сгоревший хлеб»), в котором нет значения неочевидности."
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "Dün sinemaya gitmişim, film çok güzeldi.",
+   "correct": "Dün sinemaya gittim, film çok güzeldi.",
+   "explanation": "О собственных осознанных действиях, которые вы помните, говорят с -di."
+  },
+  {
+   "wrong": "Sen gelmiş misın?",
+   "correct": "Sen gelmiş misin?",
+   "explanation": "Вопросительная частица подчиняется гармонии гласных: после -miş идёт mi."
+  },
+  {
+   "wrong": "Ahmet gelmişmi?",
+   "correct": "Ahmet gelmiş mi?",
+   "explanation": "Вопросительная частица пишется отдельно."
+  },
+  {
+   "wrong": "O gidmiş.",
+   "correct": "O gitmiş.",
+   "explanation": "t в основе git- озвончается только перед гласным, а -mış начинается с согласного."
+  },
+  {
+   "wrong": "Kar yağmiş.",
+   "correct": "Kar yağmış.",
+   "explanation": "После заднего неогублённого a суффикс имеет вид -mış."
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "topic_id": "unreal_conditional",
+ "language": "en",
+ "topic_name": "Unreal conditional",
+ "topic_name_tr": "Gerçek dışı koşul (-seydi)",
+ "level": "B2",
+ "lessons": [
+  26
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders26"
+ ],
+ "description": "Conditions that were not fulfilled or cannot be fulfilled: \"if I had passed (but I didn't)\". The verb takes -sa/-se plus the past -(y)dı.",
+ "rules": [
+  {
+   "title": "Formation of -saydı / -seydi",
+   "explanation": "Stem + -sa/-se + y + -dı/-di + personal endings. The negative inserts -ma/-me- before -sa.",
+   "pattern": "verb stem + (ma) + sa/se + y + dı/di + person",
+   "table": {
+    "headers": [
+     "Person",
+     "Affirmative",
+     "Negative"
+    ],
+    "rows": [
+     [
+      "ben",
+      "arasaydım",
+      "aramasaydım"
+     ],
+     [
+      "sen",
+      "arasaydın",
+      "aramasaydın"
+     ],
+     [
+      "o",
+      "arasaydı",
+      "aramasaydı"
+     ],
+     [
+      "biz",
+      "arasaydık",
+      "aramasaydık"
+     ],
+     [
+      "siz",
+      "arasaydınız",
+      "aramasaydınız"
+     ],
+     [
+      "onlar",
+      "arasalardı",
+      "aramasalardı"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Beni arasaydın gelirdim.",
+     "translation": "If you had called me, I would have come."
+    },
+    {
+     "tr": "Taksiye binmeseydim geç kalırdım.",
+     "translation": "If I hadn't taken a taxi, I would have been late."
+    }
+   ]
+  },
+  {
+   "title": "The main clause",
+   "explanation": "The result is usually expressed with the past of the aorist (-(a/ı)rdı), the future in the past (-(y)acaktı) or ability (-(y)abilirdi).",
+   "pattern": "...-saydı, ...-(a/ı)rdı / -(y)acaktı / -(y)abilirdi",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Sınıfımı geçseydim babam bana bisiklet alacaktı.",
+     "translation": "If I had passed into the next year, my father would have bought me a bicycle."
+    },
+    {
+     "tr": "Hava açsaydı pikniğe gidecektik.",
+     "translation": "If it had cleared up, we would have gone on a picnic."
+    },
+    {
+     "tr": "Taksiye binseydin işine zamanında yetişebilirdin.",
+     "translation": "If you had taken a taxi, you could have got to work on time."
+    }
+   ]
+  },
+  {
+   "title": "keşke: regrets and wishes",
+   "explanation": "keşke + -saydı expresses regret about the past (\"if only I had\"). keşke + -sa wishes for something now or in the future.",
+   "pattern": "keşke + verb-saydı / verb-sa",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Keşke doğum günü partisine onu da çağırsaydım.",
+     "translation": "I wish I had invited him to the birthday party too."
+    },
+    {
+     "tr": "Keşke yanımda olsan.",
+     "translation": "I wish you were with me."
+    }
+   ]
+  },
+  {
+   "title": "Unreal present and nouns: -sa, olsa, olsaydı",
+   "explanation": "For an imagined present or unlikely future, plain -sa is often enough; -saydı can refer to the present too. With nouns, adjectives, var and yok use olsa / olsaydı.",
+   "pattern": "noun / adjective / var + ol-sa(ydı)",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Zamanım olsaydı seninle gelirdim.",
+     "translation": "If I had time, I would come with you."
+    },
+    {
+     "tr": "Zengin olsam dünyayı gezerim.",
+     "translation": "If I were rich, I would travel the world."
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "3rd person plural: usually -salardı (arasalardı); -saydılar is also found.",
+  "The alternative analytic form -mış olsaydı (gelmiş olsaydın) stresses a completed action."
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "Zengin idisem yardım ederim.",
+   "correct": "Zengin olsaydım yardım ederdim.",
+   "explanation": "An unreal condition needs -saydı and a past-type main verb."
+  },
+  {
+   "wrong": "Bilsedim söylerdim.",
+   "correct": "Bilseydim söylerdim.",
+   "explanation": "The buffer y is obligatory between -se and -di."
+  },
+  {
+   "wrong": "Çalışsaydım zayıf almadım.",
+   "correct": "Çalışsaydım zayıf almazdım.",
+   "explanation": "The result of an unreal condition cannot be a plain past fact."
+  }
+ ]
+}

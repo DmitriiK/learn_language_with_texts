@@ -1,0 +1,280 @@
+{
+ "topic_id": "dative_case",
+ "language": "en",
+ "topic_name": "Dative case (to, towards)",
+ "topic_name_tr": "Yönelme durumu (-e hali)",
+ "level": "A1",
+ "lessons": [
+  7
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders7"
+ ],
+ "description": "The dative -(y)A marks the recipient and the destination. Questions: Kime? (to whom?), Nereye? (where to?), Neye? (to what?).",
+ "rules": [
+  {
+   "title": "Forms of the suffix",
+   "explanation": "Two-way harmony: -a after a, ı, o, u; -e after e, i, ö, ü. After a vowel add -y-.",
+   "pattern": "noun + (y)a/e",
+   "table": {
+    "headers": [
+     "Last vowel",
+     "After consonant",
+     "After vowel"
+    ],
+    "rows": [
+     [
+      "a, ı, o, u",
+      "okula, sınıfa",
+      "masaya, kutuya"
+     ],
+     [
+      "e, i, ö, ü",
+      "eve, göle",
+      "üniversiteye, köprüye"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Okula gidiyorum.",
+     "translation": "I am going to school."
+    },
+    {
+     "tr": "Kedi masaya atladı.",
+     "translation": "The cat jumped onto the table."
+    }
+   ]
+  },
+  {
+   "title": "Recipient",
+   "explanation": "The person who receives something or towards whom the action is directed.",
+   "pattern": "Kime? + (y)A",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Kime kitap veriyorsun?",
+     "translation": "Who are you giving a book to?"
+    },
+    {
+     "tr": "Kitabı babama veriyorum.",
+     "translation": "I am giving the book to my father."
+    },
+    {
+     "tr": "Bugün Ali'ye gidiyorum.",
+     "translation": "Today I am going to Ali's."
+    }
+   ]
+  },
+  {
+   "title": "Destination",
+   "explanation": "Where something goes, is put or is written.",
+   "pattern": "Nereye? + (y)A",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Nereye gidiyorsun?",
+     "translation": "Where are you going?"
+    },
+    {
+     "tr": "Ayşe kitaplarını çantasına koyuyor.",
+     "translation": "Ayşe is putting her books into her bag."
+    },
+    {
+     "tr": "Öğretmen tahtaya yazıyor.",
+     "translation": "The teacher is writing on the board."
+    }
+   ]
+  },
+  {
+   "title": "Pronouns",
+   "explanation": "ben and sen change their vowel: bana, sana.",
+   "pattern": null,
+   "table": {
+    "headers": [
+     "Pronoun",
+     "Form"
+    ],
+    "rows": [
+     [
+      "ben",
+      "bana"
+     ],
+     [
+      "sen",
+      "sana"
+     ],
+     [
+      "o",
+      "ona"
+     ],
+     [
+      "biz",
+      "bize"
+     ],
+     [
+      "siz",
+      "size"
+     ],
+     [
+      "onlar",
+      "onlara"
+     ],
+     [
+      "bu",
+      "buna"
+     ],
+     [
+      "şu",
+      "şuna"
+     ],
+     [
+      "kim",
+      "kime"
+     ],
+     [
+      "ne",
+      "neye"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Bana yardım et.",
+     "translation": "Help me."
+    },
+    {
+     "tr": "Sana bir şey soracağım.",
+     "translation": "I'm going to ask you something."
+    }
+   ]
+  },
+  {
+   "title": "After possessive suffixes",
+   "explanation": "After 1st and 2nd person possessives just add -A. After the 3rd person possessive add -n- first.",
+   "pattern": "noun-(s)I + n + A",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Evime gel.",
+     "translation": "Come to my house."
+    },
+    {
+     "tr": "Babamın yanına gidiyorum.",
+     "translation": "I am going to my father."
+    },
+    {
+     "tr": "Otobüs durağına yürüdük.",
+     "translation": "We walked to the bus stop."
+    }
+   ]
+  },
+  {
+   "title": "Verbs that require the dative",
+   "explanation": "Learn these verbs together with the case.",
+   "pattern": "noun + (y)A + verb",
+   "table": {
+    "headers": [
+     "Verb",
+     "Meaning",
+     "Example"
+    ],
+    "rows": [
+     [
+      "binmek",
+      "to get on",
+      "otobüse binmek"
+     ],
+     [
+      "bakmak",
+      "to look at",
+      "resme bakmak"
+     ],
+     [
+      "yardım etmek",
+      "to help",
+      "anneme yardım etmek"
+     ],
+     [
+      "kızmak",
+      "to be angry with",
+      "çocuğa kızmak"
+     ],
+     [
+      "inanmak",
+      "to believe",
+      "sana inanmak"
+     ],
+     [
+      "benzemek",
+      "to resemble",
+      "babasına benzemek"
+     ],
+     [
+      "başlamak",
+      "to begin",
+      "derse başlamak"
+     ],
+     [
+      "sormak",
+      "to ask (someone)",
+      "öğretmene sormak"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Otobüse biniyorlar.",
+     "translation": "They are getting on the bus."
+    },
+    {
+     "tr": "Ahmet'e soru sormayın.",
+     "translation": "Don't ask Ahmet questions."
+    }
+   ]
+  },
+  {
+   "title": "Purpose and price",
+   "explanation": "The dative on a verbal noun in -mA expresses purpose or follows verbs like başlamak. It also expresses the price paid.",
+   "pattern": "verb stem + mA + yA",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Türkçe öğrenmeye başladım.",
+     "translation": "I started learning Turkish."
+    },
+    {
+     "tr": "Bunu yüz liraya aldım.",
+     "translation": "I bought this for a hundred liras."
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "bana and sana are irregular.",
+  "Final consonants soften: kitaba, ağaca, köpeğe, çocuğa. Proper names keep their spelling: Ahmet'e.",
+  "su - suya, ne - neye. Adverbs içeri, dışarı, yukarı already express direction, though içeriye, dışarıya are also correct."
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "Bene ver.",
+   "correct": "Bana ver.",
+   "explanation": "The dative of ben is bana."
+  },
+  {
+   "wrong": "Annemi yardım ettim.",
+   "correct": "Anneme yardım ettim.",
+   "explanation": "yardım etmek takes the dative, not the accusative."
+  },
+  {
+   "wrong": "Otobüsü bindim.",
+   "correct": "Otobüse bindim.",
+   "explanation": "binmek takes the dative."
+  },
+  {
+   "wrong": "masaa",
+   "correct": "masaya",
+   "explanation": "After a vowel the buffer -y- is needed."
+  }
+ ]
+}

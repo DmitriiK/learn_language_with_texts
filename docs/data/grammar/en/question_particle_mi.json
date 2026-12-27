@@ -1,0 +1,191 @@
+{
+ "topic_id": "question_particle_mi",
+ "language": "en",
+ "topic_name": "Question particle mi",
+ "topic_name_tr": "Soru eki (mı / mi / mu / mü)",
+ "level": "A1",
+ "lessons": [
+  2
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders2"
+ ],
+ "description": "Yes/no questions are formed with the particle mı / mi / mu / mü. It is written separately from the preceding word but follows its vowel harmony.",
+ "rules": [
+  {
+   "title": "Form and harmony",
+   "explanation": "Choose the variant by the last vowel of the preceding word. Intonation alone is normally not enough to turn a statement into a question.",
+   "pattern": "word + mı / mi / mu / mü ?",
+   "table": {
+    "headers": [
+     "Last vowel",
+     "Particle"
+    ],
+    "rows": [
+     [
+      "a, ı",
+      "mı"
+     ],
+     [
+      "e, i",
+      "mi"
+     ],
+     [
+      "o, u",
+      "mu"
+     ],
+     [
+      "ö, ü",
+      "mü"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Bu masa mı?",
+     "translation": "Is this a table?"
+    },
+    {
+     "tr": "Bu ev mi?",
+     "translation": "Is this a house?"
+    },
+    {
+     "tr": "Bu radyo mu?",
+     "translation": "Is this a radio?"
+    },
+    {
+     "tr": "Bu gül mü?",
+     "translation": "Is this a rose?"
+    }
+   ]
+  },
+  {
+   "title": "Personal endings go on the particle",
+   "explanation": "In nominal sentences (and after -yor, the future and the aorist) the personal ending is attached to the particle. The buffer y appears only before the vowel endings of 'I' and 'we'.",
+   "pattern": "predicate + mI + (y) + personal ending",
+   "table": {
+    "headers": [
+     "Person",
+     "öğretmen",
+     "doktor"
+    ],
+    "rows": [
+     [
+      "ben",
+      "öğretmen miyim?",
+      "doktor muyum?"
+     ],
+     [
+      "sen",
+      "öğretmen misin?",
+      "doktor musun?"
+     ],
+     [
+      "o",
+      "öğretmen mi?",
+      "doktor mu?"
+     ],
+     [
+      "biz",
+      "öğretmen miyiz?",
+      "doktor muyuz?"
+     ],
+     [
+      "siz",
+      "öğretmen misiniz?",
+      "doktor musunuz?"
+     ],
+     [
+      "onlar",
+      "öğretmenler mi?",
+      "doktorlar mı?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Sen hasta mısın?",
+     "translation": "Are you ill?"
+    },
+    {
+     "tr": "Biz geç miyiz?",
+     "translation": "Are we late?"
+    }
+   ]
+  },
+  {
+   "title": "Third person plural",
+   "explanation": "The plural suffix comes first and the particle second, so only mı (after -lar) or mi (after -ler) is possible.",
+   "pattern": "predicate + lAr + mI",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Onlar öğrenciler mi?",
+     "translation": "Are they students?"
+    },
+    {
+     "tr": "Onlar avukatlar mı?",
+     "translation": "Are they lawyers?"
+    }
+   ]
+  },
+  {
+   "title": "The particle marks what is being asked about",
+   "explanation": "Put mi right after the word you are questioning.",
+   "pattern": "questioned word + mI",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Masada kitap var mı?",
+     "translation": "Is there a book on the table?"
+    },
+    {
+     "tr": "Masada kitap mı var?",
+     "translation": "Is it a book that is on the table?"
+    },
+    {
+     "tr": "Sen mi geliyorsun?",
+     "translation": "Is it you who is coming?"
+    }
+   ]
+  },
+  {
+   "title": "Short answers and choice questions",
+   "explanation": "Answer with evet (yes) or hayır (no), usually repeating the predicate. To offer a choice, repeat the particle after each option.",
+   "pattern": "A mI, B mI?",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Evde misin? — Evet, evdeyim.",
+     "translation": "Are you at home? — Yes, I am."
+    },
+    {
+     "tr": "Çay mı, kahve mi?",
+     "translation": "Tea or coffee?"
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "In the simple past and the conditional the particle follows the personal ending: Geldin mi? Gelirsen mi?",
+  "Questions with a question word (kim, ne, nerede...) do not take mi.",
+  "The 'and you?' or 'what about' meaning uses ya, not mi: Ya sen?"
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "Bu masamı?",
+   "correct": "Bu masa mı?",
+   "explanation": "The particle is written separately."
+  },
+  {
+   "wrong": "Sen öğretmensin mi?",
+   "correct": "Sen öğretmen misin?",
+   "explanation": "The personal ending moves to the particle."
+  },
+  {
+   "wrong": "Kim geldi mi?",
+   "correct": "Kim geldi?",
+   "explanation": "No mi with a question word."
+  }
+ ]
+}

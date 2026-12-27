@@ -1,0 +1,327 @@
+{
+ "topic_id": "present_continuous_tense",
+ "language": "en",
+ "topic_name": "Present continuous tense",
+ "topic_name_tr": "Şimdiki zaman",
+ "level": "A1",
+ "lessons": [
+  5
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders5"
+ ],
+ "description": "The -yor present describes an action happening now or during the current period. In everyday speech it is also used for habits and for planned near-future actions.",
+ "rules": [
+  {
+   "title": "Stems ending in a consonant",
+   "explanation": "Add a linking close vowel (ı, i, u, ü by harmony) and then -yor. The o of -yor never changes.",
+   "pattern": "stem + (I) + yor + personal ending",
+   "table": {
+    "headers": [
+     "Last vowel",
+     "Vowel",
+     "Example"
+    ],
+    "rows": [
+     [
+      "a, ı",
+      "ı",
+      "yap → yapıyor"
+     ],
+     [
+      "e, i",
+      "i",
+      "gel → geliyor"
+     ],
+     [
+      "o, u",
+      "u",
+      "konuş → konuşuyor"
+     ],
+     [
+      "ö, ü",
+      "ü",
+      "dön → dönüyor"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Ali kitap yazıyor.",
+     "translation": "Ali is writing a book."
+    },
+    {
+     "tr": "Balık yüzüyor.",
+     "translation": "The fish is swimming."
+    }
+   ]
+  },
+  {
+   "title": "Stems ending in a vowel",
+   "explanation": "A final a or e is replaced by a close vowel that harmonises with the previous vowel. A final ı, i, u, ü simply stays.",
+   "pattern": "stem − a/e + I + yor",
+   "table": {
+    "headers": [
+     "Stem",
+     "Form"
+    ],
+    "rows": [
+     [
+      "anla-",
+      "anlıyor"
+     ],
+     [
+      "bekle-",
+      "bekliyor"
+     ],
+     [
+      "oyna-",
+      "oynuyor"
+     ],
+     [
+      "söyle-",
+      "söylüyor"
+     ],
+     [
+      "oku-",
+      "okuyor"
+     ],
+     [
+      "taşı-",
+      "taşıyor"
+     ],
+     [
+      "yürü-",
+      "yürüyor"
+     ],
+     [
+      "ye-",
+      "yiyor"
+     ],
+     [
+      "de-",
+      "diyor"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Kardeşim satranç oynuyor.",
+     "translation": "My brother/sister is playing chess."
+    },
+    {
+     "tr": "Dondurma yiyorum.",
+     "translation": "I am eating ice cream."
+    }
+   ]
+  },
+  {
+   "title": "t → d in a few verbs",
+   "explanation": "Git-, et- (including compounds such as yardım etmek), tat- and güt- change t to d before the vowel. Other verbs keep t.",
+   "pattern": "git → gid, et → ed",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Okula gidiyorum.",
+     "translation": "I am going to school."
+    },
+    {
+     "tr": "Bana yardım ediyorlar.",
+     "translation": "They are helping me."
+    },
+    {
+     "tr": "Kapıyı itiyor.",
+     "translation": "He/She is pushing the door."
+    }
+   ]
+  },
+  {
+   "title": "Personal endings",
+   "explanation": "Because -yor always contains o, each person has only one ending.",
+   "pattern": "stem + (I)yor + um / sun / — / uz / sunuz / lar",
+   "table": {
+    "headers": [
+     "Person",
+     "Affirmative",
+     "Negative",
+     "Question",
+     "Negative question"
+    ],
+    "rows": [
+     [
+      "ben",
+      "okuyorum",
+      "okumuyorum",
+      "okuyor muyum?",
+      "okumuyor muyum?"
+     ],
+     [
+      "sen",
+      "okuyorsun",
+      "okumuyorsun",
+      "okuyor musun?",
+      "okumuyor musun?"
+     ],
+     [
+      "o",
+      "okuyor",
+      "okumuyor",
+      "okuyor mu?",
+      "okumuyor mu?"
+     ],
+     [
+      "biz",
+      "okuyoruz",
+      "okumuyoruz",
+      "okuyor muyuz?",
+      "okumuyor muyuz?"
+     ],
+     [
+      "siz",
+      "okuyorsunuz",
+      "okumuyorsunuz",
+      "okuyor musunuz?",
+      "okumuyor musunuz?"
+     ],
+     [
+      "onlar",
+      "okuyorlar",
+      "okumuyorlar",
+      "okuyorlar mı?",
+      "okumuyorlar mı?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Nerede oturuyorsun?",
+     "translation": "Where do you live?"
+    },
+    {
+     "tr": "Arkadaşlarımı bekliyorum.",
+     "translation": "I am waiting for my friends."
+    }
+   ]
+  },
+  {
+   "title": "Negative",
+   "explanation": "The negative -mA becomes mı, mi, mu or mü before -yor. The t of git and et does not change here, because a consonant follows.",
+   "pattern": "stem + mI + yor + personal ending",
+   "table": {
+    "headers": [
+     "Last vowel of stem",
+     "Negative",
+     "Example"
+    ],
+    "rows": [
+     [
+      "a, ı",
+      "-mı-",
+      "yazmıyor"
+     ],
+     [
+      "e, i",
+      "-mi-",
+      "bilmiyor, gitmiyor"
+     ],
+     [
+      "o, u",
+      "-mu-",
+      "konuşmuyor"
+     ],
+     [
+      "ö, ü",
+      "-mü-",
+      "görmüyor"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Kedi balık istemiyor.",
+     "translation": "The cat doesn't want fish."
+    },
+    {
+     "tr": "Annemler televizyon seyretmiyorlar.",
+     "translation": "My parents are not watching TV."
+    }
+   ]
+  },
+  {
+   "title": "Questions",
+   "explanation": "The particle is always mu (it follows the o of -yor) and carries the personal endings. In the 3rd person plural it comes after -lar as mı. With question words no particle is used.",
+   "pattern": "stem + (I)yor + mu + (y) + personal ending",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Bebek ağlıyor mu?",
+     "translation": "Is the baby crying?"
+    },
+    {
+     "tr": "Dondurma istiyor musun?",
+     "translation": "Do you want ice cream?"
+    },
+    {
+     "tr": "Ne yapıyorsun?",
+     "translation": "What are you doing?"
+    }
+   ]
+  },
+  {
+   "title": "Uses",
+   "explanation": "Use it for the present moment, ongoing situations, habits (colloquially), arranged future plans, and, with -dır or -dan beri, actions that started in the past and still continue.",
+   "pattern": null,
+   "table": null,
+   "examples": [
+    {
+     "tr": "O üniversitede okuyor.",
+     "translation": "He/She studies at university."
+    },
+    {
+     "tr": "Her sabah yedide kalkıyorum.",
+     "translation": "I get up at seven every morning."
+    },
+    {
+     "tr": "Yarın Ankara’ya gidiyoruz.",
+     "translation": "We are going to Ankara tomorrow."
+    },
+    {
+     "tr": "İki yıldır Türkçe öğreniyorum.",
+     "translation": "I have been learning Turkish for two years."
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "The -yor suffix never follows vowel harmony.",
+  "Verbs of knowing and wanting are used with -yor where English uses the simple present: biliyorum, istiyorum.",
+  "Formal style can use -mAktA for an ongoing action: çalışmaktadır."
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "gelyor",
+   "correct": "geliyor",
+   "explanation": "A linking vowel is needed after a consonant."
+  },
+  {
+   "wrong": "anlayor",
+   "correct": "anlıyor",
+   "explanation": "Final a turns into a close vowel."
+  },
+  {
+   "wrong": "gitiyorum",
+   "correct": "gidiyorum",
+   "explanation": "Git changes t to d."
+  },
+  {
+   "wrong": "okuyormayorum",
+   "correct": "okumuyorum",
+   "explanation": "The negative stands before -yor."
+  },
+  {
+   "wrong": "okuyor mısın?",
+   "correct": "okuyor musun?",
+   "explanation": "After -yor the particle is mu."
+  }
+ ]
+}

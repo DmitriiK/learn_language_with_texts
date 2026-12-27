@@ -1,0 +1,191 @@
+{
+ "topic_id": "question_particle_mi",
+ "language": "ru",
+ "topic_name": "Вопросительная частица mi",
+ "topic_name_tr": "Soru eki (mı / mi / mu / mü)",
+ "level": "A1",
+ "lessons": [
+  2
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders2"
+ ],
+ "description": "Общие вопросы (требующие ответа «да» или «нет») образуются частицей mı / mi / mu / mü. Она пишется отдельно, но подчиняется гармонии гласных предыдущего слова.",
+ "rules": [
+  {
+   "title": "Форма и гармония",
+   "explanation": "Вариант выбирают по последнему гласному предыдущего слова. Одной интонации обычно недостаточно, чтобы сделать из утверждения вопрос.",
+   "pattern": "слово + mı / mi / mu / mü ?",
+   "table": {
+    "headers": [
+     "Последний гласный",
+     "Частица"
+    ],
+    "rows": [
+     [
+      "a, ı",
+      "mı"
+     ],
+     [
+      "e, i",
+      "mi"
+     ],
+     [
+      "o, u",
+      "mu"
+     ],
+     [
+      "ö, ü",
+      "mü"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Bu masa mı?",
+     "translation": "Это стол?"
+    },
+    {
+     "tr": "Bu ev mi?",
+     "translation": "Это дом?"
+    },
+    {
+     "tr": "Bu radyo mu?",
+     "translation": "Это радио?"
+    },
+    {
+     "tr": "Bu gül mü?",
+     "translation": "Это роза?"
+    }
+   ]
+  },
+  {
+   "title": "Личные аффиксы присоединяются к частице",
+   "explanation": "В именном предложении (а также после -yor, будущего времени и аориста) личный аффикс присоединяется к частице. Вставочный y нужен только перед гласными аффиксами 1-го лица («я», «мы»).",
+   "pattern": "predicate + mI + (y) + personal ending",
+   "table": {
+    "headers": [
+     "Лицо",
+     "öğretmen",
+     "doktor"
+    ],
+    "rows": [
+     [
+      "ben",
+      "öğretmen miyim?",
+      "doktor muyum?"
+     ],
+     [
+      "sen",
+      "öğretmen misin?",
+      "doktor musun?"
+     ],
+     [
+      "o",
+      "öğretmen mi?",
+      "doktor mu?"
+     ],
+     [
+      "biz",
+      "öğretmen miyiz?",
+      "doktor muyuz?"
+     ],
+     [
+      "siz",
+      "öğretmen misiniz?",
+      "doktor musunuz?"
+     ],
+     [
+      "onlar",
+      "öğretmenler mi?",
+      "doktorlar mı?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Sen hasta mısın?",
+     "translation": "Ты болен?"
+    },
+    {
+     "tr": "Biz geç miyiz?",
+     "translation": "Мы опоздали?"
+    }
+   ]
+  },
+  {
+   "title": "3-е лицо множественного числа",
+   "explanation": "Сначала идёт аффикс множественного числа, затем частица, поэтому возможны только mı (после -lar) и mi (после -ler).",
+   "pattern": "predicate + lAr + mI",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Onlar öğrenciler mi?",
+     "translation": "Они студенты?"
+    },
+    {
+     "tr": "Onlar avukatlar mı?",
+     "translation": "Они адвокаты?"
+    }
+   ]
+  },
+  {
+   "title": "Частица выделяет то, о чём спрашивают",
+   "explanation": "Mi ставится сразу после того слова, о котором спрашивают.",
+   "pattern": "выделяемое слово + mI",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Masada kitap var mı?",
+     "translation": "На столе есть книга?"
+    },
+    {
+     "tr": "Masada kitap mı var?",
+     "translation": "На столе именно книга?"
+    },
+    {
+     "tr": "Sen mi geliyorsun?",
+     "translation": "Это ты придёшь?"
+    }
+   ]
+  },
+  {
+   "title": "Краткие ответы и альтернативные вопросы",
+   "explanation": "Отвечают evet (да) или hayır (нет), обычно повторяя сказуемое. В вопросе выбора частицу повторяют после каждого варианта.",
+   "pattern": "A mI, B mI?",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Evde misin? — Evet, evdeyim.",
+     "translation": "Ты дома? — Да, дома."
+    },
+    {
+     "tr": "Çay mı, kahve mi?",
+     "translation": "Чай или кофе?"
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "В прошедшем времени на -di частица стоит после личного аффикса: Geldin mi?",
+  "В вопросах с вопросительным словом (kim, ne, nerede...) частица mi не нужна.",
+  "Вопрос «а ты?» строится с ya, а не с mi: Ya sen?"
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "Bu masamı?",
+   "correct": "Bu masa mı?",
+   "explanation": "Частица пишется отдельно."
+  },
+  {
+   "wrong": "Sen öğretmensin mi?",
+   "correct": "Sen öğretmen misin?",
+   "explanation": "Личный аффикс переходит к частице."
+  },
+  {
+   "wrong": "Kim geldi mi?",
+   "correct": "Kim geldi?",
+   "explanation": "С вопросительным словом mi не употребляется."
+  }
+ ]
+}

@@ -1,0 +1,297 @@
+{
+ "topic_id": "verbal_nouns",
+ "language": "ru",
+ "topic_name": "Глагольные имена: -mak, -ma, -ış",
+ "topic_name_tr": "İsim-fiiller (mastar ekleri)",
+ "level": "B1",
+ "lessons": [
+  16
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders16"
+ ],
+ "description": "Глагольные имена называют действие и ведут себя как существительные: принимают множественное число, принадлежность и падежи. В турецком три типа: -mak / -mek, -ma / -me и -(y)ış.",
+ "rules": [
+  {
+   "title": "Три типа",
+   "explanation": "-mak/-mek это словарный инфинитив; -ma/-me это «усечённый инфинитив», свободно принимающий аффиксы; -(y)ış называет способ или отдельный акт действия.",
+   "pattern": "verb stem + mak/mek | ma/me | (y)ış/(y)iş/(y)uş/(y)üş",
+   "table": {
+    "headers": [
+     "Глагол",
+     "-mak/-mek",
+     "-ma/-me",
+     "-(y)ış"
+    ],
+    "rows": [
+     [
+      "oku-",
+      "okumak",
+      "okuma",
+      "okuyuş"
+     ],
+     [
+      "gel-",
+      "gelmek",
+      "gelme",
+      "geliş"
+     ],
+     [
+      "gül-",
+      "gülmek",
+      "gülme",
+      "gülüş"
+     ],
+     [
+      "yürü-",
+      "yürümek",
+      "yürüme",
+      "yürüyüş"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Yüzmek sağlığa iyidir.",
+     "translation": "Плавать полезно для здоровья."
+    },
+    {
+     "tr": "Onun gülüşü çok güzel.",
+     "translation": "У неё очень красивая улыбка."
+    }
+   ]
+  },
+  {
+   "title": "-mak / -mek",
+   "explanation": "Употребляется как подлежащее или часть сказуемого и непосредственно перед глаголами вроде istemek. Может принимать местный и исходный падежи (-makta, -maktan), но обычно не принимает винительный, дательный, родительный и принадлежность.",
+   "pattern": "verb stem + mak/mek (+ istemek)",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Doktor olmak istiyorum.",
+     "translation": "Я хочу стать врачом."
+    },
+    {
+     "tr": "Artık sizi burada görmek istemiyorum.",
+     "translation": "Я больше не хочу вас здесь видеть."
+    }
+   ]
+  },
+  {
+   "title": "-ma / -me с падежами",
+   "explanation": "После -ma/-me перед падежным гласным вставляется y.",
+   "pattern": "verb stem + ma/me + case",
+   "table": {
+    "headers": [
+     "Падеж",
+     "çalışmak",
+     "gitmek"
+    ],
+    "rows": [
+     [
+      "Основной",
+      "çalışma",
+      "gitme"
+     ],
+     [
+      "Винительный",
+      "çalışmayı",
+      "gitmeyi"
+     ],
+     [
+      "Дательный",
+      "çalışmaya",
+      "gitmeye"
+     ],
+     [
+      "Местный",
+      "çalışmada",
+      "gitmede"
+     ],
+     [
+      "Исходный",
+      "çalışmadan",
+      "gitmeden"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Planlı çalışmayı severim.",
+     "translation": "Я люблю работать по плану."
+    },
+    {
+     "tr": "Çalışmaya başlamadan önce plan yapmalısın.",
+     "translation": "Прежде чем начать работать, нужно составить план."
+    }
+   ]
+  },
+  {
+   "title": "Какой падеж требует главный глагол",
+   "explanation": "Глагольное имя ставится в том падеже, которого требует управляющий глагол от любого существительного.",
+   "pattern": "-mayı / -maya / -maktan + verb",
+   "table": {
+    "headers": [
+     "Форма",
+     "Типичные глаголы"
+    ],
+    "rows": [
+     [
+      "-mayı",
+      "sevmek, düşünmek, unutmak, bırakmak, öğrenmek"
+     ],
+     [
+      "-maya",
+      "başlamak, çalışmak, devam etmek, karar vermek"
+     ],
+     [
+      "-maktan / -madan",
+      "hoşlanmak, korkmak, vazgeçmek, bıkmak"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Ağlamayı bırak, çalışmaya başla.",
+     "translation": "Перестань плакать, начинай работать."
+    },
+    {
+     "tr": "Tatilde Bursa'ya gitmeyi düşünüyorum.",
+     "translation": "Я думаю съездить на каникулах в Бурсу."
+    },
+    {
+     "tr": "Yalnız kalmaktan korkuyor.",
+     "translation": "Она боится оставаться одна."
+    }
+   ]
+  },
+  {
+   "title": "-ma / -me с аффиксами принадлежности",
+   "explanation": "Аффиксы принадлежности показывают, кто совершает действие; если деятель назван, он стоит в родительном падеже.",
+   "pattern": "(genitive) + verb stem + ma/me + possessive",
+   "table": {
+    "headers": [
+     "Лицо",
+     "okumak",
+     "gelmek"
+    ],
+    "rows": [
+     [
+      "benim",
+      "okumam",
+      "gelmem"
+     ],
+     [
+      "senin",
+      "okuman",
+      "gelmen"
+     ],
+     [
+      "onun",
+      "okuması",
+      "gelmesi"
+     ],
+     [
+      "bizim",
+      "okumamız",
+      "gelmemiz"
+     ],
+     [
+      "sizin",
+      "okumanız",
+      "gelmeniz"
+     ],
+     [
+      "onların",
+      "okumaları",
+      "gelmeleri"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Benim okumam iyi değil ama onun okuması mükemmel.",
+     "translation": "Я читаю неважно, а она отлично."
+    },
+    {
+     "tr": "Öğretmenimizin ders anlatması çok ilgi çekici.",
+     "translation": "Наш учитель очень интересно объясняет."
+    }
+   ]
+  },
+  {
+   "title": "Хотеть или просить, чтобы кто-то что-то сделал",
+   "explanation": "Русское «хочу, чтобы...» передаётся формой -ma/-me + принадлежность + винительный падеж.",
+   "pattern": "verb stem + ma/me + possessive + (n)ı + istemek/söylemek",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Gelmeni istiyorum.",
+     "translation": "Я хочу, чтобы ты пришёл."
+    },
+    {
+     "tr": "Annem odamı toplamamı söyledi.",
+     "translation": "Мама сказала, чтобы я убрал комнату."
+    }
+   ]
+  },
+  {
+   "title": "-(y)ış",
+   "explanation": "Добавляется -ış / -iş / -uş / -üş, после гласного со вставным y. Многие такие слова стали обычными существительными: giriş (вход), çıkış (выход), dönüş (возвращение), bakış (взгляд).",
+   "pattern": "verb stem + (y)ış/(y)iş/(y)uş/(y)üş",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Okulun girişi çok kalabalıktı.",
+     "translation": "У входа в школу было очень людно."
+    },
+    {
+     "tr": "Dönüşte sana uğrarım.",
+     "translation": "На обратном пути зайду к тебе."
+    }
+   ]
+  },
+  {
+   "title": "Отрицательные глагольные имена",
+   "explanation": "Отрицание -ma/-me ставится перед суффиксом: -mamak, -mama, -mayış.",
+   "pattern": "verb stem + ma/me + mak | ma | yış",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Sigara içmemek en iyisi.",
+     "translation": "Лучше всего не курить."
+    },
+    {
+     "tr": "Onun gelmemesi beni üzdü.",
+     "translation": "Меня расстроило, что он не пришёл."
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "Некоторые слова на -ma стали названиями предметов: dondurma (мороженое), dolma (долма), kızartma (жаркое), danışma (справочная).",
+  "Отрицательное -ma и именное -ma различаются ударением: GELme («не приходи») и gelME («приход»)."
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "Yüzmek seviyorum.",
+   "correct": "Yüzmeyi seviyorum.",
+   "explanation": "sevmek требует дополнения в винительном падеже: -meyi."
+  },
+  {
+   "wrong": "Çalışmak başladım.",
+   "correct": "Çalışmaya başladım.",
+   "explanation": "başlamak требует дательного падежа."
+  },
+  {
+   "wrong": "İstiyorum sen gel.",
+   "correct": "Gelmeni istiyorum.",
+   "explanation": "Вместо придаточного «чтобы» используется глагольное имя с принадлежностью."
+  },
+  {
+   "wrong": "Her sabah yürüş yapıyorum.",
+   "correct": "Her sabah yürüyüş yapıyorum.",
+   "explanation": "После гласного суффикс имеет вид -yüş."
+  }
+ ]
+}

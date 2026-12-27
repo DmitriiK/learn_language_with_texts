@@ -1,0 +1,420 @@
+{
+ "topic_id": "past_copula",
+ "language": "ru",
+ "topic_name": "Прошедшее время связки: -(y)dı и -(y)mış",
+ "topic_name_tr": "Ek fiil: idi ve imiş",
+ "level": "A2",
+ "lessons": [
+  17
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders17"
+ ],
+ "description": "Чтобы сказать «был, была, были» при имени, прилагательном или обозначении места, используется недостаточный глагол i-: idi (достоверное прошедшее) и imiş (неочевидное). Обычно они пишутся слитно со словом.",
+ "rules": [
+  {
+   "title": "Прошедшее: -(y)dı / -(y)tı",
+   "explanation": "После согласного добавляется -dı, -di, -du, -dü, а после ç, f, h, k, p, s, ş, t: -tı, -ti, -tu, -tü. После гласного только -ydı, -ydi, -ydu, -ydü: вариантов на -ytı не существует, так как y звонкий.",
+   "pattern": "noun/adjective + (y)dı/tı + personal suffix",
+   "table": {
+    "headers": [
+     "Лицо",
+     "hasta",
+     "öğrenci",
+     "çocuk",
+     "zayıf"
+    ],
+    "rows": [
+     [
+      "ben",
+      "hastaydım",
+      "öğrenciydim",
+      "çocuktum",
+      "zayıftım"
+     ],
+     [
+      "sen",
+      "hastaydın",
+      "öğrenciydin",
+      "çocuktun",
+      "zayıftın"
+     ],
+     [
+      "o",
+      "hastaydı",
+      "öğrenciydi",
+      "çocuktu",
+      "zayıftı"
+     ],
+     [
+      "biz",
+      "hastaydık",
+      "öğrenciydik",
+      "çocuktuk",
+      "zayıftık"
+     ],
+     [
+      "siz",
+      "hastaydınız",
+      "öğrenciydiniz",
+      "çocuktunuz",
+      "zayıftınız"
+     ],
+     [
+      "onlar",
+      "hastaydılar",
+      "öğrenciydiler",
+      "çocuktular",
+      "zayıftılar"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Ben askerdim.",
+     "translation": "Я был солдатом."
+    },
+    {
+     "tr": "Dün çok yorgunduk.",
+     "translation": "Вчера мы очень устали."
+    },
+    {
+     "tr": "O zaman çocuktun.",
+     "translation": "Тогда ты был ребёнком."
+    }
+   ]
+  },
+  {
+   "title": "Раздельная форма idi",
+   "explanation": "То же значение можно выразить отдельным словом idi. Это в основном книжный или эмфатический вариант.",
+   "pattern": "noun/adjective + idi + personal suffix",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Ben asker idim.",
+     "translation": "Я был солдатом."
+    },
+    {
+     "tr": "Hava güzel idi.",
+     "translation": "Погода была хорошая."
+    }
+   ]
+  },
+  {
+   "title": "Два набора личных окончаний",
+   "explanation": "Прошедшее на -di (и условное -se) принимает краткий набор. После -miş, -iyor, -ecek, -ir, -meli и в именном сказуемом настоящего времени используется сказуемостный набор.",
+   "pattern": null,
+   "table": {
+    "headers": [
+     "Лицо",
+     "Набор прошедшего и условного",
+     "Сказуемостный набор"
+    ],
+    "rows": [
+     [
+      "ben",
+      "-m",
+      "-(y)im"
+     ],
+     [
+      "sen",
+      "-n",
+      "-sin"
+     ],
+     [
+      "o",
+      "—",
+      "—"
+     ],
+     [
+      "biz",
+      "-k",
+      "-(y)iz"
+     ],
+     [
+      "siz",
+      "-niz",
+      "-siniz"
+     ],
+     [
+      "onlar",
+      "-ler",
+      "-ler"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Evdeydik.",
+     "translation": "Мы были дома."
+    },
+    {
+     "tr": "Evdeyiz.",
+     "translation": "Мы дома."
+    }
+   ]
+  },
+  {
+   "title": "С местом, var и yok",
+   "explanation": "Те же аффиксы присоединяются к местному падежу и к var / yok: «был где-то», «было», «не было».",
+   "pattern": "locative + ydı | var + dı | yok + tu",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Öğretmen sınıftaydı.",
+     "translation": "Учитель был в классе."
+    },
+    {
+     "tr": "Eskiden bir köpeğimiz vardı.",
+     "translation": "Раньше у нас была собака."
+    },
+    {
+     "tr": "Dün hiç vaktim yoktu.",
+     "translation": "Вчера у меня совсем не было времени."
+    }
+   ]
+  },
+  {
+   "title": "Отрицание: değildi",
+   "explanation": "Используется отдельное слово değil, к которому присоединяются окончания прошедшего времени.",
+   "pattern": "noun/adjective + değil + di + personal suffix",
+   "table": {
+    "headers": [
+     "Лицо",
+     "tembel"
+    ],
+    "rows": [
+     [
+      "ben",
+      "tembel değildim"
+     ],
+     [
+      "sen",
+      "tembel değildin"
+     ],
+     [
+      "o",
+      "tembel değildi"
+     ],
+     [
+      "biz",
+      "tembel değildik"
+     ],
+     [
+      "siz",
+      "tembel değildiniz"
+     ],
+     [
+      "onlar",
+      "tembel değildiler"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Ben o zaman öğrenci değildim.",
+     "translation": "Тогда я не был студентом."
+    },
+    {
+     "tr": "Film güzel değildi.",
+     "translation": "Фильм был нехороший."
+    }
+   ]
+  },
+  {
+   "title": "Вопрос: mıydı",
+   "explanation": "Окончания прошедшего времени переходят на частицу mı / mi / mu / mü через соединительный y.",
+   "pattern": "noun/adjective + mı/mi/mu/mü + y + dı + personal suffix",
+   "table": {
+    "headers": [
+     "Лицо",
+     "hasta",
+     "öğrenci",
+     "doktor"
+    ],
+    "rows": [
+     [
+      "ben",
+      "hasta mıydım?",
+      "öğrenci miydim?",
+      "doktor muydum?"
+     ],
+     [
+      "sen",
+      "hasta mıydın?",
+      "öğrenci miydin?",
+      "doktor muydun?"
+     ],
+     [
+      "o",
+      "hasta mıydı?",
+      "öğrenci miydi?",
+      "doktor muydu?"
+     ],
+     [
+      "biz",
+      "hasta mıydık?",
+      "öğrenci miydik?",
+      "doktor muyduk?"
+     ],
+     [
+      "siz",
+      "hasta mıydınız?",
+      "öğrenci miydiniz?",
+      "doktor muydunuz?"
+     ],
+     [
+      "onlar",
+      "hasta mıydılar?",
+      "öğrenci miydiler?",
+      "doktor muydular?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Dün hava güzel miydi?",
+     "translation": "Вчера была хорошая погода?"
+    },
+    {
+     "tr": "Siz dün sınıfta mıydınız?",
+     "translation": "Вы вчера были в классе?"
+    }
+   ]
+  },
+  {
+   "title": "Неочевидное: -(y)mış",
+   "explanation": "-(y)mış (imiş) значит «оказывается, говорят, есть или был»: пересказ, открытие, удивление. У него только варианты -mış, -miş, -muş, -müş (после гласного с y), окончания сказуемостные.",
+   "pattern": "noun/adjective + (y)mış + personal suffix",
+   "table": {
+    "headers": [
+     "Лицо",
+     "tembel",
+     "hasta"
+    ],
+    "rows": [
+     [
+      "ben",
+      "tembelmişim",
+      "hastaymışım"
+     ],
+     [
+      "sen",
+      "tembelmişsin",
+      "hastaymışsın"
+     ],
+     [
+      "o",
+      "tembelmiş",
+      "hastaymış"
+     ],
+     [
+      "biz",
+      "tembelmişiz",
+      "hastaymışız"
+     ],
+     [
+      "siz",
+      "tembelmişsiniz",
+      "hastaymışsınız"
+     ],
+     [
+      "onlar",
+      "tembelmişler",
+      "hastaymışlar"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Ali hastaymış.",
+     "translation": "Говорят, Али болеет."
+    },
+    {
+     "tr": "Meğer sen çok iyi bir aşçıymışsın!",
+     "translation": "Да ты, оказывается, отличный повар!"
+    }
+   ]
+  },
+  {
+   "title": "Отрицание и вопрос с -mış",
+   "explanation": "Отрицание: değilmiş. Вопрос: mıymış / miymiş, личное окончание ставится после.",
+   "pattern": "değil + miş + suffix | mi + y + miş + suffix",
+   "table": {
+    "headers": [
+     "Лицо",
+     "Отрицание",
+     "Вопрос"
+    ],
+    "rows": [
+     [
+      "ben",
+      "tembel değilmişim",
+      "tembel miymişim?"
+     ],
+     [
+      "sen",
+      "tembel değilmişsin",
+      "tembel miymişsin?"
+     ],
+     [
+      "o",
+      "tembel değilmiş",
+      "tembel miymiş?"
+     ],
+     [
+      "biz",
+      "tembel değilmişiz",
+      "tembel miymişiz?"
+     ],
+     [
+      "siz",
+      "tembel değilmişsiniz",
+      "tembel miymişsiniz?"
+     ],
+     [
+      "onlar",
+      "tembel değilmişler",
+      "tembel miymişler?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Sınav zor değilmiş.",
+     "translation": "Оказывается, экзамен был несложный."
+    },
+    {
+     "tr": "Yeni komşu doktor muymuş?",
+     "translation": "Не слышал, новый сосед врач?"
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "В 3-м лице множественного числа возможны hastaydılar и hastalardı; о неодушевлённых обычно в единственном: Yollar boştu.",
+  "Для значения «стать», а также для других времён и наклонений используется olmak: olacak, olmalı."
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "Ben öğrenciytim.",
+   "correct": "Ben öğrenciydim.",
+   "explanation": "После гласного возможен только -ydi."
+  },
+  {
+   "wrong": "Ben çocukdum.",
+   "correct": "Ben çocuktum.",
+   "explanation": "После глухого согласного d переходит в t."
+  },
+  {
+   "wrong": "Sen hasta mıdın?",
+   "correct": "Sen hasta mıydın?",
+   "explanation": "Перед -dın после частицы нужен y."
+  },
+  {
+   "wrong": "Ben öğrenci yoktum.",
+   "correct": "Ben öğrenci değildim.",
+   "explanation": "«Не был кем-то» выражается через değil, а не yok."
+  }
+ ]
+}

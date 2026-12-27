@@ -1,0 +1,258 @@
+{
+ "topic_id": "postpositions_of_place",
+ "language": "en",
+ "topic_name": "Words of place (under, on, behind, etc.)",
+ "topic_name_tr": "Yer-yön sözcükleri",
+ "level": "A1",
+ "lessons": [
+  6
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders6"
+ ],
+ "description": "Where English uses prepositions such as 'in', 'on' or 'behind', Turkish uses nouns of place (iç, üst, arka...) that form an izafet with the reference object and then take a case suffix.",
+ "rules": [
+  {
+   "title": "The main place words",
+   "explanation": "These words are nouns in origin, so they take possessive and case suffixes like any noun.",
+   "pattern": null,
+   "table": {
+    "headers": [
+     "Word",
+     "Meaning",
+     "'Where?' form"
+    ],
+    "rows": [
+     [
+      "iç",
+      "inside",
+      "içinde"
+     ],
+     [
+      "dış",
+      "outside",
+      "dışında"
+     ],
+     [
+      "üst",
+      "top, on",
+      "üstünde"
+     ],
+     [
+      "üzeri",
+      "surface, on, over",
+      "üzerinde"
+     ],
+     [
+      "alt",
+      "bottom, under",
+      "altında"
+     ],
+     [
+      "ön",
+      "front, in front of",
+      "önünde"
+     ],
+     [
+      "arka",
+      "back, behind",
+      "arkasında"
+     ],
+     [
+      "yan",
+      "side, next to",
+      "yanında"
+     ],
+     [
+      "ara",
+      "between",
+      "arasında"
+     ],
+     [
+      "orta",
+      "middle",
+      "ortasında"
+     ],
+     [
+      "köşe",
+      "corner",
+      "köşesinde"
+     ],
+     [
+      "karşı",
+      "opposite",
+      "karşısında"
+     ],
+     [
+      "sağ",
+      "right side",
+      "sağında"
+     ],
+     [
+      "sol",
+      "left side",
+      "solunda"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Kedi kutunun içinde.",
+     "translation": "The cat is inside the box."
+    },
+    {
+     "tr": "Kitap masanın üstünde.",
+     "translation": "The book is on the table."
+    }
+   ]
+  },
+  {
+   "title": "Structure: genitive + place word + case",
+   "explanation": "The reference object takes the genitive; the place word takes the 3rd person possessive, then -n- and a case ending.",
+   "pattern": "noun-(n)In + place word-(s)I + n + dA / A / dAn",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Sandalye kapının arkasında.",
+     "translation": "The chair is behind the door."
+    },
+    {
+     "tr": "Durak okulun solunda.",
+     "translation": "The stop is to the left of the school."
+    },
+    {
+     "tr": "Sinemanın karşısında bir park var.",
+     "translation": "There is a park opposite the cinema."
+    }
+   ]
+  },
+  {
+   "title": "Where? Where to? Where from?",
+   "explanation": "Use the locative for location, the dative for movement towards and the ablative for movement away from or through.",
+   "pattern": "-(s)I-ndA | -(s)I-nA | -(s)I-ndAn",
+   "table": {
+    "headers": [
+     "Question",
+     "Case",
+     "Form"
+    ],
+    "rows": [
+     [
+      "Nerede?",
+      "locative",
+      "masanın altında"
+     ],
+     [
+      "Nereye?",
+      "dative",
+      "masanın altına"
+     ],
+     [
+      "Nereden?",
+      "ablative",
+      "masanın altından"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Kitabını dolabın altına koydum.",
+     "translation": "I put your book under the wardrobe."
+    },
+    {
+     "tr": "Kedi yatağın altından çıktı.",
+     "translation": "The cat came out from under the bed."
+    },
+    {
+     "tr": "Sandalye neresinde?",
+     "translation": "Where (relative to it) is the chair?"
+    }
+   ]
+  },
+  {
+   "title": "With pronouns",
+   "explanation": "With personal pronouns the place word takes the matching personal possessive suffix. No buffer -n- appears after 1st and 2nd person endings.",
+   "pattern": "benim/senin... + place word + personal suffix + case",
+   "table": {
+    "headers": [
+     "Pronoun",
+     "Form"
+    ],
+    "rows": [
+     [
+      "benim",
+      "yanımda"
+     ],
+     [
+      "senin",
+      "yanında"
+     ],
+     [
+      "onun",
+      "yanında"
+     ],
+     [
+      "bizim",
+      "yanımızda"
+     ],
+     [
+      "sizin",
+      "yanınızda"
+     ],
+     [
+      "onların",
+      "yanlarında"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Yanımda otur.",
+     "translation": "Sit next to me."
+    },
+    {
+     "tr": "Arkanda bir köpek var.",
+     "translation": "There is a dog behind you."
+    }
+   ]
+  },
+  {
+   "title": "Without the genitive; 'between'",
+   "explanation": "If the reference object is general, the genitive may be omitted (masa üstünde). With 'ara' and two objects, link them with 'ile' and put the genitive only on the second one, if it is used at all.",
+   "pattern": "A ile B(-nIn) arasında",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Okul ile park arasında bir lokanta var.",
+     "translation": "There is a restaurant between the school and the park."
+    },
+    {
+     "tr": "Masa üstünde anahtarlar var.",
+     "translation": "There are keys on the table."
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "üzer- is used only with suffixes: üzerinde, üzerine, üzerinden. 'üst' also works alone: üst kat (upper floor).",
+  "içeri, dışarı, yukarı, aşağı, ileri, geri mean a direction by themselves and need no genitive: dışarı çık, yukarı bak.",
+  "'-den sonra / -den önce' (after / before in time) are postpositions with the ablative, not this construction."
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "masanın üstde",
+   "correct": "masanın üstünde",
+   "explanation": "The place word needs the possessive suffix and buffer -n-."
+  },
+  {
+   "wrong": "üstünde masanın",
+   "correct": "masanın üstünde",
+   "explanation": "The reference object comes first."
+  },
+  {
+   "wrong": "benim yanında",
+   "correct": "benim yanımda",
+   "explanation": "The suffix on the place word must agree with the pronoun."
+  }
+ ]
+}

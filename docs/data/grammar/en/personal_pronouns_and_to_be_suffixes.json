@@ -1,0 +1,370 @@
+{
+ "topic_id": "personal_pronouns_and_to_be_suffixes",
+ "language": "en",
+ "topic_name": "Personal pronouns and 'to be' suffixes",
+ "topic_name_tr": "Şahıs zamirleri ve ek fiilin geniş zamanı (şahıs ekleri)",
+ "level": "A1",
+ "lessons": [
+  3
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders3"
+ ],
+ "description": "Turkish has no separate verb 'to be' in the present. Personal endings attached to a noun, adjective or place word express 'am / is / are'.",
+ "rules": [
+  {
+   "title": "Personal pronouns",
+   "explanation": "O means he, she and it. Siz is the plural 'you' and also the polite 'you'. Because the ending already shows the person, the pronoun is often omitted.",
+   "pattern": null,
+   "table": {
+    "headers": [
+     "Turkish",
+     "Meaning"
+    ],
+    "rows": [
+     [
+      "ben",
+      "I"
+     ],
+     [
+      "sen",
+      "you (singular, informal)"
+     ],
+     [
+      "o",
+      "he / she / it"
+     ],
+     [
+      "biz",
+      "we"
+     ],
+     [
+      "siz",
+      "you (plural or polite)"
+     ],
+     [
+      "onlar",
+      "they"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Ben öğrenciyim.",
+     "translation": "I am a student."
+    },
+    {
+     "tr": "Öğrenciyim.",
+     "translation": "I am a student."
+    }
+   ]
+  },
+  {
+   "title": "Personal endings after a consonant",
+   "explanation": "The vowel follows four-way harmony. The third person singular normally has no ending.",
+   "pattern": "noun / adjective + (I)m, sIn, —, (I)z, sInIz, lAr",
+   "table": {
+    "headers": [
+     "Person",
+     "Suffix",
+     "öğretmen",
+     "doktor",
+     "müdür",
+     "avukat"
+    ],
+    "rows": [
+     [
+      "ben",
+      "-ım / -im / -um / -üm",
+      "öğretmenim",
+      "doktorum",
+      "müdürüm",
+      "avukatım"
+     ],
+     [
+      "sen",
+      "-sın / -sin / -sun / -sün",
+      "öğretmensin",
+      "doktorsun",
+      "müdürsün",
+      "avukatsın"
+     ],
+     [
+      "o",
+      "—",
+      "öğretmen",
+      "doktor",
+      "müdür",
+      "avukat"
+     ],
+     [
+      "biz",
+      "-ız / -iz / -uz / -üz",
+      "öğretmeniz",
+      "doktoruz",
+      "müdürüz",
+      "avukatız"
+     ],
+     [
+      "siz",
+      "-sınız / -siniz / -sunuz / -sünüz",
+      "öğretmensiniz",
+      "doktorsunuz",
+      "müdürsünüz",
+      "avukatsınız"
+     ],
+     [
+      "onlar",
+      "-lar / -ler",
+      "öğretmenler",
+      "doktorlar",
+      "müdürler",
+      "avukatlar"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Ben mühendisim.",
+     "translation": "I am an engineer."
+    },
+    {
+     "tr": "Siz doktorsunuz.",
+     "translation": "You are a doctor."
+    }
+   ]
+  },
+  {
+   "title": "After a vowel: buffer y",
+   "explanation": "When the word ends in a vowel, y is inserted before the endings of 'I' and 'we'. Endings that begin with s or l need nothing.",
+   "pattern": "vowel + y + Im / y + Iz",
+   "table": {
+    "headers": [
+     "Person",
+     "öğrenci",
+     "hasta",
+     "evli"
+    ],
+    "rows": [
+     [
+      "ben",
+      "öğrenciyim",
+      "hastayım",
+      "evliyim"
+     ],
+     [
+      "sen",
+      "öğrencisin",
+      "hastasın",
+      "evlisin"
+     ],
+     [
+      "o",
+      "öğrenci",
+      "hasta",
+      "evli"
+     ],
+     [
+      "biz",
+      "öğrenciyiz",
+      "hastayız",
+      "evliyiz"
+     ],
+     [
+      "siz",
+      "öğrencisiniz",
+      "hastasınız",
+      "evlisiniz"
+     ],
+     [
+      "onlar",
+      "öğrenciler",
+      "hastalar",
+      "evliler"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Biz işçiyiz.",
+     "translation": "We are workers."
+    },
+    {
+     "tr": "Ben hemşireyim.",
+     "translation": "I am a nurse."
+    }
+   ]
+  },
+  {
+   "title": "Consonant softening and proper names",
+   "explanation": "Before the vowel endings, final k, p, ç, t may soften. With proper names the ending is separated by an apostrophe and the spelling of the name stays.",
+   "pattern": null,
+   "table": null,
+   "examples": [
+    {
+     "tr": "Ben çocuğum.",
+     "translation": "I am a child."
+    },
+    {
+     "tr": "Biz genciz.",
+     "translation": "We are young."
+    },
+    {
+     "tr": "Ben Zeynep’im.",
+     "translation": "I am Zeynep."
+    }
+   ]
+  },
+  {
+   "title": "Endings after place words",
+   "explanation": "The same endings can follow a locative form.",
+   "pattern": "noun + dA + (y) + personal ending",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Evdeyim.",
+     "translation": "I am at home."
+    },
+    {
+     "tr": "Kütüphanede misiniz?",
+     "translation": "Are you in the library?"
+    }
+   ]
+  },
+  {
+   "title": "Negative and question forms",
+   "explanation": "For the negative, endings go on değil. For the question, they go on the particle mi.",
+   "pattern": "X değil + ending / X mI + ending",
+   "table": {
+    "headers": [
+     "Person",
+     "Affirmative",
+     "Negative",
+     "Question"
+    ],
+    "rows": [
+     [
+      "ben",
+      "öğretmenim",
+      "öğretmen değilim",
+      "öğretmen miyim?"
+     ],
+     [
+      "sen",
+      "öğretmensin",
+      "öğretmen değilsin",
+      "öğretmen misin?"
+     ],
+     [
+      "o",
+      "öğretmen",
+      "öğretmen değil",
+      "öğretmen mi?"
+     ],
+     [
+      "biz",
+      "öğretmeniz",
+      "öğretmen değiliz",
+      "öğretmen miyiz?"
+     ],
+     [
+      "siz",
+      "öğretmensiniz",
+      "öğretmen değilsiniz",
+      "öğretmen misiniz?"
+     ],
+     [
+      "onlar",
+      "öğretmenler",
+      "öğretmen değiller",
+      "öğretmenler mi?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Sen hasta mısın? Hayır, hasta değilim.",
+     "translation": "Are you ill? No, I am not."
+    },
+    {
+     "tr": "O memur değil.",
+     "translation": "He/She is not a civil servant."
+    }
+   ]
+  },
+  {
+   "title": "The suffix -dır / -dir",
+   "explanation": "The optional third person ending -DIr has eight forms. It appears in definitions, general truths, formal and written language. In conversation it is usually dropped, and when used it often expresses a confident assumption ('must be').",
+   "pattern": "noun + dır/dir/dur/dür (tır/tir/tur/tür after ç f h k p s ş t)",
+   "table": {
+    "headers": [
+     "Last vowel",
+     "After voiced consonant or vowel",
+     "After voiceless consonant"
+    ],
+    "rows": [
+     [
+      "a, ı",
+      "-dır (masadır)",
+      "-tır (kitaptır)"
+     ],
+     [
+      "e, i",
+      "-dir (öğretmendir)",
+      "-tir (çiçektir)"
+     ],
+     [
+      "o, u",
+      "-dur (doktordur)",
+      "-tur (dosttur)"
+     ],
+     [
+      "ö, ü",
+      "-dür (müdürdür)",
+      "-tür (Türktür)"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Ankara Türkiye’nin başkentidir.",
+     "translation": "Ankara is the capital of Turkey."
+    },
+    {
+     "tr": "Ali şimdi evdedir.",
+     "translation": "Ali must be at home now."
+    },
+    {
+     "tr": "Bu çiçektir.",
+     "translation": "This is a flower."
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "For plural things the predicate usually takes no -lar: Çiçekler güzel.",
+  "These endings are unstressed: the stress stays on the word before them (hastáyım)."
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "Ben öğrenciim.",
+   "correct": "Ben öğrenciyim.",
+   "explanation": "A buffer y is needed between vowels."
+  },
+  {
+   "wrong": "O öğretmenim.",
+   "correct": "O öğretmen.",
+   "explanation": "The third person has no personal ending."
+  },
+  {
+   "wrong": "Siz doktorsun.",
+   "correct": "Siz doktorsunuz.",
+   "explanation": "Siz requires the plural ending."
+  },
+  {
+   "wrong": "Sen öğretmen misen?",
+   "correct": "Sen öğretmen misin?",
+   "explanation": "The ending of sen is -sIn."
+  }
+ ]
+}

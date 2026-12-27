@@ -1,0 +1,271 @@
+{
+ "topic_id": "indefinite_pronouns_and_adjectives",
+ "language": "ru",
+ "topic_name": "Неопределённые местоимения и прилагательные",
+ "topic_name_tr": "Belgisiz zamirler ve sıfatlar",
+ "level": "A2",
+ "lessons": [
+  18,
+  20
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders18",
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders20"
+ ],
+ "description": "Слова со значениями «некоторые, все, каждый, несколько, кто-то, никто, большинство, многие». Прилагательные стоят перед существительным; местоимения употребляются самостоятельно, часто с аффиксом принадлежности, и склоняются по падежам.",
+ "rules": [
+  {
+   "title": "bazı: некоторые",
+   "explanation": "bazı ставится перед существительным, обычно во множественном числе.",
+   "pattern": "bazı + noun(-lar)",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Bazı çiçekler çok güzel kokuyor.",
+     "translation": "Некоторые цветы очень приятно пахнут."
+    },
+    {
+     "tr": "Babam bazı günler bana para veriyor.",
+     "translation": "В некоторые дни папа даёт мне деньги."
+    }
+   ]
+  },
+  {
+   "title": "bütün, tüm и her: все и каждый",
+   "explanation": "bütün / tüm + множественное число значит «все»; bütün + единственное «весь, целый». her («каждый») всегда с существительным в единственном числе.",
+   "pattern": "bütün/tüm + noun-lar | her + noun",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Bütün çiçekler güzeldir.",
+     "translation": "Все цветы красивы."
+    },
+    {
+     "tr": "Bütün gün çalıştım.",
+     "translation": "Я работал весь день."
+    },
+    {
+     "tr": "Her öğrenci bir kitap aldı.",
+     "translation": "Каждый ученик взял по книге."
+    }
+   ]
+  },
+  {
+   "title": "birkaç и biraz: несколько, немного",
+   "explanation": "birkaç («несколько») употребляется с исчисляемым существительным в единственном числе. biraz («немного») сочетается с неисчисляемыми словами или служит наречием.",
+   "pattern": "birkaç + singular noun | biraz + noun/verb",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Sizinle birkaç dakika konuşabilir miyim?",
+     "translation": "Можно поговорить с вами несколько минут?"
+    },
+    {
+     "tr": "Beni biraz bekler misin?",
+     "translation": "Подождёшь меня немного?"
+    },
+    {
+     "tr": "Biraz su lütfen.",
+     "translation": "Немного воды, пожалуйста."
+    }
+   ]
+  },
+  {
+   "title": "biri / birisi и bir şey: кто-то, что-то",
+   "explanation": "biri или birisi значит «кто-то» или «один из»; склоняется: birini, birine, birinden. bir şey значит «что-то».",
+   "pattern": "biri(si) + case | bir şey",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Dün okulda biri sizi arıyordu.",
+     "translation": "Вчера в школе вас кто-то искал."
+    },
+    {
+     "tr": "Pazarda birini gördüm, sana çok benziyordu.",
+     "translation": "На базаре я видел кого-то очень похожего на тебя."
+    },
+    {
+     "tr": "Sana bir şey soracağım.",
+     "translation": "Хочу тебя кое о чём спросить."
+    }
+   ]
+  },
+  {
+   "title": "kimse, hiç kimse, hiçbir: никто, ничего",
+   "explanation": "Требуют отрицания в сказуемом (отрицательный глагол, değil или yok). kimse склоняется; hiçbir сочетается с существительным в единственном числе.",
+   "pattern": "(hiç) kimse / hiçbir şey + negative verb",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Neden hiç kimse benimle oynamıyor?",
+     "translation": "Почему никто со мной не играет?"
+    },
+    {
+     "tr": "Hiç kimseye yalan söylememelisin.",
+     "translation": "Ты никому не должен лгать."
+    },
+    {
+     "tr": "Hiçbir şey anlamadım.",
+     "translation": "Я ничего не понял."
+    }
+   ]
+  },
+  {
+   "title": "herkes: все, каждый",
+   "explanation": "herkes значит «все, каждый человек», употребляется без существительного, сказуемое стоит в единственном числе; склоняется: herkesi, herkese, herkesten.",
+   "pattern": "herkes + singular verb",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Herkes kapısının önünü temizlerse şehir tertemiz olur.",
+     "translation": "Если каждый будет убирать у своей двери, весь город станет чистым."
+    },
+    {
+     "tr": "Sınıftaki herkesi davet ettim.",
+     "translation": "Я пригласил всех из класса."
+    },
+    {
+     "tr": "Herkese söyledin mi?",
+     "translation": "Ты всем сказал?"
+    }
+   ]
+  },
+  {
+   "title": "hepsi, hepimiz, hepiniz: все они / мы / вы",
+   "explanation": "hep- принимает аффиксы принадлежности. С существительным оно ставится первым в родительном падеже множественного числа: çocukların hepsi («все дети»).",
+   "pattern": "noun-ların + hepsi",
+   "table": {
+    "headers": [
+     "Лицо",
+     "Форма"
+    ],
+    "rows": [
+     [
+      "biz",
+      "hepimiz"
+     ],
+     [
+      "siz",
+      "hepiniz"
+     ],
+     [
+      "onlar",
+      "hepsi"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Hepimiz size yardım etmek istiyoruz.",
+     "translation": "Мы все хотим вам помочь."
+    },
+    {
+     "tr": "Çocukların hepsi sevgiye muhtaç.",
+     "translation": "Всем детям нужна любовь."
+    },
+    {
+     "tr": "Hepsi babasına benziyor.",
+     "translation": "Все они похожи на отца."
+    }
+   ]
+  },
+  {
+   "title": "birkaçı, bazısı, bazıları: несколько из, некоторые из",
+   "explanation": "Употребляются самостоятельно или после существительного в родительном падеже множественного числа. Формы bazımız, bazınız значат «некоторые из нас / вас».",
+   "pattern": "noun-ların + birkaçı/bazıları",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Bu kitaplar çok ağır. Birkaçını bana verebilirsin.",
+     "translation": "Эти книги очень тяжёлые. Можешь дать несколько мне."
+    },
+    {
+     "tr": "Milletvekillerinin birkaçı salondan çıktı.",
+     "translation": "Несколько депутатов вышли из зала."
+    },
+    {
+     "tr": "Arabaların bazıları benzinle, bazıları mazotla çalışır.",
+     "translation": "Одни машины ездят на бензине, другие на дизеле."
+    }
+   ]
+  },
+  {
+   "title": "birazı, her biri, çoğu, birçoğu",
+   "explanation": "birazı: часть (некоторое количество из); her biri: каждый из; çoğu: большинство; birçoğu: многие из.",
+   "pattern": "noun-(n)ın + birazı | noun-ların + her biri/çoğu/birçoğu",
+   "table": {
+    "headers": [
+     "Местоимение",
+     "Значение"
+    ],
+    "rows": [
+     [
+      "birazı",
+      "часть, немного"
+     ],
+     [
+      "her biri",
+      "каждый из них"
+     ],
+     [
+      "çoğu",
+      "большинство"
+     ],
+     [
+      "birçoğu",
+      "многие"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Kedi sütün birazını içti.",
+     "translation": "Кошка выпила часть молока."
+    },
+    {
+     "tr": "Sınav kâğıtlarının her birini dikkatle inceledim.",
+     "translation": "Я внимательно проверил каждую экзаменационную работу."
+    },
+    {
+     "tr": "Şarkıların çoğu aşk hakkındadır.",
+     "translation": "Большинство песен о любви."
+    },
+    {
+     "tr": "Bebeklerin birçoğu bir yaşında yürür.",
+     "translation": "Многие дети начинают ходить в год."
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "çoğu может стоять прямо перед существительным без родительного падежа: çoğu insan (большинство людей).",
+  "Вместо родительного падежа возможен исходный: kitaplardan birkaçı."
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "birkaç kitaplar",
+   "correct": "birkaç kitap",
+   "explanation": "После birkaç существительное в единственном числе."
+  },
+  {
+   "wrong": "her öğrenciler",
+   "correct": "her öğrenci",
+   "explanation": "После her существительное в единственном числе."
+  },
+  {
+   "wrong": "Hiç kimse geldi.",
+   "correct": "Hiç kimse gelmedi.",
+   "explanation": "При hiç kimse нужен отрицательный глагол."
+  },
+  {
+   "wrong": "hepsi öğrenciler",
+   "correct": "öğrencilerin hepsi",
+   "explanation": "hepsi стоит после существительного в родительном падеже; перед существительным используют bütün."
+  },
+  {
+   "wrong": "Herkesler geldi.",
+   "correct": "Herkes geldi.",
+   "explanation": "herkes уже имеет собирательное значение и не принимает множественного числа."
+  }
+ ]
+}

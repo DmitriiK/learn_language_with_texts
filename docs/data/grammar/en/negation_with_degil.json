@@ -1,0 +1,156 @@
+{
+ "topic_id": "negation_with_degil",
+ "language": "en",
+ "topic_name": "Negation with değil",
+ "topic_name_tr": "Değil ile olumsuzluk",
+ "level": "A1",
+ "lessons": [
+  2
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders2"
+ ],
+ "description": "Değil negates nominal sentences, that is sentences whose predicate is a noun, adjective, pronoun or a place expression. Verbs are negated with the suffix -ma / -me instead.",
+ "rules": [
+  {
+   "title": "Basic negation",
+   "explanation": "Put değil after the predicate. It is a separate word and does not change with vowel harmony.",
+   "pattern": "subject + predicate + değil",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Hayır, bu masa değil.",
+     "translation": "No, this is not a table."
+    },
+    {
+     "tr": "Hava soğuk değil.",
+     "translation": "The weather is not cold."
+    },
+    {
+     "tr": "Ali evde değil.",
+     "translation": "Ali is not at home."
+    }
+   ]
+  },
+  {
+   "title": "Personal endings on değil",
+   "explanation": "The 'to be' endings are attached to değil, not to the noun.",
+   "pattern": "predicate + değil + personal ending",
+   "table": {
+    "headers": [
+     "Person",
+     "Form"
+    ],
+    "rows": [
+     [
+      "ben",
+      "değilim"
+     ],
+     [
+      "sen",
+      "değilsin"
+     ],
+     [
+      "o",
+      "değil"
+     ],
+     [
+      "biz",
+      "değiliz"
+     ],
+     [
+      "siz",
+      "değilsiniz"
+     ],
+     [
+      "onlar",
+      "değiller / değil"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Ben öğretmen değilim.",
+     "translation": "I am not a teacher."
+    },
+    {
+     "tr": "Siz hasta değilsiniz.",
+     "translation": "You are not ill."
+    },
+    {
+     "tr": "Onlar avukat değiller.",
+     "translation": "They are not lawyers."
+    }
+   ]
+  },
+  {
+   "title": "Negative questions and the tag 'değil mi?'",
+   "explanation": "Add mi after değil, with personal endings on the particle. At the end of a sentence 'değil mi?' means 'isn't it? / right?'.",
+   "pattern": "predicate + değil + mi + personal ending",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Sen öğrenci değil misin?",
+     "translation": "Aren't you a student?"
+    },
+    {
+     "tr": "Hava güzel, değil mi?",
+     "translation": "The weather is nice, isn't it?"
+    }
+   ]
+  },
+  {
+   "title": "Correcting: not X but Y",
+   "explanation": "Değil links the rejected item with the correct one. 'Sadece ... değil, ... de' means 'not only ... but also'.",
+   "pattern": "X değil, Y",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Bu çay değil, kahve.",
+     "translation": "This is not tea but coffee."
+    },
+    {
+     "tr": "Ali sadece akıllı değil, çalışkan da.",
+     "translation": "Ali is not only clever but also hard-working."
+    }
+   ]
+  },
+  {
+   "title": "Past of değil",
+   "explanation": "Past endings are added to değil.",
+   "pattern": "değil + di / miş + personal ending",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Dün evde değildim.",
+     "translation": "I wasn't at home yesterday."
+    },
+    {
+     "tr": "Soru zor değildi.",
+     "translation": "The question wasn't difficult."
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "Existence and possession are negated with yok, not with 'var değil': Param yok.",
+  "Değil can follow some verb forms for special nuances (e.g. 'gelecek değil'), but ordinary verb negation uses -ma / -me."
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "Ben öğretmenim değil.",
+   "correct": "Ben öğretmen değilim.",
+   "explanation": "The personal ending goes on değil."
+  },
+  {
+   "wrong": "Kitabım var değil.",
+   "correct": "Kitabım yok.",
+   "explanation": "The negative of var is yok."
+  },
+  {
+   "wrong": "Ben gidiyor değilim (meaning simply 'I am not going')",
+   "correct": "Ben gitmiyorum.",
+   "explanation": "Verbs are normally negated with -ma / -me."
+  }
+ ]
+}

@@ -1,0 +1,338 @@
+[
+ {
+  "topic_id": "alphabet_and_pronunciation",
+  "topic_name": "Alphabet and pronunciation",
+  "topic_name_tr": "Türk alfabesi ve telaffuz",
+  "level": "A1"
+ },
+ {
+  "topic_id": "demonstrative_pronouns",
+  "topic_name": "Demonstrative pronouns",
+  "topic_name_tr": "İşaret zamirleri",
+  "level": "A1"
+ },
+ {
+  "topic_id": "consonant_changes",
+  "topic_name": "Consonant changes and vowel dropping",
+  "topic_name_tr": "Ünsüz benzeşmesi, yumuşaması ve ünlü düşmesi",
+  "level": "A1"
+ },
+ {
+  "topic_id": "negation_with_degil",
+  "topic_name": "Negation with değil",
+  "topic_name_tr": "Değil ile olumsuzluk",
+  "level": "A1"
+ },
+ {
+  "topic_id": "plural_suffix",
+  "topic_name": "Plural suffix -lar / -ler",
+  "topic_name_tr": "Çoğul eki",
+  "level": "A1"
+ },
+ {
+  "topic_id": "question_particle_mi",
+  "topic_name": "Question particle mi",
+  "topic_name_tr": "Soru eki (mı / mi / mu / mü)",
+  "level": "A1"
+ },
+ {
+  "topic_id": "question_words",
+  "topic_name": "Question words",
+  "topic_name_tr": "Soru sözcükleri",
+  "level": "A1"
+ },
+ {
+  "topic_id": "vowel_harmony",
+  "topic_name": "Vowel harmony",
+  "topic_name_tr": "Ünlü uyumu",
+  "level": "A1"
+ },
+ {
+  "topic_id": "personal_pronouns_and_to_be_suffixes",
+  "topic_name": "Personal pronouns and 'to be' suffixes",
+  "topic_name_tr": "Şahıs zamirleri ve ek fiilin geniş zamanı (şahıs ekleri)",
+  "level": "A1"
+ },
+ {
+  "topic_id": "var_yok_gerek_lazim",
+  "topic_name": "Var, yok, gerek and lazım",
+  "topic_name_tr": "Var, yok, gerek, lâzım",
+  "level": "A1"
+ },
+ {
+  "topic_id": "locative_case",
+  "topic_name": "Locative case",
+  "topic_name_tr": "Bulunma hâli (-de hâli)",
+  "level": "A1"
+ },
+ {
+  "topic_id": "numerals",
+  "topic_name": "Numerals",
+  "topic_name_tr": "Sayılar (sayı sıfatları)",
+  "level": "A1"
+ },
+ {
+  "topic_id": "possessive_suffixes",
+  "topic_name": "Possessive suffixes",
+  "topic_name_tr": "İyelik ekleri",
+  "level": "A1"
+ },
+ {
+  "topic_id": "imperative_mood",
+  "topic_name": "Imperative mood",
+  "topic_name_tr": "Emir kipi",
+  "level": "A1"
+ },
+ {
+  "topic_id": "present_continuous_tense",
+  "topic_name": "Present continuous tense",
+  "topic_name_tr": "Şimdiki zaman",
+  "level": "A1"
+ },
+ {
+  "topic_id": "suffixes_li_and_siz",
+  "topic_name": "Suffixes -lI (with) and -sIz (without)",
+  "topic_name_tr": "-lı ve -sız ekleri",
+  "level": "A1"
+ },
+ {
+  "topic_id": "postpositions_of_place",
+  "topic_name": "Words of place (under, on, behind, etc.)",
+  "topic_name_tr": "Yer-yön sözcükleri",
+  "level": "A1"
+ },
+ {
+  "topic_id": "ablative_case",
+  "topic_name": "Ablative case (from)",
+  "topic_name_tr": "Ayrılma durumu (-den hali)",
+  "level": "A1"
+ },
+ {
+  "topic_id": "accusative_case",
+  "topic_name": "Accusative case (definite direct object)",
+  "topic_name_tr": "Belirtme durumu (-i hali)",
+  "level": "A1"
+ },
+ {
+  "topic_id": "dative_case",
+  "topic_name": "Dative case (to, towards)",
+  "topic_name_tr": "Yönelme durumu (-e hali)",
+  "level": "A1"
+ },
+ {
+  "topic_id": "genitive_case",
+  "topic_name": "Genitive case (of, whose)",
+  "topic_name_tr": "Tamlayan durumu (-in hali)",
+  "level": "A1"
+ },
+ {
+  "topic_id": "postposition_ile",
+  "topic_name": "Postposition ile (with, by)",
+  "topic_name_tr": "İle edatı (-le / -yle)",
+  "level": "A1"
+ },
+ {
+  "topic_id": "simple_past_tense",
+  "topic_name": "Simple (witnessed) past tense -DI",
+  "topic_name_tr": "Görülen (belirli) geçmiş zaman",
+  "level": "A1"
+ },
+ {
+  "topic_id": "telling_time",
+  "topic_name": "Telling the time",
+  "topic_name_tr": "Saatler (saati söyleme)",
+  "level": "A1"
+ },
+ {
+  "topic_id": "noun_compounds_izafet",
+  "topic_name": "Noun compounds (izafet)",
+  "topic_name_tr": "İsim tamlamaları (izafet)",
+  "level": "A2"
+ },
+ {
+  "topic_id": "comparative_and_superlative",
+  "topic_name": "Comparative and superlative",
+  "topic_name_tr": "Karşılaştırma ve üstünlük (daha, en)",
+  "level": "A2"
+ },
+ {
+  "topic_id": "future_tense",
+  "topic_name": "Future tense -(y)AcAk",
+  "topic_name_tr": "Gelecek zaman",
+  "level": "A2"
+ },
+ {
+  "topic_id": "aorist_tense",
+  "topic_name": "Aorist (simple present) tense",
+  "topic_name_tr": "Geniş zaman",
+  "level": "A2"
+ },
+ {
+  "topic_id": "reported_past_tense",
+  "topic_name": "Reported (inferential) past tense: -mış",
+  "topic_name_tr": "Öğrenilen (duyulan) geçmiş zaman",
+  "level": "A2"
+ },
+ {
+  "topic_id": "ability_and_possibility",
+  "topic_name": "Ability and possibility: -(y)abilmek / -(y)ememek",
+  "topic_name_tr": "Yeterlilik fiili (-ebilmek / -ememek)",
+  "level": "A2"
+ },
+ {
+  "topic_id": "necessity_mood",
+  "topic_name": "Necessity mood: -malı / -meli",
+  "topic_name_tr": "Gereklilik kipi",
+  "level": "A2"
+ },
+ {
+  "topic_id": "since_dan_beri",
+  "topic_name": "Since and for: -dan / -den beri",
+  "topic_name_tr": "-den beri (-dığından beri)",
+  "level": "A2"
+ },
+ {
+  "topic_id": "optative_mood",
+  "topic_name": "Optative mood: -(y)a / -(y)e",
+  "topic_name_tr": "İstek kipi",
+  "level": "A2"
+ },
+ {
+  "topic_id": "past_copula",
+  "topic_name": "Past forms of 'to be': -(y)dı and -(y)mış",
+  "topic_name_tr": "Ek fiil: idi ve imiş",
+  "level": "A2"
+ },
+ {
+  "topic_id": "indefinite_pronouns_and_adjectives",
+  "topic_name": "Indefinite pronouns and adjectives",
+  "topic_name_tr": "Belgisiz zamirler ve sıfatlar",
+  "level": "A2"
+ },
+ {
+  "topic_id": "past_continuous_tense",
+  "topic_name": "Past continuous tense: -(I)yordu",
+  "topic_name_tr": "Şimdiki zamanın hikâyesi",
+  "level": "A2"
+ },
+ {
+  "topic_id": "suffix_ca",
+  "topic_name": "The suffix -CA",
+  "topic_name_tr": "-ca / -ce eki",
+  "level": "B1"
+ },
+ {
+  "topic_id": "derivational_suffixes_from_nouns",
+  "topic_name": "Word-forming suffixes from nouns and adjectives",
+  "topic_name_tr": "İsimden türeten yapım ekleri",
+  "level": "B1"
+ },
+ {
+  "topic_id": "verbal_nouns",
+  "topic_name": "Verbal nouns: -mak, -ma, -ış",
+  "topic_name_tr": "İsim-fiiller (mastar ekleri)",
+  "level": "B1"
+ },
+ {
+  "topic_id": "participles",
+  "topic_name": "Participles and relative clauses",
+  "topic_name_tr": "Sıfat-fiiller (ortaçlar)",
+  "level": "B1"
+ },
+ {
+  "topic_id": "reduplication",
+  "topic_name": "Reduplication and intensive forms",
+  "topic_name_tr": "İkilemeler ve pekiştirme",
+  "level": "B1"
+ },
+ {
+  "topic_id": "habitual_past_tense",
+  "topic_name": "Habitual past: aorist + -dı",
+  "topic_name_tr": "Geniş zamanın hikâyesi (-erdi)",
+  "level": "B1"
+ },
+ {
+  "topic_id": "past_perfect_tense",
+  "topic_name": "Past perfect tense: -mıştı",
+  "topic_name_tr": "Öğrenilen geçmiş zamanın hikâyesi (-mişti)",
+  "level": "B1"
+ },
+ {
+  "topic_id": "future_in_the_past",
+  "topic_name": "Future in the past: -(y)acaktı",
+  "topic_name_tr": "Gelecek zamanın hikâyesi (-ecekti)",
+  "level": "B1"
+ },
+ {
+  "topic_id": "converbs_of_manner",
+  "topic_name": "Converbs of manner",
+  "topic_name_tr": "Durum zarf-fiilleri",
+  "level": "B1"
+ },
+ {
+  "topic_id": "converbs_of_time",
+  "topic_name": "Converbs of time",
+  "topic_name_tr": "Zaman zarf-fiilleri",
+  "level": "B1"
+ },
+ {
+  "topic_id": "causative_voice",
+  "topic_name": "Causative voice",
+  "topic_name_tr": "Ettirgen çatı",
+  "level": "B1"
+ },
+ {
+  "topic_id": "converbs_of_reason_and_concession",
+  "topic_name": "Converbs of reason and concession",
+  "topic_name_tr": "Sebep ve karşıtlık zarf-fiilleri",
+  "level": "B1"
+ },
+ {
+  "topic_id": "passive_voice",
+  "topic_name": "Passive voice",
+  "topic_name_tr": "Edilgen çatı",
+  "level": "B1"
+ },
+ {
+  "topic_id": "reciprocal_voice",
+  "topic_name": "Reciprocal voice",
+  "topic_name_tr": "İşteş çatı",
+  "level": "B1"
+ },
+ {
+  "topic_id": "real_conditional",
+  "topic_name": "Real conditional",
+  "topic_name_tr": "Gerçek koşul (şart kipi)",
+  "level": "B1"
+ },
+ {
+  "topic_id": "reflexive_voice",
+  "topic_name": "Reflexive voice",
+  "topic_name_tr": "Dönüşlü çatı",
+  "level": "B1"
+ },
+ {
+  "topic_id": "derivational_suffixes_from_verbs",
+  "topic_name": "Word-forming suffixes from verbs",
+  "topic_name_tr": "Fiilden türeten yapım ekleri",
+  "level": "B2"
+ },
+ {
+  "topic_id": "onomatopoeia",
+  "topic_name": "Sound-imitating words",
+  "topic_name_tr": "Yansıma sözcükler",
+  "level": "B2"
+ },
+ {
+  "topic_id": "unreal_conditional",
+  "topic_name": "Unreal conditional",
+  "topic_name_tr": "Gerçek dışı koşul (-seydi)",
+  "level": "B2"
+ },
+ {
+  "topic_id": "compound_reported_tenses",
+  "topic_name": "Compound reported tenses",
+  "topic_name_tr": "Rivayet birleşik zamanları",
+  "level": "B2"
+ }
+]

@@ -1,0 +1,237 @@
+{
+ "topic_id": "optative_mood",
+ "language": "en",
+ "topic_name": "Optative mood: -(y)a / -(y)e",
+ "topic_name_tr": "İstek kipi",
+ "level": "A2",
+ "lessons": [
+  16
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders16"
+ ],
+ "description": "The optative expresses the speaker's intention or offer (let me...), proposals (let's...) and, in other persons, wishes. In everyday speech the 1st person singular and plural are by far the most common.",
+ "rules": [
+  {
+   "title": "Formation",
+   "explanation": "Add -a / -e (after a vowel -ya / -ye) and the endings -(y)ım, -sın, (nothing), -lım, -sınız, -lar. 1st person plural is therefore -(y)alım / -(y)elim. The 2nd and 3rd person forms are mostly found in set wishes.",
+   "pattern": "verb stem + (y)a/(y)e + personal suffix",
+   "table": {
+    "headers": [
+     "Person",
+     "konuşmak",
+     "aramak",
+     "gelmek",
+     "beklemek"
+    ],
+    "rows": [
+     [
+      "ben",
+      "konuşayım",
+      "arayayım",
+      "geleyim",
+      "bekleyeyim"
+     ],
+     [
+      "sen",
+      "konuşasın",
+      "arayasın",
+      "gelesin",
+      "bekleyesin"
+     ],
+     [
+      "o",
+      "konuşa",
+      "araya",
+      "gele",
+      "bekleye"
+     ],
+     [
+      "biz",
+      "konuşalım",
+      "arayalım",
+      "gelelim",
+      "bekleyelim"
+     ],
+     [
+      "siz",
+      "konuşasınız",
+      "arayasınız",
+      "gelesiniz",
+      "bekleyesiniz"
+     ],
+     [
+      "onlar",
+      "konuşalar",
+      "arayalar",
+      "geleler",
+      "bekleyeler"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Biraz konuşalım.",
+     "translation": "Let's talk a bit."
+    },
+    {
+     "tr": "Seni burada bekleyeyim.",
+     "translation": "Let me wait for you here."
+    }
+   ]
+  },
+  {
+   "title": "1st person singular: intention and offers",
+   "explanation": "-(y)ayım / -(y)eyim: the speaker decides to do something or offers to do it.",
+   "pattern": "verb stem + (y)ayım/(y)eyim",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Salih bugün hasta. Onu arayayım.",
+     "translation": "Salih is ill today. I'll give him a call."
+    },
+    {
+     "tr": "Çantanızı ben taşıyayım.",
+     "translation": "Let me carry your bag."
+    }
+   ]
+  },
+  {
+   "title": "1st person plural: proposals",
+   "explanation": "-(y)alım / -(y)elim means 'let's'. It is often introduced by haydi / hadi.",
+   "pattern": "(haydi) + verb stem + (y)alım/(y)elim",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Otobüs durağında buluşalım.",
+     "translation": "Let's meet at the bus stop."
+    },
+    {
+     "tr": "Haydi pikniğe gidelim!",
+     "translation": "Come on, let's go for a picnic!"
+    }
+   ]
+  },
+  {
+   "title": "Negative form",
+   "explanation": "Stem + ma/me + y + a/e + ending.",
+   "pattern": "verb stem + ma/me + y + a/e + personal suffix",
+   "table": {
+    "headers": [
+     "Person",
+     "konuşmak",
+     "gitmek"
+    ],
+    "rows": [
+     [
+      "ben",
+      "konuşmayayım",
+      "gitmeyeyim"
+     ],
+     [
+      "sen",
+      "konuşmayasın",
+      "gitmeyesin"
+     ],
+     [
+      "o",
+      "konuşmaya",
+      "gitmeye"
+     ],
+     [
+      "biz",
+      "konuşmayalım",
+      "gitmeyelim"
+     ],
+     [
+      "siz",
+      "konuşmayasınız",
+      "gitmeyesiniz"
+     ],
+     [
+      "onlar",
+      "konuşmayalar",
+      "gitmeyeler"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Arkadaşlar, koridorda bağırmayalım.",
+     "translation": "Friends, let's not shout in the corridor."
+    },
+    {
+     "tr": "Caddenin ortasında durmayayım.",
+     "translation": "I'd better not stop in the middle of the street."
+    }
+   ]
+  },
+  {
+   "title": "Questions",
+   "explanation": "Questions are used practically only in the 1st person: the particle mı / mi follows the whole form. They ask for permission or suggest something.",
+   "pattern": "verb stem + (y)ayım/(y)alım + mı/mi?",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Pencereyi açayım mı?",
+     "translation": "Shall I open the window?"
+    },
+    {
+     "tr": "Öğle yemeğini lokantada yiyelim mi?",
+     "translation": "Shall we have lunch at a restaurant?"
+    },
+    {
+     "tr": "Sabah kahvaltı yapmayalım mı?",
+     "translation": "Shall we skip breakfast in the morning?"
+    }
+   ]
+  },
+  {
+   "title": "Wishes in the 2nd and 3rd person",
+   "explanation": "These forms sound like blessings, wishes or curses. For an ordinary 'let him/them do it' Turkish uses the imperative -sin: gelsin, gelsinler.",
+   "pattern": "verb stem + (y)asın/(y)esin | (y)a/(y)e",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Kolay gele!",
+     "translation": "May your work go easily!"
+    },
+    {
+     "tr": "Güle güle giyesin!",
+     "translation": "May you wear it in good health!"
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "git-, et- soften t: gideyim, gidelim, edelim.",
+  "de- and ye- become di- and yi-: diyeyim, diyelim, yiyeyim, yiyelim."
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "Haydi sinemaya gitelim.",
+   "correct": "Haydi sinemaya gidelim.",
+   "explanation": "git- becomes gid- before a vowel."
+  },
+  {
+   "wrong": "Biraz oturım.",
+   "correct": "Biraz oturayım.",
+   "explanation": "The optative vowel a/e is needed before the ending."
+  },
+  {
+   "wrong": "Onu arayım.",
+   "correct": "Onu arayayım.",
+   "explanation": "ara + y + ayım: the stem vowel and the optative vowel are both written."
+  },
+  {
+   "wrong": "Yapalim.",
+   "correct": "Yapalım.",
+   "explanation": "After a back vowel the ending is -alım."
+  },
+  {
+   "wrong": "Geleyimmi?",
+   "correct": "Geleyim mi?",
+   "explanation": "The question particle is separate."
+  }
+ ]
+}

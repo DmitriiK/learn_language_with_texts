@@ -1,0 +1,153 @@
+{
+ "topic_id": "passive_voice",
+ "language": "ru",
+ "topic_name": "Страдательный залог",
+ "topic_name_tr": "Edilgen çatı",
+ "level": "B1",
+ "lessons": [
+  23
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders23"
+ ],
+ "description": "Страдательный залог называет действие без указания исполнителя или отодвигает его на второй план. Бывшее прямое дополнение становится подлежащим: Fuat arabayı yıkadı → Araba yıkandı.",
+ "rules": [
+  {
+   "title": "Выбор аффикса",
+   "explanation": "Основы на гласную принимают -n. Основы на l принимают -In. Все остальные основы на согласную принимают -Il. Гласная — по четырёхвариантной гармонии.",
+   "pattern": "гласная + n | l + ın/in/un/ün | другая согласная + ıl/il/ul/ül",
+   "table": {
+    "headers": [
+     "Основа оканчивается на",
+     "Аффикс",
+     "Действительный залог",
+     "Страдательный залог"
+    ],
+    "rows": [
+     [
+      "гласную",
+      "-n",
+      "okumak, beklemek",
+      "okunmak, beklenmek"
+     ],
+     [
+      "l",
+      "-ın/-in/-un/-ün",
+      "almak, bilmek, bulmak, bölmek",
+      "alınmak, bilinmek, bulunmak, bölünmek"
+     ],
+     [
+      "другую согласную",
+      "-ıl/-il/-ul/-ül",
+      "yazmak, vermek, kurmak, görmek",
+      "yazılmak, verilmek, kurulmak, görülmek"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Süt içildi.",
+     "translation": "Молоко выпили."
+    },
+    {
+     "tr": "Elma bölündü.",
+     "translation": "Яблоко разделили."
+    },
+    {
+     "tr": "Yemekler iştahla yendi.",
+     "translation": "Еду съели с аппетитом."
+    }
+   ]
+  },
+  {
+   "title": "Преобразование действительной конструкции в страдательную",
+   "explanation": "Прямое дополнение действительной конструкции становится подлежащим и теряет аффикс винительного падежа. Глагол согласуется с новым подлежащим. Аффикс времени ставится после аффикса залога.",
+   "pattern": "подлежащее + основа + залог + время + лицо",
+   "table": {
+    "headers": [
+     "Действительная",
+     "Страдательная"
+    ],
+    "rows": [
+     [
+      "Fuat arabayı yıkadı.",
+      "Araba yıkandı."
+     ],
+     [
+      "Feride kanaryaları besledi.",
+      "Kanaryalar beslendi."
+     ],
+     [
+      "Ressam bu tabloyu yaptı.",
+      "Bu tablo yapıldı."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Annemin bileziği çalındı.",
+     "translation": "У мамы украли браслет."
+    },
+    {
+     "tr": "Tavuk pişirilecek.",
+     "translation": "Курицу приготовят."
+    }
+   ]
+  },
+  {
+   "title": "Указание исполнителя: tarafından",
+   "explanation": "Если исполнителя всё же нужно назвать, используют X tarafından («кем-то»). С местоимениями: benim tarafımdan, onun tarafından. Это в основном книжный стиль; в речи предпочитают действительную конструкцию.",
+   "pattern": "X + tarafından + глагол в страдательном залоге",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Bu roman Orhan Pamuk tarafından yazıldı.",
+     "translation": "Этот роман написан Орханом Памуком."
+    },
+    {
+     "tr": "Proje öğrenciler tarafından hazırlandı.",
+     "translation": "Проект подготовлен студентами."
+    }
+   ]
+  },
+  {
+   "title": "Безличный пассив: правила, объявления, общие утверждения",
+   "explanation": "Страдательный залог возможен и от непереходных глаголов. Подлежащего нет, глагол стоит в 3-м лице единственного числа; значение — «делают, принято, можно / нельзя». Для правил и инструкций типичен аорист.",
+   "pattern": "основа + залог + (a/ı)r / maz",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Burada sigara içilmez.",
+     "translation": "Здесь не курят."
+    },
+    {
+     "tr": "Müzeye nasıl gidilir?",
+     "translation": "Как пройти к музею?"
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "demek → denmek или denilmek; yemek → yenmek или yenilmek (употребляются оба варианта).",
+  "У gitmek и etmek t перед -il переходит в d: gidilmek, edilmek.",
+  "В составных глаголах залог получает вспомогательный глагол: tamir edildi, temizlik yapıldı; в официальных оборотах встречается olunmak.",
+  "Показатели страдательного и возвратного залогов частично совпадают (yıkandı: «его вымыли» или «он умылся»); значение определяет контекст."
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "alıldı",
+   "correct": "alındı",
+   "explanation": "Основы на l принимают -In, а не -Il."
+  },
+  {
+   "wrong": "okuuldu",
+   "correct": "okundu",
+   "explanation": "Основы на гласную принимают -n."
+  },
+  {
+   "wrong": "Arabayı yıkandı.",
+   "correct": "Araba yıkandı.",
+   "explanation": "Подлежащее при страдательном залоге не получает аффикса винительного падежа."
+  }
+ ]
+}

@@ -1,0 +1,336 @@
+{
+ "topic_id": "participles",
+ "language": "en",
+ "topic_name": "Participles and relative clauses",
+ "topic_name_tr": "Sıfat-fiiller (ortaçlar)",
+ "level": "B1",
+ "lessons": [
+  17
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders17"
+ ],
+ "description": "Turkish has no 'who/which/that' clauses of the English or Russian type. A participle formed from the verb is placed before the noun instead: -(y)an, -r/-maz, -mış, -(y)acak, -dık and -ası.",
+ "rules": [
+  {
+   "title": "-(y)an / -(y)en: the noun performs the action",
+   "explanation": "The participle precedes the noun and refers to present or past depending on context. After a vowel add y. It can be negated (-meyen) and combined with ability (-ebilen).",
+   "pattern": "verb stem + (ma/me) + (y)an/(y)en + noun",
+   "table": {
+    "headers": [
+     "Verb",
+     "Participle",
+     "Example"
+    ],
+    "rows": [
+     [
+      "gülmek",
+      "gülen",
+      "gülen gözler"
+     ],
+     [
+      "dinlemek",
+      "dinleyen",
+      "dinleyen öğrenci"
+     ],
+     [
+      "okumak",
+      "okuyan",
+      "okuyan çocuk"
+     ],
+     [
+      "gelmemek",
+      "gelmeyen",
+      "gelmeyen öğrenci"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Şu ağlayan çocuğa süt verin.",
+     "translation": "Give that crying child some milk."
+    },
+    {
+     "tr": "Öğretmen derse gelmeyen öğrenciye kızdı.",
+     "translation": "The teacher was angry with the student who didn't come to class."
+    },
+    {
+     "tr": "Ödevini yapmayan var mı?",
+     "translation": "Is there anyone who hasn't done the homework?"
+    }
+   ]
+  },
+  {
+   "title": "-r and -maz: permanent properties",
+   "explanation": "The aorist participle names a constant feature, mostly in set expressions; the negative is -maz / -mez. Some have become nouns: yazar (writer), çıkmaz (dead end).",
+   "pattern": "verb stem + (a/e/ı/i/u/ü)r | maz/mez + noun",
+   "table": {
+    "headers": [
+     "Expression",
+     "Meaning"
+    ],
+    "rows": [
+     [
+      "yazar kasa",
+      "cash register"
+     ],
+     [
+      "çalar saat",
+      "alarm clock"
+     ],
+     [
+      "akar su",
+      "running water"
+     ],
+     [
+      "güler yüz",
+      "smiling face"
+     ],
+     [
+      "çıkmaz sokak",
+      "dead-end street"
+     ],
+     [
+      "yaramaz çocuk",
+      "naughty child"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Çalar saati yediye kurdum.",
+     "translation": "I set the alarm clock for seven."
+    },
+    {
+     "tr": "Burası çıkmaz sokak.",
+     "translation": "This is a dead end."
+    }
+   ]
+  },
+  {
+   "title": "-mış: state resulting from a completed action",
+   "explanation": "Describes the state left by an earlier action. Often followed by olan: bitirmiş olan.",
+   "pattern": "verb stem + mış/miş/muş/müş + noun",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Yanmış ekmek kokusu her yere yayıldı.",
+     "translation": "The smell of burnt bread spread everywhere."
+    },
+    {
+     "tr": "Kırılmış camı topladım.",
+     "translation": "I picked up the broken glass."
+    },
+    {
+     "tr": "Çocuğun üzerine kaynamış süt döküldü.",
+     "translation": "Boiled milk spilled on the child."
+    }
+   ]
+  },
+  {
+   "title": "-(y)acak: future participle",
+   "explanation": "Without a possessive suffix it means 'that will...' or 'to be ...ed'.",
+   "pattern": "verb stem + (y)acak/(y)ecek + noun",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Gelecek tren Ankara'ya gidiyor.",
+     "translation": "The next train goes to Ankara."
+    },
+    {
+     "tr": "Yapacak çok işim var.",
+     "translation": "I have a lot to do."
+    }
+   ]
+  },
+  {
+   "title": "-dık + possessive: the noun is not the doer (present/past)",
+   "explanation": "When the described noun is not the subject, use -dık (-dik, -duk, -dük, -tık, -tik, -tuk, -tük) plus a possessive suffix showing the doer. k becomes ğ before a vowel.",
+   "pattern": "(genitive doer) + verb stem + (ma/me) + dık/tık + possessive + noun",
+   "table": {
+    "headers": [
+     "Person",
+     "Positive",
+     "Negative"
+    ],
+    "rows": [
+     [
+      "benim",
+      "okuduğum",
+      "okumadığım"
+     ],
+     [
+      "senin",
+      "okuduğun",
+      "okumadığın"
+     ],
+     [
+      "onun",
+      "okuduğu",
+      "okumadığı"
+     ],
+     [
+      "bizim",
+      "okuduğumuz",
+      "okumadığımız"
+     ],
+     [
+      "sizin",
+      "okuduğunuz",
+      "okumadığınız"
+     ],
+     [
+      "onların",
+      "okudukları",
+      "okumadıkları"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Aldığım mektubu okuyorum.",
+     "translation": "I'm reading the letter I received."
+    },
+    {
+     "tr": "Sokakta ilk gördüğüm adama sordum.",
+     "translation": "I asked the first man I saw in the street."
+    },
+    {
+     "tr": "Anlamadığınız konuları tekrar anlatacağım.",
+     "translation": "I'll explain again the topics you didn't understand."
+    }
+   ]
+  },
+  {
+   "title": "-(y)acak + possessive: the noun is not the doer (future)",
+   "explanation": "The future counterpart of -dık. k becomes ğ before a vowel.",
+   "pattern": "(genitive doer) + verb stem + (ma/me) + (y)acak/(y)ecek + possessive + noun",
+   "table": {
+    "headers": [
+     "Person",
+     "Positive",
+     "Negative"
+    ],
+    "rows": [
+     [
+      "benim",
+      "alacağım",
+      "almayacağım"
+     ],
+     [
+      "senin",
+      "alacağın",
+      "almayacağın"
+     ],
+     [
+      "onun",
+      "alacağı",
+      "almayacağı"
+     ],
+     [
+      "bizim",
+      "alacağımız",
+      "almayacağımız"
+     ],
+     [
+      "sizin",
+      "alacağınız",
+      "almayacağınız"
+     ],
+     [
+      "onların",
+      "alacakları",
+      "almayacakları"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Alacağım arabanın rengi kırmızı.",
+     "translation": "The car I'm going to buy is red."
+    },
+    {
+     "tr": "Konuşacağımız çok şey var.",
+     "translation": "We have a lot to talk about."
+    }
+   ]
+  },
+  {
+   "title": "Choosing between -(y)an and -dık",
+   "explanation": "Ask who does the action. If the described noun does it, use -(y)an; if somebody else does, use -dık / -(y)acak with a possessive. The doer may be in the genitive, and the personal pronoun can be dropped.",
+   "pattern": null,
+   "table": {
+    "headers": [
+     "Who acts?",
+     "Turkish",
+     "Meaning"
+    ],
+    "rows": [
+     [
+      "the noun",
+      "kitabı okuyan çocuk",
+      "the child who reads the book"
+     ],
+     [
+      "someone else",
+      "çocuğun okuduğu kitap",
+      "the book the child reads"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Mektup yazan kız ablam.",
+     "translation": "The girl writing a letter is my sister."
+    },
+    {
+     "tr": "Ablamın yazdığı mektup uzun.",
+     "translation": "The letter my sister wrote is long."
+    }
+   ]
+  },
+  {
+   "title": "-(y)ası / -(y)esi",
+   "explanation": "A rare form found in curses and in the sense 'deserving to be ...'.",
+   "pattern": "verb stem + (y)ası/(y)esi",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Canı çıkası hırsız çantamı çaldı.",
+     "translation": "That damned thief stole my bag."
+    },
+    {
+     "tr": "Annemin elleri öpülesi ellerdir.",
+     "translation": "My mother's hands deserve to be kissed."
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "de- and ye- give diyen and yiyen.",
+  "-dık and -(y)acak also build 'that' clauses (Geldiğini biliyorum, I know that you have come), so they are called both participles and verbal nouns.",
+  "Some -(y)acak words are nouns: gelecek (future), içecek (drink), yiyecek (food)."
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "Benim okuyan kitap",
+   "correct": "Benim okuduğum kitap",
+   "explanation": "The book does not read; use -dık with a possessive."
+  },
+  {
+   "wrong": "Ben aldığım hediye",
+   "correct": "Benim aldığım hediye",
+   "explanation": "The doer is in the genitive (or omitted)."
+  },
+  {
+   "wrong": "istedikim çanta",
+   "correct": "istediğim çanta",
+   "explanation": "k softens to ğ before a vowel."
+  },
+  {
+   "wrong": "gelmiyen öğrenci",
+   "correct": "gelmeyen öğrenci",
+   "explanation": "The negative vowel is not narrowed in spelling before -yen."
+  }
+ ]
+}

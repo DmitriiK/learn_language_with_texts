@@ -1,0 +1,421 @@
+{
+ "topic_id": "ability_and_possibility",
+ "language": "en",
+ "topic_name": "Ability and possibility: -(y)abilmek / -(y)ememek",
+ "topic_name_tr": "Yeterlilik fiili (-ebilmek / -ememek)",
+ "level": "A2",
+ "lessons": [
+  14
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders14"
+ ],
+ "description": "These forms correspond to English can, could, may, be able to and their negatives. They express ability, possibility, permission and polite requests.",
+ "rules": [
+  {
+   "title": "Positive form",
+   "explanation": "Add -a / -e (after a vowel -ya / -ye) to the stem, then the auxiliary bil-, then a tense and personal ending. The general form uses the aorist -ir: -abilir / -ebilir.",
+   "pattern": "verb stem + (y)a/(y)e + bil + ir + personal suffix",
+   "table": {
+    "headers": [
+     "Person",
+     "çalmak",
+     "okumak",
+     "gelmek",
+     "yürümek"
+    ],
+    "rows": [
+     [
+      "ben",
+      "çalabilirim",
+      "okuyabilirim",
+      "gelebilirim",
+      "yürüyebilirim"
+     ],
+     [
+      "sen",
+      "çalabilirsin",
+      "okuyabilirsin",
+      "gelebilirsin",
+      "yürüyebilirsin"
+     ],
+     [
+      "o",
+      "çalabilir",
+      "okuyabilir",
+      "gelebilir",
+      "yürüyebilir"
+     ],
+     [
+      "biz",
+      "çalabiliriz",
+      "okuyabiliriz",
+      "gelebiliriz",
+      "yürüyebiliriz"
+     ],
+     [
+      "siz",
+      "çalabilirsiniz",
+      "okuyabilirsiniz",
+      "gelebilirsiniz",
+      "yürüyebilirsiniz"
+     ],
+     [
+      "onlar",
+      "çalabilirler",
+      "okuyabilirler",
+      "gelebilirler",
+      "yürüyebilirler"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Gitar çalabilirim.",
+     "translation": "I can play the guitar."
+    },
+    {
+     "tr": "Taksi çağırabiliriz.",
+     "translation": "We can call a taxi."
+    }
+   ]
+  },
+  {
+   "title": "Meanings: ability, possibility, permission",
+   "explanation": "The aorist form describes general ability (İnsan konuşabilir), something that may happen, and permission.",
+   "pattern": null,
+   "table": null,
+   "examples": [
+    {
+     "tr": "Yarın yağmur yağabilir.",
+     "translation": "It may rain tomorrow."
+    },
+    {
+     "tr": "İngilizce konuşabilirim.",
+     "translation": "I can speak English."
+    },
+    {
+     "tr": "Şimdi çıkabilirsiniz.",
+     "translation": "You may leave now."
+    }
+   ]
+  },
+  {
+   "title": "Questions and polite requests",
+   "explanation": "The question particle goes after bilir and takes the personal ending.",
+   "pattern": "verb stem + (y)abilir + mi + personal suffix",
+   "table": {
+    "headers": [
+     "Person",
+     "gelmek"
+    ],
+    "rows": [
+     [
+      "ben",
+      "gelebilir miyim?"
+     ],
+     [
+      "sen",
+      "gelebilir misin?"
+     ],
+     [
+      "o",
+      "gelebilir mi?"
+     ],
+     [
+      "biz",
+      "gelebilir miyiz?"
+     ],
+     [
+      "siz",
+      "gelebilir misiniz?"
+     ],
+     [
+      "onlar",
+      "gelebilirler mi?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Sınıfa girebilir miyim?",
+     "translation": "May I come into the classroom?"
+    },
+    {
+     "tr": "Bana yardım edebilir misiniz?",
+     "translation": "Could you help me?"
+    }
+   ]
+  },
+  {
+   "title": "Negative form (impossibility)",
+   "explanation": "In the negative bil- disappears: stem + (y)a/(y)e + ma/me. In the aorist the negative is -maz/-mez, except ben (-mam) and biz (-mayız).",
+   "pattern": "verb stem + (y)a/(y)e + ma/me + z + personal suffix",
+   "table": {
+    "headers": [
+     "Person",
+     "yapmak",
+     "okumak",
+     "gelmek",
+     "söylemek"
+    ],
+    "rows": [
+     [
+      "ben",
+      "yapamam",
+      "okuyamam",
+      "gelemem",
+      "söyleyemem"
+     ],
+     [
+      "sen",
+      "yapamazsın",
+      "okuyamazsın",
+      "gelemezsin",
+      "söyleyemezsin"
+     ],
+     [
+      "o",
+      "yapamaz",
+      "okuyamaz",
+      "gelemez",
+      "söyleyemez"
+     ],
+     [
+      "biz",
+      "yapamayız",
+      "okuyamayız",
+      "gelemeyiz",
+      "söyleyemeyiz"
+     ],
+     [
+      "siz",
+      "yapamazsınız",
+      "okuyamazsınız",
+      "gelemezsiniz",
+      "söyleyemezsiniz"
+     ],
+     [
+      "onlar",
+      "yapamazlar",
+      "okuyamazlar",
+      "gelemezler",
+      "söyleyemezler"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Ahmet derste sessiz oturamaz.",
+     "translation": "Ahmet can't sit quietly in class."
+    },
+    {
+     "tr": "Arkadaşım yüzemez.",
+     "translation": "My friend can't swim."
+    },
+    {
+     "tr": "Tavşan uçamaz.",
+     "translation": "A rabbit cannot fly."
+    }
+   ]
+  },
+  {
+   "title": "Negative questions",
+   "explanation": "The particle follows the negative form. Such questions often express a request or surprise.",
+   "pattern": "verb stem + (y)amaz + mı + personal suffix",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Biraz bekleyemez misin?",
+     "translation": "Can't you wait a little?"
+    },
+    {
+     "tr": "Ben de gelemez miyim?",
+     "translation": "Can't I come too?"
+    }
+   ]
+  },
+  {
+   "title": "Positive forms in other tenses",
+   "explanation": "bil- takes any tense. With -iyor it means 'able to at this moment'; the past -ebildim means 'managed to'; the future -ebileceğim means 'will be able to'.",
+   "pattern": "verb stem + (y)abil + tense suffix + personal suffix",
+   "table": {
+    "headers": [
+     "Person",
+     "-(y)abiliyor",
+     "-(y)abildi",
+     "-(y)abilecek"
+    ],
+    "rows": [
+     [
+      "ben",
+      "yazabiliyorum",
+      "yazabildim",
+      "yazabileceğim"
+     ],
+     [
+      "sen",
+      "yazabiliyorsun",
+      "yazabildin",
+      "yazabileceksin"
+     ],
+     [
+      "o",
+      "yazabiliyor",
+      "yazabildi",
+      "yazabilecek"
+     ],
+     [
+      "biz",
+      "yazabiliyoruz",
+      "yazabildik",
+      "yazabileceğiz"
+     ],
+     [
+      "siz",
+      "yazabiliyorsunuz",
+      "yazabildiniz",
+      "yazabileceksiniz"
+     ],
+     [
+      "onlar",
+      "yazabiliyorlar",
+      "yazabildiler",
+      "yazabilecekler"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Onu görebiliyorum.",
+     "translation": "I can see him (right now)."
+    },
+    {
+     "tr": "Ödevleri iki saatte ancak bitirebildim.",
+     "translation": "I only managed to finish the homework in two hours."
+    },
+    {
+     "tr": "Gelecek sene yeni binada ders yapabileceğiz.",
+     "translation": "Next year we'll be able to have classes in the new building."
+    }
+   ]
+  },
+  {
+   "title": "Negative forms in other tenses",
+   "explanation": "Attach the tense to -(y)ama / -(y)eme. Before -yor the final a/e of the negative becomes ı/i/u/ü: yazamıyorum. Questions add mı: yazamıyor musun?, yazamadın mı?",
+   "pattern": "verb stem + (y)ama/(y)eme + tense suffix + personal suffix",
+   "table": {
+    "headers": [
+     "Person",
+     "-(y)amıyor",
+     "-(y)amadı",
+     "-(y)amayacak"
+    ],
+    "rows": [
+     [
+      "ben",
+      "yazamıyorum",
+      "yazamadım",
+      "yazamayacağım"
+     ],
+     [
+      "sen",
+      "yazamıyorsun",
+      "yazamadın",
+      "yazamayacaksın"
+     ],
+     [
+      "o",
+      "yazamıyor",
+      "yazamadı",
+      "yazamayacak"
+     ],
+     [
+      "biz",
+      "yazamıyoruz",
+      "yazamadık",
+      "yazamayacağız"
+     ],
+     [
+      "siz",
+      "yazamıyorsunuz",
+      "yazamadınız",
+      "yazamayacaksınız"
+     ],
+     [
+      "onlar",
+      "yazamıyorlar",
+      "yazamadılar",
+      "yazamayacaklar"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Başım ağrıyor, ders çalışamıyorum.",
+     "translation": "I have a headache, I can't study."
+    },
+    {
+     "tr": "Elektrikler kesildi, ödevimi bitiremedim.",
+     "translation": "The power was cut and I couldn't finish my homework."
+    },
+    {
+     "tr": "Yağmur yağacak, pikniğe gidemeyeceğiz.",
+     "translation": "It's going to rain; we won't be able to go on a picnic."
+    }
+   ]
+  },
+  {
+   "title": "'May not' versus 'cannot'",
+   "explanation": "Negating the main verb (-meyebilir) means something may not happen. Negating ability (-(y)emez) means it is impossible. Both can combine: gelemeyebilir (may be unable to come).",
+   "pattern": "verb stem + ma/me + yabilir/yebilir",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Ali bugün gelmeyebilir.",
+     "translation": "Ali may not come today."
+    },
+    {
+     "tr": "Ali bugün gelemez.",
+     "translation": "Ali can't come today."
+    },
+    {
+     "tr": "Yarın toplantıya gelemeyebilirim.",
+     "translation": "I may not be able to come to the meeting tomorrow."
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "git- and et- soften t to d before the ability vowel: gidebilirim, edebilirim.",
+  "de- and ye- narrow to di- and yi-: diyebilirim, yiyebilirim, yiyemem.",
+  "The aorist of the auxiliary is bilir, not biler."
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "Ben yüzebilmiyorum.",
+   "correct": "Ben yüzemiyorum.",
+   "explanation": "Inability is formed with -(y)ama/-(y)eme, not by negating bil-."
+  },
+  {
+   "wrong": "Yarın gitebilirim.",
+   "correct": "Yarın gidebilirim.",
+   "explanation": "git- becomes gid- before a vowel."
+  },
+  {
+   "wrong": "Kitabı okubilirim.",
+   "correct": "Kitabı okuyabilirim.",
+   "explanation": "After a vowel the buffer y and the vowel a/e are required."
+  },
+  {
+   "wrong": "Ben gelemezim.",
+   "correct": "Ben gelemem.",
+   "explanation": "The 1st person singular is -mem/-mam."
+  },
+  {
+   "wrong": "Gelebilirmisin?",
+   "correct": "Gelebilir misin?",
+   "explanation": "The question particle is written separately."
+  }
+ ]
+}

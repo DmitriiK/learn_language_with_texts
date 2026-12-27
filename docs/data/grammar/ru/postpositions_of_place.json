@@ -1,0 +1,258 @@
+{
+ "topic_id": "postpositions_of_place",
+ "language": "ru",
+ "topic_name": "Служебные слова места (под, на, за и др.)",
+ "topic_name_tr": "Yer-yön sözcükleri",
+ "level": "A1",
+ "lessons": [
+  6
+ ],
+ "source_urls": [
+  "https://lingust.ru/türkçe/türkçe-dersleri/ders6"
+ ],
+ "description": "Там, где в русском стоят предлоги «в», «на», «за», турецкий использует служебные имена места (iç, üst, arka...): они образуют изафет с названием предмета и затем получают падежный аффикс.",
+ "rules": [
+  {
+   "title": "Основные служебные слова",
+   "explanation": "Эти слова по происхождению — существительные, поэтому они принимают аффиксы принадлежности и падежа.",
+   "pattern": null,
+   "table": {
+    "headers": [
+     "Слово",
+     "Значение",
+     "Форма «где?»"
+    ],
+    "rows": [
+     [
+      "iç",
+      "внутри",
+      "içinde"
+     ],
+     [
+      "dış",
+      "снаружи",
+      "dışında"
+     ],
+     [
+      "üst",
+      "верх, на",
+      "üstünde"
+     ],
+     [
+      "üzeri",
+      "поверхность, на, над",
+      "üzerinde"
+     ],
+     [
+      "alt",
+      "низ, под",
+      "altında"
+     ],
+     [
+      "ön",
+      "перед, впереди",
+      "önünde"
+     ],
+     [
+      "arka",
+      "зад, за",
+      "arkasında"
+     ],
+     [
+      "yan",
+      "бок, около, у",
+      "yanında"
+     ],
+     [
+      "ara",
+      "между",
+      "arasında"
+     ],
+     [
+      "orta",
+      "середина",
+      "ortasında"
+     ],
+     [
+      "köşe",
+      "угол",
+      "köşesinde"
+     ],
+     [
+      "karşı",
+      "напротив",
+      "karşısında"
+     ],
+     [
+      "sağ",
+      "справа",
+      "sağında"
+     ],
+     [
+      "sol",
+      "слева",
+      "solunda"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Kedi kutunun içinde.",
+     "translation": "Кошка в коробке."
+    },
+    {
+     "tr": "Kitap masanın üstünde.",
+     "translation": "Книга на столе."
+    }
+   ]
+  },
+  {
+   "title": "Построение: родительный падеж + служебное слово + падеж",
+   "explanation": "Предмет-ориентир получает аффикс родительного падежа, а служебное слово — аффикс принадлежности 3-го лица, затем -n- и падежное окончание.",
+   "pattern": "noun-(n)In + place word-(s)I + n + dA / A / dAn",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Sandalye kapının arkasında.",
+     "translation": "Стул за дверью."
+    },
+    {
+     "tr": "Durak okulun solunda.",
+     "translation": "Остановка слева от школы."
+    },
+    {
+     "tr": "Sinemanın karşısında bir park var.",
+     "translation": "Напротив кинотеатра есть парк."
+    }
+   ]
+  },
+  {
+   "title": "Где? Куда? Откуда?",
+   "explanation": "Местный падеж обозначает местонахождение, дательный — направление движения, исходный — движение откуда-либо или через что-то.",
+   "pattern": "-(s)I-ndA | -(s)I-nA | -(s)I-ndAn",
+   "table": {
+    "headers": [
+     "Вопрос",
+     "Падеж",
+     "Форма"
+    ],
+    "rows": [
+     [
+      "Nerede?",
+      "местный",
+      "masanın altında"
+     ],
+     [
+      "Nereye?",
+      "дательный",
+      "masanın altına"
+     ],
+     [
+      "Nereden?",
+      "исходный",
+      "masanın altından"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Kitabını dolabın altına koydum.",
+     "translation": "Я положил твою книгу под шкаф."
+    },
+    {
+     "tr": "Kedi yatağın altından çıktı.",
+     "translation": "Кошка вылезла из-под кровати."
+    },
+    {
+     "tr": "Sandalye neresinde?",
+     "translation": "Где (по отношению к нему) стул?"
+    }
+   ]
+  },
+  {
+   "title": "С местоимениями",
+   "explanation": "С личными местоимениями служебное слово получает соответствующий личный аффикс принадлежности. После аффиксов 1-го и 2-го лица -n- не вставляется.",
+   "pattern": "benim/senin... + place word + personal suffix + case",
+   "table": {
+    "headers": [
+     "Лицо",
+     "Форма"
+    ],
+    "rows": [
+     [
+      "benim",
+      "yanımda"
+     ],
+     [
+      "senin",
+      "yanında"
+     ],
+     [
+      "onun",
+      "yanında"
+     ],
+     [
+      "bizim",
+      "yanımızda"
+     ],
+     [
+      "sizin",
+      "yanınızda"
+     ],
+     [
+      "onların",
+      "yanlarında"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "tr": "Yanımda otur.",
+     "translation": "Сядь рядом со мной."
+    },
+    {
+     "tr": "Arkanda bir köpek var.",
+     "translation": "Позади тебя собака."
+    }
+   ]
+  },
+  {
+   "title": "Без родительного падежа; «между»",
+   "explanation": "Если предмет-ориентир назван обобщённо, родительный падеж может опускаться (masa üstünde). Со словом ara два предмета соединяют через ile; родительный падеж, если нужен, получает только второй.",
+   "pattern": "A ile B(-nIn) arasında",
+   "table": null,
+   "examples": [
+    {
+     "tr": "Okul ile park arasında bir lokanta var.",
+     "translation": "Между школой и парком есть ресторан."
+    },
+    {
+     "tr": "Masa üstünde anahtarlar var.",
+     "translation": "На столе лежат ключи."
+    }
+   ]
+  }
+ ],
+ "exceptions": [
+  "Основа üzer- употребляется только с аффиксами: üzerinde, üzerine, üzerinden. Слово üst возможно и без них: üst kat (верхний этаж).",
+  "Слова içeri, dışarı, yukarı, aşağı, ileri, geri сами обозначают направление и не требуют родительного падежа: dışarı çık, yukarı bak.",
+  "«-den sonra / -den önce» (после / до по времени) — это послелоги с исходным падежом, а не данная конструкция."
+ ],
+ "common_mistakes": [
+  {
+   "wrong": "masanın üstde",
+   "correct": "masanın üstünde",
+   "explanation": "Служебному слову нужны аффикс принадлежности и соединительная -n-."
+  },
+  {
+   "wrong": "üstünde masanın",
+   "correct": "masanın üstünde",
+   "explanation": "Сначала называется предмет-ориентир."
+  },
+  {
+   "wrong": "benim yanında",
+   "correct": "benim yanımda",
+   "explanation": "Аффикс служебного слова должен соответствовать местоимению."
+  }
+ ]
+}
