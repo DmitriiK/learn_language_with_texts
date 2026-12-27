@@ -1,0 +1,196 @@
+{
+  "topic_id": "genitive_case",
+  "language": "en",
+  "topic_name": "Genitive case (of, whose)",
+  "topic_name_tr": "Tamlayan durumu (-in hali)",
+  "level": "A1",
+  "lessons": [
+    7
+  ],
+  "source_urls": [
+    "https://lingust.ru/türkçe/türkçe-dersleri/ders7"
+  ],
+  "description": "The genitive -(n)In marks the possessor. The possessed noun then takes a matching possessive suffix. Questions: Kimin? (whose? for people) Neyin? (of what?).",
+  "rules": [
+    {
+      "title": "Forms of the suffix",
+      "explanation": "Four-way harmony. After a vowel the buffer is -n-.",
+      "pattern": "noun + (n)ın/in/un/ün",
+      "table": {
+        "headers": [
+          "Last vowel",
+          "After consonant",
+          "After vowel"
+        ],
+        "rows": [
+          [
+            "a, ı",
+            "kitabın, kızın",
+            "arabanın, kapının"
+          ],
+          [
+            "e, i",
+            "evin, defterin",
+            "kedinin, caddenin"
+          ],
+          [
+            "o, u",
+            "okulun, doktorun",
+            "kutunun, radyonun"
+          ],
+          [
+            "ö, ü",
+            "gözün, müdürün",
+            "ütünün, köprünün"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Neyin sayfası?",
+          "translation": "A page of what?"
+        },
+        {
+          "tr": "defterin sayfası",
+          "translation": "a page of the notebook"
+        },
+        {
+          "tr": "Kimin arabası?",
+          "translation": "Whose car?"
+        },
+        {
+          "tr": "öğretmenin arabası",
+          "translation": "the teacher's car"
+        }
+      ]
+    },
+    {
+      "title": "Genitive + possessive suffix",
+      "explanation": "Possessor and possessed agree in person. The pronoun is often omitted because the suffix already shows the person.",
+      "pattern": "possessor-(n)In + noun + possessive",
+      "table": {
+        "headers": [
+          "Pronoun",
+          "Genitive",
+          "My, your... house"
+        ],
+        "rows": [
+          [
+            "ben",
+            "benim",
+            "evim"
+          ],
+          [
+            "sen",
+            "senin",
+            "evin"
+          ],
+          [
+            "o",
+            "onun",
+            "evi"
+          ],
+          [
+            "biz",
+            "bizim",
+            "evimiz"
+          ],
+          [
+            "siz",
+            "sizin",
+            "eviniz"
+          ],
+          [
+            "onlar",
+            "onların",
+            "evleri"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Benim adım Ali.",
+          "translation": "My name is Ali."
+        },
+        {
+          "tr": "Ali'nin çantası nerede?",
+          "translation": "Where is Ali's bag?"
+        },
+        {
+          "tr": "Kedinin yavrusu çok küçük.",
+          "translation": "The cat's kitten is very small."
+        }
+      ]
+    },
+    {
+      "title": "Genitive as predicate",
+      "explanation": "A genitive form can stand alone to say whose something is.",
+      "pattern": "noun + genitive (+ personal ending)",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Bu kalem kimin?",
+          "translation": "Whose is this pen?"
+        },
+        {
+          "tr": "Bu kalem benim.",
+          "translation": "This pen is mine."
+        }
+      ]
+    },
+    {
+      "title": "-ki: mine, Ali's (one)",
+      "explanation": "Genitive + ki replaces the possessed noun. Before case endings it takes -n-.",
+      "pattern": "possessor-(n)In + ki",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Benim odam küçük, seninki büyük.",
+          "translation": "My room is small, yours is big."
+        },
+        {
+          "tr": "Ali'ninkini gördün mü?",
+          "translation": "Did you see Ali's (one)?"
+        }
+      ]
+    },
+    {
+      "title": "Genitive with postpositions",
+      "explanation": "Pronouns (except onlar) and kim take the genitive before için, gibi, kadar and ile.",
+      "pattern": "pronoun-(n)In + için / gibi / kadar / (i)le",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Bu hediye senin için.",
+          "translation": "This present is for you."
+        },
+        {
+          "tr": "Onun gibi konuşma.",
+          "translation": "Don't talk like him/her."
+        }
+      ]
+    }
+  ],
+  "exceptions": [
+    "benim and bizim take -im instead of -in.",
+    "su - suyun; ne - neyin.",
+    "Final consonants soften (kitabın, rengin), and some words drop a vowel (burnun, şehrin). Proper names take an apostrophe and are written unchanged: Ahmet'in."
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "bizin evimiz",
+      "correct": "bizim evimiz",
+      "explanation": "The genitive of biz is bizim."
+    },
+    {
+      "wrong": "Ali çantası",
+      "correct": "Ali'nin çantası",
+      "explanation": "A specific owner needs the genitive."
+    },
+    {
+      "wrong": "benim ev güzel",
+      "correct": "benim evim güzel",
+      "explanation": "In neutral speech the possessed noun needs the possessive suffix."
+    }
+  ]
+}

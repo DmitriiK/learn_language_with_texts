@@ -1,0 +1,314 @@
+{
+  "topic_id": "necessity_mood",
+  "language": "ru",
+  "topic_name": "Долженствовательное наклонение: -malı / -meli",
+  "topic_name_tr": "Gereklilik kipi",
+  "level": "A2",
+  "lessons": [
+    15
+  ],
+  "source_urls": [
+    "https://lingust.ru/türkçe/türkçe-dersleri/ders15"
+  ],
+  "description": "Аффикс -malı / -meli выражает «должен, надо, следует»: обязанность, совет, а в форме olmalı и уверенное предположение.",
+  "rules": [
+    {
+      "title": "Утвердительная форма",
+      "explanation": "К основе присоединяется -malı (после задних гласных) или -meli (после передних), затем личные окончания. Перед окончаниями на гласный (ben, biz) вставляется y. Основа не меняется: gitmeli, etmeli, yemeli.",
+      "pattern": "verb stem + malı/meli + (y) + personal suffix",
+      "table": {
+        "headers": [
+          "Лицо",
+          "gitmek",
+          "okumak"
+        ],
+        "rows": [
+          [
+            "ben",
+            "gitmeliyim",
+            "okumalıyım"
+          ],
+          [
+            "sen",
+            "gitmelisin",
+            "okumalısın"
+          ],
+          [
+            "o",
+            "gitmeli",
+            "okumalı"
+          ],
+          [
+            "biz",
+            "gitmeliyiz",
+            "okumalıyız"
+          ],
+          [
+            "siz",
+            "gitmelisiniz",
+            "okumalısınız"
+          ],
+          [
+            "onlar",
+            "gitmeliler",
+            "okumalılar"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Bu yıl çok kitap okumalıyım.",
+          "translation": "В этом году я должен прочитать много книг."
+        },
+        {
+          "tr": "Büyüklerimize saygılı olmalıyız.",
+          "translation": "Мы должны уважительно относиться к старшим."
+        }
+      ]
+    },
+    {
+      "title": "Совет и предположение",
+      "explanation": "Помимо долга, -malı выражает совет. С глаголом olmak возможно значение «должно быть» как логический вывод.",
+      "pattern": "noun/adjective + olmalı",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Doktora gitmelisin.",
+          "translation": "Тебе следует сходить к врачу."
+        },
+        {
+          "tr": "Çok yorgun olmalısın.",
+          "translation": "Ты, должно быть, очень устал."
+        },
+        {
+          "tr": "Odam daha düzenli olmalı.",
+          "translation": "В моей комнате должно быть больше порядка."
+        }
+      ]
+    },
+    {
+      "title": "Отрицательная форма",
+      "explanation": "Перед -malı / -meli ставится -ma / -me. Значение: «нельзя, не следует», а не «не обязательно».",
+      "pattern": "verb stem + ma/me + malı/meli + (y) + personal suffix",
+      "table": {
+        "headers": [
+          "Лицо",
+          "gitmek",
+          "okumak"
+        ],
+        "rows": [
+          [
+            "ben",
+            "gitmemeliyim",
+            "okumamalıyım"
+          ],
+          [
+            "sen",
+            "gitmemelisin",
+            "okumamalısın"
+          ],
+          [
+            "o",
+            "gitmemeli",
+            "okumamalı"
+          ],
+          [
+            "biz",
+            "gitmemeliyiz",
+            "okumamalıyız"
+          ],
+          [
+            "siz",
+            "gitmemelisiniz",
+            "okumamalısınız"
+          ],
+          [
+            "onlar",
+            "gitmemeliler",
+            "okumamalılar"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Akşam geç yatmamalısın.",
+          "translation": "Тебе не следует поздно ложиться."
+        },
+        {
+          "tr": "Sınıfta çok konuşmamalıyız.",
+          "translation": "Нам нельзя много разговаривать в классе."
+        }
+      ]
+    },
+    {
+      "title": "Вопросительная форма",
+      "explanation": "Частица mı / mi пишется отдельно и принимает личное окончание.",
+      "pattern": "verb stem + malı/meli + mı/mi + (y) + personal suffix",
+      "table": {
+        "headers": [
+          "Лицо",
+          "gitmek",
+          "okumak"
+        ],
+        "rows": [
+          [
+            "ben",
+            "gitmeli miyim?",
+            "okumalı mıyım?"
+          ],
+          [
+            "sen",
+            "gitmeli misin?",
+            "okumalı mısın?"
+          ],
+          [
+            "o",
+            "gitmeli mi?",
+            "okumalı mı?"
+          ],
+          [
+            "biz",
+            "gitmeli miyiz?",
+            "okumalı mıyız?"
+          ],
+          [
+            "siz",
+            "gitmeli misiniz?",
+            "okumalı mısınız?"
+          ],
+          [
+            "onlar",
+            "gitmeliler mi?",
+            "okumalılar mı?"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Yemekten sonra dişlerimizi fırçalamalı mıyız?",
+          "translation": "Нужно ли чистить зубы после еды?"
+        },
+        {
+          "tr": "Takım elbisemi giymeli miyim?",
+          "translation": "Мне надеть костюм?"
+        }
+      ]
+    },
+    {
+      "title": "Прошедшее время: -malıydı",
+      "explanation": "Присоединяется прошедшая связка -ydı / -ydi. Форма описывает то, что нужно было сделать, и очень часто то, что следовало сделать, но не было сделано.",
+      "pattern": "verb stem + (ma/me) + malı/meli + ydı/ydi + personal suffix",
+      "table": {
+        "headers": [
+          "Лицо",
+          "Утверждение",
+          "Отрицание",
+          "Вопрос"
+        ],
+        "rows": [
+          [
+            "ben",
+            "gitmeliydim",
+            "gitmemeliydim",
+            "gitmeli miydim?"
+          ],
+          [
+            "sen",
+            "gitmeliydin",
+            "gitmemeliydin",
+            "gitmeli miydin?"
+          ],
+          [
+            "o",
+            "gitmeliydi",
+            "gitmemeliydi",
+            "gitmeli miydi?"
+          ],
+          [
+            "biz",
+            "gitmeliydik",
+            "gitmemeliydik",
+            "gitmeli miydik?"
+          ],
+          [
+            "siz",
+            "gitmeliydiniz",
+            "gitmemeliydiniz",
+            "gitmeli miydiniz?"
+          ],
+          [
+            "onlar",
+            "gitmeliydiler",
+            "gitmemeliydiler",
+            "gitmeliler miydi?"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Nöbetçi öğrenci tahtayı silmeliydi.",
+          "translation": "Дежурный ученик должен был вытереть доску."
+        },
+        {
+          "tr": "Bana bu sözleri söylememeliydin.",
+          "translation": "Тебе не следовало говорить мне эти слова."
+        },
+        {
+          "tr": "Dün odamı temizlemeli miydim?",
+          "translation": "Я что, должен был вчера убрать свою комнату?"
+        }
+      ]
+    },
+    {
+      "title": "Другие способы выразить необходимость",
+      "explanation": "В разговорной речи очень часто используется -mam lazım / gerek (имя действия + принадлежность); -mak zorunda означает вынужденность. «Не обязательно» выражается через -mak zorunda değil или -mana gerek yok.",
+      "pattern": "verb + mam/man/ması + lazım | verb + mak zorunda + personal suffix",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Gitmem lazım.",
+          "translation": "Мне надо идти."
+        },
+        {
+          "tr": "Çalışmak zorundayım.",
+          "translation": "Я вынужден работать."
+        },
+        {
+          "tr": "Gelmek zorunda değilsin.",
+          "translation": "Тебе не обязательно приходить."
+        }
+      ]
+    }
+  ],
+  "exceptions": [
+    "В 3-м лице множественного числа прошедшего времени возможны и gitmelilerdi, и gitmeliydiler.",
+    "В официальных объявлениях к 3-му лицу часто добавляется -dır: Kapı kapalı tutulmalıdır."
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "Ben gitmelim.",
+      "correct": "Ben gitmeliyim.",
+      "explanation": "Нужны соединительный y и полное окончание -yim."
+    },
+    {
+      "wrong": "Gidmeli.",
+      "correct": "Gitmeli.",
+      "explanation": "Перед согласным t сохраняется."
+    },
+    {
+      "wrong": "Sen okumeli.",
+      "correct": "Sen okumalısın.",
+      "explanation": "После задних гласных нужен -malı, а также личное окончание."
+    },
+    {
+      "wrong": "Ben gitmelidim.",
+      "correct": "Ben gitmeliydim.",
+      "explanation": "После гласного прошедшая связка имеет вид -ydi."
+    },
+    {
+      "wrong": "Bugün pazar, erken kalkmamalıyım.",
+      "correct": "Bugün pazar, erken kalkmak zorunda değilim.",
+      "explanation": "-mamalı значит «нельзя»; для «не обязательно» нужно zorunda değil."
+    }
+  ]
+}

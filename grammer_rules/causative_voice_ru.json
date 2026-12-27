@@ -1,0 +1,286 @@
+{
+  "topic_id": "causative_voice",
+  "language": "ru",
+  "topic_name": "Понудительный залог",
+  "topic_name_tr": "Ettirgen çatı",
+  "level": "B1",
+  "lessons": [
+    22
+  ],
+  "source_urls": [
+    "https://lingust.ru/türkçe/türkçe-dersleri/ders22"
+  ],
+  "description": "Понудительный залог означает заставить, позволить, поручить кому-то что-то сделать или вызвать изменение. В турецком это один глагол с аффиксом: ölmek «умереть» → öldürmek «убить».",
+  "rules": [
+    {
+      "title": "-dır / -tır: самый частый аффикс",
+      "explanation": "Присоединяется к большинству основ на согласную и к односложным основам на гласную. Гласная — по четырёхвариантной гармонии; после глухой согласной (p, ç, t, k, f, h, s, ş) d переходит в t.",
+      "pattern": "основа глагола + dır/dir/dur/dür (tır/tir/tur/tür)",
+      "table": {
+        "headers": [
+          "Исходный глагол",
+          "Понудительная форма",
+          "Значение"
+        ],
+        "rows": [
+          [
+            "inanmak",
+            "inandırmak",
+            "убедить"
+          ],
+          [
+            "yemek",
+            "yedirmek",
+            "накормить"
+          ],
+          [
+            "iyileşmek",
+            "iyileştirmek",
+            "вылечить, улучшить"
+          ],
+          [
+            "gülmek",
+            "güldürmek",
+            "рассмешить"
+          ],
+          [
+            "durmak",
+            "durdurmak",
+            "остановить"
+          ],
+          [
+            "değişmek",
+            "değiştirmek",
+            "изменить"
+          ],
+          [
+            "yapmak",
+            "yaptırmak",
+            "заказать, поручить сделать"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Bu film beni çok güldürdü.",
+          "translation": "Этот фильм меня очень рассмешил."
+        },
+        {
+          "tr": "Polis arabayı durdurdu.",
+          "translation": "Полиция остановила машину."
+        }
+      ]
+    },
+    {
+      "title": "-t: многосложные основы на гласную, r или l",
+      "explanation": "Основы из двух и более слогов, оканчивающиеся на гласную, r или l, присоединяют просто -t.",
+      "pattern": "основа (на гласную / r / l) + t",
+      "table": {
+        "headers": [
+          "Исходный глагол",
+          "Понудительная форма",
+          "Значение"
+        ],
+        "rows": [
+          [
+            "beklemek",
+            "bekletmek",
+            "заставить ждать"
+          ],
+          [
+            "okumak",
+            "okutmak",
+            "дать прочитать, учить"
+          ],
+          [
+            "oturmak",
+            "oturtmak",
+            "усадить"
+          ],
+          [
+            "çıkarmak",
+            "çıkartmak",
+            "велеть вынуть"
+          ],
+          [
+            "düzelmek",
+            "düzeltmek",
+            "исправить"
+          ],
+          [
+            "anlamak",
+            "anlatmak",
+            "объяснить, рассказать"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Sizi çok beklettim, özür dilerim.",
+          "translation": "Простите, что заставил вас долго ждать."
+        },
+        {
+          "tr": "Öğretmen yanlışlarımı düzeltti.",
+          "translation": "Учитель исправил мои ошибки."
+        }
+      ]
+    },
+    {
+      "title": "-ır / -ir / -ur / -ür и -ar / -er: закрытая группа",
+      "explanation": "Эти аффиксы присоединяет ограниченная группа глаголов, в основном односложных. Их нужно запоминать.",
+      "pattern": "основа + ır/ir/ur/ür | ar/er",
+      "table": {
+        "headers": [
+          "Исходный глагол",
+          "Понудительная форма",
+          "Значение"
+        ],
+        "rows": [
+          [
+            "batmak",
+            "batırmak",
+            "потопить"
+          ],
+          [
+            "doğmak",
+            "doğurmak",
+            "родить"
+          ],
+          [
+            "düşmek",
+            "düşürmek",
+            "уронить"
+          ],
+          [
+            "içmek",
+            "içirmek",
+            "напоить"
+          ],
+          [
+            "bitmek",
+            "bitirmek",
+            "закончить"
+          ],
+          [
+            "pişmek",
+            "pişirmek",
+            "сварить, испечь"
+          ],
+          [
+            "çıkmak",
+            "çıkarmak",
+            "вынуть"
+          ],
+          [
+            "kopmak",
+            "koparmak",
+            "оторвать"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Ödevimi akşam bitirdim.",
+          "translation": "Вечером я закончил домашнее задание."
+        },
+        {
+          "tr": "Annem çorba pişiriyor.",
+          "translation": "Мама варит суп."
+        }
+      ]
+    },
+    {
+      "title": "-ıt / -it / -ut / -üt",
+      "explanation": "Несколько односложных основ, чаще всего на k и некоторые другие согласные, принимают -It.",
+      "pattern": "основа + ıt/it/ut/üt",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Köpek çocuğu korkuttu.",
+          "translation": "Собака напугала ребёнка."
+        },
+        {
+          "tr": "Gözyaşı akıtma.",
+          "translation": "Не лей слёзы."
+        }
+      ]
+    },
+    {
+      "title": "Кого заставляют: винительный или дательный падеж",
+      "explanation": "Если у исходного глагола нет прямого дополнения, тот, кого заставляют, стоит в винительном падеже. Если прямое дополнение уже есть, исполнитель действия ставится в дательный падеж, а объект остаётся в винительном (или без аффикса).",
+      "pattern": "X-(y)ı + понуд. глагол | X-(y)a + Y-(y)ı + понуд. глагол",
+      "table": {
+        "headers": [
+          "Исходное предложение",
+          "Понудительное предложение"
+        ],
+        "rows": [
+          [
+            "Çocuk uyudu.",
+            "Annesi çocuğu uyuttu."
+          ],
+          [
+            "Kardeşim süt içti.",
+            "Annem kardeşime süt içirdi."
+          ],
+          [
+            "Berber saçımı kesti.",
+            "Saçımı berbere kestirdim."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Annesi çocuğu uyuttu.",
+          "translation": "Мать уложила ребёнка спать."
+        },
+        {
+          "tr": "Öğretmen öğrencilere bir metin okuttu.",
+          "translation": "Учитель дал ученикам прочитать текст."
+        },
+        {
+          "tr": "Saçımı kestirdim.",
+          "translation": "Я постригся (мне постригли волосы)."
+        }
+      ]
+    },
+    {
+      "title": "Двойной понудительный залог",
+      "explanation": "К понудительной форме можно добавить ещё один понудительный аффикс (-t и -dır чередуются): «заставить кого-то заставить кого-то сделать».",
+      "pattern": "понудительная основа + t / dır",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Annem babama duvarı boyattırdı.",
+          "translation": "Мама добилась, чтобы папа организовал покраску стены."
+        },
+        {
+          "tr": "Müdür raporu asistanına hazırlattırdı.",
+          "translation": "Директор поручил через помощника подготовить отчёт."
+        }
+      ]
+    }
+  ],
+  "exceptions": [
+    "Нерегулярные пары: görmek → göstermek (показать), gelmek → getirmek (принести), gitmek → götürmek (отнести), kalkmak → kaldırmak (поднять).",
+    "Односложные основы на гласную принимают не -t, а -dir: yemek → yedirmek, demek → dedirtmek (два аффикса).",
+    "У некоторых форм особое значение или образование: öğrenmek → öğretmek (учить кого-то), doymak → doyurmak (накормить досыта)."
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "bekledirmek",
+      "correct": "bekletmek",
+      "explanation": "Двусложная основа на гласную принимает -t, а не -dır."
+    },
+    {
+      "wrong": "Annem kardeşimi süt içirdi.",
+      "correct": "Annem kardeşime süt içirdi.",
+      "explanation": "При наличии прямого дополнения (süt) исполнитель стоит в дательном падеже."
+    },
+    {
+      "wrong": "Bu film beni çok güldü.",
+      "correct": "Bu film beni çok güldürdü.",
+      "explanation": "У gülmek нет прямого дополнения; для «рассмешить» нужна форма güldürmek."
+    }
+  ]
+}

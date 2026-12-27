@@ -1,0 +1,229 @@
+{
+  "topic_id": "suffixes_li_and_siz",
+  "language": "ru",
+  "topic_name": "Аффиксы -lı (с) и -sız (без)",
+  "topic_name_tr": "-lı ve -sız ekleri",
+  "level": "A1",
+  "lessons": [
+    6
+  ],
+  "source_urls": [
+    "https://lingust.ru/türkçe/türkçe-dersleri/ders6"
+  ],
+  "description": "Аффикс -lı образует прилагательные со значением «имеющий, с чем-то», а также названия жителей. -sız — его антоним: «без».",
+  "rules": [
+    {
+      "title": "-lı: наличие признака или предмета",
+      "explanation": "Присоединяясь к существительному, образует прилагательное. Подчиняется четырёхвариантной гармонии гласных, согласный не меняется.",
+      "pattern": "noun + lı/li/lu/lü",
+      "table": {
+        "headers": [
+          "Последний гласный",
+          "Аффикс",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "a, ı",
+            "-lı",
+            "sakallı"
+          ],
+          [
+            "e, i",
+            "-li",
+            "şekerli"
+          ],
+          [
+            "o, u",
+            "-lu",
+            "tuzlu"
+          ],
+          [
+            "ö, ü",
+            "-lü",
+            "gözlüklü"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "şekerli çay",
+          "translation": "чай с сахаром"
+        },
+        {
+          "tr": "gözlüklü adam",
+          "translation": "мужчина в очках"
+        },
+        {
+          "tr": "başarılı bir öğrenci",
+          "translation": "успешный студент"
+        },
+        {
+          "tr": "çamurlu yol",
+          "translation": "грязная дорога"
+        }
+      ]
+    },
+    {
+      "title": "-lı: происхождение",
+      "explanation": "С названиями городов, стран и регионов -lı означает «житель, выходец из». Это словообразовательный аффикс, апостроф не ставится. Вопрос — nereli.",
+      "pattern": "place name + lI",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Nerelisiniz?",
+          "translation": "Откуда вы?"
+        },
+        {
+          "tr": "Ben İstanbulluyum.",
+          "translation": "Я из Стамбула."
+        },
+        {
+          "tr": "Ankaralı sporcu",
+          "translation": "спортсмен из Анкары"
+        },
+        {
+          "tr": "Avrupalı gençler",
+          "translation": "молодёжь из Европы"
+        }
+      ]
+    },
+    {
+      "title": "-lı с числительными и словосочетаниями",
+      "explanation": "Аффикс -lı может присоединяться ко всему словосочетанию и описывать, что есть у предмета.",
+      "pattern": "number / adjective + noun + lI",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Eviniz kaç odalı?",
+          "translation": "Сколько комнат в вашем доме?"
+        },
+        {
+          "tr": "dört odalı bir ev",
+          "translation": "четырёхкомнатный дом"
+        },
+        {
+          "tr": "mavi gözlü kız",
+          "translation": "голубоглазая девочка"
+        }
+      ]
+    },
+    {
+      "title": "-sız: без",
+      "explanation": "Образует прилагательные и наречия со значением «без». Гармония гласных та же, четырёхвариантная.",
+      "pattern": "noun + sız/siz/suz/süz",
+      "table": {
+        "headers": [
+          "Последний гласный",
+          "Аффикс",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "a, ı",
+            "-sız",
+            "parasız, arkadaşsız"
+          ],
+          [
+            "e, i",
+            "-siz",
+            "şekersiz, bahçesiz"
+          ],
+          [
+            "o, u",
+            "-suz",
+            "susuz"
+          ],
+          [
+            "ö, ü",
+            "-süz",
+            "sütsüz"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Kahveyi şekersiz içerim.",
+          "translation": "Я пью кофе без сахара."
+        },
+        {
+          "tr": "bahçesiz bir ev",
+          "translation": "дом без сада"
+        },
+        {
+          "tr": "Parasız kaldım.",
+          "translation": "Я остался без денег."
+        }
+      ]
+    },
+    {
+      "title": "-sız с местоимениями",
+      "explanation": "Аффикс -sız присоединяется и к местоимениям.",
+      "pattern": "pronoun + sIz",
+      "table": {
+        "headers": [
+          "Местоимение",
+          "Без..."
+        ],
+        "rows": [
+          [
+            "ben",
+            "bensiz"
+          ],
+          [
+            "sen",
+            "sensiz"
+          ],
+          [
+            "o",
+            "onsuz"
+          ],
+          [
+            "biz",
+            "bizsiz"
+          ],
+          [
+            "siz",
+            "sizsiz"
+          ],
+          [
+            "onlar",
+            "onlarsız"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Sensiz gitmem.",
+          "translation": "Без тебя я не пойду."
+        },
+        {
+          "tr": "Onsuz yapamam.",
+          "translation": "Я не могу без него (неё)."
+        }
+      ]
+    }
+  ],
+  "exceptions": [
+    "Некоторые слова на -lı имеют самостоятельное значение: akıllı (умный), saygılı (почтительный), belli (ясный), evli (женатый, замужняя).",
+    "Конечный согласный основы не озвончается, так как оба аффикса начинаются с согласного: kitaplı, kitapsız.",
+    "Не у каждого слова на -lı есть естественный антоним на -sız; у названий жителей его нет."
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "sütli kahve",
+      "correct": "sütlü kahve",
+      "explanation": "После ü — вариант -lü."
+    },
+    {
+      "wrong": "Ankara'lı",
+      "correct": "Ankaralı",
+      "explanation": "Перед словообразовательным -lı апостроф не ставится."
+    },
+    {
+      "wrong": "şeker olmadan çay",
+      "correct": "şekersiz çay",
+      "explanation": "Значение «без» выражается аффиксом -sız."
+    }
+  ]
+}

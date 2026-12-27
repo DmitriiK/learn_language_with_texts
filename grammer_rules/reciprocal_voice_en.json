@@ -1,0 +1,158 @@
+{
+  "topic_id": "reciprocal_voice",
+  "language": "en",
+  "topic_name": "Reciprocal voice",
+  "topic_name_tr": "İşteş çatı",
+  "level": "B1",
+  "lessons": [
+    24
+  ],
+  "source_urls": [
+    "https://lingust.ru/türkçe/türkçe-dersleri/ders24"
+  ],
+  "description": "The reciprocal voice shows that two or more participants act on each other or do something together: görmek \"see\" → görüşmek \"see each other, meet\".",
+  "rules": [
+    {
+      "title": "Formation with -ş / -ış",
+      "explanation": "Vowel stems take -ş; consonant stems take -ış, -iş, -uş, -üş. Only a limited number of verbs allow it, so learn these as separate dictionary words.",
+      "pattern": "vowel stem + ş | consonant stem + ış/iş/uş/üş",
+      "table": {
+        "headers": [
+          "Base verb",
+          "Reciprocal",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "selamlamak",
+            "selamlaşmak",
+            "to greet each other"
+          ],
+          [
+            "anlamak",
+            "anlaşmak",
+            "to get on, agree"
+          ],
+          [
+            "görmek",
+            "görüşmek",
+            "to meet, talk"
+          ],
+          [
+            "bakmak",
+            "bakışmak",
+            "to exchange glances"
+          ],
+          [
+            "yazmak",
+            "yazışmak",
+            "to correspond"
+          ],
+          [
+            "bulmak",
+            "buluşmak",
+            "to meet up"
+          ],
+          [
+            "tanımak",
+            "tanışmak",
+            "to get acquainted"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Yarın yine görüşelim.",
+          "translation": "Let's meet again tomorrow."
+        },
+        {
+          "tr": "Babamla annem bir temmuz akşamı tanışmışlar.",
+          "translation": "My father and mother apparently met one July evening."
+        }
+      ]
+    },
+    {
+      "title": "Participants: plural subject or ile",
+      "explanation": "The participants appear either as a plural (or joined) subject, or as one subject plus a partner with ile (\"with\"). birbirimizle / birbiriyle may be added for emphasis.",
+      "pattern": "A ile B + reciprocal | A, B ile + reciprocal",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Ali'yle okulda tanıştım.",
+          "translation": "I met Ali at school."
+        },
+        {
+          "tr": "İki araba çarpıştı.",
+          "translation": "Two cars collided."
+        },
+        {
+          "tr": "Bu konuyu uzun süre tartıştık.",
+          "translation": "We argued about this for a long time."
+        }
+      ]
+    },
+    {
+      "title": "Doing something together",
+      "explanation": "With some verbs, mainly of sounds, emotions and movement, -ş means that many subjects do the same thing at once, not to each other.",
+      "pattern": "verb stem + (ı)ş",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Teyzemle annem uzun süre ağlaştılar.",
+          "translation": "My aunt and mother cried together for a long time."
+        },
+        {
+          "tr": "Çocuklar gülüşmeye başladılar.",
+          "translation": "The children all started giggling."
+        }
+      ]
+    },
+    {
+      "title": "Verbs that look reciprocal or are reciprocal without a base",
+      "explanation": "Some verbs end in -ş but have lost (or never had) a reciprocal meaning. Others mean a mutual action but have no usable base verb without -ş.",
+      "pattern": null,
+      "table": {
+        "headers": [
+          "Type",
+          "Verbs"
+        ],
+        "rows": [
+          [
+            "no reciprocal meaning",
+            "gelişmek, yatışmak, yetişmek, alışmak, çalışmak"
+          ],
+          [
+            "mutual, no base verb in use",
+            "savaşmak, barışmak, yarışmak, güreşmek, konuşmak"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Yeni evime alıştım.",
+          "translation": "I have got used to my new home."
+        },
+        {
+          "tr": "Komşular sonunda barıştı.",
+          "translation": "The neighbours finally made it up."
+        }
+      ]
+    }
+  ],
+  "exceptions": [
+    "tanışmak \"get acquainted\" forms a causative tanıştırmak \"introduce\".",
+    "Not every verb can take -ş; use birbirimizi / birbirine with an ordinary verb instead: Birbirimizi seviyoruz."
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "Ali'yi tanıştım.",
+      "correct": "Ali'yle tanıştım.",
+      "explanation": "A reciprocal verb takes the partner with ile, not the accusative."
+    },
+    {
+      "wrong": "Biz birbirimizi görüştük.",
+      "correct": "Biz görüştük.",
+      "explanation": "görüşmek is already mutual and takes no direct object."
+    }
+  ]
+}

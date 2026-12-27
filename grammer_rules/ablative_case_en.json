@@ -1,0 +1,207 @@
+{
+  "topic_id": "ablative_case",
+  "language": "en",
+  "topic_name": "Ablative case (from)",
+  "topic_name_tr": "Ayrılma durumu (-den hali)",
+  "level": "A1",
+  "lessons": [
+    7
+  ],
+  "source_urls": [
+    "https://lingust.ru/türkçe/türkçe-dersleri/ders7"
+  ],
+  "description": "The ablative -DAn marks the starting point, source, cause, material and the standard of comparison. Questions: Nereden? Kimden? Neden?",
+  "rules": [
+    {
+      "title": "Forms of the suffix",
+      "explanation": "-dan/-den after vowels and voiced consonants; -tan/-ten after voiceless consonants (f, s, t, k, ç, ş, h, p).",
+      "pattern": "noun + dan/den/tan/ten",
+      "table": {
+        "headers": [
+          "Last vowel",
+          "Vowel or voiced consonant",
+          "Voiceless consonant"
+        ],
+        "rows": [
+          [
+            "a, ı, o, u",
+            "-dan: okuldan, masadan",
+            "-tan: sokaktan, uçaktan"
+          ],
+          [
+            "e, i, ö, ü",
+            "-den: evden, köyden",
+            "-ten: işten, piknikten"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Nereden geliyorsun?",
+          "translation": "Where are you coming from?"
+        },
+        {
+          "tr": "Piknikten dönüyorum.",
+          "translation": "I am coming back from a picnic."
+        },
+        {
+          "tr": "O okuldan çıktı.",
+          "translation": "He/she left the school."
+        }
+      ]
+    },
+    {
+      "title": "Source",
+      "explanation": "From whom something is received, asked or expected.",
+      "pattern": "Kimden? + DAn",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Zehra'dan mektup aldım.",
+          "translation": "I got a letter from Zehra."
+        },
+        {
+          "tr": "Benden para isteme.",
+          "translation": "Don't ask me for money."
+        }
+      ]
+    },
+    {
+      "title": "Cause, fear, liking and dislike",
+      "explanation": "Verbs such as korkmak, hoşlanmak, nefret etmek, bıkmak take the ablative. It also names a cause.",
+      "pattern": "noun + DAn + verb",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Köpekten korkuyorum.",
+          "translation": "I am afraid of the dog / of dogs."
+        },
+        {
+          "tr": "Sarımsaktan nefret ediyorum.",
+          "translation": "I hate garlic."
+        },
+        {
+          "tr": "Soğuktan titriyorum.",
+          "translation": "I am shivering with cold."
+        }
+      ]
+    },
+    {
+      "title": "Through, part of, made of",
+      "explanation": "The ablative also shows the way through something, a portion taken, and the material.",
+      "pattern": "noun + DAn",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Pencereden bakıyor.",
+          "translation": "He/she is looking out of the window."
+        },
+        {
+          "tr": "Bu pastadan ye.",
+          "translation": "Have some of this cake."
+        },
+        {
+          "tr": "yünden bir kazak",
+          "translation": "a woollen sweater"
+        }
+      ]
+    },
+    {
+      "title": "With sonra, önce, beri and in comparisons",
+      "explanation": "Postpositions sonra, önce, beri, başka, dolayı follow the ablative. So does the thing compared with.",
+      "pattern": "noun + DAn + sonra / önce / beri / daha",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Yemekten sonra uyudum.",
+          "translation": "I slept after the meal."
+        },
+        {
+          "tr": "Uçak trenden daha hızlı.",
+          "translation": "A plane is faster than a train."
+        }
+      ]
+    },
+    {
+      "title": "Pronouns and possessive forms",
+      "explanation": "After the 3rd person possessive (and in o, bu, şu) a buffer -n- appears, so the suffix is -ndAn.",
+      "pattern": null,
+      "table": {
+        "headers": [
+          "Pronoun",
+          "Form"
+        ],
+        "rows": [
+          [
+            "ben",
+            "benden"
+          ],
+          [
+            "sen",
+            "senden"
+          ],
+          [
+            "o",
+            "ondan"
+          ],
+          [
+            "biz",
+            "bizden"
+          ],
+          [
+            "siz",
+            "sizden"
+          ],
+          [
+            "onlar",
+            "onlardan"
+          ],
+          [
+            "bu",
+            "bundan"
+          ],
+          [
+            "şu",
+            "şundan"
+          ],
+          [
+            "kim",
+            "kimden"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Senden bir şey rica edebilir miyim?",
+          "translation": "May I ask you for something?"
+        },
+        {
+          "tr": "Onların yeni evinden çok hoşlandım.",
+          "translation": "I really liked their new house."
+        }
+      ]
+    }
+  ],
+  "exceptions": [
+    "The final p, ç, t, k of the stem does not soften here, because the suffix starts with a consonant: kitaptan, ağaçtan.",
+    "Some forms are fixed expressions: birden (suddenly), yeniden (again), sonradan (later), toptan (wholesale).",
+    "Neden? is the everyday word for 'why?'."
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "Sokakdan",
+      "correct": "Sokaktan",
+      "explanation": "After a voiceless consonant use -tan/-ten."
+    },
+    {
+      "wrong": "Köpeği korkuyorum.",
+      "correct": "Köpekten korkuyorum.",
+      "explanation": "korkmak requires the ablative."
+    },
+    {
+      "wrong": "Annesiden",
+      "correct": "Annesinden",
+      "explanation": "After the 3rd person possessive add -n-."
+    }
+  ]
+}

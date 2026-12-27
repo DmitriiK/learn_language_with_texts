@@ -1,0 +1,214 @@
+{
+  "topic_id": "onomatopoeia",
+  "language": "en",
+  "topic_name": "Sound-imitating words",
+  "topic_name_tr": "Yansıma sözcükler",
+  "level": "B2",
+  "lessons": [
+    22
+  ],
+  "source_urls": [
+    "https://lingust.ru/türkçe/türkçe-dersleri/ders22"
+  ],
+  "description": "Turkish has many words that imitate sounds (and, by extension, movement or shine). They are used doubled as adverbs and serve as roots for nouns and verbs.",
+  "rules": [
+    {
+      "title": "Doubled sound words as adverbs",
+      "explanation": "The imitative word is repeated and placed before the verb. Translate it descriptively.",
+      "pattern": "sound + sound + verb",
+      "table": {
+        "headers": [
+          "Expression",
+          "Sound"
+        ],
+        "rows": [
+          [
+            "horul horul",
+            "snoring"
+          ],
+          [
+            "şarıl şarıl",
+            "water gushing"
+          ],
+          [
+            "şırıl şırıl",
+            "water babbling"
+          ],
+          [
+            "tıkır tıkır",
+            "tapping, ticking"
+          ],
+          [
+            "gıcır gıcır",
+            "creaking, squeaking"
+          ],
+          [
+            "çatır çatır",
+            "cracking"
+          ],
+          [
+            "kıtır kıtır",
+            "crunching"
+          ],
+          [
+            "küt küt",
+            "thumping (heart)"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Kocam sabaha kadar horul horul uyudu.",
+          "translation": "My husband slept, snoring, until morning."
+        },
+        {
+          "tr": "Kalbim küt küt atıyordu.",
+          "translation": "My heart was thumping."
+        },
+        {
+          "tr": "Çocuk bisküvileri kıtır kıtır yiyor.",
+          "translation": "The child is crunching biscuits."
+        }
+      ]
+    },
+    {
+      "title": "Nouns with -tı / -ti / -tu / -tü",
+      "explanation": "The suffix added to the imitative root gives the name of the sound. The vowel follows four-way harmony.",
+      "pattern": "sound root + tı/ti/tu/tü",
+      "table": {
+        "headers": [
+          "Root",
+          "Noun",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "çatır",
+            "çatırtı",
+            "crack, crackle"
+          ],
+          [
+            "horul",
+            "horultu",
+            "snoring"
+          ],
+          [
+            "şarıl",
+            "şarıltı",
+            "gush of water"
+          ],
+          [
+            "gıcır",
+            "gıcırtı",
+            "creak"
+          ],
+          [
+            "gürül",
+            "gürültü",
+            "noise"
+          ],
+          [
+            "fısıl",
+            "fısıltı",
+            "whisper"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Kapının gıcırtısı beni uyandırdı.",
+          "translation": "The creaking of the door woke me."
+        },
+        {
+          "tr": "Lütfen gürültü yapmayın.",
+          "translation": "Please don't make noise."
+        }
+      ]
+    },
+    {
+      "title": "Verbs with -da / -de",
+      "explanation": "The suffix -da/-de turns the root into a verb meaning \"to make that sound\".",
+      "pattern": "sound root + da/de + mak/mek",
+      "table": {
+        "headers": [
+          "Root",
+          "Verb",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "çatır",
+            "çatırdamak",
+            "to crackle"
+          ],
+          [
+            "gıcır",
+            "gıcırdamak",
+            "to creak"
+          ],
+          [
+            "tıkır",
+            "tıkırdamak",
+            "to tap, rattle"
+          ],
+          [
+            "fısıl",
+            "fısıldamak",
+            "to whisper"
+          ],
+          [
+            "kütür",
+            "kütürdemek",
+            "to crunch"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Eski merdiven gıcırdıyor.",
+          "translation": "The old staircase creaks."
+        },
+        {
+          "tr": "Kulağıma bir şey fısıldadı.",
+          "translation": "He whispered something in my ear."
+        }
+      ]
+    },
+    {
+      "title": "Animal sounds and visual imitations",
+      "explanation": "Animal cries are often turned into verbs with -la. Some doubled words describe how something looks rather than sounds, for example pırıl pırıl (shining).",
+      "pattern": null,
+      "table": null,
+      "examples": [
+        {
+          "tr": "Köpek hav hav diye havlıyor.",
+          "translation": "The dog is barking \"woof woof\"."
+        },
+        {
+          "tr": "Kedi miyavlıyor.",
+          "translation": "The cat is meowing."
+        },
+        {
+          "tr": "Güneş pırıl pırıl parlıyordu.",
+          "translation": "The sun was shining brightly."
+        }
+      ]
+    }
+  ],
+  "exceptions": [
+    "horlamak (to snore) is the everyday verb; horuldamak is more expressive.",
+    "Not every root has all three forms (adverb, noun, verb)."
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "gıcırdı",
+      "correct": "gıcırtı",
+      "explanation": "The name of the sound is formed with -tı (with t)."
+    },
+    {
+      "wrong": "Merdiven gıcırıyor.",
+      "correct": "Merdiven gıcırdıyor.",
+      "explanation": "The verb needs the suffix -da: gıcırdamak."
+    }
+  ]
+}

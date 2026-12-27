@@ -1,0 +1,370 @@
+{
+  "topic_id": "numerals",
+  "language": "ru",
+  "topic_name": "Числительные",
+  "topic_name_tr": "Sayılar (sayı sıfatları)",
+  "level": "A1",
+  "lessons": [
+    4
+  ],
+  "source_urls": [
+    "https://lingust.ru/türkçe/türkçe-dersleri/ders4"
+  ],
+  "description": "Количественные, порядковые, дробные и разделительные числительные, а также bir в роли неопределённого артикля.",
+  "rules": [
+    {
+      "title": "Количественные числительные",
+      "explanation": "Из этих слов составляются все числа.",
+      "pattern": null,
+      "table": {
+        "headers": [
+          "Число",
+          "Слово",
+          "Число",
+          "Слово"
+        ],
+        "rows": [
+          [
+            "0",
+            "sıfır",
+            "20",
+            "yirmi"
+          ],
+          [
+            "1",
+            "bir",
+            "30",
+            "otuz"
+          ],
+          [
+            "2",
+            "iki",
+            "40",
+            "kırk"
+          ],
+          [
+            "3",
+            "üç",
+            "50",
+            "elli"
+          ],
+          [
+            "4",
+            "dört",
+            "60",
+            "altmış"
+          ],
+          [
+            "5",
+            "beş",
+            "70",
+            "yetmiş"
+          ],
+          [
+            "6",
+            "altı",
+            "80",
+            "seksen"
+          ],
+          [
+            "7",
+            "yedi",
+            "90",
+            "doksan"
+          ],
+          [
+            "8",
+            "sekiz",
+            "100",
+            "yüz"
+          ],
+          [
+            "9",
+            "dokuz",
+            "1000",
+            "bin"
+          ],
+          [
+            "10",
+            "on",
+            "1 000 000",
+            "bir milyon"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "yedi",
+          "translation": "семь"
+        },
+        {
+          "tr": "seksen",
+          "translation": "восемьдесят"
+        }
+      ]
+    },
+    {
+      "title": "Составные числительные",
+      "explanation": "Части называются от большей к меньшей без союзов. Перед yüz и bin слово bir не ставится (но: bir milyon).",
+      "pattern": "тысячи + сотни + десятки + единицы",
+      "table": null,
+      "examples": [
+        {
+          "tr": "on beş",
+          "translation": "15"
+        },
+        {
+          "tr": "yüz otuz yedi",
+          "translation": "137"
+        },
+        {
+          "tr": "üç bin beş yüz yetmiş dokuz",
+          "translation": "3579"
+        },
+        {
+          "tr": "bin dokuz yüz seksen bir",
+          "translation": "1981"
+        }
+      ]
+    },
+    {
+      "title": "Существительное в единственном числе",
+      "explanation": "После числительного существительное не получает аффикс множественного числа. В речи часто добавляют счётное слово tane.",
+      "pattern": "число (+ tane) + существительное в ед. числе",
+      "table": null,
+      "examples": [
+        {
+          "tr": "iki elma",
+          "translation": "два яблока"
+        },
+        {
+          "tr": "üç tane kalem",
+          "translation": "три ручки"
+        }
+      ]
+    },
+    {
+      "title": "Порядковые числительные",
+      "explanation": "Порядковые числительные обозначают порядок при счёте и отвечают на вопрос Kaçıncı? Добавляется -(I)ncI по четырёхвариантной гармонии; после гласного первый гласный аффикса опускается. Цифрами пишутся с точкой (5.) или с апострофом (5’inci).",
+      "pattern": "number + (I)ncI",
+      "table": {
+        "headers": [
+          "Число",
+          "Порядковое"
+        ],
+        "rows": [
+          [
+            "1",
+            "birinci"
+          ],
+          [
+            "2",
+            "ikinci"
+          ],
+          [
+            "3",
+            "üçüncü"
+          ],
+          [
+            "4",
+            "dördüncü"
+          ],
+          [
+            "5",
+            "beşinci"
+          ],
+          [
+            "6",
+            "altıncı"
+          ],
+          [
+            "7",
+            "yedinci"
+          ],
+          [
+            "9",
+            "dokuzuncu"
+          ],
+          [
+            "10",
+            "onuncu"
+          ],
+          [
+            "20",
+            "yirminci"
+          ],
+          [
+            "40",
+            "kırkıncı"
+          ],
+          [
+            "100",
+            "yüzüncü"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Yedinci sınıftayım.",
+          "translation": "Я в седьмом классе."
+        },
+        {
+          "tr": "Eylül dokuzuncu ay.",
+          "translation": "Сентябрь — девятый месяц."
+        }
+      ]
+    },
+    {
+      "title": "Дроби, половины и проценты",
+      "explanation": "Сначала называют знаменатель в местном падеже, затем числитель. «Половина» — yarım (отдельно или с существительным), а после целого числа — buçuk. Проценты: yüzde перед числом.",
+      "pattern": "знаменатель-dA + числитель",
+      "table": {
+        "headers": [
+          "Запись",
+          "Чтение"
+        ],
+        "rows": [
+          [
+            "1/3",
+            "üçte bir"
+          ],
+          [
+            "2/8",
+            "sekizde iki"
+          ],
+          [
+            "3/4",
+            "dörtte üç"
+          ],
+          [
+            "1/2",
+            "yarım / ikide bir"
+          ],
+          [
+            "1/4",
+            "çeyrek / dörtte bir"
+          ],
+          [
+            "2½",
+            "iki buçuk"
+          ],
+          [
+            "50 %",
+            "yüzde elli"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Yarım ekmek istiyorum.",
+          "translation": "Я хочу полбуханки хлеба."
+        },
+        {
+          "tr": "Ders iki buçuk saat sürüyor.",
+          "translation": "Занятие длится два с половиной часа."
+        }
+      ]
+    },
+    {
+      "title": "Разделительные числительные",
+      "explanation": "Разделительные числительные означают «по столько-то». После согласного добавляется -Ar, после гласного — -şAr. Повторение передаёт значение «группами по», «по одному».",
+      "pattern": "number + (ş)Ar",
+      "table": {
+        "headers": [
+          "Число",
+          "Разделительное"
+        ],
+        "rows": [
+          [
+            "1",
+            "birer"
+          ],
+          [
+            "2",
+            "ikişer"
+          ],
+          [
+            "3",
+            "üçer"
+          ],
+          [
+            "4",
+            "dörder"
+          ],
+          [
+            "6",
+            "altışar"
+          ],
+          [
+            "10",
+            "onar"
+          ],
+          [
+            "100",
+            "yüzer"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Teker teker konuşun.",
+          "translation": "Говорите по одному."
+        },
+        {
+          "tr": "Onar kişilik gruplar yapın.",
+          "translation": "Образуйте группы по десять человек."
+        },
+        {
+          "tr": "Çocuklara ikişer elma verdim.",
+          "translation": "Я дал детям по два яблока."
+        }
+      ]
+    },
+    {
+      "title": "bir как неопределённый артикль",
+      "explanation": "Bir может означать «какой-то, некий» при первом упоминании предмета. При прилагательном артикль обычно стоит между ним и существительным; bir перед прилагательным скорее воспринимается как числительное «один».",
+      "pattern": "adjective + bir + noun",
+      "table": null,
+      "examples": [
+        {
+          "tr": "güzel bir kız",
+          "translation": "(какая-то) красивая девушка"
+        },
+        {
+          "tr": "bir güzel kız",
+          "translation": "одна красивая девушка"
+        },
+        {
+          "tr": "Bir masaya oturdum.",
+          "translation": "Я сел за (какой-то) стол."
+        }
+      ]
+    }
+  ],
+  "exceptions": [
+    "У dört t переходит в d перед гласным: dördüncü, dörder.",
+    "Teker употребляется главным образом в удвоенной форме teker teker («по одному»)."
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "iki elmalar",
+      "correct": "iki elma",
+      "explanation": "После числа нет множественного числа."
+    },
+    {
+      "wrong": "bir yüz, bir bin",
+      "correct": "yüz, bin",
+      "explanation": "Перед yüz и bin слово bir не ставится."
+    },
+    {
+      "wrong": "bir yarım saat",
+      "correct": "yarım saat",
+      "explanation": "Для «полчаса» bir не нужно."
+    },
+    {
+      "wrong": "iki yarım saat (в значении «два с половиной часа»)",
+      "correct": "iki buçuk saat",
+      "explanation": "После целого числа используется buçuk."
+    }
+  ]
+}

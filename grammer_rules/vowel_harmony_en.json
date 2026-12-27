@@ -1,0 +1,217 @@
+{
+  "topic_id": "vowel_harmony",
+  "language": "en",
+  "topic_name": "Vowel harmony",
+  "topic_name_tr": "Ünlü uyumu",
+  "level": "A1",
+  "lessons": [
+    2
+  ],
+  "source_urls": [
+    "https://lingust.ru/türkçe/türkçe-dersleri/ders2"
+  ],
+  "description": "Vowel harmony means that the vowel of a suffix adapts to the last vowel of the word it is attached to. It governs almost every Turkish suffix.",
+  "rules": [
+    {
+      "title": "Classifying the vowels",
+      "explanation": "Each of the 8 vowels has three features: back or front (position of the tongue), unrounded or rounded (shape of the lips), open or close (how wide the mouth is).",
+      "pattern": null,
+      "table": {
+        "headers": [
+          "",
+          "Unrounded, open",
+          "Unrounded, close",
+          "Rounded, open",
+          "Rounded, close"
+        ],
+        "rows": [
+          [
+            "Back",
+            "a",
+            "ı",
+            "o",
+            "u"
+          ],
+          [
+            "Front",
+            "e",
+            "i",
+            "ö",
+            "ü"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "kapı",
+          "translation": "door (back vowels)"
+        },
+        {
+          "tr": "deniz",
+          "translation": "sea (front vowels)"
+        }
+      ]
+    },
+    {
+      "title": "Two-way harmony: a / e",
+      "explanation": "Suffixes with an open vowel have two variants. After a, ı, o, u use a; after e, i, ö, ü use e. Plural -lar/-ler, locative -da/-de and negative -ma/-me work this way.",
+      "pattern": "a, ı, o, u → a; e, i, ö, ü → e",
+      "table": {
+        "headers": [
+          "Last vowel",
+          "Suffix vowel",
+          "Example"
+        ],
+        "rows": [
+          [
+            "a, ı, o, u",
+            "a",
+            "okul → okullar"
+          ],
+          [
+            "e, i, ö, ü",
+            "e",
+            "gözlük → gözlükler"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "masalar",
+          "translation": "tables"
+        },
+        {
+          "tr": "şehirler",
+          "translation": "cities"
+        },
+        {
+          "tr": "doktorda",
+          "translation": "at the doctor's"
+        },
+        {
+          "tr": "köyde",
+          "translation": "in the village"
+        }
+      ]
+    },
+    {
+      "title": "Four-way harmony: ı / i / u / ü",
+      "explanation": "Suffixes with a close vowel have four variants, decided by both backness and rounding. The question particle mı, the possessive and the 'to be' endings work this way.",
+      "pattern": "a, ı → ı; e, i → i; o, u → u; ö, ü → ü",
+      "table": {
+        "headers": [
+          "Last vowel",
+          "Suffix vowel",
+          "Example"
+        ],
+        "rows": [
+          [
+            "a, ı",
+            "ı",
+            "masa mı?"
+          ],
+          [
+            "e, i",
+            "i",
+            "defter mi?"
+          ],
+          [
+            "o, u",
+            "u",
+            "doktor mu?"
+          ],
+          [
+            "ö, ü",
+            "ü",
+            "söz mü?"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Bu, atkı mı?",
+          "translation": "Is this a scarf?"
+        },
+        {
+          "tr": "Bu, öğrenci mi?",
+          "translation": "Is this a student?"
+        },
+        {
+          "tr": "Bu, oğul mu?",
+          "translation": "Is this a son?"
+        },
+        {
+          "tr": "Bu, müdür mü?",
+          "translation": "Is this a manager?"
+        }
+      ]
+    },
+    {
+      "title": "Only the last vowel counts, and harmony chains",
+      "explanation": "Look at the last vowel of the word as it is now. When several suffixes are added, each one agrees with the syllable directly before it.",
+      "pattern": null,
+      "table": null,
+      "examples": [
+        {
+          "tr": "ev-ler-im-de",
+          "translation": "in my houses"
+        },
+        {
+          "tr": "okul-lar-ımız-dan",
+          "translation": "from our schools"
+        },
+        {
+          "tr": "otobüsler mi?",
+          "translation": "the buses? (mi agrees with -ler)"
+        }
+      ]
+    },
+    {
+      "title": "Harmony inside words",
+      "explanation": "Native Turkish roots usually keep either all back or all front vowels. Loanwords and compounds often break this, but their suffixes still follow the last vowel.",
+      "pattern": null,
+      "table": null,
+      "examples": [
+        {
+          "tr": "kitap → kitaplar",
+          "translation": "book → books (loanword)"
+        },
+        {
+          "tr": "televizyon → televizyonlar",
+          "translation": "television → televisions"
+        },
+        {
+          "tr": "anne → anneler",
+          "translation": "mother → mothers (native exception inside the root)"
+        }
+      ]
+    }
+  ],
+  "exceptions": [
+    "Some loanwords with back vowels take front-vowel suffixes: saat → saatler, harf → harfler, gol → goller, rol → rolü, hayal → hayali.",
+    "Some suffixes, or parts of them, never change: -yor, -ki (with a few forms such as -kü), -ken, -leyin.",
+    "A few native roots mix vowels: anne, elma, kardeş; after b, p, m, v the vowel u may follow a: tavuk, çamur."
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "okuller",
+      "correct": "okullar",
+      "explanation": "The last vowel u is back, so the suffix takes a."
+    },
+    {
+      "wrong": "doktor mı?",
+      "correct": "doktor mu?",
+      "explanation": "After o or u the close vowel is u."
+    },
+    {
+      "wrong": "köylar",
+      "correct": "köyler",
+      "explanation": "Ö is a front vowel."
+    },
+    {
+      "wrong": "saatlar",
+      "correct": "saatler",
+      "explanation": "This loanword takes front-vowel suffixes."
+    }
+  ]
+}

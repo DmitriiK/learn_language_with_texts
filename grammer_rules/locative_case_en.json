@@ -1,0 +1,253 @@
+{
+  "topic_id": "locative_case",
+  "language": "en",
+  "topic_name": "Locative case",
+  "topic_name_tr": "Bulunma hâli (-de hâli)",
+  "level": "A1",
+  "lessons": [
+    4
+  ],
+  "source_urls": [
+    "https://lingust.ru/türkçe/türkçe-dersleri/ders4"
+  ],
+  "description": "The locative shows where something is (in, on, at), who has something, and when something happens. Its suffix is -da / -de / -ta / -te.",
+  "rules": [
+    {
+      "title": "Formation",
+      "explanation": "The vowel follows the a/e harmony; d becomes t after ç, f, h, k, p, s, ş, t. It answers Nerede? (where?) and Kimde? (with whom?).",
+      "pattern": "noun + dA / tA",
+      "table": {
+        "headers": [
+          "Last vowel",
+          "After voiced consonant or vowel",
+          "After voiceless consonant"
+        ],
+        "rows": [
+          [
+            "a, ı, o, u",
+            "-da: okulda, odada",
+            "-ta: mutfakta, ağaçta"
+          ],
+          [
+            "e, i, ö, ü",
+            "-de: evde, müzede",
+            "-te: sepette, gökte"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Kitap masada.",
+          "translation": "The book is on the table."
+        },
+        {
+          "tr": "Kuş ağaçta.",
+          "translation": "The bird is in the tree."
+        },
+        {
+          "tr": "Çocuklar parkta.",
+          "translation": "The children are in the park."
+        }
+      ]
+    },
+    {
+      "title": "Possessor: who has it",
+      "explanation": "Applied to a person or pronoun, the locative means 'on / with someone'.",
+      "pattern": "bende, sende, onda, bizde, sizde, onlarda",
+      "table": {
+        "headers": [
+          "Pronoun",
+          "Locative"
+        ],
+        "rows": [
+          [
+            "ben",
+            "bende"
+          ],
+          [
+            "sen",
+            "sende"
+          ],
+          [
+            "o",
+            "onda"
+          ],
+          [
+            "biz",
+            "bizde"
+          ],
+          [
+            "siz",
+            "sizde"
+          ],
+          [
+            "onlar",
+            "onlarda"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Kimde kalem var?",
+          "translation": "Who has a pen?"
+        },
+        {
+          "tr": "Bende kalem var.",
+          "translation": "I have a pen."
+        }
+      ]
+    },
+    {
+      "title": "Saying where you are",
+      "explanation": "For the first and second person add the personal endings after the locative.",
+      "pattern": "noun + dA + (y)Im / sIn / (y)Iz / sInIz",
+      "table": {
+        "headers": [
+          "Person",
+          "Statement",
+          "Question"
+        ],
+        "rows": [
+          [
+            "ben",
+            "evdeyim",
+            "evde miyim?"
+          ],
+          [
+            "sen",
+            "evdesin",
+            "evde misin?"
+          ],
+          [
+            "o",
+            "evde",
+            "evde mi?"
+          ],
+          [
+            "biz",
+            "evdeyiz",
+            "evde miyiz?"
+          ],
+          [
+            "siz",
+            "evdesiniz",
+            "evde misiniz?"
+          ],
+          [
+            "onlar",
+            "evdeler",
+            "evdeler mi?"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Sen neredesin? Mutfaktayım.",
+          "translation": "Where are you? I am in the kitchen."
+        },
+        {
+          "tr": "Siz fabrikada mısınız? Evet, fabrikadayız.",
+          "translation": "Are you at the factory? Yes, we are."
+        }
+      ]
+    },
+    {
+      "title": "Proper names",
+      "explanation": "Separate the suffix with an apostrophe.",
+      "pattern": "Name’ + dA / tA",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Ayşe İstanbul’da.",
+          "translation": "Ayşe is in Istanbul."
+        },
+        {
+          "tr": "Ahmet Amerika’da, Zeynep Sinop’ta.",
+          "translation": "Ahmet is in America, Zeynep is in Sinop."
+        }
+      ]
+    },
+    {
+      "title": "After the 3rd person possessive: extra n",
+      "explanation": "A 3rd person possessive ending (and the pronouns bu, şu, o) takes n before the locative.",
+      "pattern": "noun + (s)I + n + dA",
+      "table": {
+        "headers": [
+          "Phrase",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "evinde",
+            "in his/her house"
+          ],
+          [
+            "odasında",
+            "in his/her room"
+          ],
+          [
+            "otobüs durağında",
+            "at the bus stop"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Kalem çantasında.",
+          "translation": "The pen is in his/her bag."
+        },
+        {
+          "tr": "Ali yatak odasında.",
+          "translation": "Ali is in the bedroom."
+        }
+      ]
+    },
+    {
+      "title": "Time and age",
+      "explanation": "The locative is used with clock times, months, years, centuries and ages.",
+      "pattern": "time word + dA",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Ders saat dokuzda.",
+          "translation": "The lesson is at nine o'clock."
+        },
+        {
+          "tr": "Ocakta tatil var.",
+          "translation": "There is a holiday in January."
+        },
+        {
+          "tr": "On üç yaşındayım.",
+          "translation": "I am thirteen years old."
+        }
+      ]
+    }
+  ],
+  "exceptions": [
+    "Days of the week take no locative: Pazartesi (günü) geliyorum.",
+    "The locative answers 'where at', not 'where to'; motion towards a place needs the dative: okula gidiyorum.",
+    "The particle de meaning 'also' is written separately (ben de); the case suffix is attached (bende)."
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "sınıfda",
+      "correct": "sınıfta",
+      "explanation": "After a voiceless consonant use -ta."
+    },
+    {
+      "wrong": "evide (in his house)",
+      "correct": "evinde",
+      "explanation": "An n is needed after the 3rd person possessive."
+    },
+    {
+      "wrong": "Okulda gidiyorum.",
+      "correct": "Okula gidiyorum.",
+      "explanation": "Direction uses the dative."
+    },
+    {
+      "wrong": "Pazartesida",
+      "correct": "Pazartesi günü",
+      "explanation": "Weekdays do not take the locative."
+    }
+  ]
+}

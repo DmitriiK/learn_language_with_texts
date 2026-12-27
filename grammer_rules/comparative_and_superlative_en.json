@@ -1,0 +1,178 @@
+{
+  "topic_id": "comparative_and_superlative",
+  "language": "en",
+  "topic_name": "Comparative and superlative",
+  "topic_name_tr": "Karşılaştırma ve üstünlük (daha, en)",
+  "level": "A2",
+  "lessons": [
+    8
+  ],
+  "source_urls": [
+    "https://lingust.ru/türkçe/türkçe-dersleri/ders8"
+  ],
+  "description": "Turkish adjectives and adverbs do not change their form: comparison uses the ablative with daha (more) or az (less), the superlative uses en (most), equality uses kadar.",
+  "rules": [
+    {
+      "title": "Comparative: -DAn (daha) adjective",
+      "explanation": "The standard of comparison takes the ablative. daha is optional when the ablative is present and does not add the meaning 'even'.",
+      "pattern": "A + B-DAn + (daha) + adjective",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Uçak trenden hızlıdır.",
+          "translation": "A plane is faster than a train."
+        },
+        {
+          "tr": "Uçak trenden daha hızlıdır.",
+          "translation": "A plane is faster than a train."
+        },
+        {
+          "tr": "Ben senden on beş santim daha uzunum.",
+          "translation": "I am fifteen centimetres taller than you."
+        }
+      ]
+    },
+    {
+      "title": "daha without a standard of comparison",
+      "explanation": "If the thing compared with is not named, daha is required.",
+      "pattern": "daha + adjective / adverb",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Uçak daha hızlı.",
+          "translation": "A plane is faster."
+        },
+        {
+          "tr": "Daha yavaş konuşun, lütfen.",
+          "translation": "Speak more slowly, please."
+        }
+      ]
+    },
+    {
+      "title": "Strengthening: çok daha",
+      "explanation": "çok daha = much more. 'daha da' or 'daha bile' mean 'even more'.",
+      "pattern": "-DAn çok daha + adjective",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Uçak trenden çok daha hızlıdır.",
+          "translation": "A plane is much faster than a train."
+        },
+        {
+          "tr": "Bugün hava daha da soğuk.",
+          "translation": "Today the weather is even colder."
+        }
+      ]
+    },
+    {
+      "title": "Lesser degree: (daha) az",
+      "explanation": "az or daha az before the adjective means 'less'.",
+      "pattern": "-DAn (daha) az + adjective",
+      "table": null,
+      "examples": [
+        {
+          "tr": "O senden daha az çalışkandır.",
+          "translation": "He/she is less hard-working than you."
+        },
+        {
+          "tr": "Bu araba daha az benzin yakıyor.",
+          "translation": "This car uses less petrol."
+        }
+      ]
+    },
+    {
+      "title": "More of something: daha çok / daha fazla",
+      "explanation": "With verbs and nouns use daha çok or daha fazla.",
+      "pattern": "daha çok / daha fazla + noun / verb",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Daha çok çalışmalısın.",
+          "translation": "You should work more."
+        },
+        {
+          "tr": "Çayı kahveden daha çok severim.",
+          "translation": "I like tea more than coffee."
+        }
+      ]
+    },
+    {
+      "title": "Superlative: en",
+      "explanation": "en comes before the adjective or adverb. The group is usually in the locative or genitive.",
+      "pattern": "(group-dA) en + adjective",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Bu en iyi ev.",
+          "translation": "This is the best house."
+        },
+        {
+          "tr": "En kalabalık şehir hangisi?",
+          "translation": "Which is the most crowded city?"
+        },
+        {
+          "tr": "Türkçeyi en iyi o biliyor.",
+          "translation": "He/she knows Turkish best."
+        },
+        {
+          "tr": "Ahmet sınıfta en çalışkan öğrencidir.",
+          "translation": "Ahmet is the most hard-working pupil in the class."
+        }
+      ]
+    },
+    {
+      "title": "'One of the most', 'most of all'",
+      "explanation": "Useful patterns with en.",
+      "pattern": "en + adjective + noun-lArdAn biri; en çok / en az",
+      "table": null,
+      "examples": [
+        {
+          "tr": "İstanbul en güzel şehirlerden biri.",
+          "translation": "Istanbul is one of the most beautiful cities."
+        },
+        {
+          "tr": "En çok hangi mevsimi seviyorsunuz?",
+          "translation": "Which season do you like most?"
+        }
+      ]
+    },
+    {
+      "title": "Equality: kadar, gibi",
+      "explanation": "kadar = 'as ... as', gibi = 'like'. Pronouns take the genitive before them. The negative is 'kadar ... değil'.",
+      "pattern": "B kadar + adjective",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Ali benim kadar uzun.",
+          "translation": "Ali is as tall as me."
+        },
+        {
+          "tr": "Tren uçak kadar hızlı değil.",
+          "translation": "A train is not as fast as a plane."
+        }
+      ]
+    }
+  ],
+  "exceptions": [
+    "daha also means 'still, yet' (daha gelmedi) and 'another, more' (bir daha, bir çay daha).",
+    "Some adjectives have intensive forms instead of a degree word: bembeyaz, kıpkırmızı, masmavi.",
+    "yaşlı is used for people's age, eski for things."
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "Uçak daha tren hızlı.",
+      "correct": "Uçak trenden daha hızlı.",
+      "explanation": "The standard of comparison needs the ablative and comes before daha."
+    },
+    {
+      "wrong": "en daha güzel",
+      "correct": "en güzel",
+      "explanation": "Do not combine en and daha."
+    },
+    {
+      "wrong": "Sen kadar uzun.",
+      "correct": "Senin kadar uzun.",
+      "explanation": "Pronouns take the genitive before kadar."
+    }
+  ]
+}

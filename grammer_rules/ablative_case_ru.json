@@ -1,0 +1,207 @@
+{
+  "topic_id": "ablative_case",
+  "language": "ru",
+  "topic_name": "Исходный падеж (откуда? от кого?)",
+  "topic_name_tr": "Ayrılma durumu (-den hali)",
+  "level": "A1",
+  "lessons": [
+    7
+  ],
+  "source_urls": [
+    "https://lingust.ru/türkçe/türkçe-dersleri/ders7"
+  ],
+  "description": "Исходный падеж -dan обозначает исходный пункт, источник, причину, материал и предмет сравнения. Вопросы: Nereden? (откуда?), Kimden? (от кого?), Neden? (от чего? почему?).",
+  "rules": [
+    {
+      "title": "Варианты аффикса",
+      "explanation": "-dan/-den после гласных и звонких согласных; -tan/-ten после глухих (f, s, t, k, ç, ş, h, p).",
+      "pattern": "noun + dan/den/tan/ten",
+      "table": {
+        "headers": [
+          "Последний гласный",
+          "Гласный или звонкий согласный",
+          "Глухой согласный"
+        ],
+        "rows": [
+          [
+            "a, ı, o, u",
+            "-dan: okuldan, masadan",
+            "-tan: sokaktan, uçaktan"
+          ],
+          [
+            "e, i, ö, ü",
+            "-den: evden, köyden",
+            "-ten: işten, piknikten"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Nereden geliyorsun?",
+          "translation": "Откуда ты идёшь?"
+        },
+        {
+          "tr": "Piknikten dönüyorum.",
+          "translation": "Я возвращаюсь с пикника."
+        },
+        {
+          "tr": "O okuldan çıktı.",
+          "translation": "Он вышел из школы."
+        }
+      ]
+    },
+    {
+      "title": "Источник",
+      "explanation": "От кого что-то получают, просят или ожидают.",
+      "pattern": "Kimden? + DAn",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Zehra'dan mektup aldım.",
+          "translation": "Я получил письмо от Зехры."
+        },
+        {
+          "tr": "Benden para isteme.",
+          "translation": "Не проси у меня денег."
+        }
+      ]
+    },
+    {
+      "title": "Причина, страх, симпатия и неприязнь",
+      "explanation": "Глаголы korkmak, hoşlanmak, nefret etmek, bıkmak требуют исходного падежа. Он также называет причину.",
+      "pattern": "noun + DAn + verb",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Köpekten korkuyorum.",
+          "translation": "Я боюсь собаки (собак)."
+        },
+        {
+          "tr": "Sarımsaktan nefret ediyorum.",
+          "translation": "Я ненавижу чеснок."
+        },
+        {
+          "tr": "Soğuktan titriyorum.",
+          "translation": "Я дрожу от холода."
+        }
+      ]
+    },
+    {
+      "title": "Через, часть от целого, материал",
+      "explanation": "Исходный падеж указывает также путь через что-то, часть от целого и материал.",
+      "pattern": "noun + DAn",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Pencereden bakıyor.",
+          "translation": "Он смотрит из окна."
+        },
+        {
+          "tr": "Bu pastadan ye.",
+          "translation": "Попробуй этого торта."
+        },
+        {
+          "tr": "yünden bir kazak",
+          "translation": "свитер из шерсти"
+        }
+      ]
+    },
+    {
+      "title": "С sonra, önce, beri и в сравнениях",
+      "explanation": "Послелоги sonra, önce, beri, başka, dolayı требуют исходного падежа. Его же получает то, с чем сравнивают.",
+      "pattern": "noun + DAn + sonra / önce / beri / daha",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Yemekten sonra uyudum.",
+          "translation": "После еды я поспал."
+        },
+        {
+          "tr": "Uçak trenden daha hızlı.",
+          "translation": "Самолёт быстрее поезда."
+        }
+      ]
+    },
+    {
+      "title": "Местоимения и формы принадлежности",
+      "explanation": "После аффикса принадлежности 3-го лица (а также у o, bu, şu) появляется -n-: -ndan/-nden.",
+      "pattern": null,
+      "table": {
+        "headers": [
+          "Местоимение",
+          "Форма"
+        ],
+        "rows": [
+          [
+            "ben",
+            "benden"
+          ],
+          [
+            "sen",
+            "senden"
+          ],
+          [
+            "o",
+            "ondan"
+          ],
+          [
+            "biz",
+            "bizden"
+          ],
+          [
+            "siz",
+            "sizden"
+          ],
+          [
+            "onlar",
+            "onlardan"
+          ],
+          [
+            "bu",
+            "bundan"
+          ],
+          [
+            "şu",
+            "şundan"
+          ],
+          [
+            "kim",
+            "kimden"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Senden bir şey rica edebilir miyim?",
+          "translation": "Могу я тебя кое о чём попросить?"
+        },
+        {
+          "tr": "Onların yeni evinden çok hoşlandım.",
+          "translation": "Мне очень понравился их новый дом."
+        }
+      ]
+    }
+  ],
+  "exceptions": [
+    "Конечные p, ç, t, k основы здесь не озвончаются, так как аффикс начинается с согласного: kitaptan, ağaçtan.",
+    "Есть застывшие выражения: birden (вдруг), yeniden (снова), sonradan (потом), toptan (оптом).",
+    "Neden? — обычное слово «почему?»."
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "Sokakdan",
+      "correct": "Sokaktan",
+      "explanation": "После глухого согласного пишется -tan/-ten."
+    },
+    {
+      "wrong": "Köpeği korkuyorum.",
+      "correct": "Köpekten korkuyorum.",
+      "explanation": "korkmak требует исходного падежа."
+    },
+    {
+      "wrong": "Annesiden",
+      "correct": "Annesinden",
+      "explanation": "После аффикса 3-го лица нужна -n-."
+    }
+  ]
+}

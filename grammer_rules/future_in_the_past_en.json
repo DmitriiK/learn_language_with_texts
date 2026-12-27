@@ -1,0 +1,234 @@
+{
+  "topic_id": "future_in_the_past",
+  "language": "en",
+  "topic_name": "Future in the past: -(y)acaktı",
+  "topic_name_tr": "Gelecek zamanın hikâyesi (-ecekti)",
+  "level": "B1",
+  "lessons": [
+    20
+  ],
+  "source_urls": [
+    "https://lingust.ru/türkçe/türkçe-dersleri/ders20"
+  ],
+  "description": "This form combines the future -(y)acak with the past -tı: what was going to happen. Very often it did not happen (was going to, was supposed to, would have).",
+  "rules": [
+    {
+      "title": "Formation",
+      "explanation": "Add -(y)acak / -(y)ecek, then -tı / -ti (t after k), then the past endings. Unlike in the plain future, k stays k here because a consonant follows.",
+      "pattern": "verb stem + (y)acak/(y)ecek + tı/ti + personal suffix",
+      "table": {
+        "headers": [
+          "Person",
+          "Positive",
+          "Negative",
+          "Question"
+        ],
+        "rows": [
+          [
+            "ben",
+            "yapacaktım",
+            "yapmayacaktım",
+            "yapacak mıydım?"
+          ],
+          [
+            "sen",
+            "yapacaktın",
+            "yapmayacaktın",
+            "yapacak mıydın?"
+          ],
+          [
+            "o",
+            "yapacaktı",
+            "yapmayacaktı",
+            "yapacak mıydı?"
+          ],
+          [
+            "biz",
+            "yapacaktık",
+            "yapmayacaktık",
+            "yapacak mıydık?"
+          ],
+          [
+            "siz",
+            "yapacaktınız",
+            "yapmayacaktınız",
+            "yapacak mıydınız?"
+          ],
+          [
+            "onlar",
+            "yapacaklardı",
+            "yapmayacaklardı",
+            "yapacaklar mıydı?"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Bunu yarın yapacaktım.",
+          "translation": "I was going to do this tomorrow."
+        },
+        {
+          "tr": "Hafta sonu İzmir'e gidecek miydiniz?",
+          "translation": "Were you going to go to İzmir at the weekend?"
+        }
+      ]
+    },
+    {
+      "title": "Stem changes",
+      "explanation": "As in the future: y after a vowel, git-/et- soften, de-/ye- narrow. The negative is written -mayacak / -meyecek.",
+      "pattern": null,
+      "table": {
+        "headers": [
+          "Verb",
+          "Form"
+        ],
+        "rows": [
+          [
+            "başlamak",
+            "başlayacaktı"
+          ],
+          [
+            "gitmek",
+            "gidecekti"
+          ],
+          [
+            "etmek",
+            "edecekti"
+          ],
+          [
+            "yemek",
+            "yiyecekti"
+          ],
+          [
+            "demek",
+            "diyecekti"
+          ],
+          [
+            "gelmemek",
+            "gelmeyecekti"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "İpek o yıl okula başlayacaktı.",
+          "translation": "İpek was due to start school that year."
+        },
+        {
+          "tr": "Ben de tam onu diyecektim.",
+          "translation": "I was just about to say that."
+        }
+      ]
+    },
+    {
+      "title": "An unrealised intention",
+      "explanation": "The reason it failed usually follows with ama / fakat (but).",
+      "pattern": "verb-(y)acaktı ama ...",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Gazete okuyacaktım ama misafir geldi.",
+          "translation": "I was going to read the paper, but a guest arrived."
+        },
+        {
+          "tr": "Sigara içmeyecektim ama arkadaşım çok ısrar etti.",
+          "translation": "I wasn't going to smoke, but my friend insisted."
+        },
+        {
+          "tr": "Dün pikniğe gidecektik ama yağmur yağdı.",
+          "translation": "We were going to have a picnic yesterday, but it rained."
+        }
+      ]
+    },
+    {
+      "title": "About to: tam ... -(y)acaktım",
+      "explanation": "With tam the form means 'was just about to'.",
+      "pattern": "tam + verb-(y)acaktı",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Tam çıkacaktım, siz geldiniz.",
+          "translation": "I was just about to leave when you arrived."
+        },
+        {
+          "tr": "Tam seni arayacaktım.",
+          "translation": "I was just about to call you."
+        }
+      ]
+    },
+    {
+      "title": "Schedules and expectations",
+      "explanation": "It states what was planned or expected, whether or not the outcome is known.",
+      "pattern": null,
+      "table": null,
+      "examples": [
+        {
+          "tr": "Coğrafya sınavı cuma günü olacaktı.",
+          "translation": "The geography exam was supposed to be on Friday."
+        },
+        {
+          "tr": "Annemle babam ziyaretime geleceklerdi.",
+          "translation": "My parents were supposed to visit me."
+        }
+      ]
+    },
+    {
+      "title": "Reproach: you were supposed to",
+      "explanation": "In the 2nd person it often reminds someone of an obligation or promise they did not keep.",
+      "pattern": "verb-(y)acaktın",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Bana haber verecektin!",
+          "translation": "You were supposed to let me know!"
+        },
+        {
+          "tr": "Bir daha kavga etmeyecektiniz.",
+          "translation": "You were not going to quarrel again (you promised)."
+        }
+      ]
+    },
+    {
+      "title": "Unreal condition",
+      "explanation": "In the result clause of an unreal condition it means 'would have (been going to)'. It is close to -(I)rdı but stresses intention or imminence.",
+      "pattern": "verb-saydı, verb-(y)acaktı",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Bilseydim sana yardım edecektim.",
+          "translation": "If I had known, I would have helped you."
+        },
+        {
+          "tr": "Sen tutmasaydın düşecektim.",
+          "translation": "If you hadn't held me, I would have fallen."
+        }
+      ]
+    }
+  ],
+  "exceptions": [
+    "In the 3rd person plural both yapacaklardı and yapacaktılar occur; the first is more usual.",
+    "For reported intentions use -(y)acakmış (Gelecekmiş, I hear he was going to come / will come), not -(y)acaktı."
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "Ben gidecekdim.",
+      "correct": "Ben gidecektim.",
+      "explanation": "After k the past suffix is -ti."
+    },
+    {
+      "wrong": "Sen gidecek mıydın?",
+      "correct": "Sen gidecek miydin?",
+      "explanation": "After -ecek the particle is mi."
+    },
+    {
+      "wrong": "Okula gitecektim.",
+      "correct": "Okula gidecektim.",
+      "explanation": "git- becomes gid- before a vowel."
+    },
+    {
+      "wrong": "Seni arayacağdım.",
+      "correct": "Seni arayacaktım.",
+      "explanation": "k softens only before a vowel, not before -tım."
+    }
+  ]
+}

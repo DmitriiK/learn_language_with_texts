@@ -1,0 +1,271 @@
+{
+  "topic_id": "indefinite_pronouns_and_adjectives",
+  "language": "en",
+  "topic_name": "Indefinite pronouns and adjectives",
+  "topic_name_tr": "Belgisiz zamirler ve sıfatlar",
+  "level": "A2",
+  "lessons": [
+    18,
+    20
+  ],
+  "source_urls": [
+    "https://lingust.ru/türkçe/türkçe-dersleri/ders18",
+    "https://lingust.ru/türkçe/türkçe-dersleri/ders20"
+  ],
+  "description": "Words for some, all, every, a few, someone, nobody, most and many. Adjective forms stand before a noun; pronoun forms stand alone and usually carry a possessive suffix and can take case endings.",
+  "rules": [
+    {
+      "title": "bazı: some",
+      "explanation": "bazı stands before a noun, usually in the plural.",
+      "pattern": "bazı + noun(-lar)",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Bazı çiçekler çok güzel kokuyor.",
+          "translation": "Some flowers smell very nice."
+        },
+        {
+          "tr": "Babam bazı günler bana para veriyor.",
+          "translation": "Some days my father gives me money."
+        }
+      ]
+    },
+    {
+      "title": "bütün, tüm and her: all and every",
+      "explanation": "bütün / tüm + plural means 'all'; bütün + singular means 'the whole'. her ('every') always takes a singular noun.",
+      "pattern": "bütün/tüm + noun-lar | her + noun",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Bütün çiçekler güzeldir.",
+          "translation": "All flowers are beautiful."
+        },
+        {
+          "tr": "Bütün gün çalıştım.",
+          "translation": "I worked all day."
+        },
+        {
+          "tr": "Her öğrenci bir kitap aldı.",
+          "translation": "Every student took a book."
+        }
+      ]
+    },
+    {
+      "title": "birkaç and biraz: a few, a little",
+      "explanation": "birkaç counts things and takes a singular noun. biraz means 'a little' and is used with uncountable nouns or as an adverb.",
+      "pattern": "birkaç + singular noun | biraz + noun/verb",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Sizinle birkaç dakika konuşabilir miyim?",
+          "translation": "May I talk to you for a few minutes?"
+        },
+        {
+          "tr": "Beni biraz bekler misin?",
+          "translation": "Will you wait for me a little?"
+        },
+        {
+          "tr": "Biraz su lütfen.",
+          "translation": "A little water, please."
+        }
+      ]
+    },
+    {
+      "title": "biri / birisi and bir şey: someone, something",
+      "explanation": "biri or birisi means 'someone' or 'one of'; it declines: birini, birine, birinden. bir şey means 'something'.",
+      "pattern": "biri(si) + case | bir şey",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Dün okulda biri sizi arıyordu.",
+          "translation": "Someone was looking for you at school yesterday."
+        },
+        {
+          "tr": "Pazarda birini gördüm, sana çok benziyordu.",
+          "translation": "I saw someone at the market who looked very like you."
+        },
+        {
+          "tr": "Sana bir şey soracağım.",
+          "translation": "I want to ask you something."
+        }
+      ]
+    },
+    {
+      "title": "kimse, hiç kimse, hiçbir: nobody, nothing",
+      "explanation": "These require a negative verb or değil/yok. kimse can take case endings; hiçbir takes a singular noun.",
+      "pattern": "(hiç) kimse / hiçbir şey + negative verb",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Neden hiç kimse benimle oynamıyor?",
+          "translation": "Why won't anyone play with me?"
+        },
+        {
+          "tr": "Hiç kimseye yalan söylememelisin.",
+          "translation": "You mustn't lie to anyone."
+        },
+        {
+          "tr": "Hiçbir şey anlamadım.",
+          "translation": "I didn't understand anything."
+        }
+      ]
+    },
+    {
+      "title": "herkes: everyone",
+      "explanation": "herkes means 'everyone', is used without a noun, takes a verb in the singular and declines: herkesi, herkese, herkesten.",
+      "pattern": "herkes + singular verb",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Herkes kapısının önünü temizlerse şehir tertemiz olur.",
+          "translation": "If everyone cleans in front of their own door, the city will be spotless."
+        },
+        {
+          "tr": "Sınıftaki herkesi davet ettim.",
+          "translation": "I invited everyone in the class."
+        },
+        {
+          "tr": "Herkese söyledin mi?",
+          "translation": "Did you tell everyone?"
+        }
+      ]
+    },
+    {
+      "title": "hepsi, hepimiz, hepiniz: all of them / us / you",
+      "explanation": "hep- takes possessive suffixes. With a noun, put the noun in the genitive plural first: çocukların hepsi (all the children).",
+      "pattern": "noun-ların + hepsi",
+      "table": {
+        "headers": [
+          "Person",
+          "Form"
+        ],
+        "rows": [
+          [
+            "biz",
+            "hepimiz"
+          ],
+          [
+            "siz",
+            "hepiniz"
+          ],
+          [
+            "onlar",
+            "hepsi"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Hepimiz size yardım etmek istiyoruz.",
+          "translation": "We all want to help you."
+        },
+        {
+          "tr": "Çocukların hepsi sevgiye muhtaç.",
+          "translation": "All children need love."
+        },
+        {
+          "tr": "Hepsi babasına benziyor.",
+          "translation": "They all look like their father."
+        }
+      ]
+    },
+    {
+      "title": "birkaçı, bazısı, bazıları: a few of, some of",
+      "explanation": "Used without a noun, or after a genitive plural. Forms like bazımız, bazınız mean 'some of us / you'.",
+      "pattern": "noun-ların + birkaçı/bazıları",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Bu kitaplar çok ağır. Birkaçını bana verebilirsin.",
+          "translation": "These books are very heavy. You can give me a few of them."
+        },
+        {
+          "tr": "Milletvekillerinin birkaçı salondan çıktı.",
+          "translation": "A few of the deputies left the hall."
+        },
+        {
+          "tr": "Arabaların bazıları benzinle, bazıları mazotla çalışır.",
+          "translation": "Some cars run on petrol, some on diesel."
+        }
+      ]
+    },
+    {
+      "title": "birazı, her biri, çoğu, birçoğu",
+      "explanation": "birazı: some of (an amount); her biri: each one of; çoğu: most; birçoğu: many of.",
+      "pattern": "noun-(n)ın + birazı | noun-ların + her biri/çoğu/birçoğu",
+      "table": {
+        "headers": [
+          "Pronoun",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "birazı",
+            "some of it"
+          ],
+          [
+            "her biri",
+            "each of them"
+          ],
+          [
+            "çoğu",
+            "most"
+          ],
+          [
+            "birçoğu",
+            "many of them"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Kedi sütün birazını içti.",
+          "translation": "The cat drank some of the milk."
+        },
+        {
+          "tr": "Sınav kâğıtlarının her birini dikkatle inceledim.",
+          "translation": "I checked each of the exam papers carefully."
+        },
+        {
+          "tr": "Şarkıların çoğu aşk hakkındadır.",
+          "translation": "Most songs are about love."
+        },
+        {
+          "tr": "Bebeklerin birçoğu bir yaşında yürür.",
+          "translation": "Many babies walk at one year old."
+        }
+      ]
+    }
+  ],
+  "exceptions": [
+    "çoğu can also stand directly before a noun without the genitive: çoğu insan (most people).",
+    "Before a possessive ending the genitive noun may be replaced by the ablative: kitaplardan birkaçı."
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "birkaç kitaplar",
+      "correct": "birkaç kitap",
+      "explanation": "birkaç takes a singular noun."
+    },
+    {
+      "wrong": "her öğrenciler",
+      "correct": "her öğrenci",
+      "explanation": "her takes a singular noun."
+    },
+    {
+      "wrong": "Hiç kimse geldi.",
+      "correct": "Hiç kimse gelmedi.",
+      "explanation": "hiç kimse needs a negative verb."
+    },
+    {
+      "wrong": "hepsi öğrenciler",
+      "correct": "öğrencilerin hepsi",
+      "explanation": "hepsi follows a genitive noun; before a noun use bütün."
+    },
+    {
+      "wrong": "Herkesler geldi.",
+      "correct": "Herkes geldi.",
+      "explanation": "herkes is already collective and takes no plural."
+    }
+  ]
+}

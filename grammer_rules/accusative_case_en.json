@@ -1,0 +1,261 @@
+{
+  "topic_id": "accusative_case",
+  "language": "en",
+  "topic_name": "Accusative case (definite direct object)",
+  "topic_name_tr": "Belirtme durumu (-i hali)",
+  "level": "A1",
+  "lessons": [
+    7
+  ],
+  "source_urls": [
+    "https://lingust.ru/türkçe/türkçe-dersleri/ders7"
+  ],
+  "description": "The accusative -(y)I marks a definite or specific direct object. A non-specific direct object stays unmarked, in the dictionary form. Questions: Kimi? Neyi?",
+  "rules": [
+    {
+      "title": "Forms of the suffix",
+      "explanation": "Four-way harmony. After a vowel the buffer -y- is added.",
+      "pattern": "noun + (y)ı/i/u/ü",
+      "table": {
+        "headers": [
+          "Last vowel",
+          "After consonant",
+          "After vowel"
+        ],
+        "rows": [
+          [
+            "a, ı",
+            "kitabı, kızı",
+            "masayı, kapıyı"
+          ],
+          [
+            "e, i",
+            "evi, defteri",
+            "pencereyi, kediyi"
+          ],
+          [
+            "o, u",
+            "okulu, topu",
+            "kutuyu, radyoyu"
+          ],
+          [
+            "ö, ü",
+            "gülü, gözü",
+            "ütüyü, köprüyü"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Pencereyi aç.",
+          "translation": "Open the window."
+        },
+        {
+          "tr": "Tahtayı sil.",
+          "translation": "Wipe the board."
+        }
+      ]
+    },
+    {
+      "title": "Unmarked (indefinite) direct object",
+      "explanation": "When the object is not a particular one — 'a book', 'books', 'tea' in general — it takes no case suffix and stands right before the verb. 'bir' marks a single unspecified item.",
+      "pattern": "(bir) + noun + verb",
+      "table": null,
+      "examples": [
+        {
+          "tr": "O bir kitap okuyor.",
+          "translation": "He/she is reading a book."
+        },
+        {
+          "tr": "Her sabah çay içerim.",
+          "translation": "I drink tea every morning."
+        },
+        {
+          "tr": "Gazete okuyorum.",
+          "translation": "I am reading a newspaper / newspapers."
+        }
+      ]
+    },
+    {
+      "title": "When the accusative is required",
+      "explanation": "Use -(y)I when the direct object is: a proper name; a noun with a possessive suffix or a genitive owner; a pronoun; a noun with bu, şu, o; or a thing already known from context.",
+      "pattern": "object + (y)I + verb",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Dün Ahmet'i gördüm.",
+          "translation": "I saw Ahmet yesterday."
+        },
+        {
+          "tr": "İstanbul'u çok seviyorum.",
+          "translation": "I love Istanbul very much."
+        },
+        {
+          "tr": "Şu kitabı istiyorum.",
+          "translation": "I want that book."
+        },
+        {
+          "tr": "Onu bekliyorum.",
+          "translation": "I am waiting for him/her."
+        }
+      ]
+    },
+    {
+      "title": "Pronouns",
+      "explanation": "Note the -n- in the forms of o, bu, şu.",
+      "pattern": null,
+      "table": {
+        "headers": [
+          "Pronoun",
+          "Form"
+        ],
+        "rows": [
+          [
+            "ben",
+            "beni"
+          ],
+          [
+            "sen",
+            "seni"
+          ],
+          [
+            "o",
+            "onu"
+          ],
+          [
+            "biz",
+            "bizi"
+          ],
+          [
+            "siz",
+            "sizi"
+          ],
+          [
+            "onlar",
+            "onları"
+          ],
+          [
+            "bu",
+            "bunu"
+          ],
+          [
+            "şu",
+            "şunu"
+          ],
+          [
+            "kim",
+            "kimi"
+          ],
+          [
+            "ne",
+            "neyi"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Beni hatırlıyor musun?",
+          "translation": "Do you remember me?"
+        },
+        {
+          "tr": "Ben sizi tanımıyorum.",
+          "translation": "I don't know you."
+        }
+      ]
+    },
+    {
+      "title": "After 3rd person possessive: -nI",
+      "explanation": "After -(s)I or -lArI the case suffix takes a buffer -n-, not -y-. This also applies to izafets.",
+      "pattern": "noun-(s)I + n + I",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Arkadaşının evini gördüm.",
+          "translation": "I saw your friend's house."
+        },
+        {
+          "tr": "Yemek odasını temizliyorum.",
+          "translation": "I am cleaning the dining room."
+        },
+        {
+          "tr": "Arkadaşlarını gördüm.",
+          "translation": "I saw your friends (or: his/her friends)."
+        }
+      ]
+    },
+    {
+      "title": "Spelling changes before the suffix",
+      "explanation": "Final p, ç, t, k often become b, c, d, ğ (k becomes g after n). Some two-syllable words lose a vowel. In proper names the change is not written.",
+      "pattern": null,
+      "table": {
+        "headers": [
+          "Word",
+          "Form"
+        ],
+        "rows": [
+          [
+            "kitap",
+            "kitabı"
+          ],
+          [
+            "ağaç",
+            "ağacı"
+          ],
+          [
+            "renk",
+            "rengi"
+          ],
+          [
+            "ekmek",
+            "ekmeği"
+          ],
+          [
+            "burun",
+            "burnu"
+          ],
+          [
+            "şehir",
+            "şehri"
+          ],
+          [
+            "Ahmet",
+            "Ahmet'i"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Kitabı okudum.",
+          "translation": "I read the book."
+        },
+        {
+          "tr": "Bu rengi sevmiyorum.",
+          "translation": "I don't like this colour."
+        }
+      ]
+    }
+  ],
+  "exceptions": [
+    "Many one-syllable words and some loanwords do not soften: topu, saçı, atı, sepeti, hukuku.",
+    "Some loanwords take front-vowel suffixes despite a back vowel: saat - saati, hal - hali, rol - rolü.",
+    "su - suyu.",
+    "Verb government may differ from English or Russian: 'sevmek, beklemek, aramak' take the accusative, while 'yardım etmek' takes the dative and 'korkmak' the ablative."
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "Ali arıyorum.",
+      "correct": "Ali'yi arıyorum.",
+      "explanation": "A proper name as object needs the accusative and buffer -y-."
+    },
+    {
+      "wrong": "Bu kitap okuyorum.",
+      "correct": "Bu kitabı okuyorum.",
+      "explanation": "A noun with bu/şu/o is definite."
+    },
+    {
+      "wrong": "Arabasıyı yıkadı.",
+      "correct": "Arabasını yıkadı.",
+      "explanation": "After the 3rd person possessive use -n-."
+    }
+  ]
+}

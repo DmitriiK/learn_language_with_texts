@@ -118,3 +118,41 @@ src/
 ## Contact
 
 telegram: @dklmn
+
+## Book annotation pipeline
+
+Turns an Ilya Frank method book (markdown) into JSON: one file per paragraph per language.
+
+```bash
+python -m src.book_pipeline "data/input_texts/Ağlama gözlerim.md" --limit 8   # sample
+python -m src.book_pipeline "data/input_texts/Ağlama gözlerim.md"             # whole book
+```
+
+Needs `AZURE_LLM_ENDPOINT` and `AZURE_LLM_KEY` in `.env`; `AZURE_LLM_MODEL` sets the deployment
+(default `gpt-6.1-terra`). Answers are cached in `data/output/.cache`, so reruns only pay for what is missing.
+
+Output layout:
+
+```
+data/output/<book>/ru/index.json   # all paragraphs: number, section, counts, preview, file (null if not generated)
+data/output/<book>/ru/p0001.json   # {book, language, model, paragraph, sentences: [...]}
+data/output/<book>/ru/vocabulary.json
+data/output/<book>/en/...
+```
+
+`vocabulary.json` is a frequency list, most frequent lemma first. Each meaning of a lemma is its own
+entry: `{id, lemma, sense, pos, meaning, expression, count, lemma_count, occurrences}`, where each
+occurrence gives `paragraph`, `sentence_id`, `word_id` and `form`. Words in paragraph files point back
+with `vocab_id`. It covers the paragraphs generated so far, so sense numbers can change until the
+whole book is done.
+
+Fields of each sentence:
+
+| Field | Content |
+|---|---|
+| `text`, `words` | Turkish sentence; each word has offsets, `root`, `root_span` (offsets in `text`, for highlighting), `lemma`, `pos` |
+| `translation`, `translation_words` | Russian: the book's own glosses. English: model translation |
+| `alignment` | groups `{tr: [word ids], tgt: [translation word ids], note}`, one-to-one up to many-to-many |
+| `grammar` | `{topic_id, word_ids, form}`; `topic_id` matches `grammer_rules/<topic_id>_<lang>.json` |
+| `comments` | `{word_ids, text, source}`; `source` is `book` or `model` |
+| `issues` | present only when something needs a manual look |

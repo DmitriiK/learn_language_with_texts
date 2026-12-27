@@ -1,0 +1,258 @@
+{
+  "topic_id": "reduplication",
+  "language": "ru",
+  "topic_name": "Редупликация (удвоение) и усиленные формы",
+  "topic_name_tr": "İkilemeler ve pekiştirme",
+  "level": "B1",
+  "lessons": [
+    18
+  ],
+  "source_urls": [
+    "https://lingust.ru/türkçe/türkçe-dersleri/ders18"
+  ],
+  "description": "Турецкий язык удваивает слова полностью или частично, чтобы усилить признак или образовать наречие: uzun uzun, adım adım, bembeyaz.",
+  "rules": [
+    {
+      "title": "Удвоение существительного",
+      "explanation": "Удвоенное существительное образует наречие со значением «X за X» или образ действия. Слова пишутся раздельно, без запятой и дефиса.",
+      "pattern": "noun + noun",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Adım adım ilerliyorlar.",
+          "translation": "Они продвигаются шаг за шагом."
+        },
+        {
+          "tr": "Kenti sokak sokak dolaştı.",
+          "translation": "Он обошёл город улицу за улицей."
+        },
+        {
+          "tr": "Ablam avaz avaz bağırdı.",
+          "translation": "Сестра закричала во весь голос."
+        }
+      ]
+    },
+    {
+      "title": "Удвоение прилагательного или наречия",
+      "explanation": "Удвоение усиливает признак, передаёт разнообразие или превращает прилагательное в наречие.",
+      "pattern": "adjective + adjective",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Garip garip sesler çıkarıyorlardı.",
+          "translation": "Они издавали странные-престранные звуки."
+        },
+        {
+          "tr": "Yavaş yavaş Türkçe öğreniyorum.",
+          "translation": "Я понемногу учу турецкий."
+        },
+        {
+          "tr": "Ablam şaşkın şaşkın yüzüme baktı.",
+          "translation": "Сестра изумлённо посмотрела мне в лицо."
+        }
+      ]
+    },
+    {
+      "title": "Удвоение деепричастия на -(y)a / -(y)e",
+      "explanation": "Удвоенное деепричастие обозначает повторяющееся или длящееся действие, сопровождающее основное.",
+      "pattern": "verb stem + (y)a/(y)e + same form",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Okula koşa koşa gitti.",
+          "translation": "Он бегом помчался в школу."
+        },
+        {
+          "tr": "Bebeği uzun uzun, içime çeke çeke kokladım.",
+          "translation": "Я долго-долго, полной грудью вдыхала запах малыша."
+        }
+      ]
+    },
+    {
+      "title": "X mı X: «ну очень X»",
+      "explanation": "Повтор прилагательного с вопросительной частицей посередине даёт эмоциональное усиление.",
+      "pattern": "adjective + mı/mi/mu/mü + adjective",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Hava ayaz mı ayaz.",
+          "translation": "Ну и мороз на улице!"
+        },
+        {
+          "tr": "Güzel mi güzel bir kız.",
+          "translation": "Девушка красавица, каких поискать."
+        }
+      ]
+    },
+    {
+      "title": "Усилительные приставки с m, p, r, s",
+      "explanation": "Берётся начальный согласный (если есть) и гласный прилагательного, добавляется m, p, r или s, и всё это ставится перед словом. Какой согласный нужен, следует запомнить. Слова на гласный получают p. Пишется слитно.",
+      "pattern": "(C)V + m/p/r/s + adjective",
+      "table": {
+        "headers": [
+          "Прилагательное",
+          "Усиленная форма",
+          "Значение"
+        ],
+        "rows": [
+          [
+            "beyaz",
+            "bembeyaz",
+            "белый-пребелый"
+          ],
+          [
+            "mavi",
+            "masmavi",
+            "синий-синий"
+          ],
+          [
+            "siyah",
+            "simsiyah",
+            "чёрный-пречёрный"
+          ],
+          [
+            "yeşil",
+            "yemyeşil",
+            "зелёный-презелёный"
+          ],
+          [
+            "kara",
+            "kapkara",
+            "чёрный как смоль"
+          ],
+          [
+            "kırmızı",
+            "kıpkırmızı",
+            "красный-красный"
+          ],
+          [
+            "sarı",
+            "sapsarı",
+            "жёлтый-прежёлтый"
+          ],
+          [
+            "temiz",
+            "tertemiz",
+            "чистый-пречистый"
+          ],
+          [
+            "taze",
+            "taptaze",
+            "свежайший"
+          ],
+          [
+            "boş",
+            "bomboş",
+            "совершенно пустой"
+          ],
+          [
+            "dolu",
+            "dopdolu",
+            "полным-полный"
+          ],
+          [
+            "uzun",
+            "upuzun",
+            "длинный-предлинный"
+          ],
+          [
+            "kuru",
+            "kupkuru",
+            "сухой-пресухой"
+          ],
+          [
+            "yeni",
+            "yepyeni",
+            "новёхонький"
+          ],
+          [
+            "yalnız",
+            "yapayalnız",
+            "один-одинёшенек"
+          ],
+          [
+            "koca",
+            "koskoca",
+            "огромный-преогромный"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Yollar bomboştu.",
+          "translation": "Дороги были совершенно пусты."
+        },
+        {
+          "tr": "Kedinin upuzun bir kuyruğu var.",
+          "translation": "У кошки длинный-предлинный хвост."
+        },
+        {
+          "tr": "Koskoca dağları bile taşıyabiliyor.",
+          "translation": "Он может переносить даже огромные горы."
+        }
+      ]
+    },
+    {
+      "title": "Повтор с m: «и всё такое»",
+      "explanation": "Слово повторяют, заменяя первый согласный на m (или добавляя m перед гласным). Значение: «X и тому подобное». Разговорный стиль.",
+      "pattern": "word + m-version of the word",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Çay may içer misin?",
+          "translation": "Чайку или чего-нибудь выпьешь?"
+        },
+        {
+          "tr": "Kitap mitap okumuyor.",
+          "translation": "Никаких книжек и прочего он не читает."
+        }
+      ]
+    },
+    {
+      "title": "Устойчивые парные слова",
+      "explanation": "Многие устойчивые пары состоят из синонимов, антонимов или созвучных слов.",
+      "pattern": null,
+      "table": null,
+      "examples": [
+        {
+          "tr": "Az çok Türkçe biliyorum.",
+          "translation": "Я более-менее знаю турецкий."
+        },
+        {
+          "tr": "Çoluk çocuk hepsi oradaydı.",
+          "translation": "Там были все, и стар и млад."
+        },
+        {
+          "tr": "Er geç öğrenecek.",
+          "translation": "Рано или поздно он узнает."
+        }
+      ]
+    }
+  ],
+  "exceptions": [
+    "Некоторые усиленные формы нерегулярны: sapasağlam (совершенно целый), çırılçıplak (абсолютно голый), güpegündüz (средь бела дня).",
+    "Не от всякого прилагательного образуется усиленная форма; не стоит придумывать свои."
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "Adım-adım ilerliyoruz.",
+      "correct": "Adım adım ilerliyoruz.",
+      "explanation": "Удвоения пишутся без дефиса."
+    },
+    {
+      "wrong": "bepbeyaz",
+      "correct": "bembeyaz",
+      "explanation": "У beyaz вставляется m."
+    },
+    {
+      "wrong": "Deniz çok masmavi.",
+      "correct": "Deniz masmavi.",
+      "explanation": "Усиленная форма уже содержит значение «очень»."
+    },
+    {
+      "wrong": "kırmkırmızı",
+      "correct": "kıpkırmızı",
+      "explanation": "Копируются только первые согласный и гласный, затем добавляется p."
+    }
+  ]
+}

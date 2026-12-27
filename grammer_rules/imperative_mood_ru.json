@@ -1,0 +1,256 @@
+{
+  "topic_id": "imperative_mood",
+  "language": "ru",
+  "topic_name": "Повелительное наклонение",
+  "topic_name_tr": "Emir kipi",
+  "level": "A1",
+  "lessons": [
+    5
+  ],
+  "source_urls": [
+    "https://lingust.ru/türkçe/türkçe-dersleri/ders5"
+  ],
+  "description": "Повелительное наклонение выражает приказ, просьбу, совет или пожелание, обращённые к «ты/вы» или касающиеся 3-го лица («пусть он...»).",
+  "rules": [
+    {
+      "title": "Основа глагола",
+      "explanation": "В словарях глагол дан в инфинитиве на -mak или -mek. Отбросив этот аффикс, получаем основу. Турецкий инфинитив не имеет значения вида.",
+      "pattern": "infinitive − mAk = stem",
+      "table": null,
+      "examples": [
+        {
+          "tr": "gelmek → gel",
+          "translation": "приходить → основа gel"
+        },
+        {
+          "tr": "okumak → oku",
+          "translation": "читать → основа oku"
+        }
+      ]
+    },
+    {
+      "title": "Утвердительные формы",
+      "explanation": "Чистая основа — это приказ на «ты». Для «я» и «мы» повелительных форм нет (используется желательное наклонение). Для siz есть нейтральная форма -(y)In и более официальная -(y)InIz.",
+      "pattern": "stem (+ sIn / (y)In / (y)InIz / sInlAr)",
+      "table": {
+        "headers": [
+          "Лицо",
+          "Аффикс",
+          "konuş",
+          "oku",
+          "gel",
+          "gör"
+        ],
+        "rows": [
+          [
+            "sen",
+            "—",
+            "konuş",
+            "oku",
+            "gel",
+            "gör"
+          ],
+          [
+            "o",
+            "-sın / -sin / -sun / -sün",
+            "konuşsun",
+            "okusun",
+            "gelsin",
+            "görsün"
+          ],
+          [
+            "siz",
+            "-(y)ın / -(y)in / -(y)un / -(y)ün",
+            "konuşun",
+            "okuyun",
+            "gelin",
+            "görün"
+          ],
+          [
+            "siz (официально)",
+            "-(y)ınız / -(y)iniz / -(y)unuz / -(y)ünüz",
+            "konuşunuz",
+            "okuyunuz",
+            "geliniz",
+            "görünüz"
+          ],
+          [
+            "onlar",
+            "-sınlar / -sinler / -sunlar / -sünler",
+            "konuşsunlar",
+            "okusunlar",
+            "gelsinler",
+            "görsünler"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Buraya gel!",
+          "translation": "Иди сюда!"
+        },
+        {
+          "tr": "Lütfen oturun.",
+          "translation": "Садитесь, пожалуйста."
+        },
+        {
+          "tr": "Ali içeri girsin.",
+          "translation": "Пусть Али войдёт."
+        }
+      ]
+    },
+    {
+      "title": "Изменения основы",
+      "explanation": "Перед гласными аффиксами siz после основы на гласный появляется y. У git, et, tat t переходит в d. От ye и de образуются yiyin и deyin.",
+      "pattern": null,
+      "table": null,
+      "examples": [
+        {
+          "tr": "Bekleyin!",
+          "translation": "Подождите!"
+        },
+        {
+          "tr": "Hemen gidin.",
+          "translation": "Идите сейчас же."
+        },
+        {
+          "tr": "Bana yardım edin.",
+          "translation": "Помогите мне."
+        },
+        {
+          "tr": "Afiyetle yiyin.",
+          "translation": "Ешьте на здоровье."
+        }
+      ]
+    },
+    {
+      "title": "Отрицательные формы",
+      "explanation": "Аффикс -mA ставится после основы, перед личным окончанием. Он подчиняется гармонии a/e, поэтому окончания имеют по два варианта.",
+      "pattern": "stem + mA + (sIn / yIn / yInIz / sInlAr)",
+      "table": {
+        "headers": [
+          "Лицо",
+          "okumak",
+          "beklemek"
+        ],
+        "rows": [
+          [
+            "sen",
+            "okuma",
+            "bekleme"
+          ],
+          [
+            "o",
+            "okumasın",
+            "beklemesin"
+          ],
+          [
+            "siz",
+            "okumayın",
+            "beklemeyin"
+          ],
+          [
+            "siz (официально)",
+            "okumayınız",
+            "beklemeyiniz"
+          ],
+          [
+            "onlar",
+            "okumasınlar",
+            "beklemesinler"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Sigara içmeyin.",
+          "translation": "Не курите."
+        },
+        {
+          "tr": "Beni bekleme.",
+          "translation": "Не жди меня."
+        },
+        {
+          "tr": "Kimse dışarı çıkmasın.",
+          "translation": "Пусть никто не выходит."
+        }
+      ]
+    },
+    {
+      "title": "Вопросы (только 3-е лицо)",
+      "explanation": "Вопрос с mi спрашивает, следует ли кому-то что-то делать. Он возможен только для 3-го лица.",
+      "pattern": "stem + (mA) + sIn(lAr) + mI?",
+      "table": {
+        "headers": [
+          "Форма",
+          "o",
+          "onlar"
+        ],
+        "rows": [
+          [
+            "Утвердительная",
+            "okusun mu?",
+            "okusunlar mı?"
+          ],
+          [
+            "Отрицательная",
+            "okumasın mı?",
+            "okumasınlar mı?"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Çocuk uyusun mu?",
+          "translation": "Ребёнку спать?"
+        },
+        {
+          "tr": "Onlar gelmesinler mi?",
+          "translation": "Им не приходить?"
+        }
+      ]
+    },
+    {
+      "title": "Смягчение приказа",
+      "explanation": "Добавляют lütfen (пожалуйста). Разговорные формы -sAnA / -sAnIzA придают оттенок настойчивого побуждения среди близких.",
+      "pattern": "lütfen + imperative / stem + sAnA",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Lütfen tekrarlayın.",
+          "translation": "Повторите, пожалуйста."
+        },
+        {
+          "tr": "Baksana!",
+          "translation": "Да посмотри же!"
+        }
+      ]
+    }
+  ],
+  "exceptions": [
+    "Устойчивые выражения вроде kolay gelsin, geçmiş olsun используют повелительное 3-го лица как пожелание.",
+    "«Давай(те) я / мы» выражается желательным наклонением: gideyim, gidelim."
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "okuun",
+      "correct": "okuyun",
+      "explanation": "Нужен вставочный y."
+    },
+    {
+      "wrong": "gitin",
+      "correct": "gidin",
+      "explanation": "t переходит в d перед гласным."
+    },
+    {
+      "wrong": "okumaın",
+      "correct": "okumayın",
+      "explanation": "После отрицательного -mA тоже нужен y."
+    },
+    {
+      "wrong": "Siz gel.",
+      "correct": "Siz gelin.",
+      "explanation": "С siz нужен аффикс."
+    }
+  ]
+}

@@ -1,0 +1,314 @@
+{
+  "topic_id": "necessity_mood",
+  "language": "en",
+  "topic_name": "Necessity mood: -malı / -meli",
+  "topic_name_tr": "Gereklilik kipi",
+  "level": "A2",
+  "lessons": [
+    15
+  ],
+  "source_urls": [
+    "https://lingust.ru/türkçe/türkçe-dersleri/ders15"
+  ],
+  "description": "The suffix -malı / -meli expresses must, have to, should and ought to: obligation, advice and, with olmalı, a confident assumption.",
+  "rules": [
+    {
+      "title": "Positive form",
+      "explanation": "Add -malı (after back vowels) or -meli (after front vowels) to the stem, then the personal endings. Before the vowel-initial endings of ben and biz insert the buffer y. The stem never changes: gitmeli, etmeli, yemeli.",
+      "pattern": "verb stem + malı/meli + (y) + personal suffix",
+      "table": {
+        "headers": [
+          "Person",
+          "gitmek",
+          "okumak"
+        ],
+        "rows": [
+          [
+            "ben",
+            "gitmeliyim",
+            "okumalıyım"
+          ],
+          [
+            "sen",
+            "gitmelisin",
+            "okumalısın"
+          ],
+          [
+            "o",
+            "gitmeli",
+            "okumalı"
+          ],
+          [
+            "biz",
+            "gitmeliyiz",
+            "okumalıyız"
+          ],
+          [
+            "siz",
+            "gitmelisiniz",
+            "okumalısınız"
+          ],
+          [
+            "onlar",
+            "gitmeliler",
+            "okumalılar"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Bu yıl çok kitap okumalıyım.",
+          "translation": "I must read a lot of books this year."
+        },
+        {
+          "tr": "Büyüklerimize saygılı olmalıyız.",
+          "translation": "We should be respectful to our elders."
+        }
+      ]
+    },
+    {
+      "title": "Advice and assumption",
+      "explanation": "Besides obligation, -malı gives advice. With olmak it can also mean 'must be' as a logical conclusion.",
+      "pattern": "noun/adjective + olmalı",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Doktora gitmelisin.",
+          "translation": "You should see a doctor."
+        },
+        {
+          "tr": "Çok yorgun olmalısın.",
+          "translation": "You must be very tired."
+        },
+        {
+          "tr": "Odam daha düzenli olmalı.",
+          "translation": "My room should be tidier."
+        }
+      ]
+    },
+    {
+      "title": "Negative form",
+      "explanation": "Insert -ma / -me before -malı / -meli. The meaning is 'must not, should not', not 'don't have to'.",
+      "pattern": "verb stem + ma/me + malı/meli + (y) + personal suffix",
+      "table": {
+        "headers": [
+          "Person",
+          "gitmek",
+          "okumak"
+        ],
+        "rows": [
+          [
+            "ben",
+            "gitmemeliyim",
+            "okumamalıyım"
+          ],
+          [
+            "sen",
+            "gitmemelisin",
+            "okumamalısın"
+          ],
+          [
+            "o",
+            "gitmemeli",
+            "okumamalı"
+          ],
+          [
+            "biz",
+            "gitmemeliyiz",
+            "okumamalıyız"
+          ],
+          [
+            "siz",
+            "gitmemelisiniz",
+            "okumamalısınız"
+          ],
+          [
+            "onlar",
+            "gitmemeliler",
+            "okumamalılar"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Akşam geç yatmamalısın.",
+          "translation": "You shouldn't go to bed late."
+        },
+        {
+          "tr": "Sınıfta çok konuşmamalıyız.",
+          "translation": "We mustn't talk much in class."
+        }
+      ]
+    },
+    {
+      "title": "Question form",
+      "explanation": "The particle mı / mi is written separately and carries the personal ending.",
+      "pattern": "verb stem + malı/meli + mı/mi + (y) + personal suffix",
+      "table": {
+        "headers": [
+          "Person",
+          "gitmek",
+          "okumak"
+        ],
+        "rows": [
+          [
+            "ben",
+            "gitmeli miyim?",
+            "okumalı mıyım?"
+          ],
+          [
+            "sen",
+            "gitmeli misin?",
+            "okumalı mısın?"
+          ],
+          [
+            "o",
+            "gitmeli mi?",
+            "okumalı mı?"
+          ],
+          [
+            "biz",
+            "gitmeli miyiz?",
+            "okumalı mıyız?"
+          ],
+          [
+            "siz",
+            "gitmeli misiniz?",
+            "okumalı mısınız?"
+          ],
+          [
+            "onlar",
+            "gitmeliler mi?",
+            "okumalılar mı?"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Yemekten sonra dişlerimizi fırçalamalı mıyız?",
+          "translation": "Should we brush our teeth after eating?"
+        },
+        {
+          "tr": "Takım elbisemi giymeli miyim?",
+          "translation": "Should I wear my suit?"
+        }
+      ]
+    },
+    {
+      "title": "Past: -malıydı (should have)",
+      "explanation": "Add the past copula -ydı / -ydi. It describes what was necessary and, very often, what should have been done but was not.",
+      "pattern": "verb stem + (ma/me) + malı/meli + ydı/ydi + personal suffix",
+      "table": {
+        "headers": [
+          "Person",
+          "Positive",
+          "Negative",
+          "Question"
+        ],
+        "rows": [
+          [
+            "ben",
+            "gitmeliydim",
+            "gitmemeliydim",
+            "gitmeli miydim?"
+          ],
+          [
+            "sen",
+            "gitmeliydin",
+            "gitmemeliydin",
+            "gitmeli miydin?"
+          ],
+          [
+            "o",
+            "gitmeliydi",
+            "gitmemeliydi",
+            "gitmeli miydi?"
+          ],
+          [
+            "biz",
+            "gitmeliydik",
+            "gitmemeliydik",
+            "gitmeli miydik?"
+          ],
+          [
+            "siz",
+            "gitmeliydiniz",
+            "gitmemeliydiniz",
+            "gitmeli miydiniz?"
+          ],
+          [
+            "onlar",
+            "gitmeliydiler",
+            "gitmemeliydiler",
+            "gitmeliler miydi?"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Nöbetçi öğrenci tahtayı silmeliydi.",
+          "translation": "The student on duty should have cleaned the board."
+        },
+        {
+          "tr": "Bana bu sözleri söylememeliydin.",
+          "translation": "You shouldn't have said those words to me."
+        },
+        {
+          "tr": "Dün odamı temizlemeli miydim?",
+          "translation": "Was I supposed to clean my room yesterday?"
+        }
+      ]
+    },
+    {
+      "title": "Other ways to express necessity",
+      "explanation": "-mam lazım / gerek (verbal noun + possessive) is very common in speech; -mak zorunda means being forced to. 'Don't have to' is -mak zorunda değil or -mana gerek yok.",
+      "pattern": "verb + mam/man/ması + lazım | verb + mak zorunda + personal suffix",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Gitmem lazım.",
+          "translation": "I need to go."
+        },
+        {
+          "tr": "Çalışmak zorundayım.",
+          "translation": "I have to work."
+        },
+        {
+          "tr": "Gelmek zorunda değilsin.",
+          "translation": "You don't have to come."
+        }
+      ]
+    }
+  ],
+  "exceptions": [
+    "The 3rd person plural past can also be gitmelilerdi / gitmeliydiler; both are used.",
+    "In formal notices the 3rd person often takes -dır: Kapı kapalı tutulmalıdır."
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "Ben gitmelim.",
+      "correct": "Ben gitmeliyim.",
+      "explanation": "Buffer y and the full ending -yim are required."
+    },
+    {
+      "wrong": "Gidmeli.",
+      "correct": "Gitmeli.",
+      "explanation": "t stays before a consonant."
+    },
+    {
+      "wrong": "Sen okumeli.",
+      "correct": "Sen okumalısın.",
+      "explanation": "After back vowels use -malı and add the personal ending."
+    },
+    {
+      "wrong": "Ben gitmelidim.",
+      "correct": "Ben gitmeliydim.",
+      "explanation": "The past copula after a vowel is -ydi."
+    },
+    {
+      "wrong": "Bugün pazar, erken kalkmamalıyım.",
+      "correct": "Bugün pazar, erken kalkmak zorunda değilim.",
+      "explanation": "-mamalı means 'must not'; for 'don't have to' use zorunda değil."
+    }
+  ]
+}

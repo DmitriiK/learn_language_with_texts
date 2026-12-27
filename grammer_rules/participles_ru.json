@@ -1,0 +1,336 @@
+{
+  "topic_id": "participles",
+  "language": "ru",
+  "topic_name": "Причастия и причастные обороты",
+  "topic_name_tr": "Sıfat-fiiller (ortaçlar)",
+  "level": "B1",
+  "lessons": [
+    17
+  ],
+  "source_urls": [
+    "https://lingust.ru/türkçe/türkçe-dersleri/ders17"
+  ],
+  "description": "Вместо придаточных с «который» турецкий ставит перед существительным причастие, образованное от глагола: -(y)an, -r/-maz, -mış, -(y)acak, -dık, -ası.",
+  "rules": [
+    {
+      "title": "-(y)an / -(y)en: определяемое слово само выполняет действие",
+      "explanation": "Причастие стоит перед существительным и по контексту относится к настоящему или прошлому. После гласного вставляется y. Возможны отрицание (-meyen) и форма возможности (-ebilen).",
+      "pattern": "verb stem + (ma/me) + (y)an/(y)en + noun",
+      "table": {
+        "headers": [
+          "Глагол",
+          "Причастие",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "gülmek",
+            "gülen",
+            "gülen gözler"
+          ],
+          [
+            "dinlemek",
+            "dinleyen",
+            "dinleyen öğrenci"
+          ],
+          [
+            "okumak",
+            "okuyan",
+            "okuyan çocuk"
+          ],
+          [
+            "gelmemek",
+            "gelmeyen",
+            "gelmeyen öğrenci"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Şu ağlayan çocuğa süt verin.",
+          "translation": "Дайте этому плачущему ребёнку молока."
+        },
+        {
+          "tr": "Öğretmen derse gelmeyen öğrenciye kızdı.",
+          "translation": "Учитель рассердился на не пришедшего на урок ученика."
+        },
+        {
+          "tr": "Ödevini yapmayan var mı?",
+          "translation": "Есть кто-нибудь, кто не сделал домашнее задание?"
+        }
+      ]
+    },
+    {
+      "title": "-r и -maz: постоянное свойство",
+      "explanation": "Причастие настоящего-будущего времени называет постоянный признак, в основном в устойчивых выражениях; отрицательный вариант: -maz / -mez. Некоторые стали существительными: yazar (писатель), çıkmaz (тупик).",
+      "pattern": "verb stem + (a/e/ı/i/u/ü)r | maz/mez + noun",
+      "table": {
+        "headers": [
+          "Выражение",
+          "Значение"
+        ],
+        "rows": [
+          [
+            "yazar kasa",
+            "кассовый аппарат"
+          ],
+          [
+            "çalar saat",
+            "будильник"
+          ],
+          [
+            "akar su",
+            "проточная вода"
+          ],
+          [
+            "güler yüz",
+            "приветливое лицо"
+          ],
+          [
+            "çıkmaz sokak",
+            "тупик"
+          ],
+          [
+            "yaramaz çocuk",
+            "озорной ребёнок"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Çalar saati yediye kurdum.",
+          "translation": "Я поставил будильник на семь."
+        },
+        {
+          "tr": "Burası çıkmaz sokak.",
+          "translation": "Это тупик."
+        }
+      ]
+    },
+    {
+      "title": "-mış: результат завершённого действия",
+      "explanation": "Описывает состояние, оставшееся после уже совершённого действия. Часто сопровождается olan: bitirmiş olan.",
+      "pattern": "verb stem + mış/miş/muş/müş + noun",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Yanmış ekmek kokusu her yere yayıldı.",
+          "translation": "Запах сгоревшего хлеба разошёлся повсюду."
+        },
+        {
+          "tr": "Kırılmış camı topladım.",
+          "translation": "Я собрал разбитое стекло."
+        },
+        {
+          "tr": "Çocuğun üzerine kaynamış süt döküldü.",
+          "translation": "На ребёнка пролилось вскипячённое молоко."
+        }
+      ]
+    },
+    {
+      "title": "-(y)acak: причастие будущего времени",
+      "explanation": "Без аффикса принадлежности означает «который будет...» или «который нужно...».",
+      "pattern": "verb stem + (y)acak/(y)ecek + noun",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Gelecek tren Ankara'ya gidiyor.",
+          "translation": "Следующий поезд идёт в Анкару."
+        },
+        {
+          "tr": "Yapacak çok işim var.",
+          "translation": "У меня много дел."
+        }
+      ]
+    },
+    {
+      "title": "-dık + принадлежность: деятель не совпадает с определяемым словом (настоящее и прошлое)",
+      "explanation": "Когда определяемое слово не является деятелем, используется -dık (-dik, -duk, -dük, -tık, -tik, -tuk, -tük) с аффиксом принадлежности, указывающим на деятеля. k перед гласным переходит в ğ.",
+      "pattern": "(genitive doer) + verb stem + (ma/me) + dık/tık + possessive + noun",
+      "table": {
+        "headers": [
+          "Лицо",
+          "Утверждение",
+          "Отрицание"
+        ],
+        "rows": [
+          [
+            "benim",
+            "okuduğum",
+            "okumadığım"
+          ],
+          [
+            "senin",
+            "okuduğun",
+            "okumadığın"
+          ],
+          [
+            "onun",
+            "okuduğu",
+            "okumadığı"
+          ],
+          [
+            "bizim",
+            "okuduğumuz",
+            "okumadığımız"
+          ],
+          [
+            "sizin",
+            "okuduğunuz",
+            "okumadığınız"
+          ],
+          [
+            "onların",
+            "okudukları",
+            "okumadıkları"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Aldığım mektubu okuyorum.",
+          "translation": "Я читаю полученное мной письмо."
+        },
+        {
+          "tr": "Sokakta ilk gördüğüm adama sordum.",
+          "translation": "Я спросил первого же человека, которого увидел на улице."
+        },
+        {
+          "tr": "Anlamadığınız konuları tekrar anlatacağım.",
+          "translation": "Я ещё раз объясню темы, которые вы не поняли."
+        }
+      ]
+    },
+    {
+      "title": "-(y)acak + принадлежность: будущее время",
+      "explanation": "Будущий аналог формы на -dık. k перед гласным переходит в ğ.",
+      "pattern": "(genitive doer) + verb stem + (ma/me) + (y)acak/(y)ecek + possessive + noun",
+      "table": {
+        "headers": [
+          "Лицо",
+          "Утверждение",
+          "Отрицание"
+        ],
+        "rows": [
+          [
+            "benim",
+            "alacağım",
+            "almayacağım"
+          ],
+          [
+            "senin",
+            "alacağın",
+            "almayacağın"
+          ],
+          [
+            "onun",
+            "alacağı",
+            "almayacağı"
+          ],
+          [
+            "bizim",
+            "alacağımız",
+            "almayacağımız"
+          ],
+          [
+            "sizin",
+            "alacağınız",
+            "almayacağınız"
+          ],
+          [
+            "onların",
+            "alacakları",
+            "almayacakları"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Alacağım arabanın rengi kırmızı.",
+          "translation": "Машина, которую я куплю, красная."
+        },
+        {
+          "tr": "Konuşacağımız çok şey var.",
+          "translation": "Нам есть о чём поговорить."
+        }
+      ]
+    },
+    {
+      "title": "Как выбрать между -(y)an и -dık",
+      "explanation": "Спросите, кто совершает действие. Если определяемое слово, нужен -(y)an; если кто-то другой, то -dık / -(y)acak с принадлежностью. Деятель ставится в родительном падеже, личное местоимение можно опустить.",
+      "pattern": null,
+      "table": {
+        "headers": [
+          "Кто действует?",
+          "По-турецки",
+          "Значение"
+        ],
+        "rows": [
+          [
+            "само слово",
+            "kitabı okuyan çocuk",
+            "ребёнок, читающий книгу"
+          ],
+          [
+            "другое лицо",
+            "çocuğun okuduğu kitap",
+            "книга, которую читает ребёнок"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Mektup yazan kız ablam.",
+          "translation": "Девушка, которая пишет письмо, моя старшая сестра."
+        },
+        {
+          "tr": "Ablamın yazdığı mektup uzun.",
+          "translation": "Письмо, которое написала моя сестра, длинное."
+        }
+      ]
+    },
+    {
+      "title": "-(y)ası / -(y)esi",
+      "explanation": "Редкая форма, встречающаяся в проклятиях и в значении «достойный того, чтобы...».",
+      "pattern": "verb stem + (y)ası/(y)esi",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Canı çıkası hırsız çantamı çaldı.",
+          "translation": "Проклятый вор украл мою сумку."
+        },
+        {
+          "tr": "Annemin elleri öpülesi ellerdir.",
+          "translation": "Руки моей матери достойны того, чтобы их целовали."
+        }
+      ]
+    }
+  ],
+  "exceptions": [
+    "de- и ye- дают diyen и yiyen.",
+    "-dık и -(y)acak образуют и изъяснительные обороты (Geldiğini biliyorum «Я знаю, что ты пришёл»), поэтому их называют субстантивно-адъективными формами.",
+    "Некоторые слова на -(y)acak стали существительными: gelecek (будущее), içecek (напиток), yiyecek (еда)."
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "Benim okuyan kitap",
+      "correct": "Benim okuduğum kitap",
+      "explanation": "Книга не читает сама; нужен -dık с принадлежностью."
+    },
+    {
+      "wrong": "Ben aldığım hediye",
+      "correct": "Benim aldığım hediye",
+      "explanation": "Деятель ставится в родительном падеже (или опускается)."
+    },
+    {
+      "wrong": "istedikim çanta",
+      "correct": "istediğim çanta",
+      "explanation": "k перед гласным переходит в ğ."
+    },
+    {
+      "wrong": "gelmiyen öğrenci",
+      "correct": "gelmeyen öğrenci",
+      "explanation": "Гласный отрицания перед -yen на письме не сужается."
+    }
+  ]
+}

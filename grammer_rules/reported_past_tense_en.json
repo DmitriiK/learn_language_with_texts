@@ -1,0 +1,322 @@
+{
+  "topic_id": "reported_past_tense",
+  "language": "en",
+  "topic_name": "Reported (inferential) past tense: -mış",
+  "topic_name_tr": "Öğrenilen (duyulan) geçmiş zaman",
+  "level": "A2",
+  "lessons": [
+    13
+  ],
+  "source_urls": [
+    "https://lingust.ru/türkçe/türkçe-dersleri/ders13"
+  ],
+  "description": "The -mış past reports events the speaker did not witness: things heard from others, conclusions drawn from visible results, and things just discovered. It contrasts with the -di past, which states facts the speaker saw or knows first-hand.",
+  "rules": [
+    {
+      "title": "Formation",
+      "explanation": "Add -mış / -miş / -muş / -müş to the verb stem according to four-way vowel harmony, then the personal endings -(I)m, -sIn, (nothing), -(I)z, -sInIz, -lAr. The consonant m never changes, and because the suffix starts with a consonant, stem-final t does not soften (gitmiş, etmiş).",
+      "pattern": "verb stem + mış/miş/muş/müş + personal suffix",
+      "table": {
+        "headers": [
+          "Person",
+          "almak",
+          "gelmek",
+          "konuşmak",
+          "görmek"
+        ],
+        "rows": [
+          [
+            "ben",
+            "almışım",
+            "gelmişim",
+            "konuşmuşum",
+            "görmüşüm"
+          ],
+          [
+            "sen",
+            "almışsın",
+            "gelmişsin",
+            "konuşmuşsun",
+            "görmüşsün"
+          ],
+          [
+            "o",
+            "almış",
+            "gelmiş",
+            "konuşmuş",
+            "görmüş"
+          ],
+          [
+            "biz",
+            "almışız",
+            "gelmişiz",
+            "konuşmuşuz",
+            "görmüşüz"
+          ],
+          [
+            "siz",
+            "almışsınız",
+            "gelmişsiniz",
+            "konuşmuşsunuz",
+            "görmüşsünüz"
+          ],
+          [
+            "onlar",
+            "almışlar",
+            "gelmişler",
+            "konuşmuşlar",
+            "görmüşler"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Babam yeni bir araba almış.",
+          "translation": "I hear my father has bought a new car."
+        },
+        {
+          "tr": "Misafirler gelmiş.",
+          "translation": "The guests have apparently arrived."
+        }
+      ]
+    },
+    {
+      "title": "Use: information from someone else",
+      "explanation": "Use -mış when you pass on what you heard or read and did not see yourself. In English it often corresponds to 'apparently', 'they say', 'I hear'.",
+      "pattern": null,
+      "table": null,
+      "examples": [
+        {
+          "tr": "Ahmet dün İzmir'e gitmiş.",
+          "translation": "I heard Ahmet went to İzmir yesterday."
+        },
+        {
+          "tr": "Deprem yedi saniye sürmüş.",
+          "translation": "The earthquake reportedly lasted seven seconds."
+        }
+      ]
+    },
+    {
+      "title": "Use: conclusion from evidence",
+      "explanation": "You did not see the event, but you see its result and draw a conclusion.",
+      "pattern": null,
+      "table": null,
+      "examples": [
+        {
+          "tr": "Bak, kar yağmış!",
+          "translation": "Look, it has snowed!"
+        },
+        {
+          "tr": "Gözleri kızarmış. Çok ağlamış.",
+          "translation": "Her eyes are red. She must have cried a lot."
+        }
+      ]
+    },
+    {
+      "title": "Use: sudden discovery, surprise, impressions",
+      "explanation": "-mış also marks something you have only just noticed, including your own unconscious actions. It is very common in compliments about a result you are seeing for the first time.",
+      "pattern": null,
+      "table": null,
+      "examples": [
+        {
+          "tr": "Eyvah, anahtarı evde unutmuşum!",
+          "translation": "Oh no, I've left the key at home!"
+        },
+        {
+          "tr": "Ellerine sağlık, çorba çok güzel olmuş.",
+          "translation": "Thank you, the soup has turned out delicious."
+        },
+        {
+          "tr": "Ne kadar büyümüşsün!",
+          "translation": "How you've grown!"
+        }
+      ]
+    },
+    {
+      "title": "Use: tales and anecdotes",
+      "explanation": "Fairy tales, legends and jokes are told in the -mış past. The traditional opening is Bir varmış, bir yokmuş ('Once upon a time').",
+      "pattern": null,
+      "table": null,
+      "examples": [
+        {
+          "tr": "Bir varmış, bir yokmuş.",
+          "translation": "Once upon a time."
+        },
+        {
+          "tr": "Padişah çocuğa hediyeler vermiş.",
+          "translation": "The sultan gave the child presents."
+        }
+      ]
+    },
+    {
+      "title": "Negative form",
+      "explanation": "Insert -ma / -me between the stem and the tense suffix. After -ma the suffix is always -mış, after -me always -miş.",
+      "pattern": "verb stem + ma/me + mış/miş + personal suffix",
+      "table": {
+        "headers": [
+          "Person",
+          "almak",
+          "gelmek"
+        ],
+        "rows": [
+          [
+            "ben",
+            "almamışım",
+            "gelmemişim"
+          ],
+          [
+            "sen",
+            "almamışsın",
+            "gelmemişsin"
+          ],
+          [
+            "o",
+            "almamış",
+            "gelmemiş"
+          ],
+          [
+            "biz",
+            "almamışız",
+            "gelmemişiz"
+          ],
+          [
+            "siz",
+            "almamışsınız",
+            "gelmemişsiniz"
+          ],
+          [
+            "onlar",
+            "almamışlar",
+            "gelmemişler"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Öğrenciler öğretmeni görmemişler.",
+          "translation": "Apparently the students didn't see the teacher."
+        },
+        {
+          "tr": "Haberi duymamışsın galiba.",
+          "translation": "I guess you haven't heard the news."
+        }
+      ]
+    },
+    {
+      "title": "Question form",
+      "explanation": "The particle mı / mi / mu / mü is written separately and takes the personal ending. In the 3rd person plural -lAr stays on the verb.",
+      "pattern": "verb stem + mış + mı/mi/mu/mü + personal suffix",
+      "table": {
+        "headers": [
+          "Person",
+          "almak",
+          "gelmek",
+          "konuşmak",
+          "görmek"
+        ],
+        "rows": [
+          [
+            "ben",
+            "almış mıyım?",
+            "gelmiş miyim?",
+            "konuşmuş muyum?",
+            "görmüş müyüm?"
+          ],
+          [
+            "sen",
+            "almış mısın?",
+            "gelmiş misin?",
+            "konuşmuş musun?",
+            "görmüş müsün?"
+          ],
+          [
+            "o",
+            "almış mı?",
+            "gelmiş mi?",
+            "konuşmuş mu?",
+            "görmüş mü?"
+          ],
+          [
+            "biz",
+            "almış mıyız?",
+            "gelmiş miyiz?",
+            "konuşmuş muyuz?",
+            "görmüş müyüz?"
+          ],
+          [
+            "siz",
+            "almış mısınız?",
+            "gelmiş misiniz?",
+            "konuşmuş musunuz?",
+            "görmüş müsünüz?"
+          ],
+          [
+            "onlar",
+            "almışlar mı?",
+            "gelmişler mi?",
+            "konuşmuşlar mı?",
+            "görmüşler mi?"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Maç başlamış mı?",
+          "translation": "Has the match started (do you know)?"
+        },
+        {
+          "tr": "Ahmet Kemal ile konuşmuş mu?",
+          "translation": "Did Ahmet talk to Kemal (as far as you've heard)?"
+        }
+      ]
+    },
+    {
+      "title": "-mıştır: formal statements and assumptions",
+      "explanation": "With the 3rd person suffix -dır / -tır the form loses its hearsay flavour. In writing it states established facts; in speech it expresses a confident guess.",
+      "pattern": "verb stem + mış + tır/tir/tur/tür",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Atatürk 1881 yılında Selanik'te doğmuştur.",
+          "translation": "Atatürk was born in Thessaloniki in 1881."
+        },
+        {
+          "tr": "Şimdi eve varmıştır.",
+          "translation": "He will have got home by now."
+        }
+      ]
+    }
+  ],
+  "exceptions": [
+    "demek and yemek keep their stem vowel before -mış: demiş, yemiş (not dimiş, yimiş).",
+    "demiş is used to quote hearsay: 'Gelmeyeceğim' demiş (he said, so I'm told).",
+    "-mış is also a participle (yanmış ekmek, burnt bread); there it has no hearsay meaning."
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "Dün sinemaya gitmişim, film çok güzeldi.",
+      "correct": "Dün sinemaya gittim, film çok güzeldi.",
+      "explanation": "For your own deliberate, remembered actions use -di."
+    },
+    {
+      "wrong": "Sen gelmiş misın?",
+      "correct": "Sen gelmiş misin?",
+      "explanation": "The question particle follows the harmony of the preceding vowel: mi after -miş."
+    },
+    {
+      "wrong": "Ahmet gelmişmi?",
+      "correct": "Ahmet gelmiş mi?",
+      "explanation": "The question particle is written separately."
+    },
+    {
+      "wrong": "O gidmiş.",
+      "correct": "O gitmiş.",
+      "explanation": "t of git- softens only before a vowel; -mış begins with a consonant."
+    },
+    {
+      "wrong": "Kar yağmiş.",
+      "correct": "Kar yağmış.",
+      "explanation": "After the back unrounded vowel a the suffix is -mış."
+    }
+  ]
+}

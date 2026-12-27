@@ -1,0 +1,196 @@
+{
+  "topic_id": "genitive_case",
+  "language": "ru",
+  "topic_name": "Родительный падеж (чей?)",
+  "topic_name_tr": "Tamlayan durumu (-in hali)",
+  "level": "A1",
+  "lessons": [
+    7
+  ],
+  "source_urls": [
+    "https://lingust.ru/türkçe/türkçe-dersleri/ders7"
+  ],
+  "description": "Родительный падеж -(n)ın обозначает обладателя; предмет обладания получает соответствующий аффикс принадлежности. Вопросы: Kimin? (кого? чей?), Neyin? (чего?).",
+  "rules": [
+    {
+      "title": "Варианты аффикса",
+      "explanation": "Четырёхвариантная гармония. После гласного добавляется -n-.",
+      "pattern": "noun + (n)ın/in/un/ün",
+      "table": {
+        "headers": [
+          "Последний гласный",
+          "После согласного",
+          "После гласного"
+        ],
+        "rows": [
+          [
+            "a, ı",
+            "kitabın, kızın",
+            "arabanın, kapının"
+          ],
+          [
+            "e, i",
+            "evin, defterin",
+            "kedinin, caddenin"
+          ],
+          [
+            "o, u",
+            "okulun, doktorun",
+            "kutunun, radyonun"
+          ],
+          [
+            "ö, ü",
+            "gözün, müdürün",
+            "ütünün, köprünün"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Neyin sayfası?",
+          "translation": "Страница чего?"
+        },
+        {
+          "tr": "defterin sayfası",
+          "translation": "страница тетради"
+        },
+        {
+          "tr": "Kimin arabası?",
+          "translation": "Чья машина?"
+        },
+        {
+          "tr": "öğretmenin arabası",
+          "translation": "машина учителя"
+        }
+      ]
+    },
+    {
+      "title": "Родительный падеж + аффикс принадлежности",
+      "explanation": "Обладатель и предмет обладания согласуются в лице. Местоимение часто опускают, так как лицо видно по аффиксу.",
+      "pattern": "possessor-(n)In + noun + possessive",
+      "table": {
+        "headers": [
+          "Местоимение",
+          "Родительный падеж",
+          "Мой, твой... дом"
+        ],
+        "rows": [
+          [
+            "ben",
+            "benim",
+            "evim"
+          ],
+          [
+            "sen",
+            "senin",
+            "evin"
+          ],
+          [
+            "o",
+            "onun",
+            "evi"
+          ],
+          [
+            "biz",
+            "bizim",
+            "evimiz"
+          ],
+          [
+            "siz",
+            "sizin",
+            "eviniz"
+          ],
+          [
+            "onlar",
+            "onların",
+            "evleri"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Benim adım Ali.",
+          "translation": "Меня зовут Али."
+        },
+        {
+          "tr": "Ali'nin çantası nerede?",
+          "translation": "Где сумка Али?"
+        },
+        {
+          "tr": "Kedinin yavrusu çok küçük.",
+          "translation": "Котёнок этой кошки очень маленький."
+        }
+      ]
+    },
+    {
+      "title": "Родительный падеж в роли сказуемого",
+      "explanation": "Форма родительного падежа может употребляться самостоятельно, указывая, чьё что-то.",
+      "pattern": "noun + genitive (+ personal ending)",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Bu kalem kimin?",
+          "translation": "Чья это ручка?"
+        },
+        {
+          "tr": "Bu kalem benim.",
+          "translation": "Эта ручка моя."
+        }
+      ]
+    },
+    {
+      "title": "-ki: мой, принадлежащий Али",
+      "explanation": "Родительный падеж + ki заменяет название предмета. Перед падежными аффиксами появляется -n-.",
+      "pattern": "possessor-(n)In + ki",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Benim odam küçük, seninki büyük.",
+          "translation": "Моя комната маленькая, а твоя большая."
+        },
+        {
+          "tr": "Ali'ninkini gördün mü?",
+          "translation": "Ты видел тот, что у Али?"
+        }
+      ]
+    },
+    {
+      "title": "Родительный падеж с послелогами",
+      "explanation": "Местоимения (кроме onlar) и kim принимают родительный падеж перед için, gibi, kadar и ile.",
+      "pattern": "pronoun-(n)In + için / gibi / kadar / (i)le",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Bu hediye senin için.",
+          "translation": "Этот подарок для тебя."
+        },
+        {
+          "tr": "Onun gibi konuşma.",
+          "translation": "Не говори как он."
+        }
+      ]
+    }
+  ],
+  "exceptions": [
+    "У benim и bizim окончание -im вместо -in.",
+    "su — suyun; ne — neyin.",
+    "Конечные согласные озвончаются (kitabın, rengin), у некоторых слов выпадает гласный (burnun, şehrin). Имена собственные отделяются апострофом и не меняются: Ahmet'in."
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "bizin evimiz",
+      "correct": "bizim evimiz",
+      "explanation": "Родительный падеж от biz — bizim."
+    },
+    {
+      "wrong": "Ali çantası",
+      "correct": "Ali'nin çantası",
+      "explanation": "Конкретный обладатель требует родительного падежа."
+    },
+    {
+      "wrong": "benim ev güzel",
+      "correct": "benim evim güzel",
+      "explanation": "В нейтральной речи предмет обладания получает аффикс принадлежности."
+    }
+  ]
+}

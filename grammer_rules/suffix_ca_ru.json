@@ -1,0 +1,218 @@
+{
+  "topic_id": "suffix_ca",
+  "language": "ru",
+  "topic_name": "Аффикс -ca",
+  "topic_name_tr": "-ca / -ce eki",
+  "level": "B1",
+  "lessons": [
+    7
+  ],
+  "source_urls": [
+    "https://lingust.ru/türkçe/türkçe-dersleri/ders7"
+  ],
+  "description": "Аффикс -ca/-ce/-ça/-çe образует наречия образа действия, названия языков, формы «по-моему», выражения типа «часами» и смягчённые прилагательные.",
+  "rules": [
+    {
+      "title": "Варианты аффикса",
+      "explanation": "Двухвариантная гармония и ассимиляция согласных: ç после глухих (f, s, t, k, ç, ş, h, p).",
+      "pattern": "word + ca/ce/ça/çe",
+      "table": {
+        "headers": [
+          "Последний гласный",
+          "Гласный или звонкий согласный",
+          "Глухой согласный"
+        ],
+        "rows": [
+          [
+            "a, ı, o, u",
+            "-ca: insanca",
+            "-ça: Arapça"
+          ],
+          [
+            "e, i, ö, ü",
+            "-ce: güzelce",
+            "-çe: Türkçe"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Arapça zor mu?",
+          "translation": "Арабский язык трудный?"
+        },
+        {
+          "tr": "Bunu açıkça söyle.",
+          "translation": "Скажи это прямо."
+        }
+      ]
+    },
+    {
+      "title": "Названия языков",
+      "explanation": "Присоединяясь к названию народа, даёт название языка; то же слово означает «на этом языке».",
+      "pattern": "nationality + CA",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Türkçe öğreniyorum.",
+          "translation": "Я учу турецкий."
+        },
+        {
+          "tr": "Bunu Rusça söyleyebilir misin?",
+          "translation": "Можешь сказать это по-русски?"
+        }
+      ]
+    },
+    {
+      "title": "Наречия образа действия",
+      "explanation": "От прилагательных: как выполняется действие.",
+      "pattern": "adjective + CA",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Güzelce yazdı.",
+          "translation": "Он написал это аккуратно, как следует."
+        },
+        {
+          "tr": "Odaya gizlice girdi.",
+          "translation": "Он тайком вошёл в комнату."
+        },
+        {
+          "tr": "Yavaşça kapıyı açtı.",
+          "translation": "Он потихоньку открыл дверь."
+        }
+      ]
+    },
+    {
+      "title": "Значение «по-, как»",
+      "explanation": "От существительных означает «так, как свойственно кому-то». Близко по смыслу к сочетанию с gibi.",
+      "pattern": "noun + CA ≈ noun + gibi",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Bize insanca davrandılar.",
+          "translation": "С нами обошлись по-человечески."
+        },
+        {
+          "tr": "Çocukça davranma.",
+          "translation": "Не веди себя по-детски."
+        },
+        {
+          "tr": "Askerce selam verdi.",
+          "translation": "Он поздоровался по-военному."
+        }
+      ]
+    },
+    {
+      "title": "Точка зрения",
+      "explanation": "С местоимениями -ca означает «по мнению». Синонимы — bana göre и т. п. Для 3-го лица употребляют ona göre, onlara göre.",
+      "pattern": "pronoun + CA = pronoun(dative) + göre",
+      "table": {
+        "headers": [
+          "Лицо",
+          "-CA",
+          "göre"
+        ],
+        "rows": [
+          [
+            "ben",
+            "bence",
+            "bana göre"
+          ],
+          [
+            "sen",
+            "sence",
+            "sana göre"
+          ],
+          [
+            "o",
+            "—",
+            "ona göre"
+          ],
+          [
+            "biz",
+            "bizce",
+            "bize göre"
+          ],
+          [
+            "siz",
+            "sizce",
+            "size göre"
+          ],
+          [
+            "onlar",
+            "—",
+            "onlara göre"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Sence İstanbul güzel mi?",
+          "translation": "По-твоему, Стамбул красивый?"
+        },
+        {
+          "tr": "Bence Ali çalışkan değil.",
+          "translation": "По-моему, Али не трудолюбивый."
+        }
+      ]
+    },
+    {
+      "title": "Большое количество и длительность",
+      "explanation": "После слова во множественном числе (числа или названия времени) -ca означает «сотнями», «часами».",
+      "pattern": "noun + lAr + CA",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Binlerce insan geldi.",
+          "translation": "Пришли тысячи людей."
+        },
+        {
+          "tr": "Saatlerce bekledik.",
+          "translation": "Мы ждали часами."
+        },
+        {
+          "tr": "Onlarca kez aradım.",
+          "translation": "Я звонил десятки раз."
+        }
+      ]
+    },
+    {
+      "title": "Ослабленный признак: «довольно»",
+      "explanation": "С некоторыми прилагательными -ca означает «довольно, порядком».",
+      "pattern": "adjective + CA",
+      "table": null,
+      "examples": [
+        {
+          "tr": "büyükçe bir ev",
+          "translation": "довольно большой дом"
+        },
+        {
+          "tr": "irice elmalar",
+          "translation": "довольно крупные яблоки"
+        }
+      ]
+    }
+  ],
+  "exceptions": [
+    "onlarca обычно значит «десятки», а не «по их мнению»; в этом значении говорят onlara göre.",
+    "В наречиях и названиях языков ударение обычно падает на слог перед -ca.",
+    "güzelce чаще значит «хорошенько, как следует», чем «довольно красивый»."
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "Türkce",
+      "correct": "Türkçe",
+      "explanation": "После глухого k пишется -çe."
+    },
+    {
+      "wrong": "Bana göre bence güzel.",
+      "correct": "Bence güzel.",
+      "explanation": "Не следует сочетать обе формы «по-моему»."
+    },
+    {
+      "wrong": "Onca göre",
+      "correct": "Ona göre",
+      "explanation": "Для 3-го лица употребляется дательный падеж с göre."
+    }
+  ]
+}

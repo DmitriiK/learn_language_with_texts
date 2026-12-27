@@ -1,0 +1,156 @@
+{
+  "topic_id": "negation_with_degil",
+  "language": "ru",
+  "topic_name": "Отрицание с değil",
+  "topic_name_tr": "Değil ile olumsuzluk",
+  "level": "A1",
+  "lessons": [
+    2
+  ],
+  "source_urls": [
+    "https://lingust.ru/türkçe/türkçe-dersleri/ders2"
+  ],
+  "description": "Değil отрицает именные предложения, то есть предложения, где сказуемое — существительное, прилагательное, местоимение или обстоятельство места. Глаголы отрицаются аффиксом -ma / -me.",
+  "rules": [
+    {
+      "title": "Основная форма",
+      "explanation": "Değil ставится после сказуемого. Это отдельное слово, оно не меняется по гармонии гласных.",
+      "pattern": "подлежащее + сказуемое + değil",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Hayır, bu masa değil.",
+          "translation": "Нет, это не стол."
+        },
+        {
+          "tr": "Hava soğuk değil.",
+          "translation": "Погода не холодная."
+        },
+        {
+          "tr": "Ali evde değil.",
+          "translation": "Али нет дома."
+        }
+      ]
+    },
+    {
+      "title": "Личные аффиксы при değil",
+      "explanation": "Личные аффиксы сказуемости присоединяются к değil, а не к существительному.",
+      "pattern": "predicate + değil + personal ending",
+      "table": {
+        "headers": [
+          "Лицо",
+          "Форма"
+        ],
+        "rows": [
+          [
+            "ben",
+            "değilim"
+          ],
+          [
+            "sen",
+            "değilsin"
+          ],
+          [
+            "o",
+            "değil"
+          ],
+          [
+            "biz",
+            "değiliz"
+          ],
+          [
+            "siz",
+            "değilsiniz"
+          ],
+          [
+            "onlar",
+            "değiller / değil"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Ben öğretmen değilim.",
+          "translation": "Я не преподаватель."
+        },
+        {
+          "tr": "Siz hasta değilsiniz.",
+          "translation": "Вы не больны."
+        },
+        {
+          "tr": "Onlar avukat değiller.",
+          "translation": "Они не адвокаты."
+        }
+      ]
+    },
+    {
+      "title": "Отрицательный вопрос и «değil mi?»",
+      "explanation": "Для вопроса после değil ставят mi, и личные аффиксы присоединяются к частице. В конце предложения «değil mi?» означает «не так ли? / правда?».",
+      "pattern": "predicate + değil + mi + personal ending",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Sen öğrenci değil misin?",
+          "translation": "Разве ты не студент?"
+        },
+        {
+          "tr": "Hava güzel, değil mi?",
+          "translation": "Погода хорошая, не правда ли?"
+        }
+      ]
+    },
+    {
+      "title": "Противопоставление: не X, а Y",
+      "explanation": "Değil соединяет отвергаемое и верное. «Sadece ... değil, ... de» означает «не только ..., но и».",
+      "pattern": "X değil, Y",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Bu çay değil, kahve.",
+          "translation": "Это не чай, а кофе."
+        },
+        {
+          "tr": "Ali sadece akıllı değil, çalışkan da.",
+          "translation": "Али не только умный, но и трудолюбивый."
+        }
+      ]
+    },
+    {
+      "title": "Прошедшее время",
+      "explanation": "Аффиксы прошедшего времени присоединяются к değil.",
+      "pattern": "değil + di / miş + personal ending",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Dün evde değildim.",
+          "translation": "Вчера меня не было дома."
+        },
+        {
+          "tr": "Soru zor değildi.",
+          "translation": "Вопрос не был трудным."
+        }
+      ]
+    }
+  ],
+  "exceptions": [
+    "Наличие и обладание отрицаются словом yok, а не «var değil»: Param yok.",
+    "Değil может следовать за некоторыми глагольными формами с особым оттенком (например, «gelecek değil»), но обычное отрицание глагола — это -ma / -me."
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "Ben öğretmenim değil.",
+      "correct": "Ben öğretmen değilim.",
+      "explanation": "Личный аффикс ставится на değil."
+    },
+    {
+      "wrong": "Kitabım var değil.",
+      "correct": "Kitabım yok.",
+      "explanation": "Отрицание var — это yok."
+    },
+    {
+      "wrong": "Ben gidiyor değilim (в значении просто «я не иду»)",
+      "correct": "Ben gitmiyorum.",
+      "explanation": "Глаголы обычно отрицаются аффиксом -ma / -me."
+    }
+  ]
+}

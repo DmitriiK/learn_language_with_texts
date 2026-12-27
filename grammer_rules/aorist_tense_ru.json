@@ -1,0 +1,386 @@
+{
+  "topic_id": "aorist_tense",
+  "language": "ru",
+  "topic_name": "Настоящее-будущее время (аорист)",
+  "topic_name_tr": "Geniş zaman",
+  "level": "A2",
+  "lessons": [
+    11,
+    12
+  ],
+  "source_urls": [
+    "https://lingust.ru/türkçe/türkçe-dersleri/ders11",
+    "https://lingust.ru/türkçe/türkçe-dersleri/ders12"
+  ],
+  "description": "Время geniş zaman выражает общие истины, привычки, постоянные свойства, вежливые просьбы и предложения, обещания и вероятное будущее. Часто встречается в пословицах.",
+  "rules": [
+    {
+      "title": "Утвердительная форма: выбор аффикса",
+      "explanation": "Основа на гласный: -r. Односложная основа на согласный: обычно -ar/-er. Многосложная основа на согласный: -ır/-ir/-ur/-ür.",
+      "pattern": "stem + r / Ar / Ir + personal ending",
+      "table": {
+        "headers": [
+          "Тип основы",
+          "Аффикс",
+          "Примеры"
+        ],
+        "rows": [
+          [
+            "на гласный",
+            "-r",
+            "söyle-r, oku-r, bekle-r, ye-r, de-r"
+          ],
+          [
+            "один слог, на согласный",
+            "-ar / -er",
+            "bak-ar, yaz-ar, çiz-er, gez-er"
+          ],
+          [
+            "два и более слога, на согласный",
+            "-ır / -ir / -ur / -ür",
+            "anlat-ır, bitir-ir, konuş-ur, görüş-ür"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Emre çok güzel futbol oynar.",
+          "translation": "Эмре отлично играет в футбол."
+        },
+        {
+          "tr": "Babam her sabah saat yedide işe gider.",
+          "translation": "Отец каждое утро в семь часов уходит на работу."
+        }
+      ]
+    },
+    {
+      "title": "13 односложных глаголов-исключений",
+      "explanation": "Эти глаголы принимают узкий гласный вместо -ar/-er.",
+      "pattern": "stem + Ir",
+      "table": {
+        "headers": [
+          "Глагол",
+          "Аорист",
+          "Значение"
+        ],
+        "rows": [
+          [
+            "almak",
+            "alır",
+            "брать"
+          ],
+          [
+            "kalmak",
+            "kalır",
+            "оставаться"
+          ],
+          [
+            "varmak",
+            "varır",
+            "прибывать"
+          ],
+          [
+            "sanmak",
+            "sanır",
+            "полагать"
+          ],
+          [
+            "bilmek",
+            "bilir",
+            "знать"
+          ],
+          [
+            "vermek",
+            "verir",
+            "давать"
+          ],
+          [
+            "gelmek",
+            "gelir",
+            "приходить"
+          ],
+          [
+            "bulmak",
+            "bulur",
+            "находить"
+          ],
+          [
+            "vurmak",
+            "vurur",
+            "бить"
+          ],
+          [
+            "olmak",
+            "olur",
+            "быть, становиться"
+          ],
+          [
+            "durmak",
+            "durur",
+            "стоять, останавливаться"
+          ],
+          [
+            "görmek",
+            "görür",
+            "видеть"
+          ],
+          [
+            "ölmek",
+            "ölür",
+            "умирать"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Ben Rusça ve İngilizce bilirim.",
+          "translation": "Я знаю русский и английский."
+        },
+        {
+          "tr": "İki saat sonra gelirim.",
+          "translation": "Я приду через два часа."
+        }
+      ]
+    },
+    {
+      "title": "Спряжение",
+      "explanation": "Личные окончания те же, что в настоящем времени на -yor: -ım, -sın, нулевое, -ız, -sınız, -lar.",
+      "pattern": "stem + aorist suffix + personal ending",
+      "table": {
+        "headers": [
+          "Лицо",
+          "yazmak",
+          "bilmek",
+          "okumak"
+        ],
+        "rows": [
+          [
+            "ben",
+            "yazarım",
+            "bilirim",
+            "okurum"
+          ],
+          [
+            "sen",
+            "yazarsın",
+            "bilirsin",
+            "okursun"
+          ],
+          [
+            "o",
+            "yazar",
+            "bilir",
+            "okur"
+          ],
+          [
+            "biz",
+            "yazarız",
+            "biliriz",
+            "okuruz"
+          ],
+          [
+            "siz",
+            "yazarsınız",
+            "bilirsiniz",
+            "okursunuz"
+          ],
+          [
+            "onlar",
+            "yazarlar",
+            "bilirler",
+            "okurlar"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Her yemekten sonra dişlerimi fırçalarım.",
+          "translation": "После каждой еды я чищу зубы."
+        },
+        {
+          "tr": "Biz her hafta sonu tiyatroya gideriz.",
+          "translation": "Каждые выходные мы ходим в театр."
+        }
+      ]
+    },
+    {
+      "title": "Отрицательная форма",
+      "explanation": "Отрицательный аффикс -maz/-mez. В 1-м лице обоих чисел z отсутствует: -mam/-mem, -mayız/-meyiz.",
+      "pattern": "stem + mAz (ben: -mAm, biz: -mAyIz)",
+      "table": {
+        "headers": [
+          "Лицо",
+          "yazmak",
+          "bilmek"
+        ],
+        "rows": [
+          [
+            "ben",
+            "yazmam",
+            "bilmem"
+          ],
+          [
+            "sen",
+            "yazmazsın",
+            "bilmezsin"
+          ],
+          [
+            "o",
+            "yazmaz",
+            "bilmez"
+          ],
+          [
+            "biz",
+            "yazmayız",
+            "bilmeyiz"
+          ],
+          [
+            "siz",
+            "yazmazsınız",
+            "bilmezsiniz"
+          ],
+          [
+            "onlar",
+            "yazmazlar",
+            "bilmezler"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Babam sigara içmez.",
+          "translation": "Мой отец не курит."
+        },
+        {
+          "tr": "Ben hiç yalan söylemem.",
+          "translation": "Я никогда не лгу."
+        }
+      ]
+    },
+    {
+      "title": "Вопросительная форма",
+      "explanation": "Частица mı пишется отдельно и принимает личное окончание; -lar остаётся при глаголе. В отрицательном вопросе -maz/-mez сохраняется во всех лицах.",
+      "pattern": "stem + (Ar/Ir/mAz) + mI + personal ending?",
+      "table": {
+        "headers": [
+          "Лицо",
+          "Вопрос",
+          "Отрицательный вопрос"
+        ],
+        "rows": [
+          [
+            "ben",
+            "yazar mıyım?",
+            "yazmaz mıyım?"
+          ],
+          [
+            "sen",
+            "yazar mısın?",
+            "yazmaz mısın?"
+          ],
+          [
+            "o",
+            "yazar mı?",
+            "yazmaz mı?"
+          ],
+          [
+            "biz",
+            "yazar mıyız?",
+            "yazmaz mıyız?"
+          ],
+          [
+            "siz",
+            "yazar mısınız?",
+            "yazmaz mısınız?"
+          ],
+          [
+            "onlar",
+            "yazarlar mı?",
+            "yazmazlar mı?"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Annen hafta sonu kek yapar mı?",
+          "translation": "Твоя мама в выходные печёт кексы?"
+        },
+        {
+          "tr": "Çiçekleri sevmez misin?",
+          "translation": "Ты разве не любишь цветы?"
+        }
+      ]
+    },
+    {
+      "title": "Общие истины, привычки, пословицы",
+      "explanation": "Действия, не привязанные к конкретному моменту.",
+      "pattern": "aorist",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Güneş doğudan doğar.",
+          "translation": "Солнце встаёт на востоке."
+        },
+        {
+          "tr": "Bebekler çok ağlar.",
+          "translation": "Младенцы много плачут."
+        },
+        {
+          "tr": "Ne ekersen onu biçersin.",
+          "translation": "Что посеешь, то и пожнёшь."
+        }
+      ]
+    },
+    {
+      "title": "Просьбы, предложения, обещания, предположения",
+      "explanation": "Вопросительная форма служит вежливой просьбой или предложением. Утвердительная может выражать обещание или предположение, часто с belki, herhalde.",
+      "pattern": "aorist (+ mI?)",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Bana kalem verir misin?",
+          "translation": "Не дашь мне карандаш?"
+        },
+        {
+          "tr": "Bir fincan kahve içer misiniz?",
+          "translation": "Выпьете чашечку кофе?"
+        },
+        {
+          "tr": "Seni yarın ararım.",
+          "translation": "Я позвоню тебе завтра."
+        },
+        {
+          "tr": "Belki akşam yağmur yağar.",
+          "translation": "Возможно, вечером пойдёт дождь."
+        }
+      ]
+    }
+  ],
+  "exceptions": [
+    "У git-, et-, tat-, güt- t переходит в d: gider, eder, tadar, güder.",
+    "Сложные глаголы с etmek и olmak спрягаются как простые, даже если пишутся слитно: affeder, seyreder, hisseder, kaybolur.",
+    "Устойчивые выражения: Teşekkür ederim, Rica ederim, Görüşürüz, Olur, Olmaz."
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "Gelerim.",
+      "correct": "Gelirim.",
+      "explanation": "gelmek входит в 13 исключений."
+    },
+    {
+      "wrong": "Ben içmezim.",
+      "correct": "Ben içmem.",
+      "explanation": "Отрицательная форма 1-го лица — -mam/-mem."
+    },
+    {
+      "wrong": "Biz bilmeziz.",
+      "correct": "Biz bilmeyiz.",
+      "explanation": "1-е лицо мн. числа отрицания — -mayız/-meyiz."
+    },
+    {
+      "wrong": "Şimdi ne yaparsın?",
+      "correct": "Şimdi ne yapıyorsun?",
+      "explanation": "Для действия, происходящего сейчас, нужно время на -(i)yor, а не аорист."
+    }
+  ]
+}

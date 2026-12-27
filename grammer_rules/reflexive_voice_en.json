@@ -1,0 +1,128 @@
+{
+  "topic_id": "reflexive_voice",
+  "language": "en",
+  "topic_name": "Reflexive voice",
+  "topic_name_tr": "Dönüşlü çatı",
+  "level": "B1",
+  "lessons": [
+    25
+  ],
+  "source_urls": [
+    "https://lingust.ru/türkçe/türkçe-dersleri/ders25"
+  ],
+  "description": "The reflexive voice shows that the action returns to the doer: yıkamak \"wash\" → yıkanmak \"wash oneself\". It also often expresses a state or feeling arising in the subject.",
+  "rules": [
+    {
+      "title": "Formation: -n / -ın",
+      "explanation": "Vowel stems take -n; consonant stems take -ın, -in, -un, -ün.",
+      "pattern": "vowel stem + n | consonant stem + ın/in/un/ün",
+      "table": {
+        "headers": [
+          "Base verb",
+          "Reflexive",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "yıkamak",
+            "yıkanmak",
+            "to wash oneself, bathe"
+          ],
+          [
+            "taramak",
+            "taranmak",
+            "to comb one's hair"
+          ],
+          [
+            "giymek",
+            "giyinmek",
+            "to get dressed"
+          ],
+          [
+            "soymak",
+            "soyunmak",
+            "to undress"
+          ],
+          [
+            "sevmek",
+            "sevinmek",
+            "to be glad"
+          ],
+          [
+            "övmek",
+            "övünmek",
+            "to boast"
+          ],
+          [
+            "süslemek",
+            "süslenmek",
+            "to dress up"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Sabah erken kalkıp yıkandım.",
+          "translation": "I got up early and washed."
+        },
+        {
+          "tr": "Çabuk giyin, geç kalıyoruz.",
+          "translation": "Get dressed quickly, we're running late."
+        },
+        {
+          "tr": "Seni görünce çok sevindim.",
+          "translation": "I was very glad to see you."
+        }
+      ]
+    },
+    {
+      "title": "Objects and cases",
+      "explanation": "A reflexive verb has no direct object meaning \"oneself\". What someone is glad about takes the dative, and what someone boasts of takes the ablative or ile. Note that giyinmek cannot take the garment as an object: for that use giymek.",
+      "pattern": "subject + reflexive verb (+ -(y)a / ile)",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Bu habere çok sevindim.",
+          "translation": "I was very happy about this news."
+        },
+        {
+          "tr": "Paltomu giydim.",
+          "translation": "I put on my coat."
+        }
+      ]
+    },
+    {
+      "title": "Reflexive suffix or kendi?",
+      "explanation": "The suffix works only with a limited set of verbs. With other verbs, or for contrast, use the pronoun kendi with a possessive and case ending: kendimi, kendine.",
+      "pattern": "kendi + possessive + case + verb",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Aynada kendime baktım.",
+          "translation": "I looked at myself in the mirror."
+        },
+        {
+          "tr": "Kendini iyi hissediyor musun?",
+          "translation": "Are you feeling well?"
+        }
+      ]
+    }
+  ],
+  "exceptions": [
+    "Some reflexive or middle meanings are expressed with -Il: yorulmak (get tired), üzülmek (be upset), sıkılmak (be bored), katılmak (join).",
+    "The reflexive suffix often coincides with the passive one: taranmak may mean \"comb oneself\" or \"be combed / searched\".",
+    "sevinmek is \"to be glad\", not \"to love oneself\": the meaning of a reflexive may shift."
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "Gömleğimi giyindim.",
+      "correct": "Gömleğimi giydim.",
+      "explanation": "giyinmek takes no direct object."
+    },
+    {
+      "wrong": "Kendimi yıkandım.",
+      "correct": "Yıkandım.",
+      "explanation": "yıkanmak already contains \"oneself\"."
+    }
+  ]
+}

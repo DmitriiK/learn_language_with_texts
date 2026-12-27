@@ -1,0 +1,275 @@
+{
+  "topic_id": "converbs_of_manner",
+  "language": "ru",
+  "topic_name": "Деепричастия образа действия",
+  "topic_name_tr": "Durum zarf-fiilleri",
+  "level": "B1",
+  "lessons": [
+    21
+  ],
+  "source_urls": [
+    "https://lingust.ru/türkçe/türkçe-dersleri/ders21"
+  ],
+  "description": "Деепричастия — это неличные формы глагола без собственных показателей времени и лица, присоединяющие второстепенное действие к главному. Деепричастия образа действия (-a, -ip, -arak, -madan) показывают, как, после чего или без чего совершается главное действие. Обычно действующее лицо то же, что и в главном предложении.",
+  "rules": [
+    {
+      "title": "Удвоенная форма на -(y)a / -(y)e",
+      "explanation": "Глагол повторяется дважды с аффиксом -a/-e (после гласной -ya/-ye). Форма называет повторяющееся или длительное действие, сопровождающее главное, и отвечает на вопрос «как?». Она может также показывать, что долгое повторение действия привело к результату.",
+      "pattern": "основа глагола + (y)a/e + та же основа + (y)a/e",
+      "table": {
+        "headers": [
+          "Инфинитив",
+          "Деепричастие"
+        ],
+        "rows": [
+          [
+            "yazmak",
+            "yaza yaza"
+          ],
+          [
+            "oynamak",
+            "oynaya oynaya"
+          ],
+          [
+            "gülmek",
+            "güle güle"
+          ],
+          [
+            "dinlemek",
+            "dinleye dinleye"
+          ],
+          [
+            "demek",
+            "diye diye"
+          ],
+          [
+            "yemek",
+            "yiye yiye"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Geze geze sahile indik.",
+          "translation": "Гуляя, мы спустились к берегу."
+        },
+        {
+          "tr": "Güle oynaya okula gidiyor.",
+          "translation": "Он идёт в школу смеясь и играя."
+        },
+        {
+          "tr": "Yaza yaza parmaklarım şişti.",
+          "translation": "Я писал и писал, пока у меня не опухли пальцы."
+        }
+      ]
+    },
+    {
+      "title": "-(y)ıp: «сделав..., ...»",
+      "explanation": "Соединяет два действия одного подлежащего; действие на -ıp обычно происходит раньше. Форма получает значение времени, наклонения и лица от последнего глагола, поэтому часто просто заменяет союз «и». Имеет четыре варианта по гармонии гласных, после гласной добавляется соединительный y.",
+      "pattern": "основа глагола + (y)ıp/ip/up/üp",
+      "table": {
+        "headers": [
+          "Последняя гласная",
+          "Аффикс",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "a, ı",
+            "-(y)ıp",
+            "açıp, anlayıp"
+          ],
+          [
+            "e, i",
+            "-(y)ip",
+            "gelip, bekleyip"
+          ],
+          [
+            "o, u",
+            "-(y)up",
+            "olup, okuyup"
+          ],
+          [
+            "ö, ü",
+            "-(y)üp",
+            "görüp, yürüyüp"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Ali çok ders çalışıp başarılı oldu.",
+          "translation": "Али много занимался и добился успеха."
+        },
+        {
+          "tr": "Bu hikâyeyi yazıp bana getireceksin.",
+          "translation": "Напишешь этот рассказ и принесёшь мне."
+        },
+        {
+          "tr": "Eve gelip hemen uyudu.",
+          "translation": "Придя домой, он сразу уснул."
+        }
+      ]
+    },
+    {
+      "title": "Конструкция с -(y)ıp и отрицанием: «...ли»",
+      "explanation": "Один и тот же глагол употребляется сначала с -ıp, а затем в отрицательной форме и выражает альтернативу: «...ли или нет».",
+      "pattern": "V-(y)ıp + V-ma-...",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Gelip gelmeyeceğini bilmiyorum.",
+          "translation": "Я не знаю, придёт он или нет."
+        },
+        {
+          "tr": "Ödevini yapıp yapmadığını sordum.",
+          "translation": "Я спросил, сделал он домашнее задание или нет."
+        }
+      ]
+    },
+    {
+      "title": "-(y)arak / -(y)erek: образ действия и одновременность",
+      "explanation": "Называет действие, происходящее одновременно с главным, либо способ или средство его совершения: «делая», «путём...». Чаще встречается в письменной и аккуратной речи, чем удвоенная форма на -a.",
+      "pattern": "основа глагола + (y)arak/erek",
+      "table": {
+        "headers": [
+          "Инфинитив",
+          "Деепричастие"
+        ],
+        "rows": [
+          [
+            "bakmak",
+            "bakarak"
+          ],
+          [
+            "gülmek",
+            "gülerek"
+          ],
+          [
+            "ağlamak",
+            "ağlayarak"
+          ],
+          [
+            "beklemek",
+            "bekleyerek"
+          ],
+          [
+            "demek",
+            "diyerek"
+          ],
+          [
+            "yemek",
+            "yiyerek"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Kuşlar kanat çırparak uçtular.",
+          "translation": "Птицы улетели, хлопая крыльями."
+        },
+        {
+          "tr": "Sağa sola bakarak yürüyorlar.",
+          "translation": "Они идут, глядя по сторонам."
+        },
+        {
+          "tr": "Hasta dinlenerek iyileşecek.",
+          "translation": "Больной поправится, отдыхая (благодаря отдыху)."
+        }
+      ]
+    },
+    {
+      "title": "olarak: «в качестве, как»",
+      "explanation": "Деепричастие от глагола olmak — olarak — ставится после существительного или прилагательного и значит «в качестве, как». После многих прилагательных образует наречия.",
+      "pattern": "существительное / прилагательное + olarak",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Buraya şef olarak değil, misafir olarak geldim.",
+          "translation": "Я пришёл сюда не как начальник, а как гость."
+        },
+        {
+          "tr": "Son olarak bir şey soracağım.",
+          "translation": "И напоследок я задам один вопрос."
+        }
+      ]
+    },
+    {
+      "title": "-madan / -meden: «не сделав, не делая»",
+      "explanation": "Отрицательное деепричастие образа действия, соответствующее по смыслу отрицанию для -arak и -ıp: главное действие происходит без другого действия. Соединительная согласная не нужна, так как аффикс начинается с m.",
+      "pattern": "основа глагола + madan/meden",
+      "table": {
+        "headers": [
+          "Гласная основы",
+          "Аффикс",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "a, ı, o, u",
+            "-madan",
+            "bakmadan, uyumadan"
+          ],
+          [
+            "e, i, ö, ü",
+            "-meden",
+            "düşünmeden, görmeden"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Bu geceyi uyumadan geçirdim.",
+          "translation": "Эту ночь я провёл без сна."
+        },
+        {
+          "tr": "Bunu yüzüme bakmadan söyledi.",
+          "translation": "Он сказал это, не глядя мне в лицо."
+        },
+        {
+          "tr": "İyice düşünmeden karar verme.",
+          "translation": "Не принимай решения, не обдумав всё как следует."
+        }
+      ]
+    },
+    {
+      "title": "-madan önce: «прежде чем, до того как»",
+      "explanation": "С послелогом önce форма значит «прежде чем, до того как». Отрицания здесь по смыслу нет, и время не присоединяется: его показывает главный глагол. Слово önce может опускаться: gitmeden значит и «перед уходом».",
+      "pattern": "основа глагола + madan/meden (+ önce)",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Bu okula gelmeden önce Türkçe bilmiyordum.",
+          "translation": "До того как я пришёл в эту школу, я не знал турецкого."
+        },
+        {
+          "tr": "Bir işe başlamadan önce plan yapmalısın.",
+          "translation": "Прежде чем начинать дело, нужно составить план."
+        }
+      ]
+    }
+  ],
+  "exceptions": [
+    "Глаголы demek и yemek меняют гласную перед соединительным y: diye, diyerek, yiyerek, yiyip, но deyip, deyince.",
+    "Конечный t некоторых основ перед гласной переходит в d: gitmek → gidip, giderek; etmek → edip, ederek.",
+    "Некоторые формы стали самостоятельными словами: güle güle (до свидания — уходящему), diye (говоря; чтобы), koşa koşa (бегом, с радостью).",
+    "Удвоенная форма на -a обычно не образуется от отрицательных основ; вместо неё употребляется -madan."
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "Eve geldim ve uyuyup.",
+      "correct": "Eve gelip uyudum.",
+      "explanation": "Форма на -ıp не может стоять в конце предложения: время и лицо несёт последний глагол."
+    },
+    {
+      "wrong": "Kahvaltı yapdığımadan önce yüzümü yıkarım.",
+      "correct": "Kahvaltı yapmadan önce yüzümü yıkarım.",
+      "explanation": "Перед önce ставится только форма на -madan, без причастных и притяжательных аффиксов."
+    },
+    {
+      "wrong": "Okuarak öğreniyorum.",
+      "correct": "Okuyarak öğreniyorum.",
+      "explanation": "После основы на гласную нужен соединительный y."
+    }
+  ]
+}

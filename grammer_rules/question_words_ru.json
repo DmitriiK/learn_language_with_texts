@@ -1,0 +1,233 @@
+{
+  "topic_id": "question_words",
+  "language": "ru",
+  "topic_name": "Вопросительные слова",
+  "topic_name_tr": "Soru sözcükleri",
+  "level": "A1",
+  "lessons": [
+    2,
+    5
+  ],
+  "source_urls": [
+    "https://lingust.ru/türkçe/türkçe-dersleri/ders2",
+    "https://lingust.ru/türkçe/türkçe-dersleri/ders5"
+  ],
+  "description": "Вопросительные слова kim (кто), ne (что), nerede (где), nasıl (как, какой), hangi (который), kaç (сколько) запрашивают конкретную информацию. Частица mi при этом не нужна.",
+  "rules": [
+    {
+      "title": "Основные вопросительные слова",
+      "explanation": "Самые употребительные вопросительные слова.",
+      "pattern": null,
+      "table": {
+        "headers": [
+          "По-турецки",
+          "Значение"
+        ],
+        "rows": [
+          [
+            "kim?",
+            "кто?"
+          ],
+          [
+            "ne?",
+            "что?"
+          ],
+          [
+            "nerede? / nereye? / nereden?",
+            "где? / куда? / откуда?"
+          ],
+          [
+            "ne zaman?",
+            "когда?"
+          ],
+          [
+            "neden? / niçin? / niye?",
+            "почему? / зачем?"
+          ],
+          [
+            "nasıl?",
+            "как? какой?"
+          ],
+          [
+            "hangi?",
+            "какой из? который?"
+          ],
+          [
+            "kaç?",
+            "сколько?"
+          ],
+          [
+            "ne kadar?",
+            "сколько? (о количестве, цене)"
+          ],
+          [
+            "kaçıncı?",
+            "который по счёту?"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Ne zaman geliyorsun?",
+          "translation": "Когда ты придёшь?"
+        },
+        {
+          "tr": "Niçin ağlıyorsun?",
+          "translation": "Почему ты плачешь?"
+        }
+      ]
+    },
+    {
+      "title": "Вопросительное слово стоит на месте ответа",
+      "explanation": "В турецком вопросительное слово не выносится в начало. Оно встаёт на место неизвестного члена предложения, чаще всего перед глаголом.",
+      "pattern": "подлежащее + вопросительное слово + глагол?",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Sen ne okuyorsun?",
+          "translation": "Что ты читаешь?"
+        },
+        {
+          "tr": "Ahmet nereye gidiyor?",
+          "translation": "Куда идёт Ахмет?"
+        }
+      ]
+    },
+    {
+      "title": "kim и ne",
+      "explanation": "Kim спрашивает о людях, ne — о предметах (и обычно о животных). Они принимают аффиксы множественного числа, падежей и сказуемости.",
+      "pattern": "Bu / şu / o + kim / ne?",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Bu kim? Bu Ali.",
+          "translation": "Кто это? Это Али."
+        },
+        {
+          "tr": "Bu ne? Bu masa.",
+          "translation": "Что это? Это стол."
+        },
+        {
+          "tr": "Sen kimsin?",
+          "translation": "Кто ты?"
+        },
+        {
+          "tr": "Bu kalem kimin?",
+          "translation": "Чья это ручка?"
+        }
+      ]
+    },
+    {
+      "title": "nasıl и hangi",
+      "explanation": "Оба слова могут переводиться как «какой», но hangi предлагает выбрать из известного набора, а nasıl спрашивает о качестве или образе действия. Без существительного hangi принимает аффикс принадлежности: hangisi, hangimiz.",
+      "pattern": "hangi + noun / nasıl (+ bir) + noun",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Hangi araba büyük? Kırmızı araba.",
+          "translation": "Какая из машин большая? Красная."
+        },
+        {
+          "tr": "Nasıl bir ev? Büyük bir ev.",
+          "translation": "Какой дом? Большой дом."
+        },
+        {
+          "tr": "Rusçayı nasıl konuşuyor?",
+          "translation": "Как он говорит по-русски?"
+        },
+        {
+          "tr": "Hangisi senin?",
+          "translation": "Который из них твой?"
+        }
+      ]
+    },
+    {
+      "title": "kaç и ne kadar",
+      "explanation": "Kaç спрашивает о числе, после него существительное стоит в единственном числе. Ne kadar спрашивает о количестве или цене.",
+      "pattern": "kaç + singular noun",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Kaç yaşındasın?",
+          "translation": "Сколько тебе лет?"
+        },
+        {
+          "tr": "Bir yılda kaç mevsim var?",
+          "translation": "Сколько времён года в году?"
+        },
+        {
+          "tr": "Bu ne kadar?",
+          "translation": "Сколько это стоит?"
+        },
+        {
+          "tr": "Bugün ayın kaçı?",
+          "translation": "Какое сегодня число?"
+        }
+      ]
+    },
+    {
+      "title": "Где, куда, откуда",
+      "explanation": "Основа nere- принимает падежные и личные аффиксы.",
+      "pattern": "nere + de / ye / den / si",
+      "table": {
+        "headers": [
+          "Форма",
+          "Значение"
+        ],
+        "rows": [
+          [
+            "nerede",
+            "где"
+          ],
+          [
+            "nereye",
+            "куда"
+          ],
+          [
+            "nereden",
+            "откуда"
+          ],
+          [
+            "neresi",
+            "что за место, где именно"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Neredesin?",
+          "translation": "Где ты?"
+        },
+        {
+          "tr": "Nerelisin?",
+          "translation": "Откуда ты родом?"
+        },
+        {
+          "tr": "Burası neresi?",
+          "translation": "Что это за место?"
+        }
+      ]
+    }
+  ],
+  "exceptions": [
+    "Ne в некоторых формах получает y: neyi, neye, neyin var? («что с тобой?»).",
+    "«Почему» — это neden, niçin или niye; niye более разговорное."
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "Sen nerede misin?",
+      "correct": "Sen neredesin?",
+      "explanation": "С вопросительным словом mi не нужна."
+    },
+    {
+      "wrong": "Kaç kardeşler var?",
+      "correct": "Kaç kardeşin var?",
+      "explanation": "После kaç используется единственное число."
+    },
+    {
+      "wrong": "Hangi bu kitap? (в значении «Что это за книга?»)",
+      "correct": "Bu nasıl bir kitap?",
+      "explanation": "О качестве спрашивают словом nasıl."
+    }
+  ]
+}

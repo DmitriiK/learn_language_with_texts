@@ -1,0 +1,327 @@
+{
+  "topic_id": "present_continuous_tense",
+  "language": "ru",
+  "topic_name": "Настоящее время на -yor",
+  "topic_name_tr": "Şimdiki zaman",
+  "level": "A1",
+  "lessons": [
+    5
+  ],
+  "source_urls": [
+    "https://lingust.ru/türkçe/türkçe-dersleri/ders5"
+  ],
+  "description": "Настоящее время на -yor описывает действие, происходящее сейчас или в текущий период. В разговорной речи им также выражают привычные действия и запланированное ближайшее будущее.",
+  "rules": [
+    {
+      "title": "Основы на согласный",
+      "explanation": "Добавляют соединительный узкий гласный (ı, i, u, ü по гармонии), затем -yor. Гласный o в -yor не изменяется.",
+      "pattern": "stem + (I) + yor + personal ending",
+      "table": {
+        "headers": [
+          "Последний гласный",
+          "Гласный",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "a, ı",
+            "ı",
+            "yap → yapıyor"
+          ],
+          [
+            "e, i",
+            "i",
+            "gel → geliyor"
+          ],
+          [
+            "o, u",
+            "u",
+            "konuş → konuşuyor"
+          ],
+          [
+            "ö, ü",
+            "ü",
+            "dön → dönüyor"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Ali kitap yazıyor.",
+          "translation": "Али пишет книгу."
+        },
+        {
+          "tr": "Balık yüzüyor.",
+          "translation": "Рыба плывёт."
+        }
+      ]
+    },
+    {
+      "title": "Основы на гласный",
+      "explanation": "Конечные a или e заменяются узким гласным по гармонии с предыдущим слогом. Конечные ı, i, u, ü просто сохраняются.",
+      "pattern": "stem − a/e + I + yor",
+      "table": {
+        "headers": [
+          "Основа",
+          "Форма"
+        ],
+        "rows": [
+          [
+            "anla-",
+            "anlıyor"
+          ],
+          [
+            "bekle-",
+            "bekliyor"
+          ],
+          [
+            "oyna-",
+            "oynuyor"
+          ],
+          [
+            "söyle-",
+            "söylüyor"
+          ],
+          [
+            "oku-",
+            "okuyor"
+          ],
+          [
+            "taşı-",
+            "taşıyor"
+          ],
+          [
+            "yürü-",
+            "yürüyor"
+          ],
+          [
+            "ye-",
+            "yiyor"
+          ],
+          [
+            "de-",
+            "diyor"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Kardeşim satranç oynuyor.",
+          "translation": "Мой брат (моя сестра) играет в шахматы."
+        },
+        {
+          "tr": "Dondurma yiyorum.",
+          "translation": "Я ем мороженое."
+        }
+      ]
+    },
+    {
+      "title": "Чередование t → d в некоторых глаголах",
+      "explanation": "У git-, et- (включая составные глаголы вроде yardım etmek), tat- и güt- t переходит в d перед гласным. Остальные глаголы сохраняют t.",
+      "pattern": "git → gid, et → ed",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Okula gidiyorum.",
+          "translation": "Я иду в школу."
+        },
+        {
+          "tr": "Bana yardım ediyorlar.",
+          "translation": "Они мне помогают."
+        },
+        {
+          "tr": "Kapıyı itiyor.",
+          "translation": "Он/Она толкает дверь."
+        }
+      ]
+    },
+    {
+      "title": "Личные окончания",
+      "explanation": "Так как в -yor всегда o, у каждого лица только один вариант окончания.",
+      "pattern": "stem + (I)yor + um / sun / — / uz / sunuz / lar",
+      "table": {
+        "headers": [
+          "Лицо",
+          "Утверждение",
+          "Отрицание",
+          "Вопрос",
+          "Отрицательный вопрос"
+        ],
+        "rows": [
+          [
+            "ben",
+            "okuyorum",
+            "okumuyorum",
+            "okuyor muyum?",
+            "okumuyor muyum?"
+          ],
+          [
+            "sen",
+            "okuyorsun",
+            "okumuyorsun",
+            "okuyor musun?",
+            "okumuyor musun?"
+          ],
+          [
+            "o",
+            "okuyor",
+            "okumuyor",
+            "okuyor mu?",
+            "okumuyor mu?"
+          ],
+          [
+            "biz",
+            "okuyoruz",
+            "okumuyoruz",
+            "okuyor muyuz?",
+            "okumuyor muyuz?"
+          ],
+          [
+            "siz",
+            "okuyorsunuz",
+            "okumuyorsunuz",
+            "okuyor musunuz?",
+            "okumuyor musunuz?"
+          ],
+          [
+            "onlar",
+            "okuyorlar",
+            "okumuyorlar",
+            "okuyorlar mı?",
+            "okumuyorlar mı?"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Nerede oturuyorsun?",
+          "translation": "Где ты живёшь?"
+        },
+        {
+          "tr": "Arkadaşlarımı bekliyorum.",
+          "translation": "Я жду своих друзей."
+        }
+      ]
+    },
+    {
+      "title": "Отрицательная форма",
+      "explanation": "Отрицательный -mA перед -yor превращается в mı, mi, mu или mü. У git и et согласный t здесь не меняется, так как за ним идёт согласный.",
+      "pattern": "stem + mI + yor + personal ending",
+      "table": {
+        "headers": [
+          "Последний гласный основы",
+          "Отрицание",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "a, ı",
+            "-mı-",
+            "yazmıyor"
+          ],
+          [
+            "e, i",
+            "-mi-",
+            "bilmiyor, gitmiyor"
+          ],
+          [
+            "o, u",
+            "-mu-",
+            "konuşmuyor"
+          ],
+          [
+            "ö, ü",
+            "-mü-",
+            "görmüyor"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Kedi balık istemiyor.",
+          "translation": "Кошка не хочет рыбу."
+        },
+        {
+          "tr": "Annemler televizyon seyretmiyorlar.",
+          "translation": "Мои родители не смотрят телевизор."
+        }
+      ]
+    },
+    {
+      "title": "Вопросительная форма",
+      "explanation": "Частица всегда mu (согласуется с o в -yor), личные окончания присоединяются к ней. В 3-м лице множественного числа она стоит после -lar в виде mı. С вопросительными словами частица не нужна.",
+      "pattern": "stem + (I)yor + mu + (y) + personal ending",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Bebek ağlıyor mu?",
+          "translation": "Ребёнок плачет?"
+        },
+        {
+          "tr": "Dondurma istiyor musun?",
+          "translation": "Ты хочешь мороженое?"
+        },
+        {
+          "tr": "Ne yapıyorsun?",
+          "translation": "Что ты делаешь?"
+        }
+      ]
+    },
+    {
+      "title": "Употребление",
+      "explanation": "Употребляется для действия в момент речи, длящейся ситуации, привычки (разговорно), запланированного будущего, а также, с -dır или -dan beri, для действия, начавшегося в прошлом и продолжающегося.",
+      "pattern": null,
+      "table": null,
+      "examples": [
+        {
+          "tr": "O üniversitede okuyor.",
+          "translation": "Он/Она учится в университете."
+        },
+        {
+          "tr": "Her sabah yedide kalkıyorum.",
+          "translation": "Я каждое утро встаю в семь."
+        },
+        {
+          "tr": "Yarın Ankara’ya gidiyoruz.",
+          "translation": "Завтра мы едем в Анкару."
+        },
+        {
+          "tr": "İki yıldır Türkçe öğreniyorum.",
+          "translation": "Я учу турецкий уже два года."
+        }
+      ]
+    }
+  ],
+  "exceptions": [
+    "Аффикс -yor никогда не подчиняется гармонии гласных.",
+    "Глаголы знания и желания тоже употребляются с -yor: biliyorum, istiyorum.",
+    "В официальном стиле длящееся действие может выражаться формой -mAktA: çalışmaktadır."
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "gelyor",
+      "correct": "geliyor",
+      "explanation": "После согласного нужен соединительный гласный."
+    },
+    {
+      "wrong": "anlayor",
+      "correct": "anlıyor",
+      "explanation": "Конечное a переходит в узкий гласный."
+    },
+    {
+      "wrong": "gitiyorum",
+      "correct": "gidiyorum",
+      "explanation": "У git t переходит в d."
+    },
+    {
+      "wrong": "okuyormayorum",
+      "correct": "okumuyorum",
+      "explanation": "Отрицание ставится перед -yor."
+    },
+    {
+      "wrong": "okuyor mısın?",
+      "correct": "okuyor musun?",
+      "explanation": "После -yor частица имеет вид mu."
+    }
+  ]
+}

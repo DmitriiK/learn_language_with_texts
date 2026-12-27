@@ -1,0 +1,309 @@
+{
+  "topic_id": "future_tense",
+  "language": "en",
+  "topic_name": "Future tense -(y)AcAk",
+  "topic_name_tr": "Gelecek zaman",
+  "level": "A2",
+  "lessons": [
+    10
+  ],
+  "source_urls": [
+    "https://lingust.ru/türkçe/türkçe-dersleri/ders10"
+  ],
+  "description": "-(y)AcAk expresses plans, firm intentions, confident predictions and, in some contexts, obligation or a command.",
+  "rules": [
+    {
+      "title": "Forming the tense",
+      "explanation": "Stem + -acak/-ecek (two-way harmony) + personal ending. After a vowel add -y-. The suffix is stressed.",
+      "pattern": "stem + (y)acak/ecek + personal ending",
+      "table": {
+        "headers": [
+          "Last vowel",
+          "Stem ends in consonant",
+          "Stem ends in vowel"
+        ],
+        "rows": [
+          [
+            "a, ı, o, u",
+            "yapacak",
+            "okuyacak"
+          ],
+          [
+            "e, i, ö, ü",
+            "gelecek",
+            "izleyecek"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Yarın akşam parka gideceğim.",
+          "translation": "Tomorrow evening I will go to the park."
+        },
+        {
+          "tr": "Babam yemekten sonra gazete okuyacak.",
+          "translation": "My father will read the newspaper after the meal."
+        }
+      ]
+    },
+    {
+      "title": "Conjugation: k becomes ğ",
+      "explanation": "Before the vowel-initial endings -Im and -Iz the final k becomes ğ.",
+      "pattern": "-(y)AcAğ-Im / -(y)AcAğ-Iz",
+      "table": {
+        "headers": [
+          "Person",
+          "yapmak",
+          "gitmek",
+          "okumak"
+        ],
+        "rows": [
+          [
+            "ben",
+            "yapacağım",
+            "gideceğim",
+            "okuyacağım"
+          ],
+          [
+            "sen",
+            "yapacaksın",
+            "gideceksin",
+            "okuyacaksın"
+          ],
+          [
+            "o",
+            "yapacak",
+            "gidecek",
+            "okuyacak"
+          ],
+          [
+            "biz",
+            "yapacağız",
+            "gideceğiz",
+            "okuyacağız"
+          ],
+          [
+            "siz",
+            "yapacaksınız",
+            "gideceksiniz",
+            "okuyacaksınız"
+          ],
+          [
+            "onlar",
+            "yapacaklar",
+            "gidecekler",
+            "okuyacaklar"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Çalışacağız.",
+          "translation": "We will work."
+        },
+        {
+          "tr": "Ne yapacaksın?",
+          "translation": "What are you going to do?"
+        }
+      ]
+    },
+    {
+      "title": "Negative",
+      "explanation": "Stem + -mA + -y- + -AcAk.",
+      "pattern": "stem + mA + yAcAk + personal ending",
+      "table": {
+        "headers": [
+          "Person",
+          "yapmak",
+          "gitmek"
+        ],
+        "rows": [
+          [
+            "ben",
+            "yapmayacağım",
+            "gitmeyeceğim"
+          ],
+          [
+            "sen",
+            "yapmayacaksın",
+            "gitmeyeceksin"
+          ],
+          [
+            "o",
+            "yapmayacak",
+            "gitmeyecek"
+          ],
+          [
+            "biz",
+            "yapmayacağız",
+            "gitmeyeceğiz"
+          ],
+          [
+            "siz",
+            "yapmayacaksınız",
+            "gitmeyeceksiniz"
+          ],
+          [
+            "onlar",
+            "yapmayacaklar",
+            "gitmeyecekler"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Bugün ders çalışmayacağım.",
+          "translation": "I won't study today."
+        },
+        {
+          "tr": "Fatih sinemaya gitmeyecek.",
+          "translation": "Fatih won't go to the cinema."
+        }
+      ]
+    },
+    {
+      "title": "Questions",
+      "explanation": "mI is written separately and carries the personal ending, so k does not change. In the 3rd person plural -lAr stays on the verb.",
+      "pattern": "stem + (y)AcAk + mI + personal ending?",
+      "table": {
+        "headers": [
+          "Person",
+          "Question",
+          "Negative question"
+        ],
+        "rows": [
+          [
+            "ben",
+            "yapacak mıyım?",
+            "yapmayacak mıyım?"
+          ],
+          [
+            "sen",
+            "yapacak mısın?",
+            "yapmayacak mısın?"
+          ],
+          [
+            "o",
+            "yapacak mı?",
+            "yapmayacak mı?"
+          ],
+          [
+            "biz",
+            "yapacak mıyız?",
+            "yapmayacak mıyız?"
+          ],
+          [
+            "siz",
+            "yapacak mısınız?",
+            "yapmayacak mısınız?"
+          ],
+          [
+            "onlar",
+            "yapacaklar mı?",
+            "yapmayacaklar mı?"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Doktor Bey gelecek mi?",
+          "translation": "Will the doctor come?"
+        },
+        {
+          "tr": "Bana yardım edecek misin?",
+          "translation": "Will you help me?"
+        }
+      ]
+    },
+    {
+      "title": "Stem changes",
+      "explanation": "git-, et-, tat- change t to d. ye- and de- become yi- and di-.",
+      "pattern": null,
+      "table": {
+        "headers": [
+          "Verb",
+          "Future (o)"
+        ],
+        "rows": [
+          [
+            "gitmek",
+            "gidecek"
+          ],
+          [
+            "etmek",
+            "edecek"
+          ],
+          [
+            "tatmak",
+            "tadacak"
+          ],
+          [
+            "yemek",
+            "yiyecek"
+          ],
+          [
+            "demek",
+            "diyecek"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Akşam balık yiyeceğiz.",
+          "translation": "We will eat fish in the evening."
+        },
+        {
+          "tr": "Annem buna ne diyecek?",
+          "translation": "What will my mother say to this?"
+        }
+      ]
+    },
+    {
+      "title": "Uses",
+      "explanation": "Intention, prediction, and a strict instruction.",
+      "pattern": "stem + (y)AcAk",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Bu yıl Türkçe öğreneceğim.",
+          "translation": "I'm going to learn Turkish this year."
+        },
+        {
+          "tr": "Yarın yağmur yağacak.",
+          "translation": "It will rain tomorrow."
+        },
+        {
+          "tr": "Ödevini hemen yapacaksın!",
+          "translation": "You will do your homework right now!"
+        }
+      ]
+    }
+  ],
+  "exceptions": [
+    "In speech the forms are often shortened (yapacağım sounds like 'yapıcam'), but the full form is written.",
+    "For arranged near-future plans -(I)yor is also common: Yarın gidiyorum.",
+    "The same -(y)AcAk forms adjectives and nouns: gelecek hafta (next week), yiyecek (food)."
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "yapacakım",
+      "correct": "yapacağım",
+      "explanation": "k becomes ğ before a vowel."
+    },
+    {
+      "wrong": "okuacak",
+      "correct": "okuyacak",
+      "explanation": "A vowel stem needs -y-."
+    },
+    {
+      "wrong": "yapacağ mıyım?",
+      "correct": "yapacak mıyım?",
+      "explanation": "Before the separate particle k stays."
+    },
+    {
+      "wrong": "gitecek",
+      "correct": "gidecek",
+      "explanation": "git- becomes gid- before a vowel."
+    }
+  ]
+}

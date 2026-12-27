@@ -1,0 +1,199 @@
+{
+  "topic_id": "postposition_ile",
+  "language": "ru",
+  "topic_name": "Послелог ile (творительный падеж)",
+  "topic_name_tr": "İle edatı (-le / -yle)",
+  "level": "A1",
+  "lessons": [
+    7
+  ],
+  "source_urls": [
+    "https://lingust.ru/türkçe/türkçe-dersleri/ders7"
+  ],
+  "description": "ile выражает средство передвижения, орудие, совместность и образ действия, а также соединяет два существительных («и»). Пишется отдельно или слитно в виде -(y)la.",
+  "rules": [
+    {
+      "title": "Раздельная и слитная формы",
+      "explanation": "Слитная форма: -la/-le после согласного, -yla/-yle после гласного. Гармония двухвариантная.",
+      "pattern": "noun + ile = noun + (y)la/le",
+      "table": {
+        "headers": [
+          "Последний гласный",
+          "После согласного",
+          "После гласного"
+        ],
+        "rows": [
+          [
+            "a, ı, o, u",
+            "uçakla, okulla",
+            "arabayla, boyayla"
+          ],
+          [
+            "e, i, ö, ü",
+            "trenle, gülle",
+            "gemiyle, silgiyle"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Okula otobüs ile gidiyorum.",
+          "translation": "Я езжу в школу на автобусе."
+        },
+        {
+          "tr": "Okula otobüsle gidiyorum.",
+          "translation": "Я езжу в школу на автобусе."
+        },
+        {
+          "tr": "Antalya'ya arabayla gidiyoruz.",
+          "translation": "Мы едем в Анталью на машине."
+        }
+      ]
+    },
+    {
+      "title": "Орудие действия и средство передвижения",
+      "explanation": "Отвечает на вопрос Ne ile? / Neyle? (чем? на чём?).",
+      "pattern": "noun + (y)lA",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Kalemle mektup yazıyorum.",
+          "translation": "Я пишу письмо ручкой."
+        },
+        {
+          "tr": "Tahtayı silgiyle silin.",
+          "translation": "Вытрите доску губкой."
+        },
+        {
+          "tr": "Babam yarın trenle tatile gidiyor.",
+          "translation": "Завтра отец едет в отпуск на поезде."
+        }
+      ]
+    },
+    {
+      "title": "Совместность",
+      "explanation": "Отвечает на вопрос Kiminle? (с кем?). Часто усиливается словами beraber, birlikte.",
+      "pattern": "noun + (y)lA (beraber / birlikte)",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Kiminle konuşuyorsun?",
+          "translation": "С кем ты разговариваешь?"
+        },
+        {
+          "tr": "Babamla konuşuyorum.",
+          "translation": "Я разговариваю с отцом."
+        },
+        {
+          "tr": "Arkadaşlarımla birlikte futbol oynamak istiyorum.",
+          "translation": "Я хочу поиграть в футбол с друзьями."
+        }
+      ]
+    },
+    {
+      "title": "Местоимения",
+      "explanation": "Личные местоимения ben, sen, o, biz, siz, а также bu, şu и kim перед -la принимают форму родительного падежа. onlar, bunlar — нет.",
+      "pattern": "pronoun (genitive) + lA",
+      "table": {
+        "headers": [
+          "Местоимение",
+          "Форма"
+        ],
+        "rows": [
+          [
+            "ben",
+            "benimle"
+          ],
+          [
+            "sen",
+            "seninle"
+          ],
+          [
+            "o",
+            "onunla"
+          ],
+          [
+            "biz",
+            "bizimle"
+          ],
+          [
+            "siz",
+            "sizinle"
+          ],
+          [
+            "onlar",
+            "onlarla"
+          ],
+          [
+            "bu",
+            "bununla"
+          ],
+          [
+            "şu",
+            "şununla"
+          ],
+          [
+            "kim",
+            "kiminle"
+          ],
+          [
+            "ne",
+            "neyle / ne ile"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Benimle gel.",
+          "translation": "Пойдём со мной."
+        },
+        {
+          "tr": "Sizinle biraz konuşmak istiyorum.",
+          "translation": "Я хочу немного поговорить с вами."
+        }
+      ]
+    },
+    {
+      "title": "Значение «и» и образ действия",
+      "explanation": "ile может соединять два существительных. С отвлечёнными существительными образует наречия образа действия.",
+      "pattern": "A ile B; abstract noun + (y)lA",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Ahmet ile Ayşe evleniyorlar.",
+          "translation": "Ахмет и Айше женятся."
+        },
+        {
+          "tr": "Dikkatle dinle.",
+          "translation": "Слушай внимательно."
+        },
+        {
+          "tr": "Haberi sevinçle karşıladık.",
+          "translation": "Мы с радостью встретили это известие."
+        }
+      ]
+    }
+  ],
+  "exceptions": [
+    "Слитный аффикс -(y)la безударный: ударение остаётся на предыдущем слоге.",
+    "Перед -la согласный не озвончается: kitapla. После гласного всегда -y-, в том числе после аффикса 3-го лица: annesiyle, а не annesinle.",
+    "С нарицательными словами апостроф не ставится, с именами собственными ставится: Ali'yle."
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "sen ile",
+      "correct": "seninle",
+      "explanation": "В литературном языке местоимение перед ile стоит в родительном падеже; senle — разговорная форма."
+    },
+    {
+      "wrong": "arabala",
+      "correct": "arabayla",
+      "explanation": "После гласного добавляется -y-."
+    },
+    {
+      "wrong": "onlarınla (= with them)",
+      "correct": "onlarla",
+      "explanation": "К onlar аффикс -la присоединяется напрямую."
+    }
+  ]
+}

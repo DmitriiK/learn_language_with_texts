@@ -1,0 +1,279 @@
+{
+  "topic_id": "converbs_of_reason_and_concession",
+  "language": "en",
+  "topic_name": "Converbs of reason and concession",
+  "topic_name_tr": "Sebep ve karşıtlık zarf-fiilleri",
+  "level": "B1",
+  "lessons": [
+    23,
+    24
+  ],
+  "source_urls": [
+    "https://lingust.ru/türkçe/türkçe-dersleri/ders23",
+    "https://lingust.ru/türkçe/türkçe-dersleri/ders24"
+  ],
+  "description": "Verb constructions that correspond to clauses with \"because / since\" (-dığı için, -acağı için, -dığından dolayı) and \"although\" (-dığı halde). They are built from the -dık or -(y)acak verbal form plus a possessive suffix that shows the subject.",
+  "rules": [
+    {
+      "title": "-dığı için: \"because\" (past and present)",
+      "explanation": "-dık + possessive suffix + için. It gives the reason for something and covers both past and present situations; the main verb shows the tense. k changes to ğ before a vowel, d becomes t after voiceless consonants, and the vowel follows four-way harmony.",
+      "pattern": "verb stem + dık + possessive + için",
+      "table": {
+        "headers": [
+          "Person",
+          "Affirmative",
+          "Negative"
+        ],
+        "rows": [
+          [
+            "ben",
+            "geldiğim için",
+            "gelmediğim için"
+          ],
+          [
+            "sen",
+            "geldiğin için",
+            "gelmediğin için"
+          ],
+          [
+            "o",
+            "geldiği için",
+            "gelmediği için"
+          ],
+          [
+            "biz",
+            "geldiğimiz için",
+            "gelmediğimiz için"
+          ],
+          [
+            "siz",
+            "geldiğiniz için",
+            "gelmediğiniz için"
+          ],
+          [
+            "onlar",
+            "geldikleri için",
+            "gelmedikleri için"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Eve zayıf karne götürdüğüm için babam çok kızdı.",
+          "translation": "My father was very angry because I brought home a bad report card."
+        },
+        {
+          "tr": "Bu konuyu anlamadığım için öğretmene tekrar sordum.",
+          "translation": "Since I didn't understand this topic, I asked the teacher again."
+        }
+      ]
+    },
+    {
+      "title": "-(y)acağı için: \"because (something will happen)\"",
+      "explanation": "The same pattern with -(y)acak when the reason lies in the future: -(y)acak + possessive + için. k becomes ğ before the possessive vowel.",
+      "pattern": "verb stem + (y)acak + possessive + için",
+      "table": {
+        "headers": [
+          "Person",
+          "Affirmative",
+          "Negative"
+        ],
+        "rows": [
+          [
+            "ben",
+            "geleceğim için",
+            "gelmeyeceğim için"
+          ],
+          [
+            "sen",
+            "geleceğin için",
+            "gelmeyeceğin için"
+          ],
+          [
+            "o",
+            "geleceği için",
+            "gelmeyeceği için"
+          ],
+          [
+            "biz",
+            "geleceğimiz için",
+            "gelmeyeceğimiz için"
+          ],
+          [
+            "siz",
+            "geleceğiniz için",
+            "gelmeyeceğiniz için"
+          ],
+          [
+            "onlar",
+            "gelecekleri için",
+            "gelmeyecekleri için"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Yazın Antalya'ya gideceğim için çok heyecanlıyım.",
+          "translation": "I am very excited because I am going to Antalya in summer."
+        },
+        {
+          "tr": "Toplantıya katılamayacağım için özür dilerim.",
+          "translation": "I'm sorry that I won't be able to attend the meeting."
+        }
+      ]
+    },
+    {
+      "title": "-dığından / -(y)acağından dolayı",
+      "explanation": "A more formal synonym of the için constructions: the verbal form takes the possessive suffix and the ablative, followed by dolayı (\"because of, due to\"). The ablative alone can also express the reason: geldiğimden.",
+      "pattern": "verb stem + dık / (y)acak + possessive + dan + dolayı",
+      "table": {
+        "headers": [
+          "Person",
+          "Past / present",
+          "Future",
+          "Negative (past / present)"
+        ],
+        "rows": [
+          [
+            "ben",
+            "aldığımdan dolayı",
+            "alacağımdan dolayı",
+            "almadığımdan dolayı"
+          ],
+          [
+            "sen",
+            "aldığından dolayı",
+            "alacağından dolayı",
+            "almadığından dolayı"
+          ],
+          [
+            "o",
+            "aldığından dolayı",
+            "alacağından dolayı",
+            "almadığından dolayı"
+          ],
+          [
+            "biz",
+            "aldığımızdan dolayı",
+            "alacağımızdan dolayı",
+            "almadığımızdan dolayı"
+          ],
+          [
+            "siz",
+            "aldığınızdan dolayı",
+            "alacağınızdan dolayı",
+            "almadığınızdan dolayı"
+          ],
+          [
+            "onlar",
+            "aldıklarından dolayı",
+            "alacaklarından dolayı",
+            "almadıklarından dolayı"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Meşgul olduğumdan dolayı çay içemeyeceğim.",
+          "translation": "I won't be able to have tea because I am busy."
+        },
+        {
+          "tr": "Ailenle tanışacağımdan dolayı çok heyecanlıyım.",
+          "translation": "I am very nervous because I am going to meet your family."
+        }
+      ]
+    },
+    {
+      "title": "-dığı halde: \"although\"",
+      "explanation": "-dık + possessive suffix + halde (hal \"state\" in the locative; always -de). It expresses something that happens contrary to expectation.",
+      "pattern": "verb stem + dık + possessive + halde",
+      "table": {
+        "headers": [
+          "Person",
+          "Affirmative",
+          "Negative"
+        ],
+        "rows": [
+          [
+            "ben",
+            "geldiğim halde",
+            "gelmediğim halde"
+          ],
+          [
+            "sen",
+            "geldiğin halde",
+            "gelmediğin halde"
+          ],
+          [
+            "o",
+            "geldiği halde",
+            "gelmediği halde"
+          ],
+          [
+            "biz",
+            "geldiğimiz halde",
+            "gelmediğimiz halde"
+          ],
+          [
+            "siz",
+            "geldiğiniz halde",
+            "gelmediğiniz halde"
+          ],
+          [
+            "onlar",
+            "geldikleri halde",
+            "gelmedikleri halde"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Çok fakir olduğu halde kardeşlerine yardım ediyordu.",
+          "translation": "Although he was very poor, he helped his brothers and sisters."
+        },
+        {
+          "tr": "Fuat acıkmadığı halde yemek yiyor.",
+          "translation": "Fuat is eating although he isn't hungry."
+        }
+      ]
+    },
+    {
+      "title": "Nouns and adjectives: olduğu için, olduğu halde",
+      "explanation": "A noun or adjective cannot take -dık directly, so olmak carries the suffix (olduğu). var becomes olduğu and yok becomes olmadığı. A subject of its own stays in the basic form (nominative).",
+      "pattern": "noun / adjective / var / yok + olduğu için / halde",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Hava kötü olduğu halde pikniğe gittik.",
+          "translation": "We went on a picnic although the weather was bad."
+        },
+        {
+          "tr": "Vaktim olmadığı için gelemedim.",
+          "translation": "I couldn't come because I had no time."
+        }
+      ]
+    }
+  ],
+  "exceptions": [
+    "In everyday speech \"-mesine rağmen\" (despite) is a common synonym of -dığı halde.",
+    "-mek / -me + için expresses purpose, not reason: görmek için \"in order to see\"; gördüğüm için \"because I saw\".",
+    "etmek → ettiğim, edeceğim; gitmek → gittiğim, gideceğim."
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "Hasta için gelmedim.",
+      "correct": "Hasta olduğum için gelmedim.",
+      "explanation": "\"Hasta için\" means \"for the patient\"; a reason needs olduğum."
+    },
+    {
+      "wrong": "geldiğim halda",
+      "correct": "geldiğim halde",
+      "explanation": "The loanword hal takes front-vowel suffixes: halde."
+    },
+    {
+      "wrong": "Yarın gittiğim için hazırlanıyorum.",
+      "correct": "Yarın gideceğim için hazırlanıyorum.",
+      "explanation": "A future reason needs -(y)acak, not -dık."
+    }
+  ]
+}

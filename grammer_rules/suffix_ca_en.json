@@ -1,0 +1,218 @@
+{
+  "topic_id": "suffix_ca",
+  "language": "en",
+  "topic_name": "The suffix -CA",
+  "topic_name_tr": "-ca / -ce eki",
+  "level": "B1",
+  "lessons": [
+    7
+  ],
+  "source_urls": [
+    "https://lingust.ru/türkçe/türkçe-dersleri/ders7"
+  ],
+  "description": "-ca/-ce/-ça/-çe forms adverbs of manner, names of languages, 'in my opinion' forms, expressions like 'for hours' and softened adjectives.",
+  "rules": [
+    {
+      "title": "Forms of the suffix",
+      "explanation": "Two-way vowel harmony plus consonant assimilation: ç after voiceless consonants (f, s, t, k, ç, ş, h, p).",
+      "pattern": "word + ca/ce/ça/çe",
+      "table": {
+        "headers": [
+          "Last vowel",
+          "Vowel or voiced consonant",
+          "Voiceless consonant"
+        ],
+        "rows": [
+          [
+            "a, ı, o, u",
+            "-ca: insanca",
+            "-ça: Arapça"
+          ],
+          [
+            "e, i, ö, ü",
+            "-ce: güzelce",
+            "-çe: Türkçe"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Arapça zor mu?",
+          "translation": "Is Arabic difficult?"
+        },
+        {
+          "tr": "Bunu açıkça söyle.",
+          "translation": "Say it openly."
+        }
+      ]
+    },
+    {
+      "title": "Names of languages",
+      "explanation": "Added to the name of a people or country it gives the language; the same word also means 'in that language'.",
+      "pattern": "nationality + CA",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Türkçe öğreniyorum.",
+          "translation": "I am learning Turkish."
+        },
+        {
+          "tr": "Bunu Rusça söyleyebilir misin?",
+          "translation": "Can you say this in Russian?"
+        }
+      ]
+    },
+    {
+      "title": "Adverbs of manner",
+      "explanation": "From adjectives: how an action is done.",
+      "pattern": "adjective + CA",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Güzelce yazdı.",
+          "translation": "He/she wrote it nicely and carefully."
+        },
+        {
+          "tr": "Odaya gizlice girdi.",
+          "translation": "He/she slipped into the room secretly."
+        },
+        {
+          "tr": "Yavaşça kapıyı açtı.",
+          "translation": "He/she slowly opened the door."
+        }
+      ]
+    },
+    {
+      "title": "'Like, in the manner of'",
+      "explanation": "From nouns it means 'in the way typical of'. It is close to 'noun + gibi'.",
+      "pattern": "noun + CA ≈ noun + gibi",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Bize insanca davrandılar.",
+          "translation": "They treated us humanely."
+        },
+        {
+          "tr": "Çocukça davranma.",
+          "translation": "Don't behave childishly."
+        },
+        {
+          "tr": "Askerce selam verdi.",
+          "translation": "He saluted like a soldier."
+        }
+      ]
+    },
+    {
+      "title": "Point of view",
+      "explanation": "With pronouns (and collective nouns) -CA means 'in ... opinion'. 'bana göre' and similar are synonyms. For the 3rd person use 'ona göre', 'onlara göre'.",
+      "pattern": "pronoun + CA = pronoun(dative) + göre",
+      "table": {
+        "headers": [
+          "Person",
+          "-CA",
+          "göre"
+        ],
+        "rows": [
+          [
+            "ben",
+            "bence",
+            "bana göre"
+          ],
+          [
+            "sen",
+            "sence",
+            "sana göre"
+          ],
+          [
+            "o",
+            "—",
+            "ona göre"
+          ],
+          [
+            "biz",
+            "bizce",
+            "bize göre"
+          ],
+          [
+            "siz",
+            "sizce",
+            "size göre"
+          ],
+          [
+            "onlar",
+            "—",
+            "onlara göre"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Sence İstanbul güzel mi?",
+          "translation": "Do you think Istanbul is beautiful?"
+        },
+        {
+          "tr": "Bence Ali çalışkan değil.",
+          "translation": "In my opinion Ali is not hard-working."
+        }
+      ]
+    },
+    {
+      "title": "Large quantities and duration",
+      "explanation": "After a plural numeral or time word -CA means 'hundreds of', 'for hours'.",
+      "pattern": "noun + lAr + CA",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Binlerce insan geldi.",
+          "translation": "Thousands of people came."
+        },
+        {
+          "tr": "Saatlerce bekledik.",
+          "translation": "We waited for hours."
+        },
+        {
+          "tr": "Onlarca kez aradım.",
+          "translation": "I called dozens of times."
+        }
+      ]
+    },
+    {
+      "title": "Softening adjectives: 'rather'",
+      "explanation": "With some adjectives -CA(k) means 'rather, fairly'.",
+      "pattern": "adjective + CA",
+      "table": null,
+      "examples": [
+        {
+          "tr": "büyükçe bir ev",
+          "translation": "a fairly big house"
+        },
+        {
+          "tr": "irice elmalar",
+          "translation": "rather large apples"
+        }
+      ]
+    }
+  ],
+  "exceptions": [
+    "onlarca normally means 'dozens of', not 'in their opinion'; say onlara göre.",
+    "In adverbs and language names the stress usually falls before -CA.",
+    "güzelce is mainly used as 'properly, thoroughly, nicely' rather than 'rather pretty'."
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "Türkce",
+      "correct": "Türkçe",
+      "explanation": "After voiceless k the suffix is -çe."
+    },
+    {
+      "wrong": "Bana göre bence güzel.",
+      "correct": "Bence güzel.",
+      "explanation": "Do not use both forms of 'in my opinion' together."
+    },
+    {
+      "wrong": "Onca göre",
+      "correct": "Ona göre",
+      "explanation": "Use the dative with göre for the 3rd person."
+    }
+  ]
+}

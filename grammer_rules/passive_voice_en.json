@@ -1,0 +1,153 @@
+{
+  "topic_id": "passive_voice",
+  "language": "en",
+  "topic_name": "Passive voice",
+  "topic_name_tr": "Edilgen çatı",
+  "level": "B1",
+  "lessons": [
+    23
+  ],
+  "source_urls": [
+    "https://lingust.ru/türkçe/türkçe-dersleri/ders23"
+  ],
+  "description": "The passive presents an action without naming the doer, or moves the doer into the background. The former direct object becomes the subject: Fuat arabayı yıkadı → Araba yıkandı.",
+  "rules": [
+    {
+      "title": "Choosing the suffix",
+      "explanation": "Vowel-final stems take -n. Stems ending in l take -In. All other consonant stems take -Il. The vowel follows four-way harmony.",
+      "pattern": "vowel + n | l + ın/in/un/ün | other consonant + ıl/il/ul/ül",
+      "table": {
+        "headers": [
+          "Stem ends in",
+          "Suffix",
+          "Active",
+          "Passive"
+        ],
+        "rows": [
+          [
+            "a vowel",
+            "-n",
+            "okumak, beklemek",
+            "okunmak, beklenmek"
+          ],
+          [
+            "l",
+            "-ın/-in/-un/-ün",
+            "almak, bilmek, bulmak, bölmek",
+            "alınmak, bilinmek, bulunmak, bölünmek"
+          ],
+          [
+            "another consonant",
+            "-ıl/-il/-ul/-ül",
+            "yazmak, vermek, kurmak, görmek",
+            "yazılmak, verilmek, kurulmak, görülmek"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Süt içildi.",
+          "translation": "The milk was drunk."
+        },
+        {
+          "tr": "Elma bölündü.",
+          "translation": "The apple was divided."
+        },
+        {
+          "tr": "Yemekler iştahla yendi.",
+          "translation": "The food was eaten with appetite."
+        }
+      ]
+    },
+    {
+      "title": "From active to passive",
+      "explanation": "The object of the active sentence becomes the subject and loses the accusative ending. The verb agrees with the new subject. The tense suffix is added after the passive suffix.",
+      "pattern": "subject + verb stem + passive + tense + person",
+      "table": {
+        "headers": [
+          "Active",
+          "Passive"
+        ],
+        "rows": [
+          [
+            "Fuat arabayı yıkadı.",
+            "Araba yıkandı."
+          ],
+          [
+            "Feride kanaryaları besledi.",
+            "Kanaryalar beslendi."
+          ],
+          [
+            "Ressam bu tabloyu yaptı.",
+            "Bu tablo yapıldı."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Annemin bileziği çalındı.",
+          "translation": "My mother's bracelet was stolen."
+        },
+        {
+          "tr": "Tavuk pişirilecek.",
+          "translation": "The chicken will be cooked."
+        }
+      ]
+    },
+    {
+      "title": "Naming the doer: tarafından",
+      "explanation": "When the doer must be mentioned, use X tarafından (\"by X\"). Pronouns take the genitive-like form: benim tarafımdan, onun tarafından. It is mainly a written style; in speech an active sentence is preferred.",
+      "pattern": "X + tarafından + passive verb",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Bu roman Orhan Pamuk tarafından yazıldı.",
+          "translation": "This novel was written by Orhan Pamuk."
+        },
+        {
+          "tr": "Proje öğrenciler tarafından hazırlandı.",
+          "translation": "The project was prepared by the students."
+        }
+      ]
+    },
+    {
+      "title": "Impersonal passive: rules, signs, general statements",
+      "explanation": "Intransitive verbs can also be passive. There is no subject, the verb is in the third person singular, and the meaning is \"one does, people do\". The aorist is typical for rules and instructions.",
+      "pattern": "verb stem + passive + (a/ı)r / maz",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Burada sigara içilmez.",
+          "translation": "No smoking here."
+        },
+        {
+          "tr": "Müzeye nasıl gidilir?",
+          "translation": "How does one get to the museum?"
+        }
+      ]
+    }
+  ],
+  "exceptions": [
+    "demek → denmek or denilmek; yemek → yenmek or yenilmek (both are used).",
+    "gitmek and etmek voice t before -il: gidilmek, edilmek.",
+    "Compound verbs with etmek and yapmak make the passive on the auxiliary: tamir edildi, temizlik yapıldı; etmek is often replaced by olunmak in formal set phrases.",
+    "The passive and reflexive suffixes partly look the same (yıkandı: \"was washed\" or \"washed himself\"); context decides."
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "alıldı",
+      "correct": "alındı",
+      "explanation": "Stems ending in l take -In, not -Il."
+    },
+    {
+      "wrong": "okuuldu",
+      "correct": "okundu",
+      "explanation": "Vowel stems take -n."
+    },
+    {
+      "wrong": "Arabayı yıkandı.",
+      "correct": "Araba yıkandı.",
+      "explanation": "The subject of a passive verb has no accusative ending."
+    }
+  ]
+}

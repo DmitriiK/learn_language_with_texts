@@ -1,0 +1,258 @@
+{
+  "topic_id": "reduplication",
+  "language": "en",
+  "topic_name": "Reduplication and intensive forms",
+  "topic_name_tr": "İkilemeler ve pekiştirme",
+  "level": "B1",
+  "lessons": [
+    18
+  ],
+  "source_urls": [
+    "https://lingust.ru/türkçe/türkçe-dersleri/ders18"
+  ],
+  "description": "Turkish repeats words fully or partly to intensify a quality or to build adverbs: uzun uzun, adım adım, bembeyaz.",
+  "rules": [
+    {
+      "title": "Repeating a noun",
+      "explanation": "A repeated noun forms an adverb meaning 'X by X' or shows manner. The two words are written separately, without a comma or hyphen.",
+      "pattern": "noun + noun",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Adım adım ilerliyorlar.",
+          "translation": "They are advancing step by step."
+        },
+        {
+          "tr": "Kenti sokak sokak dolaştı.",
+          "translation": "He went round the city street by street."
+        },
+        {
+          "tr": "Ablam avaz avaz bağırdı.",
+          "translation": "My sister screamed at the top of her voice."
+        }
+      ]
+    },
+    {
+      "title": "Repeating an adjective or adverb",
+      "explanation": "Doubling intensifies the quality, suggests variety or turns the adjective into an adverb.",
+      "pattern": "adjective + adjective",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Garip garip sesler çıkarıyorlardı.",
+          "translation": "They were making all sorts of strange noises."
+        },
+        {
+          "tr": "Yavaş yavaş Türkçe öğreniyorum.",
+          "translation": "I'm gradually learning Turkish."
+        },
+        {
+          "tr": "Ablam şaşkın şaşkın yüzüme baktı.",
+          "translation": "My sister looked at me in astonishment."
+        }
+      ]
+    },
+    {
+      "title": "Repeating a verb in -(y)a / -(y)e",
+      "explanation": "A doubled converb shows a repeated or continuing action accompanying the main one.",
+      "pattern": "verb stem + (y)a/(y)e + same form",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Okula koşa koşa gitti.",
+          "translation": "He ran all the way to school."
+        },
+        {
+          "tr": "Bebeği uzun uzun, içime çeke çeke kokladım.",
+          "translation": "I breathed in the baby's scent long and deeply."
+        }
+      ]
+    },
+    {
+      "title": "X mı X: 'really X'",
+      "explanation": "Repeating an adjective around the question particle gives emphatic praise or complaint.",
+      "pattern": "adjective + mı/mi/mu/mü + adjective",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Hava ayaz mı ayaz.",
+          "translation": "It's bitterly cold out."
+        },
+        {
+          "tr": "Güzel mi güzel bir kız.",
+          "translation": "A really beautiful girl."
+        }
+      ]
+    },
+    {
+      "title": "Intensive prefixes with m, p, r, s",
+      "explanation": "Take the first consonant (if any) and vowel of an adjective, add m, p, r or s, and put this before the adjective. The consonant has to be memorised. Vowel-initial adjectives take p. The result is written as one word.",
+      "pattern": "(C)V + m/p/r/s + adjective",
+      "table": {
+        "headers": [
+          "Adjective",
+          "Intensive",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "beyaz",
+            "bembeyaz",
+            "snow white"
+          ],
+          [
+            "mavi",
+            "masmavi",
+            "deep blue"
+          ],
+          [
+            "siyah",
+            "simsiyah",
+            "pitch black"
+          ],
+          [
+            "yeşil",
+            "yemyeşil",
+            "bright green"
+          ],
+          [
+            "kara",
+            "kapkara",
+            "jet black"
+          ],
+          [
+            "kırmızı",
+            "kıpkırmızı",
+            "bright red"
+          ],
+          [
+            "sarı",
+            "sapsarı",
+            "bright yellow"
+          ],
+          [
+            "temiz",
+            "tertemiz",
+            "spotless"
+          ],
+          [
+            "taze",
+            "taptaze",
+            "very fresh"
+          ],
+          [
+            "boş",
+            "bomboş",
+            "completely empty"
+          ],
+          [
+            "dolu",
+            "dopdolu",
+            "chock-full"
+          ],
+          [
+            "uzun",
+            "upuzun",
+            "very long"
+          ],
+          [
+            "kuru",
+            "kupkuru",
+            "bone dry"
+          ],
+          [
+            "yeni",
+            "yepyeni",
+            "brand new"
+          ],
+          [
+            "yalnız",
+            "yapayalnız",
+            "all alone"
+          ],
+          [
+            "koca",
+            "koskoca",
+            "enormous"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Yollar bomboştu.",
+          "translation": "The roads were completely empty."
+        },
+        {
+          "tr": "Kedinin upuzun bir kuyruğu var.",
+          "translation": "The cat has a very long tail."
+        },
+        {
+          "tr": "Koskoca dağları bile taşıyabiliyor.",
+          "translation": "He can carry even huge mountains."
+        }
+      ]
+    },
+    {
+      "title": "m-doublets: 'and the like'",
+      "explanation": "Repeat a word replacing its first consonant with m (or adding m before a vowel). The meaning is 'X and things like that'. Colloquial.",
+      "pattern": "word + m-version of the word",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Çay may içer misin?",
+          "translation": "Would you like some tea or something?"
+        },
+        {
+          "tr": "Kitap mitap okumuyor.",
+          "translation": "He doesn't read books or anything like that."
+        }
+      ]
+    },
+    {
+      "title": "Fixed pairs",
+      "explanation": "Many fixed pairs join synonyms, antonyms or rhyming words.",
+      "pattern": null,
+      "table": null,
+      "examples": [
+        {
+          "tr": "Az çok Türkçe biliyorum.",
+          "translation": "I know Turkish more or less."
+        },
+        {
+          "tr": "Çoluk çocuk hepsi oradaydı.",
+          "translation": "Everyone was there, children and all."
+        },
+        {
+          "tr": "Er geç öğrenecek.",
+          "translation": "Sooner or later he will find out."
+        }
+      ]
+    }
+  ],
+  "exceptions": [
+    "Some intensive forms are irregular: sapasağlam (perfectly healthy), çırılçıplak (stark naked), güpegündüz (in broad daylight).",
+    "Not every adjective has an intensive form; do not invent new ones."
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "Adım-adım ilerliyoruz.",
+      "correct": "Adım adım ilerliyoruz.",
+      "explanation": "Reduplications are written without a hyphen."
+    },
+    {
+      "wrong": "bepbeyaz",
+      "correct": "bembeyaz",
+      "explanation": "beyaz takes m."
+    },
+    {
+      "wrong": "Deniz çok masmavi.",
+      "correct": "Deniz masmavi.",
+      "explanation": "The intensive form already means 'very'."
+    },
+    {
+      "wrong": "kırmkırmızı",
+      "correct": "kıpkırmızı",
+      "explanation": "Only the first consonant and vowel are copied, then p."
+    }
+  ]
+}

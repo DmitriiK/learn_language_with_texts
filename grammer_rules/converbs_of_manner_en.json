@@ -1,0 +1,275 @@
+{
+  "topic_id": "converbs_of_manner",
+  "language": "en",
+  "topic_name": "Converbs of manner",
+  "topic_name_tr": "Durum zarf-fiilleri",
+  "level": "B1",
+  "lessons": [
+    21
+  ],
+  "source_urls": [
+    "https://lingust.ru/türkçe/türkçe-dersleri/ders21"
+  ],
+  "description": "Converbs are non-finite verb forms that take no tense or personal endings of their own and attach a secondary action to the main verb. The converbs of manner (-a, -ip, -arak, -madan) show how, after what or without what the main action happens. The doer is normally the same as in the main clause.",
+  "rules": [
+    {
+      "title": "Reduplicated -(y)a / -(y)e",
+      "explanation": "The verb is repeated with -a/-e (-ya/-ye after a vowel). It describes a repeated or continuous action that accompanies the main one and answers the question \"how?\". It can also show that a long repeated action led to a result.",
+      "pattern": "verb stem + (y)a/e + same verb stem + (y)a/e",
+      "table": {
+        "headers": [
+          "Infinitive",
+          "Converb"
+        ],
+        "rows": [
+          [
+            "yazmak",
+            "yaza yaza"
+          ],
+          [
+            "oynamak",
+            "oynaya oynaya"
+          ],
+          [
+            "gülmek",
+            "güle güle"
+          ],
+          [
+            "dinlemek",
+            "dinleye dinleye"
+          ],
+          [
+            "demek",
+            "diye diye"
+          ],
+          [
+            "yemek",
+            "yiye yiye"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Geze geze sahile indik.",
+          "translation": "Strolling along, we walked down to the shore."
+        },
+        {
+          "tr": "Güle oynaya okula gidiyor.",
+          "translation": "He goes to school laughing and playing."
+        },
+        {
+          "tr": "Yaza yaza parmaklarım şişti.",
+          "translation": "I wrote and wrote until my fingers swelled."
+        }
+      ]
+    },
+    {
+      "title": "-(y)ıp: \"having done ..., and then\"",
+      "explanation": "Joins two actions of the same subject, the -ıp action usually happening first. The form takes the tense, mood and person of the final verb, so it often simply replaces \"and\". It has four vowel variants and takes the buffer y after a vowel.",
+      "pattern": "verb stem + (y)ıp/ip/up/üp",
+      "table": {
+        "headers": [
+          "Last vowel",
+          "Suffix",
+          "Example"
+        ],
+        "rows": [
+          [
+            "a, ı",
+            "-(y)ıp",
+            "açıp, anlayıp"
+          ],
+          [
+            "e, i",
+            "-(y)ip",
+            "gelip, bekleyip"
+          ],
+          [
+            "o, u",
+            "-(y)up",
+            "olup, okuyup"
+          ],
+          [
+            "ö, ü",
+            "-(y)üp",
+            "görüp, yürüyüp"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Ali çok ders çalışıp başarılı oldu.",
+          "translation": "Ali studied hard and succeeded."
+        },
+        {
+          "tr": "Bu hikâyeyi yazıp bana getireceksin.",
+          "translation": "You will write this story and bring it to me."
+        },
+        {
+          "tr": "Eve gelip hemen uyudu.",
+          "translation": "He came home and fell asleep at once."
+        }
+      ]
+    },
+    {
+      "title": "-(y)ıp ... -ma-: \"whether or not\"",
+      "explanation": "The same verb is used first with -ıp and then in the negative to express an alternative: \"whether ... or not\". In questions it asks \"did you or didn't you?\".",
+      "pattern": "V-(y)ıp + V-ma-...",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Gelip gelmeyeceğini bilmiyorum.",
+          "translation": "I don't know whether he will come or not."
+        },
+        {
+          "tr": "Ödevini yapıp yapmadığını sordum.",
+          "translation": "I asked whether he had done his homework."
+        }
+      ]
+    },
+    {
+      "title": "-(y)arak / -(y)erek: manner and simultaneous action",
+      "explanation": "Names an action that goes on together with the main one or describes the way or means by which it is done: \"doing\", \"by doing\". It is more typical of written and careful speech than the doubled -a form.",
+      "pattern": "verb stem + (y)arak/erek",
+      "table": {
+        "headers": [
+          "Infinitive",
+          "Converb"
+        ],
+        "rows": [
+          [
+            "bakmak",
+            "bakarak"
+          ],
+          [
+            "gülmek",
+            "gülerek"
+          ],
+          [
+            "ağlamak",
+            "ağlayarak"
+          ],
+          [
+            "beklemek",
+            "bekleyerek"
+          ],
+          [
+            "demek",
+            "diyerek"
+          ],
+          [
+            "yemek",
+            "yiyerek"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Kuşlar kanat çırparak uçtular.",
+          "translation": "The birds flew off, flapping their wings."
+        },
+        {
+          "tr": "Sağa sola bakarak yürüyorlar.",
+          "translation": "They are walking, looking right and left."
+        },
+        {
+          "tr": "Hasta dinlenerek iyileşecek.",
+          "translation": "The patient will get better by resting."
+        }
+      ]
+    },
+    {
+      "title": "olarak: \"as, in the capacity of\"",
+      "explanation": "The converb of olmak, olarak, follows a noun or adjective and means \"as\". After many adjectives it also forms adverbs.",
+      "pattern": "noun / adjective + olarak",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Buraya şef olarak değil, misafir olarak geldim.",
+          "translation": "I have come here not as the boss but as a guest."
+        },
+        {
+          "tr": "Son olarak bir şey soracağım.",
+          "translation": "Finally, I will ask one thing."
+        }
+      ]
+    },
+    {
+      "title": "-madan / -meden: \"without doing\"",
+      "explanation": "The negative converb of manner, the counterpart of -arak and -ıp: the main action takes place without the other action. There is no buffer consonant because the suffix begins with m.",
+      "pattern": "verb stem + madan/meden",
+      "table": {
+        "headers": [
+          "Stem vowel",
+          "Suffix",
+          "Example"
+        ],
+        "rows": [
+          [
+            "a, ı, o, u",
+            "-madan",
+            "bakmadan, uyumadan"
+          ],
+          [
+            "e, i, ö, ü",
+            "-meden",
+            "düşünmeden, görmeden"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Bu geceyi uyumadan geçirdim.",
+          "translation": "I spent the night without sleeping."
+        },
+        {
+          "tr": "Bunu yüzüme bakmadan söyledi.",
+          "translation": "He said it without looking me in the face."
+        },
+        {
+          "tr": "İyice düşünmeden karar verme.",
+          "translation": "Don't decide without thinking it over."
+        }
+      ]
+    },
+    {
+      "title": "-madan önce: \"before doing\"",
+      "explanation": "With önce the form means \"before\". The -ma- here does not make the meaning negative, and no tense is added: the tense is shown by the main verb. önce can be omitted: \"gitmeden\" may also mean \"before going\".",
+      "pattern": "verb stem + madan/meden (+ önce)",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Bu okula gelmeden önce Türkçe bilmiyordum.",
+          "translation": "Before I came to this school, I didn't know Turkish."
+        },
+        {
+          "tr": "Bir işe başlamadan önce plan yapmalısın.",
+          "translation": "Before starting any job you should make a plan."
+        }
+      ]
+    }
+  ],
+  "exceptions": [
+    "demek and yemek change the vowel before the buffer y: diye, diyerek, yiyerek, yiyip, but deyip, deyince.",
+    "A final t of some stems becomes d before a vowel: gitmek → gidip, giderek; etmek → edip, ederek.",
+    "Some forms have become independent words: güle güle (goodbye, said to the person leaving), diye (saying; in order to), koşa koşa (eagerly).",
+    "The doubled -a form is not usually made from negative stems; use -madan instead."
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "Eve geldim ve uyuyup.",
+      "correct": "Eve gelip uyudum.",
+      "explanation": "-ıp cannot end a sentence; the last verb carries tense and person."
+    },
+    {
+      "wrong": "Kahvaltı yapdığımadan önce yüzümü yıkarım.",
+      "correct": "Kahvaltı yapmadan önce yüzümü yıkarım.",
+      "explanation": "Before önce the bare -madan form is used, without any participle or personal suffix."
+    },
+    {
+      "wrong": "Okuarak öğreniyorum.",
+      "correct": "Okuyarak öğreniyorum.",
+      "explanation": "After a vowel stem the buffer y is required."
+    }
+  ]
+}

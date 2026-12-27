@@ -1,0 +1,309 @@
+{
+  "topic_id": "future_tense",
+  "language": "ru",
+  "topic_name": "Будущее категорическое время -(y)acak",
+  "topic_name_tr": "Gelecek zaman",
+  "level": "A2",
+  "lessons": [
+    10
+  ],
+  "source_urls": [
+    "https://lingust.ru/türkçe/türkçe-dersleri/ders10"
+  ],
+  "description": "Время на -(y)acak выражает планы, твёрдое намерение, уверенный прогноз, а в некоторых контекстах — долженствование или приказ.",
+  "rules": [
+    {
+      "title": "Образование",
+      "explanation": "Основа + -acak/-ecek (двухвариантная гармония) + личное окончание. После гласной основы вставляется -y-. Аффикс ударный.",
+      "pattern": "stem + (y)acak/ecek + personal ending",
+      "table": {
+        "headers": [
+          "Последний гласный",
+          "Основа на согласный",
+          "Основа на гласный"
+        ],
+        "rows": [
+          [
+            "a, ı, o, u",
+            "yapacak",
+            "okuyacak"
+          ],
+          [
+            "e, i, ö, ü",
+            "gelecek",
+            "izleyecek"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Yarın akşam parka gideceğim.",
+          "translation": "Завтра вечером я пойду в парк."
+        },
+        {
+          "tr": "Babam yemekten sonra gazete okuyacak.",
+          "translation": "После еды отец будет читать газету."
+        }
+      ]
+    },
+    {
+      "title": "Спряжение: k переходит в ğ",
+      "explanation": "Перед окончаниями на гласный (-ım, -ız) конечная k переходит в ğ.",
+      "pattern": "-(y)AcAğ-Im / -(y)AcAğ-Iz",
+      "table": {
+        "headers": [
+          "Лицо",
+          "yapmak",
+          "gitmek",
+          "okumak"
+        ],
+        "rows": [
+          [
+            "ben",
+            "yapacağım",
+            "gideceğim",
+            "okuyacağım"
+          ],
+          [
+            "sen",
+            "yapacaksın",
+            "gideceksin",
+            "okuyacaksın"
+          ],
+          [
+            "o",
+            "yapacak",
+            "gidecek",
+            "okuyacak"
+          ],
+          [
+            "biz",
+            "yapacağız",
+            "gideceğiz",
+            "okuyacağız"
+          ],
+          [
+            "siz",
+            "yapacaksınız",
+            "gideceksiniz",
+            "okuyacaksınız"
+          ],
+          [
+            "onlar",
+            "yapacaklar",
+            "gidecekler",
+            "okuyacaklar"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Çalışacağız.",
+          "translation": "Мы будем работать."
+        },
+        {
+          "tr": "Ne yapacaksın?",
+          "translation": "Что ты будешь делать?"
+        }
+      ]
+    },
+    {
+      "title": "Отрицательная форма",
+      "explanation": "Основа + -ma/-me + -y- + -acak/-ecek.",
+      "pattern": "stem + mA + yAcAk + personal ending",
+      "table": {
+        "headers": [
+          "Лицо",
+          "yapmak",
+          "gitmek"
+        ],
+        "rows": [
+          [
+            "ben",
+            "yapmayacağım",
+            "gitmeyeceğim"
+          ],
+          [
+            "sen",
+            "yapmayacaksın",
+            "gitmeyeceksin"
+          ],
+          [
+            "o",
+            "yapmayacak",
+            "gitmeyecek"
+          ],
+          [
+            "biz",
+            "yapmayacağız",
+            "gitmeyeceğiz"
+          ],
+          [
+            "siz",
+            "yapmayacaksınız",
+            "gitmeyeceksiniz"
+          ],
+          [
+            "onlar",
+            "yapmayacaklar",
+            "gitmeyecekler"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Bugün ders çalışmayacağım.",
+          "translation": "Сегодня я не буду заниматься."
+        },
+        {
+          "tr": "Fatih sinemaya gitmeyecek.",
+          "translation": "Фатих не пойдёт в кино."
+        }
+      ]
+    },
+    {
+      "title": "Вопросительная форма",
+      "explanation": "Частица mı пишется отдельно и принимает личное окончание, поэтому k не меняется. В 3-м лице множественного числа -lar остаётся при глаголе.",
+      "pattern": "stem + (y)AcAk + mI + personal ending?",
+      "table": {
+        "headers": [
+          "Лицо",
+          "Вопрос",
+          "Отрицательный вопрос"
+        ],
+        "rows": [
+          [
+            "ben",
+            "yapacak mıyım?",
+            "yapmayacak mıyım?"
+          ],
+          [
+            "sen",
+            "yapacak mısın?",
+            "yapmayacak mısın?"
+          ],
+          [
+            "o",
+            "yapacak mı?",
+            "yapmayacak mı?"
+          ],
+          [
+            "biz",
+            "yapacak mıyız?",
+            "yapmayacak mıyız?"
+          ],
+          [
+            "siz",
+            "yapacak mısınız?",
+            "yapmayacak mısınız?"
+          ],
+          [
+            "onlar",
+            "yapacaklar mı?",
+            "yapmayacaklar mı?"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Doktor Bey gelecek mi?",
+          "translation": "Врач придёт?"
+        },
+        {
+          "tr": "Bana yardım edecek misin?",
+          "translation": "Ты мне поможешь?"
+        }
+      ]
+    },
+    {
+      "title": "Изменения основы",
+      "explanation": "У git-, et-, tat- t переходит в d. Основы ye- и de- превращаются в yi- и di-.",
+      "pattern": null,
+      "table": {
+        "headers": [
+          "Глагол",
+          "Будущее (o)"
+        ],
+        "rows": [
+          [
+            "gitmek",
+            "gidecek"
+          ],
+          [
+            "etmek",
+            "edecek"
+          ],
+          [
+            "tatmak",
+            "tadacak"
+          ],
+          [
+            "yemek",
+            "yiyecek"
+          ],
+          [
+            "demek",
+            "diyecek"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Akşam balık yiyeceğiz.",
+          "translation": "Вечером мы будем есть рыбу."
+        },
+        {
+          "tr": "Annem buna ne diyecek?",
+          "translation": "Что мама на это скажет?"
+        }
+      ]
+    },
+    {
+      "title": "Употребление",
+      "explanation": "Намерение, прогноз и строгое указание.",
+      "pattern": "stem + (y)AcAk",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Bu yıl Türkçe öğreneceğim.",
+          "translation": "В этом году я выучу турецкий."
+        },
+        {
+          "tr": "Yarın yağmur yağacak.",
+          "translation": "Завтра будет дождь."
+        },
+        {
+          "tr": "Ödevini hemen yapacaksın!",
+          "translation": "Ты сейчас же сделаешь уроки!"
+        }
+      ]
+    }
+  ],
+  "exceptions": [
+    "В разговорной речи формы сокращаются (yapacağım звучит как «yapıcam»), но пишется полная форма.",
+    "Для уже намеченных ближайших планов часто используют -(i)yor: Yarın gidiyorum.",
+    "Тот же аффикс образует прилагательные и существительные: gelecek hafta (следующая неделя), yiyecek (еда)."
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "yapacakım",
+      "correct": "yapacağım",
+      "explanation": "Перед гласным k переходит в ğ."
+    },
+    {
+      "wrong": "okuacak",
+      "correct": "okuyacak",
+      "explanation": "После гласной основы нужна -y-."
+    },
+    {
+      "wrong": "yapacağ mıyım?",
+      "correct": "yapacak mıyım?",
+      "explanation": "Перед отдельно стоящей частицей k сохраняется."
+    },
+    {
+      "wrong": "gitecek",
+      "correct": "gidecek",
+      "explanation": "Перед гласным git- переходит в gid-."
+    }
+  ]
+}

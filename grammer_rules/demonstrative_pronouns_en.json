@@ -1,0 +1,231 @@
+{
+  "topic_id": "demonstrative_pronouns",
+  "language": "en",
+  "topic_name": "Demonstrative pronouns",
+  "topic_name_tr": "İşaret zamirleri",
+  "level": "A1",
+  "lessons": [
+    1
+  ],
+  "source_urls": [
+    "https://lingust.ru/türkçe/türkçe-dersleri/ders1"
+  ],
+  "description": "Bu, şu and o point at things and people according to how far they are from the speaker. Turkish has no grammatical gender, so the same forms are used for everyone and everything.",
+  "rules": [
+    {
+      "title": "Three degrees of distance",
+      "explanation": "Bu (this) is near the speaker. Şu (that) is a bit farther, or something you are pointing out or about to mention. O (that over there) is far away or already known. O also means he / she / it.",
+      "pattern": "bu / şu / o + noun",
+      "table": {
+        "headers": [
+          "Pronoun",
+          "Distance",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "bu",
+            "near",
+            "this"
+          ],
+          [
+            "şu",
+            "farther / being pointed at",
+            "that"
+          ],
+          [
+            "o",
+            "far / already mentioned",
+            "that over there"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Bu araba.",
+          "translation": "This is a car."
+        },
+        {
+          "tr": "Şu çanta.",
+          "translation": "That is a bag."
+        },
+        {
+          "tr": "O pencere.",
+          "translation": "That over there is a window."
+        }
+      ]
+    },
+    {
+      "title": "Plural forms",
+      "explanation": "Used alone, the pronouns take the plural with a linking n: bunlar, şunlar, onlar. Before a noun they do not change: only the noun is plural.",
+      "pattern": "bu/şu/o + n + lar",
+      "table": {
+        "headers": [
+          "Alone",
+          "Before a noun"
+        ],
+        "rows": [
+          [
+            "bunlar",
+            "bu kitaplar"
+          ],
+          [
+            "şunlar",
+            "şu kitaplar"
+          ],
+          [
+            "onlar",
+            "o kitaplar"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Bunlar kalem.",
+          "translation": "These are pens."
+        },
+        {
+          "tr": "Bu kalemler yeni.",
+          "translation": "These pens are new."
+        }
+      ]
+    },
+    {
+      "title": "As a determiner or as a pronoun",
+      "explanation": "Before a noun the word means 'this / that'. When it is the subject by itself it means 'this is / that is'. A comma or a pause helps to tell the two apart.",
+      "pattern": null,
+      "table": null,
+      "examples": [
+        {
+          "tr": "Bu ev güzel.",
+          "translation": "This house is beautiful."
+        },
+        {
+          "tr": "Bu, güzel bir ev.",
+          "translation": "This is a beautiful house."
+        }
+      ]
+    },
+    {
+      "title": "Case forms: the pronominal n",
+      "explanation": "When a case or other suffix is added, an n appears between the pronoun and the suffix.",
+      "pattern": "bu / şu / o + n + suffix",
+      "table": {
+        "headers": [
+          "Case",
+          "bu",
+          "şu",
+          "o"
+        ],
+        "rows": [
+          [
+            "Nominative",
+            "bu",
+            "şu",
+            "o"
+          ],
+          [
+            "Genitive",
+            "bunun",
+            "şunun",
+            "onun"
+          ],
+          [
+            "Accusative",
+            "bunu",
+            "şunu",
+            "onu"
+          ],
+          [
+            "Dative",
+            "buna",
+            "şuna",
+            "ona"
+          ],
+          [
+            "Locative",
+            "bunda",
+            "şunda",
+            "onda"
+          ],
+          [
+            "Ablative",
+            "bundan",
+            "şundan",
+            "ondan"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Bunu istiyorum.",
+          "translation": "I want this."
+        },
+        {
+          "tr": "Onda ne var?",
+          "translation": "What is in it?"
+        }
+      ]
+    },
+    {
+      "title": "Here and there",
+      "explanation": "The related place words are bura, şura, ora. They take the locative, dative and ablative suffixes.",
+      "pattern": "bura / şura / ora + da / ya / dan",
+      "table": {
+        "headers": [
+          "Where?",
+          "Where to?",
+          "Where from?"
+        ],
+        "rows": [
+          [
+            "burada",
+            "buraya",
+            "buradan"
+          ],
+          [
+            "şurada",
+            "şuraya",
+            "şuradan"
+          ],
+          [
+            "orada",
+            "oraya",
+            "oradan"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Kedi burada.",
+          "translation": "The cat is here."
+        },
+        {
+          "tr": "Oraya gidiyoruz.",
+          "translation": "We are going there."
+        }
+      ]
+    }
+  ],
+  "exceptions": [
+    "In the plural 'onlar' is also the personal pronoun 'they'.",
+    "To ask about an unknown thing or animal, use 'Bu ne?'; for a person, 'Bu kim?'."
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "bunlar kitaplar (meaning 'these books')",
+      "correct": "bu kitaplar",
+      "explanation": "Before a noun the demonstrative stays singular."
+    },
+    {
+      "wrong": "buyu istiyorum",
+      "correct": "bunu istiyorum",
+      "explanation": "Suffixes are joined with n, not y."
+    },
+    {
+      "wrong": "olar",
+      "correct": "onlar",
+      "explanation": "The plural of o contains n."
+    }
+  ]
+}

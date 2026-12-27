@@ -1,0 +1,214 @@
+{
+  "topic_id": "past_continuous_tense",
+  "language": "en",
+  "topic_name": "Past continuous tense: -(I)yordu",
+  "topic_name_tr": "Şimdiki zamanın hikâyesi",
+  "level": "A2",
+  "lessons": [
+    18
+  ],
+  "source_urls": [
+    "https://lingust.ru/türkçe/türkçe-dersleri/ders18"
+  ],
+  "description": "The past continuous combines -yor with the past -du. It shows an action in progress at a moment in the past, like English 'was doing' or the Russian imperfective past.",
+  "rules": [
+    {
+      "title": "Formation",
+      "explanation": "Take the present continuous stem and add -du plus the past endings. The vowel after -yor is always u. In the 3rd person plural -lar usually comes before -dı: okuyorlardı.",
+      "pattern": "verb stem + (ı/i/u/ü)yor + du + personal suffix",
+      "table": {
+        "headers": [
+          "Person",
+          "Positive",
+          "Negative",
+          "Question"
+        ],
+        "rows": [
+          [
+            "ben",
+            "okuyordum",
+            "okumuyordum",
+            "okuyor muydum?"
+          ],
+          [
+            "sen",
+            "okuyordun",
+            "okumuyordun",
+            "okuyor muydun?"
+          ],
+          [
+            "o",
+            "okuyordu",
+            "okumuyordu",
+            "okuyor muydu?"
+          ],
+          [
+            "biz",
+            "okuyorduk",
+            "okumuyorduk",
+            "okuyor muyduk?"
+          ],
+          [
+            "siz",
+            "okuyordunuz",
+            "okumuyordunuz",
+            "okuyor muydunuz?"
+          ],
+          [
+            "onlar",
+            "okuyorlardı",
+            "okumuyorlardı",
+            "okuyorlar mıydı?"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Dün akşam ders çalışıyordum.",
+          "translation": "I was studying yesterday evening."
+        },
+        {
+          "tr": "Hastayken hiç yemek yemiyordum.",
+          "translation": "When I was ill I wasn't eating at all."
+        }
+      ]
+    },
+    {
+      "title": "Stem changes before -yor",
+      "explanation": "The same changes as in the present continuous apply: final a/e becomes a high vowel, the negative -ma/-me becomes -mı/-mi/-mu/-mü, and git-, et- become gid-, ed-.",
+      "pattern": null,
+      "table": {
+        "headers": [
+          "Verb",
+          "Form"
+        ],
+        "rows": [
+          [
+            "beklemek",
+            "bekliyordu"
+          ],
+          [
+            "istemek",
+            "istiyordu"
+          ],
+          [
+            "oynamak",
+            "oynuyordu"
+          ],
+          [
+            "gitmek",
+            "gidiyordu"
+          ],
+          [
+            "yemek",
+            "yiyordu"
+          ],
+          [
+            "gelmemek",
+            "gelmiyordu"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Dün bu saatlerde seni bekliyordum.",
+          "translation": "I was waiting for you around this time yesterday."
+        },
+        {
+          "tr": "Çocuklar parkta oynuyorlardı.",
+          "translation": "The children were playing in the park."
+        }
+      ]
+    },
+    {
+      "title": "Background action interrupted or parallel",
+      "explanation": "The -yordu action is the background for another event, often with -ken (while) or -diğinde / zaman (when).",
+      "pattern": "... -(I)rken / -dığı zaman + verb-(I)yordu",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Babam gazete okurken annem kahvaltı hazırlıyordu.",
+          "translation": "While my father was reading the paper, my mother was making breakfast."
+        },
+        {
+          "tr": "Beni çağırdığınızda uyuyordum.",
+          "translation": "I was sleeping when you called me."
+        }
+      ]
+    },
+    {
+      "title": "States, wishes and repeated actions of a period",
+      "explanation": "It is the normal past of verbs like bilmek, istemek, sevmek when they describe a state, and can describe what was regularly happening in a given period.",
+      "pattern": null,
+      "table": null,
+      "examples": [
+        {
+          "tr": "Adresinizi bilmiyordum.",
+          "translation": "I didn't know your address."
+        },
+        {
+          "tr": "O yıl her gün yüzmeye gidiyordum.",
+          "translation": "That year I was going swimming every day."
+        }
+      ]
+    },
+    {
+      "title": "Surprise about the past",
+      "explanation": "A question in -yor muydu can express surprise at something you did not know.",
+      "pattern": "verb + (I)yor + muydu?",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Sen sigara içiyor muydun?",
+          "translation": "Did you use to smoke?!"
+        },
+        {
+          "tr": "Tatilde televizyon izlemiyor muydun?",
+          "translation": "Weren't you watching TV during the holidays?"
+        }
+      ]
+    },
+    {
+      "title": "Almost happened: az kalsın, az daha",
+      "explanation": "With az kalsın or az daha the form means that something nearly happened. No negation is used, unlike Russian.",
+      "pattern": "az kalsın / az daha + verb-(I)yordu",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Ayağım kaydı, az kalsın düşüyordum.",
+          "translation": "I slipped and almost fell."
+        },
+        {
+          "tr": "O kadar korktum ki az daha bayılıyordum.",
+          "translation": "I was so scared that I nearly fainted."
+        }
+      ]
+    }
+  ],
+  "exceptions": [
+    "In formal writing -makta idi / -maktaydı replaces -yordu.",
+    "okuyordular is also heard, but okuyorlardı is preferred."
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "Ben okuyordım.",
+      "correct": "Ben okuyordum.",
+      "explanation": "After -yor the past suffix is always -du."
+    },
+    {
+      "wrong": "Okuyor mıydın?",
+      "correct": "Okuyor muydun?",
+      "explanation": "After -yor the particle is mu."
+    },
+    {
+      "wrong": "Seni bekleyordum.",
+      "correct": "Seni bekliyordum.",
+      "explanation": "Final e narrows before -yor."
+    },
+    {
+      "wrong": "Az kalsın düşmüyordum.",
+      "correct": "Az kalsın düşüyordum.",
+      "explanation": "'Almost fell' takes no negation in Turkish."
+    }
+  ]
+}

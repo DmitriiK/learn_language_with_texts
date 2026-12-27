@@ -1,0 +1,295 @@
+{
+  "topic_id": "derivational_suffixes_from_nouns",
+  "language": "en",
+  "topic_name": "Word-forming suffixes from nouns and adjectives",
+  "topic_name_tr": "İsimden türeten yapım ekleri",
+  "level": "B1",
+  "lessons": [
+    12,
+    14,
+    16
+  ],
+  "source_urls": [
+    "https://lingust.ru/türkçe/türkçe-dersleri/ders12",
+    "https://lingust.ru/türkçe/türkçe-dersleri/ders14",
+    "https://lingust.ru/türkçe/türkçe-dersleri/ders16"
+  ],
+  "description": "Suffixes that build new words from nouns, adjectives and other nominals: abstract and object nouns with -lık, verbs with -la and -lan.",
+  "rules": [
+    {
+      "title": "-lık / -lik / -luk / -lük: abstract nouns and professions",
+      "explanation": "A very productive suffix with four-way vowel harmony. From adjectives and nouns it forms names of qualities, states and occupations.",
+      "pattern": "noun / adjective + lık/lik/luk/lük",
+      "table": {
+        "headers": [
+          "Base",
+          "Derived word",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "güzel",
+            "güzellik",
+            "beauty"
+          ],
+          [
+            "genç",
+            "gençlik",
+            "youth"
+          ],
+          [
+            "arkadaş",
+            "arkadaşlık",
+            "friendship"
+          ],
+          [
+            "iyi",
+            "iyilik",
+            "goodness, a good turn"
+          ],
+          [
+            "öğretmen",
+            "öğretmenlik",
+            "teaching (as a profession)"
+          ],
+          [
+            "çocuk",
+            "çocukluk",
+            "childhood"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Gençliğimde çok spor yapardım.",
+          "translation": "In my youth I did a lot of sport."
+        },
+        {
+          "tr": "Öğretmenlik zor ama güzel bir meslek.",
+          "translation": "Teaching is a hard but fine profession."
+        }
+      ]
+    },
+    {
+      "title": "-lık: containers, tools, clothing, purpose",
+      "explanation": "The same suffix names a place or container for something, an object, a piece of clothing, or what is intended for a time or amount.",
+      "pattern": "noun + lık/lik/luk/lük",
+      "table": {
+        "headers": [
+          "Base",
+          "Derived word",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "kitap",
+            "kitaplık",
+            "bookcase"
+          ],
+          [
+            "tuz",
+            "tuzluk",
+            "salt cellar"
+          ],
+          [
+            "göz",
+            "gözlük",
+            "glasses"
+          ],
+          [
+            "yağmur",
+            "yağmurluk",
+            "raincoat"
+          ],
+          [
+            "gelin",
+            "gelinlik",
+            "wedding dress"
+          ],
+          [
+            "yaz",
+            "yazlık",
+            "summer house; summer (clothes)"
+          ],
+          [
+            "beş lira",
+            "beş liralık",
+            "worth five lira"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Gözlüğümü bulamıyorum.",
+          "translation": "I can't find my glasses."
+        },
+        {
+          "tr": "Masadaki tuzluğu uzatır mısın?",
+          "translation": "Could you pass me the salt cellar on the table?"
+        }
+      ]
+    },
+    {
+      "title": "-la / -le: verbs from nominals",
+      "explanation": "Added to nouns, adjectives and some numerals it forms verbs: to do something with X, apply X, or make X.",
+      "pattern": "noun / adjective + la/le + mak/mek",
+      "table": {
+        "headers": [
+          "Base",
+          "Verb",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "temiz",
+            "temizlemek",
+            "to clean"
+          ],
+          [
+            "hazır",
+            "hazırlamak",
+            "to prepare"
+          ],
+          [
+            "su",
+            "sulamak",
+            "to water"
+          ],
+          [
+            "ütü",
+            "ütülemek",
+            "to iron"
+          ],
+          [
+            "kilit",
+            "kilitlemek",
+            "to lock"
+          ],
+          [
+            "tuz",
+            "tuzlamak",
+            "to salt"
+          ],
+          [
+            "zayıf",
+            "zayıflamak",
+            "to lose weight"
+          ],
+          [
+            "kötü",
+            "kötülemek",
+            "to speak ill of"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Annem çiçekleri suluyor.",
+          "translation": "My mother is watering the flowers."
+        },
+        {
+          "tr": "Kapıyı kilitlemeyi unutma.",
+          "translation": "Don't forget to lock the door."
+        }
+      ]
+    },
+    {
+      "title": "-lan / -len: \"become, get, acquire\"",
+      "explanation": "-la + the reflexive/passive -n forms intransitive verbs from nominals: to get or acquire a feeling, property or state.",
+      "pattern": "noun / adjective + lan/len + mak/mek",
+      "table": {
+        "headers": [
+          "Base",
+          "Verb",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "merak",
+            "meraklanmak",
+            "to worry, get curious"
+          ],
+          [
+            "heyecan",
+            "heyecanlanmak",
+            "to get excited"
+          ],
+          [
+            "öfke",
+            "öfkelenmek",
+            "to get angry"
+          ],
+          [
+            "yaş",
+            "yaşlanmak",
+            "to grow old"
+          ],
+          [
+            "ev",
+            "evlenmek",
+            "to get married"
+          ],
+          [
+            "hasta",
+            "hastalanmak",
+            "to fall ill"
+          ],
+          [
+            "hava",
+            "havalanmak",
+            "to take off; to get aired"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Geç kaldığım için annem meraklandı.",
+          "translation": "My mother got worried because I was late."
+        },
+        {
+          "tr": "Kışın sık sık hastalanırım.",
+          "translation": "I often fall ill in winter."
+        }
+      ]
+    },
+    {
+      "title": "-lan after a -la verb: passive or reflexive",
+      "explanation": "When a -la verb already exists, adding -n gives its passive or reflexive form.",
+      "pattern": "verb in -la/-le + n",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Sınava hazırlanıyorum.",
+          "translation": "I am getting ready for the exam."
+        },
+        {
+          "tr": "Kapı kilitlendi.",
+          "translation": "The door got locked."
+        }
+      ]
+    }
+  ],
+  "exceptions": [
+    "Final k softens to ğ before a vowel: gençlik → gençliğim, gözlük → gözlüğü.",
+    "başlanmak is not \"to start\" for a thing: say Film başladı. başlanmak is an impersonal passive: İşe başlandı (\"work was begun\").",
+    "The related suffix -laş means \"to become\": güzelleşmek, iyileşmek.",
+    "Not every noun accepts these suffixes; learn derived words as vocabulary."
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "gözlükim",
+      "correct": "gözlüğüm",
+      "explanation": "k becomes ğ before a vowel suffix."
+    },
+    {
+      "wrong": "Film başlanıyor.",
+      "correct": "Film başlıyor.",
+      "explanation": "başlamak is already intransitive."
+    },
+    {
+      "wrong": "Ali ile evledi.",
+      "correct": "Ali ile evlendi.",
+      "explanation": "\"To marry\" is evlenmek."
+    }
+  ]
+}

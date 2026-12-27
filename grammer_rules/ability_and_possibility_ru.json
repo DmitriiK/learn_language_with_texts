@@ -1,0 +1,421 @@
+{
+  "topic_id": "ability_and_possibility",
+  "language": "ru",
+  "topic_name": "Формы возможности и невозможности: -(y)abilmek",
+  "topic_name_tr": "Yeterlilik fiili (-ebilmek / -ememek)",
+  "level": "A2",
+  "lessons": [
+    14
+  ],
+  "source_urls": [
+    "https://lingust.ru/türkçe/türkçe-dersleri/ders14"
+  ],
+  "description": "Эти формы соответствуют русским «мочь, смочь, уметь, можно» и их отрицаниям. Они выражают способность, возможность, разрешение и вежливую просьбу.",
+  "rules": [
+    {
+      "title": "Утвердительная форма",
+      "explanation": "К основе присоединяется -a / -e (после гласного -ya / -ye), затем вспомогательный глагол bil- и показатели времени и лица. Общая форма использует настоящее-будущее на -ir: -abilir / -ebilir.",
+      "pattern": "verb stem + (y)a/(y)e + bil + ir + personal suffix",
+      "table": {
+        "headers": [
+          "Лицо",
+          "çalmak",
+          "okumak",
+          "gelmek",
+          "yürümek"
+        ],
+        "rows": [
+          [
+            "ben",
+            "çalabilirim",
+            "okuyabilirim",
+            "gelebilirim",
+            "yürüyebilirim"
+          ],
+          [
+            "sen",
+            "çalabilirsin",
+            "okuyabilirsin",
+            "gelebilirsin",
+            "yürüyebilirsin"
+          ],
+          [
+            "o",
+            "çalabilir",
+            "okuyabilir",
+            "gelebilir",
+            "yürüyebilir"
+          ],
+          [
+            "biz",
+            "çalabiliriz",
+            "okuyabiliriz",
+            "gelebiliriz",
+            "yürüyebiliriz"
+          ],
+          [
+            "siz",
+            "çalabilirsiniz",
+            "okuyabilirsiniz",
+            "gelebilirsiniz",
+            "yürüyebilirsiniz"
+          ],
+          [
+            "onlar",
+            "çalabilirler",
+            "okuyabilirler",
+            "gelebilirler",
+            "yürüyebilirler"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Gitar çalabilirim.",
+          "translation": "Я умею играть на гитаре."
+        },
+        {
+          "tr": "Taksi çağırabiliriz.",
+          "translation": "Мы можем вызвать такси."
+        }
+      ]
+    },
+    {
+      "title": "Значения: умение, вероятность, разрешение",
+      "explanation": "Форма на -abilir описывает общую способность (İnsan konuşabilir «человек может говорить»), вероятное событие и разрешение.",
+      "pattern": null,
+      "table": null,
+      "examples": [
+        {
+          "tr": "Yarın yağmur yağabilir.",
+          "translation": "Завтра может пойти дождь."
+        },
+        {
+          "tr": "İngilizce konuşabilirim.",
+          "translation": "Я могу говорить по-английски."
+        },
+        {
+          "tr": "Şimdi çıkabilirsiniz.",
+          "translation": "Теперь можете идти."
+        }
+      ]
+    },
+    {
+      "title": "Вопросы и вежливые просьбы",
+      "explanation": "Вопросительная частица ставится после bilir и принимает личное окончание.",
+      "pattern": "verb stem + (y)abilir + mi + personal suffix",
+      "table": {
+        "headers": [
+          "Лицо",
+          "gelmek"
+        ],
+        "rows": [
+          [
+            "ben",
+            "gelebilir miyim?"
+          ],
+          [
+            "sen",
+            "gelebilir misin?"
+          ],
+          [
+            "o",
+            "gelebilir mi?"
+          ],
+          [
+            "biz",
+            "gelebilir miyiz?"
+          ],
+          [
+            "siz",
+            "gelebilir misiniz?"
+          ],
+          [
+            "onlar",
+            "gelebilirler mi?"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Sınıfa girebilir miyim?",
+          "translation": "Можно войти в класс?"
+        },
+        {
+          "tr": "Bana yardım edebilir misiniz?",
+          "translation": "Вы не могли бы мне помочь?"
+        }
+      ]
+    },
+    {
+      "title": "Отрицательная форма (невозможность)",
+      "explanation": "В отрицании bil- исчезает: основа + (y)a/(y)e + ma/me. В настоящем-будущем отрицательный показатель имеет вид -maz/-mez, кроме форм ben (-mam) и biz (-mayız).",
+      "pattern": "verb stem + (y)a/(y)e + ma/me + z + personal suffix",
+      "table": {
+        "headers": [
+          "Лицо",
+          "yapmak",
+          "okumak",
+          "gelmek",
+          "söylemek"
+        ],
+        "rows": [
+          [
+            "ben",
+            "yapamam",
+            "okuyamam",
+            "gelemem",
+            "söyleyemem"
+          ],
+          [
+            "sen",
+            "yapamazsın",
+            "okuyamazsın",
+            "gelemezsin",
+            "söyleyemezsin"
+          ],
+          [
+            "o",
+            "yapamaz",
+            "okuyamaz",
+            "gelemez",
+            "söyleyemez"
+          ],
+          [
+            "biz",
+            "yapamayız",
+            "okuyamayız",
+            "gelemeyiz",
+            "söyleyemeyiz"
+          ],
+          [
+            "siz",
+            "yapamazsınız",
+            "okuyamazsınız",
+            "gelemezsiniz",
+            "söyleyemezsiniz"
+          ],
+          [
+            "onlar",
+            "yapamazlar",
+            "okuyamazlar",
+            "gelemezler",
+            "söyleyemezler"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Ahmet derste sessiz oturamaz.",
+          "translation": "Ахмет не может спокойно сидеть на уроке."
+        },
+        {
+          "tr": "Arkadaşım yüzemez.",
+          "translation": "Мой друг не умеет плавать."
+        },
+        {
+          "tr": "Tavşan uçamaz.",
+          "translation": "Заяц не может летать."
+        }
+      ]
+    },
+    {
+      "title": "Отрицательный вопрос",
+      "explanation": "Частица ставится после отрицательной формы. Такие вопросы часто выражают просьбу или удивление.",
+      "pattern": "verb stem + (y)amaz + mı + personal suffix",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Biraz bekleyemez misin?",
+          "translation": "Ты не можешь немного подождать?"
+        },
+        {
+          "tr": "Ben de gelemez miyim?",
+          "translation": "А мне нельзя тоже пойти?"
+        }
+      ]
+    },
+    {
+      "title": "Утвердительные формы в разных временах",
+      "explanation": "bil- может принимать любое время. С -iyor значение «могу прямо сейчас»; прошедшее -ebildim значит «смог, удалось»; будущее -ebileceğim значит «смогу».",
+      "pattern": "verb stem + (y)abil + tense suffix + personal suffix",
+      "table": {
+        "headers": [
+          "Лицо",
+          "-(y)abiliyor",
+          "-(y)abildi",
+          "-(y)abilecek"
+        ],
+        "rows": [
+          [
+            "ben",
+            "yazabiliyorum",
+            "yazabildim",
+            "yazabileceğim"
+          ],
+          [
+            "sen",
+            "yazabiliyorsun",
+            "yazabildin",
+            "yazabileceksin"
+          ],
+          [
+            "o",
+            "yazabiliyor",
+            "yazabildi",
+            "yazabilecek"
+          ],
+          [
+            "biz",
+            "yazabiliyoruz",
+            "yazabildik",
+            "yazabileceğiz"
+          ],
+          [
+            "siz",
+            "yazabiliyorsunuz",
+            "yazabildiniz",
+            "yazabileceksiniz"
+          ],
+          [
+            "onlar",
+            "yazabiliyorlar",
+            "yazabildiler",
+            "yazabilecekler"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Onu görebiliyorum.",
+          "translation": "Я его (сейчас) вижу."
+        },
+        {
+          "tr": "Ödevleri iki saatte ancak bitirebildim.",
+          "translation": "Я смог закончить домашнее задание только за два часа."
+        },
+        {
+          "tr": "Gelecek sene yeni binada ders yapabileceğiz.",
+          "translation": "В следующем году мы сможем заниматься в новом здании."
+        }
+      ]
+    },
+    {
+      "title": "Отрицательные формы в разных временах",
+      "explanation": "Показатель времени присоединяется к -(y)ama / -(y)eme. Перед -yor конечный a/e отрицания переходит в ı/i/u/ü: yazamıyorum. В вопросе добавляется mı: yazamıyor musun?, yazamadın mı?",
+      "pattern": "verb stem + (y)ama/(y)eme + tense suffix + personal suffix",
+      "table": {
+        "headers": [
+          "Лицо",
+          "-(y)amıyor",
+          "-(y)amadı",
+          "-(y)amayacak"
+        ],
+        "rows": [
+          [
+            "ben",
+            "yazamıyorum",
+            "yazamadım",
+            "yazamayacağım"
+          ],
+          [
+            "sen",
+            "yazamıyorsun",
+            "yazamadın",
+            "yazamayacaksın"
+          ],
+          [
+            "o",
+            "yazamıyor",
+            "yazamadı",
+            "yazamayacak"
+          ],
+          [
+            "biz",
+            "yazamıyoruz",
+            "yazamadık",
+            "yazamayacağız"
+          ],
+          [
+            "siz",
+            "yazamıyorsunuz",
+            "yazamadınız",
+            "yazamayacaksınız"
+          ],
+          [
+            "onlar",
+            "yazamıyorlar",
+            "yazamadılar",
+            "yazamayacaklar"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Başım ağrıyor, ders çalışamıyorum.",
+          "translation": "У меня болит голова, я не могу заниматься."
+        },
+        {
+          "tr": "Elektrikler kesildi, ödevimi bitiremedim.",
+          "translation": "Отключили свет, и я не смог закончить домашнее задание."
+        },
+        {
+          "tr": "Yağmur yağacak, pikniğe gidemeyeceğiz.",
+          "translation": "Пойдёт дождь, мы не сможем поехать на пикник."
+        }
+      ]
+    },
+    {
+      "title": "«Может не» и «не может»",
+      "explanation": "Отрицание основного глагола (-meyebilir) значит «может и не произойти». Отрицание возможности (-(y)emez) значит «не может». Их можно соединить: gelemeyebilir «возможно, не сможет прийти».",
+      "pattern": "verb stem + ma/me + yabilir/yebilir",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Ali bugün gelmeyebilir.",
+          "translation": "Али сегодня может и не прийти."
+        },
+        {
+          "tr": "Ali bugün gelemez.",
+          "translation": "Али сегодня не может прийти."
+        },
+        {
+          "tr": "Yarın toplantıya gelemeyebilirim.",
+          "translation": "Завтра я, возможно, не смогу прийти на собрание."
+        }
+      ]
+    }
+  ],
+  "exceptions": [
+    "У глаголов git- и et- перед гласным t переходит в d: gidebilirim, edebilirim.",
+    "Основы de- и ye- сужаются до di- и yi-: diyebilirim, yiyebilirim, yiyemem.",
+    "Настоящее-будущее вспомогательного глагола: bilir, а не biler."
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "Ben yüzebilmiyorum.",
+      "correct": "Ben yüzemiyorum.",
+      "explanation": "Невозможность образуется с -(y)ama/-(y)eme, а не отрицанием bil-."
+    },
+    {
+      "wrong": "Yarın gitebilirim.",
+      "correct": "Yarın gidebilirim.",
+      "explanation": "git- перед гласным переходит в gid-."
+    },
+    {
+      "wrong": "Kitabı okubilirim.",
+      "correct": "Kitabı okuyabilirim.",
+      "explanation": "После гласного нужны соединительный y и гласный a/e."
+    },
+    {
+      "wrong": "Ben gelemezim.",
+      "correct": "Ben gelemem.",
+      "explanation": "В 1-м лице единственного числа окончание -mem/-mam."
+    },
+    {
+      "wrong": "Gelebilirmisin?",
+      "correct": "Gelebilir misin?",
+      "explanation": "Вопросительная частица пишется отдельно."
+    }
+  ]
+}

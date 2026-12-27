@@ -1,0 +1,370 @@
+{
+  "topic_id": "personal_pronouns_and_to_be_suffixes",
+  "language": "ru",
+  "topic_name": "Личные местоимения и аффиксы сказуемости",
+  "topic_name_tr": "Şahıs zamirleri ve ek fiilin geniş zamanı (şahıs ekleri)",
+  "level": "A1",
+  "lessons": [
+    3
+  ],
+  "source_urls": [
+    "https://lingust.ru/türkçe/türkçe-dersleri/ders3"
+  ],
+  "description": "В турецком нет отдельного глагола «быть» в настоящем времени. Значение «есть, являюсь» передают личные аффиксы, присоединяемые к существительному, прилагательному или обстоятельству.",
+  "rules": [
+    {
+      "title": "Личные местоимения",
+      "explanation": "O означает «он, она, оно». Siz — это и «вы» (несколько человек), и вежливое «Вы». Так как лицо видно по аффиксу, местоимение часто опускают.",
+      "pattern": null,
+      "table": {
+        "headers": [
+          "По-турецки",
+          "Значение"
+        ],
+        "rows": [
+          [
+            "ben",
+            "я"
+          ],
+          [
+            "sen",
+            "ты"
+          ],
+          [
+            "o",
+            "он / она / оно"
+          ],
+          [
+            "biz",
+            "мы"
+          ],
+          [
+            "siz",
+            "вы / Вы"
+          ],
+          [
+            "onlar",
+            "они"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Ben öğrenciyim.",
+          "translation": "Я студент."
+        },
+        {
+          "tr": "Öğrenciyim.",
+          "translation": "Я студент."
+        }
+      ]
+    },
+    {
+      "title": "Аффиксы после согласного",
+      "explanation": "Гласный аффикса подчиняется четырёхвариантной гармонии. В 3-м лице единственного числа аффикса обычно нет.",
+      "pattern": "noun / adjective + (I)m, sIn, —, (I)z, sInIz, lAr",
+      "table": {
+        "headers": [
+          "Лицо",
+          "Аффикс",
+          "öğretmen",
+          "doktor",
+          "müdür",
+          "avukat"
+        ],
+        "rows": [
+          [
+            "ben",
+            "-ım / -im / -um / -üm",
+            "öğretmenim",
+            "doktorum",
+            "müdürüm",
+            "avukatım"
+          ],
+          [
+            "sen",
+            "-sın / -sin / -sun / -sün",
+            "öğretmensin",
+            "doktorsun",
+            "müdürsün",
+            "avukatsın"
+          ],
+          [
+            "o",
+            "—",
+            "öğretmen",
+            "doktor",
+            "müdür",
+            "avukat"
+          ],
+          [
+            "biz",
+            "-ız / -iz / -uz / -üz",
+            "öğretmeniz",
+            "doktoruz",
+            "müdürüz",
+            "avukatız"
+          ],
+          [
+            "siz",
+            "-sınız / -siniz / -sunuz / -sünüz",
+            "öğretmensiniz",
+            "doktorsunuz",
+            "müdürsünüz",
+            "avukatsınız"
+          ],
+          [
+            "onlar",
+            "-lar / -ler",
+            "öğretmenler",
+            "doktorlar",
+            "müdürler",
+            "avukatlar"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Ben mühendisim.",
+          "translation": "Я инженер."
+        },
+        {
+          "tr": "Siz doktorsunuz.",
+          "translation": "Вы врач."
+        }
+      ]
+    },
+    {
+      "title": "После гласного: вставочный y",
+      "explanation": "Если слово оканчивается на гласный, перед аффиксами «я» и «мы» вставляется y. Перед аффиксами на s и l вставка не нужна.",
+      "pattern": "vowel + y + Im / y + Iz",
+      "table": {
+        "headers": [
+          "Лицо",
+          "öğrenci",
+          "hasta",
+          "evli"
+        ],
+        "rows": [
+          [
+            "ben",
+            "öğrenciyim",
+            "hastayım",
+            "evliyim"
+          ],
+          [
+            "sen",
+            "öğrencisin",
+            "hastasın",
+            "evlisin"
+          ],
+          [
+            "o",
+            "öğrenci",
+            "hasta",
+            "evli"
+          ],
+          [
+            "biz",
+            "öğrenciyiz",
+            "hastayız",
+            "evliyiz"
+          ],
+          [
+            "siz",
+            "öğrencisiniz",
+            "hastasınız",
+            "evlisiniz"
+          ],
+          [
+            "onlar",
+            "öğrenciler",
+            "hastalar",
+            "evliler"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Biz işçiyiz.",
+          "translation": "Мы рабочие."
+        },
+        {
+          "tr": "Ben hemşireyim.",
+          "translation": "Я медсестра."
+        }
+      ]
+    },
+    {
+      "title": "Озвончение согласных и имена собственные",
+      "explanation": "Перед гласными аффиксами конечные k, p, ç, t могут озвончаться. С именами собственными аффикс отделяется апострофом, а написание имени не меняется.",
+      "pattern": null,
+      "table": null,
+      "examples": [
+        {
+          "tr": "Ben çocuğum.",
+          "translation": "Я ребёнок."
+        },
+        {
+          "tr": "Biz genciz.",
+          "translation": "Мы молодые."
+        },
+        {
+          "tr": "Ben Zeynep’im.",
+          "translation": "Я Зейнеп."
+        }
+      ]
+    },
+    {
+      "title": "Аффиксы после обстоятельства места",
+      "explanation": "Те же аффиксы присоединяются и к форме местного падежа.",
+      "pattern": "noun + dA + (y) + personal ending",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Evdeyim.",
+          "translation": "Я дома."
+        },
+        {
+          "tr": "Kütüphanede misiniz?",
+          "translation": "Вы в библиотеке?"
+        }
+      ]
+    },
+    {
+      "title": "Отрицательная и вопросительная формы",
+      "explanation": "В отрицании аффиксы присоединяются к değil, в вопросе — к частице mi.",
+      "pattern": "X değil + ending / X mI + ending",
+      "table": {
+        "headers": [
+          "Лицо",
+          "Утверждение",
+          "Отрицание",
+          "Вопрос"
+        ],
+        "rows": [
+          [
+            "ben",
+            "öğretmenim",
+            "öğretmen değilim",
+            "öğretmen miyim?"
+          ],
+          [
+            "sen",
+            "öğretmensin",
+            "öğretmen değilsin",
+            "öğretmen misin?"
+          ],
+          [
+            "o",
+            "öğretmen",
+            "öğretmen değil",
+            "öğretmen mi?"
+          ],
+          [
+            "biz",
+            "öğretmeniz",
+            "öğretmen değiliz",
+            "öğretmen miyiz?"
+          ],
+          [
+            "siz",
+            "öğretmensiniz",
+            "öğretmen değilsiniz",
+            "öğretmen misiniz?"
+          ],
+          [
+            "onlar",
+            "öğretmenler",
+            "öğretmen değiller",
+            "öğretmenler mi?"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Sen hasta mısın? Hayır, hasta değilim.",
+          "translation": "Ты болен? Нет, не болен."
+        },
+        {
+          "tr": "O memur değil.",
+          "translation": "Он/Она не служащий."
+        }
+      ]
+    },
+    {
+      "title": "Аффикс -dır / -dir",
+      "explanation": "Необязательный аффикс 3-го лица -DIr имеет восемь вариантов. Он характерен для определений, общих истин, официальной и письменной речи. В разговоре его обычно опускают, а если используют, то часто в значении уверенного предположения («наверное, должно быть»).",
+      "pattern": "имя + dır/dir/dur/dür (tır/tir/tur/tür после ç f h k p s ş t)",
+      "table": {
+        "headers": [
+          "Последний гласный",
+          "После звонкого или гласного",
+          "После глухого"
+        ],
+        "rows": [
+          [
+            "a, ı",
+            "-dır (masadır)",
+            "-tır (kitaptır)"
+          ],
+          [
+            "e, i",
+            "-dir (öğretmendir)",
+            "-tir (çiçektir)"
+          ],
+          [
+            "o, u",
+            "-dur (doktordur)",
+            "-tur (dosttur)"
+          ],
+          [
+            "ö, ü",
+            "-dür (müdürdür)",
+            "-tür (Türktür)"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Ankara Türkiye’nin başkentidir.",
+          "translation": "Анкара — столица Турции."
+        },
+        {
+          "tr": "Ali şimdi evdedir.",
+          "translation": "Али сейчас, наверное, дома."
+        },
+        {
+          "tr": "Bu çiçektir.",
+          "translation": "Это цветок."
+        }
+      ]
+    }
+  ],
+  "exceptions": [
+    "Если подлежащее — предметы во множественном числе, сказуемое обычно без -lar: Çiçekler güzel.",
+    "Эти аффиксы безударны: ударение остаётся на слове перед ними (hastáyım)."
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "Ben öğrenciim.",
+      "correct": "Ben öğrenciyim.",
+      "explanation": "Между гласными нужен вставочный y."
+    },
+    {
+      "wrong": "O öğretmenim.",
+      "correct": "O öğretmen.",
+      "explanation": "В 3-м лице личного аффикса нет."
+    },
+    {
+      "wrong": "Siz doktorsun.",
+      "correct": "Siz doktorsunuz.",
+      "explanation": "С siz нужен аффикс множественного числа."
+    },
+    {
+      "wrong": "Sen öğretmen misen?",
+      "correct": "Sen öğretmen misin?",
+      "explanation": "Аффикс для sen — -sIn."
+    }
+  ]
+}

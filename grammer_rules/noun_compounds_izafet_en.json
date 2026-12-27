@@ -1,0 +1,259 @@
+{
+  "topic_id": "noun_compounds_izafet",
+  "language": "en",
+  "topic_name": "Noun compounds (izafet)",
+  "topic_name_tr": "İsim tamlamaları (izafet)",
+  "level": "A2",
+  "lessons": [
+    6
+  ],
+  "source_urls": [
+    "https://lingust.ru/türkçe/türkçe-dersleri/ders6"
+  ],
+  "description": "Turkish links a modifier to a noun in several ways: a plain adjective or material noun before the noun, the indefinite izafet (school garden), the definite izafet (the door of the house) and chains of these. The modifier always comes first and the head noun last.",
+  "rules": [
+    {
+      "title": "Adjective or material + noun (no suffixes)",
+      "explanation": "A descriptive adjective, or a noun naming the material, stands directly before the noun. Neither word takes a linking suffix. In declension and plural only the noun changes. The indefinite article 'bir' usually goes between the adjective and the noun.",
+      "pattern": "adjective / material + (bir) + noun",
+      "table": null,
+      "examples": [
+        {
+          "tr": "geniş yol",
+          "translation": "a wide road"
+        },
+        {
+          "tr": "akıllı bir çocuk",
+          "translation": "a clever child"
+        },
+        {
+          "tr": "demir kapı",
+          "translation": "an iron door"
+        },
+        {
+          "tr": "Genç kızlara yardım ettim.",
+          "translation": "I helped the young girls."
+        }
+      ]
+    },
+    {
+      "title": "Indefinite izafet: one suffix",
+      "explanation": "Used when the first noun names a type or class: school garden, phone number. Only the head (second) noun takes the 3rd person possessive suffix: -ı/-i/-u/-ü after a consonant, -sı/-si/-su/-sü after a vowel. The usual consonant softening applies (durak - durağı).",
+      "pattern": "noun + noun + -(s)ı/i/u/ü",
+      "table": {
+        "headers": [
+          "Last vowel",
+          "After consonant",
+          "After vowel"
+        ],
+        "rows": [
+          [
+            "a, ı",
+            "yatak takımı (-ı)",
+            "yemek masası (-sı)"
+          ],
+          [
+            "e, i",
+            "cep telefonu / el feneri (-i)",
+            "çamaşır makinesi (-si)"
+          ],
+          [
+            "o, u",
+            "futbol topu (-u)",
+            "çöp kutusu (-su)"
+          ],
+          [
+            "ö, ü",
+            "kedi sütü (-ü)",
+            "at sürüsü (-sü)"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "okul bahçesi",
+          "translation": "school garden"
+        },
+        {
+          "tr": "otobüs durağı",
+          "translation": "bus stop"
+        },
+        {
+          "tr": "yüzme havuzu",
+          "translation": "swimming pool"
+        },
+        {
+          "tr": "çocuk doktoru",
+          "translation": "children's doctor, paediatrician"
+        }
+      ]
+    },
+    {
+      "title": "Adjectives and 'bir' with an indefinite izafet",
+      "explanation": "The two nouns of an indefinite izafet stay together. A descriptive adjective and 'bir' go before the whole compound.",
+      "pattern": "adjective + bir + noun + noun-(s)I",
+      "table": null,
+      "examples": [
+        {
+          "tr": "zor bir Türkçe sınavı",
+          "translation": "a difficult Turkish exam"
+        },
+        {
+          "tr": "büyük bir spor salonu",
+          "translation": "a big sports hall"
+        }
+      ]
+    },
+    {
+      "title": "Definite izafet: two suffixes",
+      "explanation": "Used when a specific owner or whole is meant. The possessor takes the genitive suffix (-ın/-in/-un/-ün after a consonant, -nın/-nin/-nun/-nün after a vowel) and the thing possessed takes the possessive suffix -(s)ı/i/u/ü. Words like an adjective may stand between the two parts.",
+      "pattern": "noun-(n)In + noun-(s)I",
+      "table": null,
+      "examples": [
+        {
+          "tr": "evin kapısı",
+          "translation": "the door of the house"
+        },
+        {
+          "tr": "arabanın tekeri",
+          "translation": "the wheel of the car"
+        },
+        {
+          "tr": "caddenin sonu",
+          "translation": "the end of the street"
+        },
+        {
+          "tr": "Ali'nin yeni bilgisayarı",
+          "translation": "Ali's new computer"
+        }
+      ]
+    },
+    {
+      "title": "Definite vs indefinite izafet",
+      "explanation": "The genitive changes the meaning: with it you speak about a particular owner; without it you name a type of thing.",
+      "pattern": null,
+      "table": {
+        "headers": [
+          "Definite (whose?)",
+          "Indefinite (what kind?)"
+        ],
+        "rows": [
+          [
+            "kadının elbisesi (the woman's dress)",
+            "kadın elbisesi (a women's dress)"
+          ],
+          [
+            "okulun bahçesi (the garden of the school)",
+            "okul bahçesi (a schoolyard)"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Bu, kadının çantası.",
+          "translation": "This is the woman's bag."
+        },
+        {
+          "tr": "Bu bir kadın çantası.",
+          "translation": "This is a women's bag (a handbag for women)."
+        }
+      ]
+    },
+    {
+      "title": "Izafet with possessors and plurals",
+      "explanation": "In a definite izafet the order is: noun + plural + personal possessive + case. In an indefinite izafet the plural goes before the final possessive suffix (okul çantaları). When an indefinite izafet gets its own owner, the compound's -(s)I is replaced by the owner's suffix (yatak odası - yatak odam).",
+      "pattern": "noun + lAr + possessive + case",
+      "table": null,
+      "examples": [
+        {
+          "tr": "kardeşimin defteri",
+          "translation": "my sibling's notebook"
+        },
+        {
+          "tr": "babanızın kitapları",
+          "translation": "your father's books"
+        },
+        {
+          "tr": "okul çantaları",
+          "translation": "school bags"
+        },
+        {
+          "tr": "Yatak odam küçük.",
+          "translation": "My bedroom is small."
+        }
+      ]
+    },
+    {
+      "title": "Izafet chain",
+      "explanation": "Three or more nouns can be linked. Each part that owns the next one takes the genitive after its own possessive suffix, with a buffer -n- after the 3rd person possessive (çanta-sı-nın).",
+      "pattern": "noun-(n)In + noun-(s)I-nIn + noun-(s)I",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Ayşe'nin çantasının rengi",
+          "translation": "the colour of Ayşe's bag"
+        },
+        {
+          "tr": "sınıf kapısının kolu",
+          "translation": "the handle of the classroom door"
+        },
+        {
+          "tr": "dedemin gözlüğünün camı",
+          "translation": "the lens of my grandfather's glasses"
+        }
+      ]
+    },
+    {
+      "title": "Case endings after an izafet",
+      "explanation": "When a compound ending in the 3rd person possessive takes a case suffix, the buffer -n- is inserted before the case ending.",
+      "pattern": "noun + noun-(s)I + n + case",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Yatak odasını temizliyorum.",
+          "translation": "I am cleaning the bedroom."
+        },
+        {
+          "tr": "Otobüs durağına gidiyorum.",
+          "translation": "I am going to the bus stop."
+        },
+        {
+          "tr": "Ayşe'nin partisinden geliyorum.",
+          "translation": "I am coming from Ayşe's party."
+        },
+        {
+          "tr": "Yemek salonunda televizyon izliyorum.",
+          "translation": "I am watching TV in the dining room."
+        }
+      ]
+    }
+  ],
+  "exceptions": [
+    "su takes -y- instead of -n-/-s-: suyun (genitive), bardağın suyu, maden suyu. ne: neyin, and both nesi and neyi occur as possessive forms.",
+    "Many geographical and institutional names are indefinite izafets: İstanbul Üniversitesi, Van Gölü, Atatürk Caddesi.",
+    "In speech, after bizim and sizin the possessive suffix is often dropped: bizim ev, sizin okul.",
+    "An ethnonym before a noun naming a person works like an adjective (Türk öğrenci = a Turkish student), while a type of thing takes the izafet suffix (Türk kahvesi = Turkish coffee)."
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "okul bahçe",
+      "correct": "okul bahçesi",
+      "explanation": "The head noun of a compound needs the possessive suffix."
+    },
+    {
+      "wrong": "evin kapı",
+      "correct": "evin kapısı",
+      "explanation": "After a genitive the second noun must take -(s)I."
+    },
+    {
+      "wrong": "otobüs durağıa gidiyorum",
+      "correct": "otobüs durağına gidiyorum",
+      "explanation": "Insert -n- between the possessive suffix and the case ending."
+    },
+    {
+      "wrong": "yatak odasım",
+      "correct": "yatak odam",
+      "explanation": "A second possessive suffix replaces -sI; the two are not stacked."
+    }
+  ]
+}

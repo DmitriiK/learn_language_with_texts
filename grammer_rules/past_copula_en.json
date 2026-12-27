@@ -1,0 +1,420 @@
+{
+  "topic_id": "past_copula",
+  "language": "en",
+  "topic_name": "Past forms of 'to be': -(y)dı and -(y)mış",
+  "topic_name_tr": "Ek fiil: idi ve imiş",
+  "level": "A2",
+  "lessons": [
+    17
+  ],
+  "source_urls": [
+    "https://lingust.ru/türkçe/türkçe-dersleri/ders17"
+  ],
+  "description": "To say 'was / were' with a noun, adjective or place, Turkish adds the remains of the defective verb i-: idi (witnessed past) and imiş (reported or discovered). They are usually written joined to the word.",
+  "rules": [
+    {
+      "title": "Past: -(y)dı / -(y)tı",
+      "explanation": "After a consonant add -dı, -di, -du, -dü, or -tı, -ti, -tu, -tü after ç, f, h, k, p, s, ş, t. After a vowel add only -ydı, -ydi, -ydu, -ydü: there is no -ytı variant, because y is voiced.",
+      "pattern": "noun/adjective + (y)dı/tı + personal suffix",
+      "table": {
+        "headers": [
+          "Person",
+          "hasta",
+          "öğrenci",
+          "çocuk",
+          "zayıf"
+        ],
+        "rows": [
+          [
+            "ben",
+            "hastaydım",
+            "öğrenciydim",
+            "çocuktum",
+            "zayıftım"
+          ],
+          [
+            "sen",
+            "hastaydın",
+            "öğrenciydin",
+            "çocuktun",
+            "zayıftın"
+          ],
+          [
+            "o",
+            "hastaydı",
+            "öğrenciydi",
+            "çocuktu",
+            "zayıftı"
+          ],
+          [
+            "biz",
+            "hastaydık",
+            "öğrenciydik",
+            "çocuktuk",
+            "zayıftık"
+          ],
+          [
+            "siz",
+            "hastaydınız",
+            "öğrenciydiniz",
+            "çocuktunuz",
+            "zayıftınız"
+          ],
+          [
+            "onlar",
+            "hastaydılar",
+            "öğrenciydiler",
+            "çocuktular",
+            "zayıftılar"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Ben askerdim.",
+          "translation": "I was a soldier."
+        },
+        {
+          "tr": "Dün çok yorgunduk.",
+          "translation": "We were very tired yesterday."
+        },
+        {
+          "tr": "O zaman çocuktun.",
+          "translation": "You were a child then."
+        }
+      ]
+    },
+    {
+      "title": "The separate form idi",
+      "explanation": "The same meaning can be written as a separate word idi. It is mainly literary or emphatic.",
+      "pattern": "noun/adjective + idi + personal suffix",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Ben asker idim.",
+          "translation": "I was a soldier."
+        },
+        {
+          "tr": "Hava güzel idi.",
+          "translation": "The weather was fine."
+        }
+      ]
+    },
+    {
+      "title": "Two sets of personal endings",
+      "explanation": "Past -di (and conditional -se) takes the short set. -miş, -iyor, -ecek, -ir, -meli and nominal predicates in the present take the predicative set.",
+      "pattern": null,
+      "table": {
+        "headers": [
+          "Person",
+          "Past / conditional set",
+          "Predicative set"
+        ],
+        "rows": [
+          [
+            "ben",
+            "-m",
+            "-(y)im"
+          ],
+          [
+            "sen",
+            "-n",
+            "-sin"
+          ],
+          [
+            "o",
+            "—",
+            "—"
+          ],
+          [
+            "biz",
+            "-k",
+            "-(y)iz"
+          ],
+          [
+            "siz",
+            "-niz",
+            "-siniz"
+          ],
+          [
+            "onlar",
+            "-ler",
+            "-ler"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Evdeydik.",
+          "translation": "We were at home."
+        },
+        {
+          "tr": "Evdeyiz.",
+          "translation": "We are at home."
+        }
+      ]
+    },
+    {
+      "title": "With place, var and yok",
+      "explanation": "The same suffixes attach to the locative and to var / yok, giving 'was at', 'there was', 'there wasn't'.",
+      "pattern": "locative + ydı | var + dı | yok + tu",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Öğretmen sınıftaydı.",
+          "translation": "The teacher was in the classroom."
+        },
+        {
+          "tr": "Eskiden bir köpeğimiz vardı.",
+          "translation": "We used to have a dog."
+        },
+        {
+          "tr": "Dün hiç vaktim yoktu.",
+          "translation": "I had no time at all yesterday."
+        }
+      ]
+    },
+    {
+      "title": "Negative: değildi",
+      "explanation": "Use the separate word değil and put the past endings on it.",
+      "pattern": "noun/adjective + değil + di + personal suffix",
+      "table": {
+        "headers": [
+          "Person",
+          "tembel"
+        ],
+        "rows": [
+          [
+            "ben",
+            "tembel değildim"
+          ],
+          [
+            "sen",
+            "tembel değildin"
+          ],
+          [
+            "o",
+            "tembel değildi"
+          ],
+          [
+            "biz",
+            "tembel değildik"
+          ],
+          [
+            "siz",
+            "tembel değildiniz"
+          ],
+          [
+            "onlar",
+            "tembel değildiler"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Ben o zaman öğrenci değildim.",
+          "translation": "I wasn't a student then."
+        },
+        {
+          "tr": "Film güzel değildi.",
+          "translation": "The film wasn't good."
+        }
+      ]
+    },
+    {
+      "title": "Question: mıydı",
+      "explanation": "The past endings move onto the particle mı / mi / mu / mü with the buffer y.",
+      "pattern": "noun/adjective + mı/mi/mu/mü + y + dı + personal suffix",
+      "table": {
+        "headers": [
+          "Person",
+          "hasta",
+          "öğrenci",
+          "doktor"
+        ],
+        "rows": [
+          [
+            "ben",
+            "hasta mıydım?",
+            "öğrenci miydim?",
+            "doktor muydum?"
+          ],
+          [
+            "sen",
+            "hasta mıydın?",
+            "öğrenci miydin?",
+            "doktor muydun?"
+          ],
+          [
+            "o",
+            "hasta mıydı?",
+            "öğrenci miydi?",
+            "doktor muydu?"
+          ],
+          [
+            "biz",
+            "hasta mıydık?",
+            "öğrenci miydik?",
+            "doktor muyduk?"
+          ],
+          [
+            "siz",
+            "hasta mıydınız?",
+            "öğrenci miydiniz?",
+            "doktor muydunuz?"
+          ],
+          [
+            "onlar",
+            "hasta mıydılar?",
+            "öğrenci miydiler?",
+            "doktor muydular?"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Dün hava güzel miydi?",
+          "translation": "Was the weather nice yesterday?"
+        },
+        {
+          "tr": "Siz dün sınıfta mıydınız?",
+          "translation": "Were you in class yesterday?"
+        }
+      ]
+    },
+    {
+      "title": "Reported: -(y)mış",
+      "explanation": "-(y)mış (imiş) means 'apparently is / was': hearsay, discovery or surprise. It has only the vowel variants -mış, -miş, -muş, -müş (y after vowels) and takes the predicative endings.",
+      "pattern": "noun/adjective + (y)mış + personal suffix",
+      "table": {
+        "headers": [
+          "Person",
+          "tembel",
+          "hasta"
+        ],
+        "rows": [
+          [
+            "ben",
+            "tembelmişim",
+            "hastaymışım"
+          ],
+          [
+            "sen",
+            "tembelmişsin",
+            "hastaymışsın"
+          ],
+          [
+            "o",
+            "tembelmiş",
+            "hastaymış"
+          ],
+          [
+            "biz",
+            "tembelmişiz",
+            "hastaymışız"
+          ],
+          [
+            "siz",
+            "tembelmişsiniz",
+            "hastaymışsınız"
+          ],
+          [
+            "onlar",
+            "tembelmişler",
+            "hastaymışlar"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Ali hastaymış.",
+          "translation": "I hear Ali is ill."
+        },
+        {
+          "tr": "Meğer sen çok iyi bir aşçıymışsın!",
+          "translation": "So you're a great cook!"
+        }
+      ]
+    },
+    {
+      "title": "Negative and question with -mış",
+      "explanation": "Negative: değilmiş. Question: mıymış / miymiş with the personal ending after it.",
+      "pattern": "değil + miş + suffix | mi + y + miş + suffix",
+      "table": {
+        "headers": [
+          "Person",
+          "Negative",
+          "Question"
+        ],
+        "rows": [
+          [
+            "ben",
+            "tembel değilmişim",
+            "tembel miymişim?"
+          ],
+          [
+            "sen",
+            "tembel değilmişsin",
+            "tembel miymişsin?"
+          ],
+          [
+            "o",
+            "tembel değilmiş",
+            "tembel miymiş?"
+          ],
+          [
+            "biz",
+            "tembel değilmişiz",
+            "tembel miymişiz?"
+          ],
+          [
+            "siz",
+            "tembel değilmişsiniz",
+            "tembel miymişsiniz?"
+          ],
+          [
+            "onlar",
+            "tembel değilmişler",
+            "tembel miymişler?"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Sınav zor değilmiş.",
+          "translation": "Apparently the exam wasn't hard."
+        },
+        {
+          "tr": "Yeni komşu doktor muymuş?",
+          "translation": "Is the new neighbour a doctor, have you heard?"
+        }
+      ]
+    }
+  ],
+  "exceptions": [
+    "In the 3rd person plural both hastaydılar and hastalardı are possible; for things the singular is usual: Yollar boştu.",
+    "For 'become', other tenses and moods use olmak: olacak, olmalı."
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "Ben öğrenciytim.",
+      "correct": "Ben öğrenciydim.",
+      "explanation": "After a vowel only -ydi is possible."
+    },
+    {
+      "wrong": "Ben çocukdum.",
+      "correct": "Ben çocuktum.",
+      "explanation": "After a voiceless consonant d becomes t."
+    },
+    {
+      "wrong": "Sen hasta mıdın?",
+      "correct": "Sen hasta mıydın?",
+      "explanation": "The particle needs the buffer y before -dın."
+    },
+    {
+      "wrong": "Ben öğrenci yoktum.",
+      "correct": "Ben öğrenci değildim.",
+      "explanation": "'Was not' something is değil, not yok."
+    }
+  ]
+}

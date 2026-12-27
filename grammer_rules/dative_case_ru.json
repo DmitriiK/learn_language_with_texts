@@ -1,0 +1,280 @@
+{
+  "topic_id": "dative_case",
+  "language": "ru",
+  "topic_name": "Дательный падеж (кому? куда?)",
+  "topic_name_tr": "Yönelme durumu (-e hali)",
+  "level": "A1",
+  "lessons": [
+    7
+  ],
+  "source_urls": [
+    "https://lingust.ru/türkçe/türkçe-dersleri/ders7"
+  ],
+  "description": "Дательный падеж -(y)a обозначает адресата и конечный пункт движения. Вопросы: Kime? (кому? к кому?), Nereye? (куда?), Neye? (чему?).",
+  "rules": [
+    {
+      "title": "Варианты аффикса",
+      "explanation": "Двухвариантная гармония: -a после a, ı, o, u; -e после e, i, ö, ü. После гласного добавляется -y-.",
+      "pattern": "noun + (y)a/e",
+      "table": {
+        "headers": [
+          "Последний гласный",
+          "После согласного",
+          "После гласного"
+        ],
+        "rows": [
+          [
+            "a, ı, o, u",
+            "okula, sınıfa",
+            "masaya, kutuya"
+          ],
+          [
+            "e, i, ö, ü",
+            "eve, göle",
+            "üniversiteye, köprüye"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Okula gidiyorum.",
+          "translation": "Я иду в школу."
+        },
+        {
+          "tr": "Kedi masaya atladı.",
+          "translation": "Кошка прыгнула на стол."
+        }
+      ]
+    },
+    {
+      "title": "Адресат",
+      "explanation": "Лицо, которое что-то получает или на которое направлено действие.",
+      "pattern": "Kime? + (y)A",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Kime kitap veriyorsun?",
+          "translation": "Кому ты даёшь книгу?"
+        },
+        {
+          "tr": "Kitabı babama veriyorum.",
+          "translation": "Я даю книгу отцу."
+        },
+        {
+          "tr": "Bugün Ali'ye gidiyorum.",
+          "translation": "Сегодня я иду к Али."
+        }
+      ]
+    },
+    {
+      "title": "Направление движения",
+      "explanation": "Куда что-то движется, кладётся или записывается.",
+      "pattern": "Nereye? + (y)A",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Nereye gidiyorsun?",
+          "translation": "Куда ты идёшь?"
+        },
+        {
+          "tr": "Ayşe kitaplarını çantasına koyuyor.",
+          "translation": "Айше кладёт книги в сумку."
+        },
+        {
+          "tr": "Öğretmen tahtaya yazıyor.",
+          "translation": "Учитель пишет на доске."
+        }
+      ]
+    },
+    {
+      "title": "Местоимения",
+      "explanation": "У ben и sen меняется гласный в корне: bana, sana.",
+      "pattern": null,
+      "table": {
+        "headers": [
+          "Местоимение",
+          "Форма"
+        ],
+        "rows": [
+          [
+            "ben",
+            "bana"
+          ],
+          [
+            "sen",
+            "sana"
+          ],
+          [
+            "o",
+            "ona"
+          ],
+          [
+            "biz",
+            "bize"
+          ],
+          [
+            "siz",
+            "size"
+          ],
+          [
+            "onlar",
+            "onlara"
+          ],
+          [
+            "bu",
+            "buna"
+          ],
+          [
+            "şu",
+            "şuna"
+          ],
+          [
+            "kim",
+            "kime"
+          ],
+          [
+            "ne",
+            "neye"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Bana yardım et.",
+          "translation": "Помоги мне."
+        },
+        {
+          "tr": "Sana bir şey soracağım.",
+          "translation": "Я хочу тебя кое о чём спросить."
+        }
+      ]
+    },
+    {
+      "title": "После аффиксов принадлежности",
+      "explanation": "После аффиксов принадлежности 1-го и 2-го лица просто добавляется -a/-e. После аффикса 3-го лица сначала вставляется -n-.",
+      "pattern": "noun-(s)I + n + A",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Evime gel.",
+          "translation": "Приходи ко мне домой."
+        },
+        {
+          "tr": "Babamın yanına gidiyorum.",
+          "translation": "Я иду к отцу."
+        },
+        {
+          "tr": "Otobüs durağına yürüdük.",
+          "translation": "Мы дошли пешком до автобусной остановки."
+        }
+      ]
+    },
+    {
+      "title": "Глаголы, требующие дательного падежа",
+      "explanation": "Эти глаголы нужно запоминать вместе с падежом.",
+      "pattern": "noun + (y)A + verb",
+      "table": {
+        "headers": [
+          "Глагол",
+          "Значение",
+          "Пример"
+        ],
+        "rows": [
+          [
+            "binmek",
+            "садиться (в транспорт)",
+            "otobüse binmek"
+          ],
+          [
+            "bakmak",
+            "смотреть на",
+            "resme bakmak"
+          ],
+          [
+            "yardım etmek",
+            "помогать",
+            "anneme yardım etmek"
+          ],
+          [
+            "kızmak",
+            "сердиться на",
+            "çocuğa kızmak"
+          ],
+          [
+            "inanmak",
+            "верить",
+            "sana inanmak"
+          ],
+          [
+            "benzemek",
+            "быть похожим на",
+            "babasına benzemek"
+          ],
+          [
+            "başlamak",
+            "начинать",
+            "derse başlamak"
+          ],
+          [
+            "sormak",
+            "спрашивать (у кого)",
+            "öğretmene sormak"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Otobüse biniyorlar.",
+          "translation": "Они садятся в автобус."
+        },
+        {
+          "tr": "Ahmet'e soru sormayın.",
+          "translation": "Не задавайте Ахмету вопросов."
+        }
+      ]
+    },
+    {
+      "title": "Цель и цена",
+      "explanation": "Дательный падеж отглагольного имени на -ma выражает цель или употребляется после глаголов типа başlamak. Он также обозначает цену.",
+      "pattern": "verb stem + mA + yA",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Türkçe öğrenmeye başladım.",
+          "translation": "Я начал учить турецкий."
+        },
+        {
+          "tr": "Bunu yüz liraya aldım.",
+          "translation": "Я купил это за сто лир."
+        }
+      ]
+    }
+  ],
+  "exceptions": [
+    "Формы bana и sana — исключения.",
+    "Конечные согласные озвончаются: kitaba, ağaca, köpeğe, çocuğa. Имена собственные пишутся без изменений: Ahmet'e.",
+    "su — suya, ne — neye. Наречия içeri, dışarı, yukarı сами выражают направление, хотя формы içeriye, dışarıya тоже верны."
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "Bene ver.",
+      "correct": "Bana ver.",
+      "explanation": "Дательный падеж от ben — bana."
+    },
+    {
+      "wrong": "Annemi yardım ettim.",
+      "correct": "Anneme yardım ettim.",
+      "explanation": "yardım etmek требует дательного, а не винительного падежа."
+    },
+    {
+      "wrong": "Otobüsü bindim.",
+      "correct": "Otobüse bindim.",
+      "explanation": "binmek требует дательного падежа."
+    },
+    {
+      "wrong": "masaa",
+      "correct": "masaya",
+      "explanation": "После гласного нужна соединительная -y-."
+    }
+  ]
+}

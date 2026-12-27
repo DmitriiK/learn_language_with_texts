@@ -1,0 +1,183 @@
+{
+  "topic_id": "past_perfect_tense",
+  "language": "en",
+  "topic_name": "Past perfect tense: -mıştı",
+  "topic_name_tr": "Öğrenilen geçmiş zamanın hikâyesi (-mişti)",
+  "level": "B1",
+  "lessons": [
+    19
+  ],
+  "source_urls": [
+    "https://lingust.ru/türkçe/türkçe-dersleri/ders19"
+  ],
+  "description": "The past perfect combines -mış with the past -tı. It places an action before another past moment, like English 'had done', and is also used to recall or remind.",
+  "rules": [
+    {
+      "title": "Formation",
+      "explanation": "Add -mış (-miş, -muş, -müş) and then -tı (-ti, -tu, -tü): always t, because ş is voiceless. Then add the past endings. Despite -mış, there is no hearsay meaning.",
+      "pattern": "verb stem + mış + tı + personal suffix",
+      "table": {
+        "headers": [
+          "Person",
+          "Positive",
+          "Negative",
+          "Question"
+        ],
+        "rows": [
+          [
+            "ben",
+            "gelmiştim",
+            "gelmemiştim",
+            "gelmiş miydim?"
+          ],
+          [
+            "sen",
+            "gelmiştin",
+            "gelmemiştin",
+            "gelmiş miydin?"
+          ],
+          [
+            "o",
+            "gelmişti",
+            "gelmemişti",
+            "gelmiş miydi?"
+          ],
+          [
+            "biz",
+            "gelmiştik",
+            "gelmemiştik",
+            "gelmiş miydik?"
+          ],
+          [
+            "siz",
+            "gelmiştiniz",
+            "gelmemiştiniz",
+            "gelmiş miydiniz?"
+          ],
+          [
+            "onlar",
+            "gelmişlerdi",
+            "gelmemişlerdi",
+            "gelmişler miydi?"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Ben senden önce gelmiştim.",
+          "translation": "I had come before you."
+        },
+        {
+          "tr": "Ahmetler dün akşam size gelmişler miydi?",
+          "translation": "Had Ahmet and his family come to your place last night?"
+        }
+      ]
+    },
+    {
+      "title": "An action before another past action",
+      "explanation": "The earlier event takes -mıştı, the later one usually takes -di.",
+      "pattern": "... verb-dı. ... verb-mıştı.",
+      "table": null,
+      "examples": [
+        {
+          "tr": "İstasyona koşarak geldi ama tren kalkmıştı.",
+          "translation": "He ran to the station, but the train had left."
+        },
+        {
+          "tr": "Eve döndüğümde herkes uyumuştu.",
+          "translation": "When I got home, everyone had fallen asleep."
+        }
+      ]
+    },
+    {
+      "title": "Negative: not yet, never before",
+      "explanation": "Common with henüz (yet), daha önce (before) and hiç (ever).",
+      "pattern": "daha önce / hiç + verb-ma-mıştı",
+      "table": null,
+      "examples": [
+        {
+          "tr": "O güne kadar hiç deniz görmemiştim.",
+          "translation": "Until that day I had never seen the sea."
+        },
+        {
+          "tr": "Kışlık elbiselerimi giymemiştim, onun için üşüdüm.",
+          "translation": "I hadn't put on winter clothes, so I got cold."
+        }
+      ]
+    },
+    {
+      "title": "Recalling past events",
+      "explanation": "The form is used to recall events from a more remote past, even when no second action is mentioned. It distances them from the present.",
+      "pattern": null,
+      "table": null,
+      "examples": [
+        {
+          "tr": "Hatırlıyor musun? İki sene önce burada buluşmuştuk.",
+          "translation": "Do you remember? We met here two years ago."
+        },
+        {
+          "tr": "Sen bana bir hediye vermiştin, çok sevinmiştim.",
+          "translation": "You gave me a present and I was so happy."
+        }
+      ]
+    },
+    {
+      "title": "Reminding and reproaching",
+      "explanation": "Speakers use it to remind someone of an earlier warning or promise.",
+      "pattern": "demiştim / söylemiştim",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Ben size «Bu sınava iyi çalışın» demiştim.",
+          "translation": "I told you to study well for this exam."
+        },
+        {
+          "tr": "Bana söz vermiştin!",
+          "translation": "You promised me!"
+        }
+      ]
+    },
+    {
+      "title": "Focus on the result",
+      "explanation": "It can present a completed achievement or experience whose result matters in the story.",
+      "pattern": null,
+      "table": null,
+      "examples": [
+        {
+          "tr": "Bu kitabı bir haftada okumuştum.",
+          "translation": "I had read this book in a week."
+        },
+        {
+          "tr": "Oğlum İstanbul sokaklarında gezerken kaybolmuştu.",
+          "translation": "My son once got lost while wandering the streets of Istanbul."
+        }
+      ]
+    }
+  ],
+  "exceptions": [
+    "For an immediate past sequence Turkish often uses simple -di where English would use the past perfect.",
+    "In the 3rd person plural gelmişlerdi is usual; gelmiştiler also occurs."
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "Tren gitmişdi.",
+      "correct": "Tren gitmişti.",
+      "explanation": "After ş the past suffix starts with t."
+    },
+    {
+      "wrong": "Daha önce onu görmüşti.",
+      "correct": "Daha önce onu görmüştü.",
+      "explanation": "After ü the suffix is -tü."
+    },
+    {
+      "wrong": "Sen gelmiştin mi?",
+      "correct": "Sen gelmiş miydin?",
+      "explanation": "In questions the particle comes after -miş and takes the past ending."
+    },
+    {
+      "wrong": "Siz yemiş mıydınız?",
+      "correct": "Siz yemiş miydiniz?",
+      "explanation": "The particle harmonises: mi after -miş."
+    }
+  ]
+}

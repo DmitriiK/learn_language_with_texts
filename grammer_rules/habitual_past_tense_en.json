@@ -1,0 +1,252 @@
+{
+  "topic_id": "habitual_past_tense",
+  "language": "en",
+  "topic_name": "Habitual past: aorist + -dı",
+  "topic_name_tr": "Geniş zamanın hikâyesi (-erdi)",
+  "level": "B1",
+  "lessons": [
+    19
+  ],
+  "source_urls": [
+    "https://lingust.ru/türkçe/türkçe-dersleri/ders19"
+  ],
+  "description": "The aorist plus the past suffix describes habits and typical behaviour in the past (used to, would). It also forms the result clause of unreal conditions and polite wishes.",
+  "rules": [
+    {
+      "title": "Formation",
+      "explanation": "Take the aorist stem (-r after a vowel, -ar/-er after most one-syllable stems, -ır/-ir/-ur/-ür after longer stems) and add -dı/-di/-du/-dü plus the past endings.",
+      "pattern": "verb stem + (a/e/ı/i/u/ü)r + dı + personal suffix",
+      "table": {
+        "headers": [
+          "Person",
+          "dinlemek",
+          "gitmek",
+          "gelmek"
+        ],
+        "rows": [
+          [
+            "ben",
+            "dinlerdim",
+            "giderdim",
+            "gelirdim"
+          ],
+          [
+            "sen",
+            "dinlerdin",
+            "giderdin",
+            "gelirdin"
+          ],
+          [
+            "o",
+            "dinlerdi",
+            "giderdi",
+            "gelirdi"
+          ],
+          [
+            "biz",
+            "dinlerdik",
+            "giderdik",
+            "gelirdik"
+          ],
+          [
+            "siz",
+            "dinlerdiniz",
+            "giderdiniz",
+            "gelirdiniz"
+          ],
+          [
+            "onlar",
+            "dinlerlerdi",
+            "giderlerdi",
+            "gelirlerdi"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Her akşam radyo dinlerdim.",
+          "translation": "I used to listen to the radio every evening."
+        },
+        {
+          "tr": "Çarşamba günleri futbol oynardık.",
+          "translation": "We used to play football on Wednesdays."
+        }
+      ]
+    },
+    {
+      "title": "Negative form",
+      "explanation": "The negative aorist is -maz / -mez, followed by -dı. Unlike the present, all persons keep z.",
+      "pattern": "verb stem + maz/mez + dı + personal suffix",
+      "table": {
+        "headers": [
+          "Person",
+          "dinlemek",
+          "almak"
+        ],
+        "rows": [
+          [
+            "ben",
+            "dinlemezdim",
+            "almazdım"
+          ],
+          [
+            "sen",
+            "dinlemezdin",
+            "almazdın"
+          ],
+          [
+            "o",
+            "dinlemezdi",
+            "almazdı"
+          ],
+          [
+            "biz",
+            "dinlemezdik",
+            "almazdık"
+          ],
+          [
+            "siz",
+            "dinlemezdiniz",
+            "almazdınız"
+          ],
+          [
+            "onlar",
+            "dinlemezlerdi",
+            "almazlardı"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Küçükken babam bana hiç bağırmazdı.",
+          "translation": "When I was little my father never shouted at me."
+        },
+        {
+          "tr": "Birbirlerini çok severlerdi, hiç ayrılmazlardı.",
+          "translation": "They loved each other so much that they were never apart."
+        }
+      ]
+    },
+    {
+      "title": "Question form",
+      "explanation": "The particle mı/mi follows the aorist and takes -ydı with the endings.",
+      "pattern": "verb stem + r + mı/mi + ydı + personal suffix",
+      "table": {
+        "headers": [
+          "Person",
+          "dinlemek"
+        ],
+        "rows": [
+          [
+            "ben",
+            "dinler miydim?"
+          ],
+          [
+            "sen",
+            "dinler miydin?"
+          ],
+          [
+            "o",
+            "dinler miydi?"
+          ],
+          [
+            "biz",
+            "dinler miydik?"
+          ],
+          [
+            "siz",
+            "dinler miydiniz?"
+          ],
+          [
+            "onlar",
+            "dinlerler miydi?"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "tr": "Kardeşin okuldayken çok ders çalışır mıydı?",
+          "translation": "Did your brother use to study a lot at school?"
+        },
+        {
+          "tr": "Deden radyodan haber dinler miydi?",
+          "translation": "Did your grandfather use to listen to the news on the radio?"
+        }
+      ]
+    },
+    {
+      "title": "Past habits and characteristics",
+      "explanation": "Often with eskiden (formerly), her zaman (always), -ken (when/while).",
+      "pattern": "eskiden / -ken + verb-(I)rdı",
+      "table": null,
+      "examples": [
+        {
+          "tr": "O gençken çok hızlı koşardı.",
+          "translation": "When he was young he used to run very fast."
+        },
+        {
+          "tr": "Eskiden buralara çok yağmur yağardı.",
+          "translation": "It used to rain a lot around here."
+        }
+      ]
+    },
+    {
+      "title": "Result of an unreal condition",
+      "explanation": "The condition takes -saydı / -seydi; the result takes -(I)rdı and means 'would (have)'.",
+      "pattern": "verb-saydı, verb-(I)rdı",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Çok çalışsaydı başarılı olurdu.",
+          "translation": "If he had worked hard, he would have succeeded."
+        },
+        {
+          "tr": "Şemsiye alsaydık bu kadar ıslanmazdık.",
+          "translation": "If we had taken an umbrella, we wouldn't have got so wet."
+        }
+      ]
+    },
+    {
+      "title": "Wishes and soft statements",
+      "explanation": "isterdim means 'I would like / would have liked'; -sen iyi olurdu gives gentle advice.",
+      "pattern": "isterdim | verb-sA iyi olurdu",
+      "table": null,
+      "examples": [
+        {
+          "tr": "Doğum gününe gelmek isterdim.",
+          "translation": "I would have liked to come to your birthday."
+        },
+        {
+          "tr": "Biraz dinlensen iyi olurdu.",
+          "translation": "It would be good if you had a little rest."
+        }
+      ]
+    }
+  ],
+  "exceptions": [
+    "These one-syllable verbs take -ır/-ir/-ur/-ür: almak, bilmek, bulmak, durmak, gelmek, görmek, kalmak, olmak, ölmek, sanmak, varmak, vermek, vurmak.",
+    "git-, et-, tat- soften t: giderdi, ederdi, tadardı."
+  ],
+  "common_mistakes": [
+    {
+      "wrong": "O hep erken gelerdi.",
+      "correct": "O hep erken gelirdi.",
+      "explanation": "gelmek is one of the verbs that take -ir."
+    },
+    {
+      "wrong": "Televizyon seyretmerdim.",
+      "correct": "Televizyon seyretmezdim.",
+      "explanation": "The negative aorist uses -mez."
+    },
+    {
+      "wrong": "Her yaz köye gitirdik.",
+      "correct": "Her yaz köye giderdik.",
+      "explanation": "The aorist of gitmek is gider."
+    },
+    {
+      "wrong": "Sever miydin mi?",
+      "correct": "Sever miydin?",
+      "explanation": "Only one question particle is used."
+    }
+  ]
+}
