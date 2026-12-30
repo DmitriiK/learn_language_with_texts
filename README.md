@@ -23,6 +23,10 @@ A comprehensive tool for language learning that implements various effective lea
 
   - Ilya Frank's Reading Method implementation
   - Audio materials for pronunciation mirroring
+  - Interactive practice mode in the reader:
+    - Type or dictate the current sentence in Turkish (Azure Speech `MAI-Transcribe-2.5`)
+    - LLM-driven answer evaluation with highlighted correct and partly correct words, grammar/spelling notes, and missed word count
+    - Repeat-after-me mirroring drill with configurable pause after each sentence
   - Comprehension questions with expandable answers to test understanding
   - ANKI cards integration (planned)
 
@@ -170,9 +174,24 @@ cursor on the site. Needs `SPEECH_KEY` and the Azure LLM settings in `.env`. Reb
 ## Reader site (GitHub Pages)
 
 ```bash
-python -m src.book_pipeline.site            # site/ + data/output/ + grammer_rules/ -> docs/
-python -m http.server 8000 -d docs          # preview at http://localhost:8000
+make reader        # build the site and serve it at http://localhost:8000
+make site          # only build: site/ + data/output/ + grammer_rules/ -> docs/
+make serve         # only serve (PORT=8080 for another port)
 ```
 
 Edit the app in `site/`; `docs/` is generated and rebuilt from scratch. To publish, commit `docs/` and in the
 repository settings choose Pages → Deploy from a branch → the branch and `/docs`.
+
+## Practice mode
+
+The **Practice** button next to **Grammar** works on the sentence under the reading cursor:
+
+- Write it in Turkish, or press **Speak** and say it: repeat the sentence, or translate it with the Turkish
+  hidden. **Evaluate** marks correct words and expressions (synonyms count) and partly correct ones (right
+  root, wrong grammar or spelling; click one to see why), and counts the missed ones.
+- While the panel is open, **Play** pauses after each sentence so that you can repeat it. The pause length
+  is chosen in the panel; typing or recording stops the countdown.
+
+It needs the local server started by `make serve`, so the button is not shown on GitHub Pages. The server has
+no login and listens on this computer only. It uses `AZURE_LLM_*` for evaluation and `SPEECH_KEY`
+(`SPEECH_REGION`, default `westeurope`) for speech to text; `AZURE_STT_MODEL` overrides `MAI-Transcribe-2.5`.

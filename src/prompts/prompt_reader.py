@@ -6,6 +6,7 @@ class PromptName(StrEnum):
     Enum for prompt names used in text processing.
     """
     MAKE_BILINGUAL = "src/prompts/make_text_bilingual.md"
+    EVALUATE_ANSWER = "src/prompts/evaluate_answer.md"
 
 def read_prompt(prompt_name: PromptName, **kwargs) -> str:
     """

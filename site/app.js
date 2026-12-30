@@ -142,6 +142,7 @@ function followAudio() {
 }
 
 function follow() {
+  Practice.tick(); // may pause at the end of a sentence, before the cursor moves on
   followAudio();
   if (!audio.paused) requestAnimationFrame(follow);
 }
@@ -155,7 +156,11 @@ function seekToCursor() {
   if (audio.readyState > 0) seek();
   else audio.addEventListener("loadedmetadata", () => { if (timeline.includes(item)) seekToCursor(); }, { once: true });
 }
+audio.addEventListener("play", Practice.onPlay);
 audio.addEventListener("play", follow);
+audio.addEventListener("seeking", Practice.onSeeking);
+audio.addEventListener("ended", Practice.onEnded);
+audio.addEventListener("timeupdate", Practice.tick); // also runs in a background tab
 for (const event of ["pause", "seeked", "ended"]) audio.addEventListener(event, followAudio);
 
 async function voiceover(book, slug, paragraph) {
@@ -279,6 +284,12 @@ function matchCapital(text, translation) {
   return translation.replace(/^[^\p{L}\p{N}]*\p{Ll}/u, (start) => start.toUpperCase()); // same length: word offsets hold
 }
 
+const NO_TRANSLATION = "[…]";
+
+/** The translation as it is shown, outside the text. */
+const nativeText = (sentence) => !sentence.translation ? NO_TRANSLATION
+  : matchCapital(sentence.text, sentence.translation) + closingMark(sentence.text, sentence.translation);
+
 /** The paragraph, one sentence per line, with its translation on the next line when translations are on. */
 function renderParagraph(sentences, note) {
   const out = el("div", { className: "reading" });
@@ -287,7 +298,7 @@ function renderParagraph(sentences, note) {
     const native = renderText(matchCapital(sentence.text, sentence.translation), sentence.translation_words, "native");
     native.append(closingMark(sentence.text, sentence.translation));
     if (!sentence.translation) {
-      native.textContent = "[…]";
+      native.textContent = NO_TRANSLATION;
       native.title = "No separate translation: see the neighbouring sentence.";
     }
     const ordered = settings.side === "source" ? [source, native] : [native, source];
@@ -297,6 +308,7 @@ function renderParagraph(sentences, note) {
       const span = event.target.closest(".word");
       if (event.type === "keydown" && (!span || !["Enter", " "].includes(event.key))) return;
       event.preventDefault();
+      Practice.interrupt();
       if (span?.dataset.side === "source") setCursor(sentence.id, Number(span.dataset.id));
       else if (cursor.sentence !== sentence.id) setCursor(sentence.id, sentence.words[0]?.id ?? 0);
       else if (!span) return;
@@ -310,28 +322,44 @@ function renderParagraph(sentences, note) {
   return out;
 }
 
-/** Sticky bar: the player and one grammar button that always refers to the sentence under the cursor. */
-function readingBar(player, sentences, rules) {
-  const button = el("button", { type: "button", className: "small", onclick: () => {
-    settings.grammar = !settings.grammar;
+/** Sticky bar: the player, and the grammar and practice buttons with their panel. Both always refer
+ *  to the sentence under the cursor. practiceBook is the slug, or null when there is no practice. */
+function readingBar(player, sentences, rules, practiceBook) {
+  const toggle = (name) => el("button", { type: "button", className: "small", onclick: () => {
+    settings.panel = settings.panel === name ? null : name; // one panel at a time: the bar stays small
     save();
     update();
   } });
-  const quote = el("span", { className: "quote", lang: "tr" });
-  const panel = el("div", { className: "panel" });
+  const grammar = toggle("grammar");
+  const practice = practiceBook && toggle("practice");
+  practice?.append("Practice");
+  const quote = el("span", { className: "quote" });
+  const panel = el("div");
   function update() {
     const sentence = sentences.find((s) => s.id === cursor.sentence);
     const comments = settings.show ? sentence.comments : [];
-    button.textContent = `Grammar (${sentence.grammar.length})` + (comments.length ? ` · Notes (${comments.length})` : "");
-    button.setAttribute("aria-expanded", String(!!settings.grammar));
-    quote.textContent = quote.title = sentence.text;
-    panel.hidden = !settings.grammar;
+    const open = settings.panel === "practice" && !practice ? null : settings.panel;
+    grammar.textContent = `Grammar (${sentence.grammar.length})` + (comments.length ? ` · Notes (${comments.length})` : "");
+    grammar.setAttribute("aria-expanded", String(open === "grammar"));
+    practice?.setAttribute("aria-expanded", String(open === "practice"));
+    // The Turkish sentence, unless the text hides it: then the translation to work from.
+    const hidden = !settings.show && settings.side === "native";
+    quote.lang = hidden ? settings.native : "tr";
+    quote.textContent = quote.title = hidden ? nativeText(sentence) : sentence.text;
+    panel.className = open === "practice" ? "panel practice" : "panel";
+    panel.hidden = !open;
     panel.scrollTop = 0;
+    if (open === "practice") {
+      panel.replaceChildren(Practice.panel(practiceBook, settings.native, sentence));
+      return;
+    }
+    Practice.leave();
+    if (open !== "grammar") return;
     panel.replaceChildren(
       sentence.grammar.length ? grammarList(sentence, rules) : el("p", { className: "muted" }, "No grammar topics for this sentence."),
       ...(comments.length ? [el("ul", { className: "comments" }, ...comments.map((c) => el("li", {}, c.text)))] : []));
   }
-  const bar = el("div", { className: "bar" }, player, el("div", { className: "reference" }, button, quote), panel);
+  const bar = el("div", { className: "bar" }, player, el("div", { className: "reference" }, grammar, practice, quote), panel);
   return { bar, update };
 }
 
@@ -351,8 +379,8 @@ async function showBook(slug, wanted) {
   if (!book.languages.includes(settings.native)) settings.native = book.languages[0];
   preferences(settings.native);
   const base = `data/${slug}/${settings.native}`;
-  const [index, rules] = await Promise.all([
-    getJSON(`${base}/index.json`), getJSON(`data/grammar/${settings.native}/index.json`)]);
+  const [index, rules, practiceAvailable] = await Promise.all([
+    getJSON(`${base}/index.json`), getJSON(`data/grammar/${settings.native}/index.json`), Practice.available]);
   const ready = index.paragraphs.filter((p) => p.file);
   const saved = positions[slug];
   const target = wanted || saved?.paragraph; // a book opened without a paragraph resumes where it was left
@@ -373,7 +401,7 @@ async function showBook(slug, wanted) {
   const start = (saved?.paragraph === entry.paragraph && sentences.find((s) => s.id === saved.sentence)) || sentences[0];
   const word = start.id === saved?.sentence ? saved.word : start.words[0]?.id ?? 0;
   const note = el("p", { className: "note", "aria-live": "polite" });
-  const { bar, update } = readingBar(player, sentences, rules);
+  const { bar, update } = readingBar(player, sentences, rules, practiceAvailable ? slug : null);
   view = { slug, paragraph: entry.paragraph, bar, onSentence: update };
   cursor = null;
 
@@ -399,6 +427,7 @@ async function showBook(slug, wanted) {
 
 async function route() {
   const [slug, second, third] = decodeURIComponent(location.hash.slice(1)).split("/");
+  Practice.leave();
   try {
     if (slug === "grammar") {
       const language = second in NATIVE ? second : settings.native;

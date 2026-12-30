@@ -1,12 +1,12 @@
 :root {
   color-scheme: light dark;
   --bg: #faf9f6; --card: #fff; --text: #1d1d1b; --muted: #6b6a65; --line: #e3e1da;
-  --accent: #1f5f99; --root: #a33a12; --hit: #ffe58a; --picked: #ffc53d;
+  --accent: #1f5f99; --root: #a33a12; --hit: #ffe58a; --picked: #ffc53d; --good: #cbeac9; --fair: #ffdc8c;
 }
 @media (prefers-color-scheme: dark) {
   :root {
     --bg: #161615; --card: #1f1f1d; --text: #ecebe6; --muted: #a09f98; --line: #35342f;
-    --accent: #7db8ee; --root: #ff9a6c; --hit: #5c4a0c; --picked: #8a6a00;
+    --accent: #7db8ee; --root: #ff9a6c; --hit: #5c4a0c; --picked: #8a6a00; --good: #23502a; --fair: #6b4a00;
   }
 }
 * { box-sizing: border-box; }
@@ -68,6 +68,22 @@ code { background: var(--card); border: 1px solid var(--line); border-radius: 4p
 .panel { height: min(10rem, 30vh); overflow-y: auto; margin-top: 8px; padding: 0 12px; background: var(--card);
   border: 1px solid var(--line); border-radius: 8px; }
 .panel[hidden] { display: none; }
+.panel.practice { height: min(11rem, 40vh); padding: 8px 12px; }
+.answer-row { display: flex; gap: 8px; align-items: stretch; }
+.answer-row textarea { flex: 1; min-width: 0; resize: none; font: inherit; font-size: 1.1rem; color: inherit;
+  background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; }
+.answer { font-size: 1.15rem; margin: 0; }
+.correct, .partial { border-radius: 3px; }
+.correct { background: var(--good); }
+.partial { background: var(--fair); }
+.answer .partial { cursor: pointer; text-decoration: underline dotted; }
+.explanation { margin: 4px 0 0; font-size: .9rem; color: var(--accent); }
+.explanation:empty { display: none; }
+.practice-actions { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; margin-top: 8px; }
+.practice-actions .pause { margin-left: auto; }
+.practice-actions select { font-size: .85rem; padding: 2px 6px; }
+.turn { color: var(--accent); font-weight: 600; }
+.problem { color: var(--root); font-size: .9rem; }
 .word.cursor:not(.picked) { background: var(--accent); color: var(--card); }
 .word.cursor:not(.picked) .root { color: inherit; }
 .voiceover audio { flex: 1; min-width: 220px; height: 40px; }
