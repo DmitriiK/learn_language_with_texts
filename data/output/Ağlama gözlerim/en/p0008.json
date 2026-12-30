@@ -1,0 +1,1146 @@
+{
+ "book": "Ağlama gözlerim",
+ "source_language": "tr",
+ "language": "en",
+ "model": "gpt-6.1-terra",
+ "paragraph": 8,
+ "sentences": [
+  {
+   "id": "p0008.s01",
+   "paragraph": 8,
+   "section": 0,
+   "text": "Adriyano, İngilizceyi çok iyi bildiği için, bütün kusurlarına rağmen, otellerin gözde elemanıydı.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Adriyano",
+     "start": 0,
+     "end": 8,
+     "root": "Adriyano",
+     "root_span": [
+      0,
+      8
+     ],
+     "lemma": "Adriyano",
+     "pos": "proper_noun",
+     "vocab_id": "adriyano#name#1"
+    },
+    {
+     "id": 1,
+     "text": "İngilizceyi",
+     "start": 10,
+     "end": 21,
+     "root": "İngiliz",
+     "root_span": [
+      10,
+      17
+     ],
+     "lemma": "İngilizce",
+     "pos": "proper_noun",
+     "vocab_id": "ingilizce#name#1"
+    },
+    {
+     "id": 2,
+     "text": "çok",
+     "start": 22,
+     "end": 25,
+     "root": "çok",
+     "root_span": [
+      22,
+      25
+     ],
+     "lemma": "çok",
+     "pos": "adverb",
+     "vocab_id": "çok#1"
+    },
+    {
+     "id": 3,
+     "text": "iyi",
+     "start": 26,
+     "end": 29,
+     "root": "iyi",
+     "root_span": [
+      26,
+      29
+     ],
+     "lemma": "iyi",
+     "pos": "adverb",
+     "vocab_id": "iyi#1"
+    },
+    {
+     "id": 4,
+     "text": "bildiği",
+     "start": 30,
+     "end": 37,
+     "root": "bil",
+     "root_span": [
+      30,
+      33
+     ],
+     "lemma": "bilmek",
+     "pos": "verb",
+     "vocab_id": "bilmek#1"
+    },
+    {
+     "id": 5,
+     "text": "için",
+     "start": 38,
+     "end": 42,
+     "root": "için",
+     "root_span": [
+      38,
+      42
+     ],
+     "lemma": "için",
+     "pos": "postposition",
+     "vocab_id": "için#1"
+    },
+    {
+     "id": 6,
+     "text": "bütün",
+     "start": 44,
+     "end": 49,
+     "root": "bütün",
+     "root_span": [
+      44,
+      49
+     ],
+     "lemma": "bütün",
+     "pos": "determiner",
+     "vocab_id": "bütün#1"
+    },
+    {
+     "id": 7,
+     "text": "kusurlarına",
+     "start": 50,
+     "end": 61,
+     "root": "kusur",
+     "root_span": [
+      50,
+      55
+     ],
+     "lemma": "kusur",
+     "pos": "noun",
+     "vocab_id": "kusur#1"
+    },
+    {
+     "id": 8,
+     "text": "rağmen",
+     "start": 62,
+     "end": 68,
+     "root": "rağmen",
+     "root_span": [
+      62,
+      68
+     ],
+     "lemma": "rağmen",
+     "pos": "postposition",
+     "vocab_id": "rağmen#1"
+    },
+    {
+     "id": 9,
+     "text": "otellerin",
+     "start": 70,
+     "end": 79,
+     "root": "otel",
+     "root_span": [
+      70,
+      74
+     ],
+     "lemma": "otel",
+     "pos": "noun",
+     "vocab_id": "otel#1"
+    },
+    {
+     "id": 10,
+     "text": "gözde",
+     "start": 80,
+     "end": 85,
+     "root": "göz",
+     "root_span": [
+      80,
+      83
+     ],
+     "lemma": "gözde",
+     "pos": "adjective",
+     "vocab_id": "gözde#1"
+    },
+    {
+     "id": 11,
+     "text": "elemanıydı",
+     "start": 86,
+     "end": 96,
+     "root": "eleman",
+     "root_span": [
+      86,
+      92
+     ],
+     "lemma": "eleman",
+     "pos": "noun",
+     "vocab_id": "eleman#1"
+    }
+   ],
+   "translation": "Adriyano, because he knew English very well, was, despite all his faults, the hotels' favorite employee.",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "Adriyano",
+     "start": 0,
+     "end": 8
+    },
+    {
+     "id": 1,
+     "text": "because",
+     "start": 10,
+     "end": 17
+    },
+    {
+     "id": 2,
+     "text": "he",
+     "start": 18,
+     "end": 20
+    },
+    {
+     "id": 3,
+     "text": "knew",
+     "start": 21,
+     "end": 25
+    },
+    {
+     "id": 4,
+     "text": "English",
+     "start": 26,
+     "end": 33
+    },
+    {
+     "id": 5,
+     "text": "very",
+     "start": 34,
+     "end": 38
+    },
+    {
+     "id": 6,
+     "text": "well",
+     "start": 39,
+     "end": 43
+    },
+    {
+     "id": 7,
+     "text": "was",
+     "start": 45,
+     "end": 48
+    },
+    {
+     "id": 8,
+     "text": "despite",
+     "start": 50,
+     "end": 57
+    },
+    {
+     "id": 9,
+     "text": "all",
+     "start": 58,
+     "end": 61
+    },
+    {
+     "id": 10,
+     "text": "his",
+     "start": 62,
+     "end": 65
+    },
+    {
+     "id": 11,
+     "text": "faults",
+     "start": 66,
+     "end": 72
+    },
+    {
+     "id": 12,
+     "text": "the",
+     "start": 74,
+     "end": 77
+    },
+    {
+     "id": 13,
+     "text": "hotels",
+     "start": 78,
+     "end": 84
+    },
+    {
+     "id": 14,
+     "text": "favorite",
+     "start": 86,
+     "end": 94
+    },
+    {
+     "id": 15,
+     "text": "employee",
+     "start": 95,
+     "end": 103
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      0
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      4
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      5
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      6
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      4
+     ],
+     "tgt": [
+      2,
+      3
+     ],
+     "note": "The verb ending supplies the subject 'he'."
+    },
+    {
+     "tr": [
+      5
+     ],
+     "tgt": [
+      1
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      6
+     ],
+     "tgt": [
+      9
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      7
+     ],
+     "tgt": [
+      10,
+      11
+     ],
+     "note": "The possessive suffix means 'his'."
+    },
+    {
+     "tr": [
+      8
+     ],
+     "tgt": [
+      8
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      9
+     ],
+     "tgt": [
+      12,
+      13
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      10
+     ],
+     "tgt": [
+      14
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      11
+     ],
+     "tgt": [
+      7,
+      15
+     ],
+     "note": "The ending -ydı supplies 'was'."
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "suffix_ca",
+     "word_ids": [
+      1
+     ],
+     "form": "-ce"
+    },
+    {
+     "topic_id": "accusative_case",
+     "word_ids": [
+      1
+     ],
+     "form": "-yi"
+    },
+    {
+     "topic_id": "converbs_of_reason_and_concession",
+     "word_ids": [
+      4,
+      5
+     ],
+     "form": "-diği için"
+    },
+    {
+     "topic_id": "indefinite_pronouns_and_adjectives",
+     "word_ids": [
+      6
+     ],
+     "form": "bütün"
+    },
+    {
+     "topic_id": "plural_suffix",
+     "word_ids": [
+      7
+     ],
+     "form": "-lar"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      7
+     ],
+     "form": "-ı"
+    },
+    {
+     "topic_id": "dative_case",
+     "word_ids": [
+      7
+     ],
+     "form": "-na"
+    },
+    {
+     "topic_id": "plural_suffix",
+     "word_ids": [
+      9
+     ],
+     "form": "-ler"
+    },
+    {
+     "topic_id": "genitive_case",
+     "word_ids": [
+      9
+     ],
+     "form": "-in"
+    },
+    {
+     "topic_id": "noun_compounds_izafet",
+     "word_ids": [
+      9,
+      10,
+      11
+     ],
+     "form": "-in -ı"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      11
+     ],
+     "form": "-ı"
+    },
+    {
+     "topic_id": "past_copula",
+     "word_ids": [
+      11
+     ],
+     "form": "-ydı"
+    }
+   ],
+   "comments": [
+    {
+     "word_ids": [
+      9,
+      10,
+      11
+     ],
+     "text": "eleman — worker, employee",
+     "source": "book"
+    }
+   ]
+  },
+  {
+   "id": "p0008.s02",
+   "paragraph": 8,
+   "section": 0,
+   "text": "Otellerinde az sayıda Avusturyalı, biraz Polonyalı turist vardı.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Otellerinde",
+     "start": 0,
+     "end": 11,
+     "root": "Otel",
+     "root_span": [
+      0,
+      4
+     ],
+     "lemma": "otel",
+     "pos": "noun",
+     "vocab_id": "otel#1"
+    },
+    {
+     "id": 1,
+     "text": "az",
+     "start": 12,
+     "end": 14,
+     "root": "az",
+     "root_span": [
+      12,
+      14
+     ],
+     "lemma": "az",
+     "pos": "adjective",
+     "vocab_id": "az#1"
+    },
+    {
+     "id": 2,
+     "text": "sayıda",
+     "start": 15,
+     "end": 21,
+     "root": "sayı",
+     "root_span": [
+      15,
+      19
+     ],
+     "lemma": "sayı",
+     "pos": "noun",
+     "vocab_id": "sayı#1"
+    },
+    {
+     "id": 3,
+     "text": "Avusturyalı",
+     "start": 22,
+     "end": 33,
+     "root": "Avusturya",
+     "root_span": [
+      22,
+      31
+     ],
+     "lemma": "Avusturyalı",
+     "pos": "noun",
+     "vocab_id": "avusturyalı#1"
+    },
+    {
+     "id": 4,
+     "text": "biraz",
+     "start": 35,
+     "end": 40,
+     "root": "biraz",
+     "root_span": [
+      35,
+      40
+     ],
+     "lemma": "biraz",
+     "pos": "determiner",
+     "vocab_id": "biraz#1"
+    },
+    {
+     "id": 5,
+     "text": "Polonyalı",
+     "start": 41,
+     "end": 50,
+     "root": "Polonya",
+     "root_span": [
+      41,
+      48
+     ],
+     "lemma": "Polonyalı",
+     "pos": "adjective",
+     "vocab_id": "polonyalı#1"
+    },
+    {
+     "id": 6,
+     "text": "turist",
+     "start": 51,
+     "end": 57,
+     "root": "turist",
+     "root_span": [
+      51,
+      57
+     ],
+     "lemma": "turist",
+     "pos": "noun",
+     "vocab_id": "turist#1"
+    },
+    {
+     "id": 7,
+     "text": "vardı",
+     "start": 58,
+     "end": 63,
+     "root": "var",
+     "root_span": [
+      58,
+      61
+     ],
+     "lemma": "var",
+     "pos": "adjective",
+     "vocab_id": "var#1"
+    }
+   ],
+   "translation": "In their hotels there were a small number of Austrian tourists and some Polish tourists.",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "In",
+     "start": 0,
+     "end": 2
+    },
+    {
+     "id": 1,
+     "text": "their",
+     "start": 3,
+     "end": 8
+    },
+    {
+     "id": 2,
+     "text": "hotels",
+     "start": 9,
+     "end": 15
+    },
+    {
+     "id": 3,
+     "text": "there",
+     "start": 16,
+     "end": 21
+    },
+    {
+     "id": 4,
+     "text": "were",
+     "start": 22,
+     "end": 26
+    },
+    {
+     "id": 5,
+     "text": "a",
+     "start": 27,
+     "end": 28
+    },
+    {
+     "id": 6,
+     "text": "small",
+     "start": 29,
+     "end": 34
+    },
+    {
+     "id": 7,
+     "text": "number",
+     "start": 35,
+     "end": 41
+    },
+    {
+     "id": 8,
+     "text": "of",
+     "start": 42,
+     "end": 44
+    },
+    {
+     "id": 9,
+     "text": "Austrian",
+     "start": 45,
+     "end": 53
+    },
+    {
+     "id": 10,
+     "text": "tourists",
+     "start": 54,
+     "end": 62
+    },
+    {
+     "id": 11,
+     "text": "and",
+     "start": 63,
+     "end": 66
+    },
+    {
+     "id": 12,
+     "text": "some",
+     "start": 67,
+     "end": 71
+    },
+    {
+     "id": 13,
+     "text": "Polish",
+     "start": 72,
+     "end": 78
+    },
+    {
+     "id": 14,
+     "text": "tourists",
+     "start": 79,
+     "end": 87
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      0,
+      1,
+      2
+     ],
+     "note": "The suffixes express 'in their'."
+    },
+    {
+     "tr": [
+      1,
+      2
+     ],
+     "tgt": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "note": "Together, az sayıda means 'a small number of'."
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      9
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      4
+     ],
+     "tgt": [
+      12
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      5
+     ],
+     "tgt": [
+      13
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      6
+     ],
+     "tgt": [
+      10,
+      14
+     ],
+     "note": "The Turkish noun applies to both nationalities."
+    },
+    {
+     "tr": [
+      7
+     ],
+     "tgt": [
+      3,
+      4
+     ],
+     "note": null
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "plural_suffix",
+     "word_ids": [
+      0
+     ],
+     "form": "-ler"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      0
+     ],
+     "form": "-i"
+    },
+    {
+     "topic_id": "locative_case",
+     "word_ids": [
+      0
+     ],
+     "form": "-nde"
+    },
+    {
+     "topic_id": "locative_case",
+     "word_ids": [
+      2
+     ],
+     "form": "-da"
+    },
+    {
+     "topic_id": "suffixes_li_and_siz",
+     "word_ids": [
+      3
+     ],
+     "form": "-lı"
+    },
+    {
+     "topic_id": "indefinite_pronouns_and_adjectives",
+     "word_ids": [
+      4
+     ],
+     "form": "biraz"
+    },
+    {
+     "topic_id": "suffixes_li_and_siz",
+     "word_ids": [
+      5
+     ],
+     "form": "-lı"
+    },
+    {
+     "topic_id": "var_yok_gerek_lazim",
+     "word_ids": [
+      0,
+      7
+     ],
+     "form": "-de vardı"
+    },
+    {
+     "topic_id": "past_copula",
+     "word_ids": [
+      7
+     ],
+     "form": "-dı"
+    }
+   ],
+   "comments": []
+  },
+  {
+   "id": "p0008.s03",
+   "paragraph": 8,
+   "section": 0,
+   "text": "Tabii bir de kendi ülkelerinin yerli turistleri.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Tabii",
+     "start": 0,
+     "end": 5,
+     "root": "Tabii",
+     "root_span": [
+      0,
+      5
+     ],
+     "lemma": "tabii",
+     "pos": "adverb",
+     "vocab_id": "tabii#1"
+    },
+    {
+     "id": 1,
+     "text": "bir",
+     "start": 6,
+     "end": 9,
+     "root": "bir",
+     "root_span": [
+      6,
+      9
+     ],
+     "lemma": "bir",
+     "pos": "particle",
+     "vocab_id": "bir#2"
+    },
+    {
+     "id": 2,
+     "text": "de",
+     "start": 10,
+     "end": 12,
+     "root": "de",
+     "root_span": [
+      10,
+      12
+     ],
+     "lemma": "de",
+     "pos": "particle",
+     "vocab_id": "de#1"
+    },
+    {
+     "id": 3,
+     "text": "kendi",
+     "start": 13,
+     "end": 18,
+     "root": "kendi",
+     "root_span": [
+      13,
+      18
+     ],
+     "lemma": "kendi",
+     "pos": "pronoun",
+     "vocab_id": "kendi#1"
+    },
+    {
+     "id": 4,
+     "text": "ülkelerinin",
+     "start": 19,
+     "end": 30,
+     "root": "ülke",
+     "root_span": [
+      19,
+      23
+     ],
+     "lemma": "ülke",
+     "pos": "noun",
+     "vocab_id": "ülke#1"
+    },
+    {
+     "id": 5,
+     "text": "yerli",
+     "start": 31,
+     "end": 36,
+     "root": "yer",
+     "root_span": [
+      31,
+      34
+     ],
+     "lemma": "yerli",
+     "pos": "adjective",
+     "vocab_id": "yerli#1"
+    },
+    {
+     "id": 6,
+     "text": "turistleri",
+     "start": 37,
+     "end": 47,
+     "root": "turist",
+     "root_span": [
+      37,
+      43
+     ],
+     "lemma": "turist",
+     "pos": "noun",
+     "vocab_id": "turist#1"
+    }
+   ],
+   "translation": "Of course, there were also domestic tourists from their own country.",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "Of",
+     "start": 0,
+     "end": 2
+    },
+    {
+     "id": 1,
+     "text": "course",
+     "start": 3,
+     "end": 9
+    },
+    {
+     "id": 2,
+     "text": "there",
+     "start": 11,
+     "end": 16
+    },
+    {
+     "id": 3,
+     "text": "were",
+     "start": 17,
+     "end": 21
+    },
+    {
+     "id": 4,
+     "text": "also",
+     "start": 22,
+     "end": 26
+    },
+    {
+     "id": 5,
+     "text": "domestic",
+     "start": 27,
+     "end": 35
+    },
+    {
+     "id": 6,
+     "text": "tourists",
+     "start": 36,
+     "end": 44
+    },
+    {
+     "id": 7,
+     "text": "from",
+     "start": 45,
+     "end": 49
+    },
+    {
+     "id": 8,
+     "text": "their",
+     "start": 50,
+     "end": 55
+    },
+    {
+     "id": 9,
+     "text": "own",
+     "start": 56,
+     "end": 59
+    },
+    {
+     "id": 10,
+     "text": "country",
+     "start": 60,
+     "end": 67
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      0,
+      1
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1,
+      2
+     ],
+     "tgt": [
+      4
+     ],
+     "note": "Bir de means 'also' or 'in addition'."
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      9
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      4
+     ],
+     "tgt": [
+      7,
+      8,
+      10
+     ],
+     "note": "The suffix supplies 'their'; 'from' makes the relationship natural in English."
+    },
+    {
+     "tr": [
+      5
+     ],
+     "tgt": [
+      5
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      6
+     ],
+     "tgt": [
+      6
+     ],
+     "note": null
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "plural_suffix",
+     "word_ids": [
+      4
+     ],
+     "form": "-ler"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      4
+     ],
+     "form": "-i"
+    },
+    {
+     "topic_id": "genitive_case",
+     "word_ids": [
+      4
+     ],
+     "form": "-nin"
+    },
+    {
+     "topic_id": "suffixes_li_and_siz",
+     "word_ids": [
+      5
+     ],
+     "form": "-li"
+    },
+    {
+     "topic_id": "noun_compounds_izafet",
+     "word_ids": [
+      4,
+      5,
+      6
+     ],
+     "form": "-nin -leri"
+    },
+    {
+     "topic_id": "plural_suffix",
+     "word_ids": [
+      6
+     ],
+     "form": "-ler"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      6
+     ],
+     "form": "-i"
+    }
+   ],
+   "comments": [
+    {
+     "word_ids": [],
+     "text": "The verb 'there were' is understood from the preceding sentence.",
+     "source": "model"
+    }
+   ]
+  }
+ ]
+}

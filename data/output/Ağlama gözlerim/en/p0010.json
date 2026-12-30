@@ -1,0 +1,2403 @@
+{
+ "book": "Ağlama gözlerim",
+ "source_language": "tr",
+ "language": "en",
+ "model": "gpt-6.1-terra",
+ "paragraph": 10,
+ "sentences": [
+  {
+   "id": "p0010.s01",
+   "paragraph": 10,
+   "section": 1,
+   "text": "O cumartesi, Türkiye'den, iki otobüsle gelecek 90 kişi için yer hazırlamışlardı.",
+   "words": [
+    {
+     "id": 0,
+     "text": "O",
+     "start": 0,
+     "end": 1,
+     "root": "O",
+     "root_span": [
+      0,
+      1
+     ],
+     "lemma": "o",
+     "pos": "determiner",
+     "vocab_id": "o#2"
+    },
+    {
+     "id": 1,
+     "text": "cumartesi",
+     "start": 2,
+     "end": 11,
+     "root": "cumartesi",
+     "root_span": [
+      2,
+      11
+     ],
+     "lemma": "cumartesi",
+     "pos": "noun",
+     "vocab_id": "cumartesi#1"
+    },
+    {
+     "id": 2,
+     "text": "Türkiye'den",
+     "start": 13,
+     "end": 24,
+     "root": "Türkiye",
+     "root_span": [
+      13,
+      20
+     ],
+     "lemma": "Türkiye",
+     "pos": "proper_noun",
+     "vocab_id": "türkiye#name#1"
+    },
+    {
+     "id": 3,
+     "text": "iki",
+     "start": 26,
+     "end": 29,
+     "root": "iki",
+     "root_span": [
+      26,
+      29
+     ],
+     "lemma": "iki",
+     "pos": "numeral",
+     "vocab_id": "iki#1"
+    },
+    {
+     "id": 4,
+     "text": "otobüsle",
+     "start": 30,
+     "end": 38,
+     "root": "otobüs",
+     "root_span": [
+      30,
+      36
+     ],
+     "lemma": "otobüs",
+     "pos": "noun",
+     "vocab_id": "otobüs#1"
+    },
+    {
+     "id": 5,
+     "text": "gelecek",
+     "start": 39,
+     "end": 46,
+     "root": "gel",
+     "root_span": [
+      39,
+      42
+     ],
+     "lemma": "gelmek",
+     "pos": "verb",
+     "vocab_id": "gelmek#1"
+    },
+    {
+     "id": 6,
+     "text": "90",
+     "start": 47,
+     "end": 49,
+     "root": "90",
+     "root_span": [
+      47,
+      49
+     ],
+     "lemma": "90",
+     "pos": "numeral",
+     "vocab_id": "90#1"
+    },
+    {
+     "id": 7,
+     "text": "kişi",
+     "start": 50,
+     "end": 54,
+     "root": "kişi",
+     "root_span": [
+      50,
+      54
+     ],
+     "lemma": "kişi",
+     "pos": "noun",
+     "vocab_id": "kişi#1"
+    },
+    {
+     "id": 8,
+     "text": "için",
+     "start": 55,
+     "end": 59,
+     "root": "için",
+     "root_span": [
+      55,
+      59
+     ],
+     "lemma": "için",
+     "pos": "postposition",
+     "vocab_id": "için#2"
+    },
+    {
+     "id": 9,
+     "text": "yer",
+     "start": 60,
+     "end": 63,
+     "root": "yer",
+     "root_span": [
+      60,
+      63
+     ],
+     "lemma": "yer",
+     "pos": "noun",
+     "vocab_id": "yer#1"
+    },
+    {
+     "id": 10,
+     "text": "hazırlamışlardı",
+     "start": 64,
+     "end": 79,
+     "root": "hazır",
+     "root_span": [
+      64,
+      69
+     ],
+     "lemma": "hazırlamak",
+     "pos": "verb",
+     "vocab_id": "hazırlamak#1"
+    }
+   ],
+   "translation": "That Saturday, they had prepared places for 90 people who would arrive from Turkey on two buses.",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "That",
+     "start": 0,
+     "end": 4
+    },
+    {
+     "id": 1,
+     "text": "Saturday",
+     "start": 5,
+     "end": 13
+    },
+    {
+     "id": 2,
+     "text": "they",
+     "start": 15,
+     "end": 19
+    },
+    {
+     "id": 3,
+     "text": "had",
+     "start": 20,
+     "end": 23
+    },
+    {
+     "id": 4,
+     "text": "prepared",
+     "start": 24,
+     "end": 32
+    },
+    {
+     "id": 5,
+     "text": "places",
+     "start": 33,
+     "end": 39
+    },
+    {
+     "id": 6,
+     "text": "for",
+     "start": 40,
+     "end": 43
+    },
+    {
+     "id": 7,
+     "text": "90",
+     "start": 44,
+     "end": 46
+    },
+    {
+     "id": 8,
+     "text": "people",
+     "start": 47,
+     "end": 53
+    },
+    {
+     "id": 9,
+     "text": "who",
+     "start": 54,
+     "end": 57
+    },
+    {
+     "id": 10,
+     "text": "would",
+     "start": 58,
+     "end": 63
+    },
+    {
+     "id": 11,
+     "text": "arrive",
+     "start": 64,
+     "end": 70
+    },
+    {
+     "id": 12,
+     "text": "from",
+     "start": 71,
+     "end": 75
+    },
+    {
+     "id": 13,
+     "text": "Turkey",
+     "start": 76,
+     "end": 82
+    },
+    {
+     "id": 14,
+     "text": "on",
+     "start": 83,
+     "end": 85
+    },
+    {
+     "id": 15,
+     "text": "two",
+     "start": 86,
+     "end": 89
+    },
+    {
+     "id": 16,
+     "text": "buses",
+     "start": 90,
+     "end": 95
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      0
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      1
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      12,
+      13
+     ],
+     "note": "The suffix -den means “from.”"
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      15
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      4
+     ],
+     "tgt": [
+      14,
+      16
+     ],
+     "note": "The suffix -le means “by” or “on.”"
+    },
+    {
+     "tr": [
+      5
+     ],
+     "tgt": [
+      9,
+      10,
+      11
+     ],
+     "note": "The participle describes the people who were to arrive."
+    },
+    {
+     "tr": [
+      6
+     ],
+     "tgt": [
+      7
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      7
+     ],
+     "tgt": [
+      8
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      8
+     ],
+     "tgt": [
+      6
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      9
+     ],
+     "tgt": [
+      5
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      10
+     ],
+     "tgt": [
+      2,
+      3,
+      4
+     ],
+     "note": "The subject “they” is expressed by the verb ending."
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "demonstrative_pronouns",
+     "word_ids": [
+      0
+     ],
+     "form": "O"
+    },
+    {
+     "topic_id": "ablative_case",
+     "word_ids": [
+      2
+     ],
+     "form": "-den"
+    },
+    {
+     "topic_id": "numerals",
+     "word_ids": [
+      3,
+      4
+     ],
+     "form": "iki"
+    },
+    {
+     "topic_id": "postposition_ile",
+     "word_ids": [
+      4
+     ],
+     "form": "-le"
+    },
+    {
+     "topic_id": "participles",
+     "word_ids": [
+      5,
+      7
+     ],
+     "form": "-ecek"
+    },
+    {
+     "topic_id": "numerals",
+     "word_ids": [
+      6,
+      7
+     ],
+     "form": "90"
+    },
+    {
+     "topic_id": "derivational_suffixes_from_nouns",
+     "word_ids": [
+      10
+     ],
+     "form": "-la"
+    },
+    {
+     "topic_id": "past_perfect_tense",
+     "word_ids": [
+      10
+     ],
+     "form": "-mışlardı"
+    }
+   ],
+   "comments": []
+  },
+  {
+   "id": "p0010.s02",
+   "paragraph": 10,
+   "section": 1,
+   "text": "Bu gelenler, yılın ilk kafilesiydi.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Bu",
+     "start": 0,
+     "end": 2,
+     "root": "Bu",
+     "root_span": [
+      0,
+      2
+     ],
+     "lemma": "bu",
+     "pos": "determiner",
+     "vocab_id": "bu#1"
+    },
+    {
+     "id": 1,
+     "text": "gelenler",
+     "start": 3,
+     "end": 11,
+     "root": "gel",
+     "root_span": [
+      3,
+      6
+     ],
+     "lemma": "gelmek",
+     "pos": "noun",
+     "vocab_id": "gelmek#1"
+    },
+    {
+     "id": 2,
+     "text": "yılın",
+     "start": 13,
+     "end": 18,
+     "root": "yıl",
+     "root_span": [
+      13,
+      16
+     ],
+     "lemma": "yıl",
+     "pos": "noun",
+     "vocab_id": "yıl#1"
+    },
+    {
+     "id": 3,
+     "text": "ilk",
+     "start": 19,
+     "end": 22,
+     "root": "ilk",
+     "root_span": [
+      19,
+      22
+     ],
+     "lemma": "ilk",
+     "pos": "adjective",
+     "vocab_id": "ilk#1"
+    },
+    {
+     "id": 4,
+     "text": "kafilesiydi",
+     "start": 23,
+     "end": 34,
+     "root": "kafile",
+     "root_span": [
+      23,
+      29
+     ],
+     "lemma": "kafile",
+     "pos": "noun",
+     "vocab_id": "kafile#1"
+    }
+   ],
+   "translation": "These arrivals were the first group of the year.",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "These",
+     "start": 0,
+     "end": 5
+    },
+    {
+     "id": 1,
+     "text": "arrivals",
+     "start": 6,
+     "end": 14
+    },
+    {
+     "id": 2,
+     "text": "were",
+     "start": 15,
+     "end": 19
+    },
+    {
+     "id": 3,
+     "text": "the",
+     "start": 20,
+     "end": 23
+    },
+    {
+     "id": 4,
+     "text": "first",
+     "start": 24,
+     "end": 29
+    },
+    {
+     "id": 5,
+     "text": "group",
+     "start": 30,
+     "end": 35
+    },
+    {
+     "id": 6,
+     "text": "of",
+     "start": 36,
+     "end": 38
+    },
+    {
+     "id": 7,
+     "text": "the",
+     "start": 39,
+     "end": 42
+    },
+    {
+     "id": 8,
+     "text": "year",
+     "start": 43,
+     "end": 47
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      0
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      1
+     ],
+     "note": "Gelenler literally means “those who came.”"
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      6,
+      7,
+      8
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      4
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      4
+     ],
+     "tgt": [
+      2,
+      3,
+      5
+     ],
+     "note": "The past-tense ending supplies “were.”"
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "demonstrative_pronouns",
+     "word_ids": [
+      0
+     ],
+     "form": "Bu"
+    },
+    {
+     "topic_id": "participles",
+     "word_ids": [
+      1
+     ],
+     "form": "-en"
+    },
+    {
+     "topic_id": "plural_suffix",
+     "word_ids": [
+      1
+     ],
+     "form": "-ler"
+    },
+    {
+     "topic_id": "genitive_case",
+     "word_ids": [
+      2
+     ],
+     "form": "-ın"
+    },
+    {
+     "topic_id": "noun_compounds_izafet",
+     "word_ids": [
+      2,
+      4
+     ],
+     "form": "-ın ... -si"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      4
+     ],
+     "form": "-si"
+    },
+    {
+     "topic_id": "past_copula",
+     "word_ids": [
+      4
+     ],
+     "form": "-ydi"
+    }
+   ],
+   "comments": []
+  },
+  {
+   "id": "p0010.s03",
+   "paragraph": 10,
+   "section": 1,
+   "text": "Çoğu bir hafta, 10 kişilik bir grup ise 15 gün kalacaktı.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Çoğu",
+     "start": 0,
+     "end": 4,
+     "root": "Çoğ",
+     "root_span": [
+      0,
+      3
+     ],
+     "lemma": "çok",
+     "pos": "pronoun",
+     "vocab_id": "çok#2"
+    },
+    {
+     "id": 1,
+     "text": "bir",
+     "start": 5,
+     "end": 8,
+     "root": "bir",
+     "root_span": [
+      5,
+      8
+     ],
+     "lemma": "bir",
+     "pos": "numeral",
+     "vocab_id": "bir#1"
+    },
+    {
+     "id": 2,
+     "text": "hafta",
+     "start": 9,
+     "end": 14,
+     "root": "hafta",
+     "root_span": [
+      9,
+      14
+     ],
+     "lemma": "hafta",
+     "pos": "noun",
+     "vocab_id": "hafta#1"
+    },
+    {
+     "id": 3,
+     "text": "10",
+     "start": 16,
+     "end": 18,
+     "root": "10",
+     "root_span": [
+      16,
+      18
+     ],
+     "lemma": "10",
+     "pos": "numeral",
+     "vocab_id": "10#1"
+    },
+    {
+     "id": 4,
+     "text": "kişilik",
+     "start": 19,
+     "end": 26,
+     "root": "kişi",
+     "root_span": [
+      19,
+      23
+     ],
+     "lemma": "kişilik",
+     "pos": "adjective",
+     "vocab_id": "kişilik#1"
+    },
+    {
+     "id": 5,
+     "text": "bir",
+     "start": 27,
+     "end": 30,
+     "root": "bir",
+     "root_span": [
+      27,
+      30
+     ],
+     "lemma": "bir",
+     "pos": "determiner",
+     "vocab_id": "bir#1"
+    },
+    {
+     "id": 6,
+     "text": "grup",
+     "start": 31,
+     "end": 35,
+     "root": "grup",
+     "root_span": [
+      31,
+      35
+     ],
+     "lemma": "grup",
+     "pos": "noun",
+     "vocab_id": "grup#1"
+    },
+    {
+     "id": 7,
+     "text": "ise",
+     "start": 36,
+     "end": 39,
+     "root": "ise",
+     "root_span": [
+      36,
+      39
+     ],
+     "lemma": "ise",
+     "pos": "conjunction",
+     "vocab_id": "ise#1"
+    },
+    {
+     "id": 8,
+     "text": "15",
+     "start": 40,
+     "end": 42,
+     "root": "15",
+     "root_span": [
+      40,
+      42
+     ],
+     "lemma": "15",
+     "pos": "numeral",
+     "vocab_id": "15#1"
+    },
+    {
+     "id": 9,
+     "text": "gün",
+     "start": 43,
+     "end": 46,
+     "root": "gün",
+     "root_span": [
+      43,
+      46
+     ],
+     "lemma": "gün",
+     "pos": "noun",
+     "vocab_id": "gün#1"
+    },
+    {
+     "id": 10,
+     "text": "kalacaktı",
+     "start": 47,
+     "end": 56,
+     "root": "kal",
+     "root_span": [
+      47,
+      50
+     ],
+     "lemma": "kalmak",
+     "pos": "verb",
+     "vocab_id": "kalmak#2"
+    }
+   ],
+   "translation": "Most would stay for a week, while a group of 10 people would stay for 15 days.",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "Most",
+     "start": 0,
+     "end": 4
+    },
+    {
+     "id": 1,
+     "text": "would",
+     "start": 5,
+     "end": 10
+    },
+    {
+     "id": 2,
+     "text": "stay",
+     "start": 11,
+     "end": 15
+    },
+    {
+     "id": 3,
+     "text": "for",
+     "start": 16,
+     "end": 19
+    },
+    {
+     "id": 4,
+     "text": "a",
+     "start": 20,
+     "end": 21
+    },
+    {
+     "id": 5,
+     "text": "week",
+     "start": 22,
+     "end": 26
+    },
+    {
+     "id": 6,
+     "text": "while",
+     "start": 28,
+     "end": 33
+    },
+    {
+     "id": 7,
+     "text": "a",
+     "start": 34,
+     "end": 35
+    },
+    {
+     "id": 8,
+     "text": "group",
+     "start": 36,
+     "end": 41
+    },
+    {
+     "id": 9,
+     "text": "of",
+     "start": 42,
+     "end": 44
+    },
+    {
+     "id": 10,
+     "text": "10",
+     "start": 45,
+     "end": 47
+    },
+    {
+     "id": 11,
+     "text": "people",
+     "start": 48,
+     "end": 54
+    },
+    {
+     "id": 12,
+     "text": "would",
+     "start": 55,
+     "end": 60
+    },
+    {
+     "id": 13,
+     "text": "stay",
+     "start": 61,
+     "end": 65
+    },
+    {
+     "id": 14,
+     "text": "for",
+     "start": 66,
+     "end": 69
+    },
+    {
+     "id": 15,
+     "text": "15",
+     "start": 70,
+     "end": 72
+    },
+    {
+     "id": 16,
+     "text": "days",
+     "start": 73,
+     "end": 77
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      0
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      4
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      3,
+      5
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      10
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      4
+     ],
+     "tgt": [
+      9,
+      11
+     ],
+     "note": "Kişilik expresses the size of the group."
+    },
+    {
+     "tr": [
+      5
+     ],
+     "tgt": [
+      7
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      6
+     ],
+     "tgt": [
+      8
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      7
+     ],
+     "tgt": [
+      6
+     ],
+     "note": "Ise marks a contrast between the two groups."
+    },
+    {
+     "tr": [
+      8
+     ],
+     "tgt": [
+      15
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      9
+     ],
+     "tgt": [
+      14,
+      16
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      10
+     ],
+     "tgt": [
+      1,
+      2,
+      12,
+      13
+     ],
+     "note": "The verb applies to both groups and is repeated in English."
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "indefinite_pronouns_and_adjectives",
+     "word_ids": [
+      0
+     ],
+     "form": "çoğu"
+    },
+    {
+     "topic_id": "consonant_changes",
+     "word_ids": [
+      0
+     ],
+     "form": "k → ğ"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      0
+     ],
+     "form": "-u"
+    },
+    {
+     "topic_id": "numerals",
+     "word_ids": [
+      1,
+      2
+     ],
+     "form": "bir"
+    },
+    {
+     "topic_id": "numerals",
+     "word_ids": [
+      3,
+      4
+     ],
+     "form": "10"
+    },
+    {
+     "topic_id": "derivational_suffixes_from_nouns",
+     "word_ids": [
+      4
+     ],
+     "form": "-lik"
+    },
+    {
+     "topic_id": "numerals",
+     "word_ids": [
+      8,
+      9
+     ],
+     "form": "15"
+    },
+    {
+     "topic_id": "future_in_the_past",
+     "word_ids": [
+      10
+     ],
+     "form": "-acaktı"
+    }
+   ],
+   "comments": []
+  },
+  {
+   "id": "p0010.s04",
+   "paragraph": 10,
+   "section": 1,
+   "text": "Belki fikir değiştirip, tatilini uzatmak isteyenler de çıkabilirdi.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Belki",
+     "start": 0,
+     "end": 5,
+     "root": "Belki",
+     "root_span": [
+      0,
+      5
+     ],
+     "lemma": "belki",
+     "pos": "adverb",
+     "vocab_id": "belki#1"
+    },
+    {
+     "id": 1,
+     "text": "fikir",
+     "start": 6,
+     "end": 11,
+     "root": "fikir",
+     "root_span": [
+      6,
+      11
+     ],
+     "lemma": "fikir",
+     "pos": "noun",
+     "vocab_id": "fikir#1"
+    },
+    {
+     "id": 2,
+     "text": "değiştirip",
+     "start": 12,
+     "end": 22,
+     "root": "değiş",
+     "root_span": [
+      12,
+      17
+     ],
+     "lemma": "değiştirmek",
+     "pos": "verb",
+     "vocab_id": "değiştirmek#2"
+    },
+    {
+     "id": 3,
+     "text": "tatilini",
+     "start": 24,
+     "end": 32,
+     "root": "tatil",
+     "root_span": [
+      24,
+      29
+     ],
+     "lemma": "tatil",
+     "pos": "noun",
+     "vocab_id": "tatil#2"
+    },
+    {
+     "id": 4,
+     "text": "uzatmak",
+     "start": 33,
+     "end": 40,
+     "root": "uza",
+     "root_span": [
+      33,
+      36
+     ],
+     "lemma": "uzatmak",
+     "pos": "verb",
+     "vocab_id": "uzatmak#1"
+    },
+    {
+     "id": 5,
+     "text": "isteyenler",
+     "start": 41,
+     "end": 51,
+     "root": "iste",
+     "root_span": [
+      41,
+      45
+     ],
+     "lemma": "istemek",
+     "pos": "noun",
+     "vocab_id": "istemek#1"
+    },
+    {
+     "id": 6,
+     "text": "de",
+     "start": 52,
+     "end": 54,
+     "root": "de",
+     "root_span": [
+      52,
+      54
+     ],
+     "lemma": "de",
+     "pos": "particle",
+     "vocab_id": "de#1"
+    },
+    {
+     "id": 7,
+     "text": "çıkabilirdi",
+     "start": 55,
+     "end": 66,
+     "root": "çık",
+     "root_span": [
+      55,
+      58
+     ],
+     "lemma": "çıkabilmek",
+     "pos": "verb",
+     "vocab_id": "çıkabilmek#1"
+    }
+   ],
+   "translation": "Perhaps there could also be people who changed their minds and wanted to extend their vacation.",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "Perhaps",
+     "start": 0,
+     "end": 7
+    },
+    {
+     "id": 1,
+     "text": "there",
+     "start": 8,
+     "end": 13
+    },
+    {
+     "id": 2,
+     "text": "could",
+     "start": 14,
+     "end": 19
+    },
+    {
+     "id": 3,
+     "text": "also",
+     "start": 20,
+     "end": 24
+    },
+    {
+     "id": 4,
+     "text": "be",
+     "start": 25,
+     "end": 27
+    },
+    {
+     "id": 5,
+     "text": "people",
+     "start": 28,
+     "end": 34
+    },
+    {
+     "id": 6,
+     "text": "who",
+     "start": 35,
+     "end": 38
+    },
+    {
+     "id": 7,
+     "text": "changed",
+     "start": 39,
+     "end": 46
+    },
+    {
+     "id": 8,
+     "text": "their",
+     "start": 47,
+     "end": 52
+    },
+    {
+     "id": 9,
+     "text": "minds",
+     "start": 53,
+     "end": 58
+    },
+    {
+     "id": 10,
+     "text": "and",
+     "start": 59,
+     "end": 62
+    },
+    {
+     "id": 11,
+     "text": "wanted",
+     "start": 63,
+     "end": 69
+    },
+    {
+     "id": 12,
+     "text": "to",
+     "start": 70,
+     "end": 72
+    },
+    {
+     "id": 13,
+     "text": "extend",
+     "start": 73,
+     "end": 79
+    },
+    {
+     "id": 14,
+     "text": "their",
+     "start": 80,
+     "end": 85
+    },
+    {
+     "id": 15,
+     "text": "vacation",
+     "start": 86,
+     "end": 94
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      0
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1,
+      2
+     ],
+     "tgt": [
+      7,
+      8,
+      9,
+      10
+     ],
+     "note": "Fikir değiştirmek means “to change one's mind”; -ip links it to the following action."
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      14,
+      15
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      4
+     ],
+     "tgt": [
+      12,
+      13
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      5
+     ],
+     "tgt": [
+      5,
+      6,
+      11
+     ],
+     "note": "The participle means “people who wanted.”"
+    },
+    {
+     "tr": [
+      6
+     ],
+     "tgt": [
+      3
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      7
+     ],
+     "tgt": [
+      1,
+      2,
+      4
+     ],
+     "note": "Çıkmak here means to turn up or emerge."
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "causative_voice",
+     "word_ids": [
+      2
+     ],
+     "form": "-tir"
+    },
+    {
+     "topic_id": "converbs_of_manner",
+     "word_ids": [
+      2
+     ],
+     "form": "-ip"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      3
+     ],
+     "form": "-i"
+    },
+    {
+     "topic_id": "accusative_case",
+     "word_ids": [
+      3
+     ],
+     "form": "-ni"
+    },
+    {
+     "topic_id": "causative_voice",
+     "word_ids": [
+      4
+     ],
+     "form": "-t"
+    },
+    {
+     "topic_id": "verbal_nouns",
+     "word_ids": [
+      4
+     ],
+     "form": "-mak"
+    },
+    {
+     "topic_id": "participles",
+     "word_ids": [
+      5
+     ],
+     "form": "-yen"
+    },
+    {
+     "topic_id": "plural_suffix",
+     "word_ids": [
+      5
+     ],
+     "form": "-ler"
+    },
+    {
+     "topic_id": "ability_and_possibility",
+     "word_ids": [
+      7
+     ],
+     "form": "-abil"
+    },
+    {
+     "topic_id": "habitual_past_tense",
+     "word_ids": [
+      7
+     ],
+     "form": "-irdi"
+    }
+   ],
+   "comments": [
+    {
+     "word_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "text": "fikir değiştirmek — to change one's mind: literally, “to change a thought”",
+     "source": "book"
+    }
+   ]
+  },
+  {
+   "id": "p0010.s05",
+   "paragraph": 10,
+   "section": 1,
+   "text": "Böyle durumlar için, her zaman hazırlıklıydılar.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Böyle",
+     "start": 0,
+     "end": 5,
+     "root": "Böyle",
+     "root_span": [
+      0,
+      5
+     ],
+     "lemma": "böyle",
+     "pos": "determiner",
+     "vocab_id": "böyle#1"
+    },
+    {
+     "id": 1,
+     "text": "durumlar",
+     "start": 6,
+     "end": 14,
+     "root": "durum",
+     "root_span": [
+      6,
+      11
+     ],
+     "lemma": "durum",
+     "pos": "noun",
+     "vocab_id": "durum#1"
+    },
+    {
+     "id": 2,
+     "text": "için",
+     "start": 15,
+     "end": 19,
+     "root": "için",
+     "root_span": [
+      15,
+      19
+     ],
+     "lemma": "için",
+     "pos": "postposition",
+     "vocab_id": "için#2"
+    },
+    {
+     "id": 3,
+     "text": "her",
+     "start": 21,
+     "end": 24,
+     "root": "her",
+     "root_span": [
+      21,
+      24
+     ],
+     "lemma": "her",
+     "pos": "determiner",
+     "vocab_id": "her#2"
+    },
+    {
+     "id": 4,
+     "text": "zaman",
+     "start": 25,
+     "end": 30,
+     "root": "zaman",
+     "root_span": [
+      25,
+      30
+     ],
+     "lemma": "zaman",
+     "pos": "noun",
+     "vocab_id": "zaman#1"
+    },
+    {
+     "id": 5,
+     "text": "hazırlıklıydılar",
+     "start": 31,
+     "end": 47,
+     "root": "hazır",
+     "root_span": [
+      31,
+      36
+     ],
+     "lemma": "hazırlıklı",
+     "pos": "adjective",
+     "vocab_id": "hazırlıklı#1"
+    }
+   ],
+   "translation": "They were always prepared for such situations.",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "They",
+     "start": 0,
+     "end": 4
+    },
+    {
+     "id": 1,
+     "text": "were",
+     "start": 5,
+     "end": 9
+    },
+    {
+     "id": 2,
+     "text": "always",
+     "start": 10,
+     "end": 16
+    },
+    {
+     "id": 3,
+     "text": "prepared",
+     "start": 17,
+     "end": 25
+    },
+    {
+     "id": 4,
+     "text": "for",
+     "start": 26,
+     "end": 29
+    },
+    {
+     "id": 5,
+     "text": "such",
+     "start": 30,
+     "end": 34
+    },
+    {
+     "id": 6,
+     "text": "situations",
+     "start": 35,
+     "end": 45
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      5
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      6
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      4
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      3,
+      4
+     ],
+     "tgt": [
+      2
+     ],
+     "note": "Her zaman means “always.”"
+    },
+    {
+     "tr": [
+      5
+     ],
+     "tgt": [
+      0,
+      1,
+      3
+     ],
+     "note": "The ending expresses “they were.”"
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "plural_suffix",
+     "word_ids": [
+      1
+     ],
+     "form": "-lar"
+    },
+    {
+     "topic_id": "indefinite_pronouns_and_adjectives",
+     "word_ids": [
+      3,
+      4
+     ],
+     "form": "her"
+    },
+    {
+     "topic_id": "derivational_suffixes_from_nouns",
+     "word_ids": [
+      5
+     ],
+     "form": "-lık"
+    },
+    {
+     "topic_id": "suffixes_li_and_siz",
+     "word_ids": [
+      5
+     ],
+     "form": "-lı"
+    },
+    {
+     "topic_id": "past_copula",
+     "word_ids": [
+      5
+     ],
+     "form": "-ydılar"
+    }
+   ],
+   "comments": []
+  },
+  {
+   "id": "p0010.s06",
+   "paragraph": 10,
+   "section": 1,
+   "text": "Tatilini uzatmak isteyeni, hiç geri çevirmezlerdi.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Tatilini",
+     "start": 0,
+     "end": 8,
+     "root": "Tatil",
+     "root_span": [
+      0,
+      5
+     ],
+     "lemma": "tatil",
+     "pos": "noun",
+     "vocab_id": "tatil#2"
+    },
+    {
+     "id": 1,
+     "text": "uzatmak",
+     "start": 9,
+     "end": 16,
+     "root": "uza",
+     "root_span": [
+      9,
+      12
+     ],
+     "lemma": "uzatmak",
+     "pos": "verb",
+     "vocab_id": "uzatmak#1"
+    },
+    {
+     "id": 2,
+     "text": "isteyeni",
+     "start": 17,
+     "end": 25,
+     "root": "iste",
+     "root_span": [
+      17,
+      21
+     ],
+     "lemma": "istemek",
+     "pos": "noun",
+     "vocab_id": "istemek#1"
+    },
+    {
+     "id": 3,
+     "text": "hiç",
+     "start": 27,
+     "end": 30,
+     "root": "hiç",
+     "root_span": [
+      27,
+      30
+     ],
+     "lemma": "hiç",
+     "pos": "adverb",
+     "vocab_id": "hiç#1"
+    },
+    {
+     "id": 4,
+     "text": "geri",
+     "start": 31,
+     "end": 35,
+     "root": "geri",
+     "root_span": [
+      31,
+      35
+     ],
+     "lemma": "geri",
+     "pos": "adverb",
+     "vocab_id": "geri#2"
+    },
+    {
+     "id": 5,
+     "text": "çevirmezlerdi",
+     "start": 36,
+     "end": 49,
+     "root": "çevir",
+     "root_span": [
+      36,
+      41
+     ],
+     "lemma": "çevirmek",
+     "pos": "verb",
+     "vocab_id": "çevirmek#1"
+    }
+   ],
+   "translation": "They never turned away anyone who wanted to extend their vacation.",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "They",
+     "start": 0,
+     "end": 4
+    },
+    {
+     "id": 1,
+     "text": "never",
+     "start": 5,
+     "end": 10
+    },
+    {
+     "id": 2,
+     "text": "turned",
+     "start": 11,
+     "end": 17
+    },
+    {
+     "id": 3,
+     "text": "away",
+     "start": 18,
+     "end": 22
+    },
+    {
+     "id": 4,
+     "text": "anyone",
+     "start": 23,
+     "end": 29
+    },
+    {
+     "id": 5,
+     "text": "who",
+     "start": 30,
+     "end": 33
+    },
+    {
+     "id": 6,
+     "text": "wanted",
+     "start": 34,
+     "end": 40
+    },
+    {
+     "id": 7,
+     "text": "to",
+     "start": 41,
+     "end": 43
+    },
+    {
+     "id": 8,
+     "text": "extend",
+     "start": 44,
+     "end": 50
+    },
+    {
+     "id": 9,
+     "text": "their",
+     "start": 51,
+     "end": 56
+    },
+    {
+     "id": 10,
+     "text": "vacation",
+     "start": 57,
+     "end": 65
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      9,
+      10
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      7,
+      8
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      4,
+      5,
+      6
+     ],
+     "note": "The participle means “anyone who wanted.”"
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      1
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      4,
+      5
+     ],
+     "tgt": [
+      0,
+      2,
+      3
+     ],
+     "note": "Geri çevirmek means “to turn away”; the verb ending supplies “they.”"
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      0
+     ],
+     "form": "-i"
+    },
+    {
+     "topic_id": "accusative_case",
+     "word_ids": [
+      0
+     ],
+     "form": "-ni"
+    },
+    {
+     "topic_id": "causative_voice",
+     "word_ids": [
+      1
+     ],
+     "form": "-t"
+    },
+    {
+     "topic_id": "verbal_nouns",
+     "word_ids": [
+      1
+     ],
+     "form": "-mak"
+    },
+    {
+     "topic_id": "participles",
+     "word_ids": [
+      2
+     ],
+     "form": "-yen"
+    },
+    {
+     "topic_id": "accusative_case",
+     "word_ids": [
+      2
+     ],
+     "form": "-i"
+    },
+    {
+     "topic_id": "habitual_past_tense",
+     "word_ids": [
+      5
+     ],
+     "form": "-mezlerdi"
+    }
+   ],
+   "comments": []
+  },
+  {
+   "id": "p0010.s07",
+   "paragraph": 10,
+   "section": 1,
+   "text": "Onların, ülkece, turistlerin getireceği dolar ve marklara ihtiyaçları vardı.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Onların",
+     "start": 0,
+     "end": 7,
+     "root": "On",
+     "root_span": [
+      0,
+      2
+     ],
+     "lemma": "o",
+     "pos": "pronoun",
+     "vocab_id": "o#1"
+    },
+    {
+     "id": 1,
+     "text": "ülkece",
+     "start": 9,
+     "end": 15,
+     "root": "ülke",
+     "root_span": [
+      9,
+      13
+     ],
+     "lemma": "ülkece",
+     "pos": "adverb",
+     "vocab_id": "ülkece#1"
+    },
+    {
+     "id": 2,
+     "text": "turistlerin",
+     "start": 17,
+     "end": 28,
+     "root": "turist",
+     "root_span": [
+      17,
+      23
+     ],
+     "lemma": "turist",
+     "pos": "noun",
+     "vocab_id": "turist#1"
+    },
+    {
+     "id": 3,
+     "text": "getireceği",
+     "start": 29,
+     "end": 39,
+     "root": "getir",
+     "root_span": [
+      29,
+      34
+     ],
+     "lemma": "getirmek",
+     "pos": "verb",
+     "vocab_id": "getirmek#1"
+    },
+    {
+     "id": 4,
+     "text": "dolar",
+     "start": 40,
+     "end": 45,
+     "root": "dolar",
+     "root_span": [
+      40,
+      45
+     ],
+     "lemma": "dolar",
+     "pos": "noun",
+     "vocab_id": "dolar#1"
+    },
+    {
+     "id": 5,
+     "text": "ve",
+     "start": 46,
+     "end": 48,
+     "root": "ve",
+     "root_span": [
+      46,
+      48
+     ],
+     "lemma": "ve",
+     "pos": "conjunction",
+     "vocab_id": "ve#1"
+    },
+    {
+     "id": 6,
+     "text": "marklara",
+     "start": 49,
+     "end": 57,
+     "root": "mark",
+     "root_span": [
+      49,
+      53
+     ],
+     "lemma": "mark",
+     "pos": "noun",
+     "vocab_id": "mark#1"
+    },
+    {
+     "id": 7,
+     "text": "ihtiyaçları",
+     "start": 58,
+     "end": 69,
+     "root": "ihtiyaç",
+     "root_span": [
+      58,
+      65
+     ],
+     "lemma": "ihtiyaç",
+     "pos": "noun",
+     "vocab_id": "ihtiyaç#1"
+    },
+    {
+     "id": 8,
+     "text": "vardı",
+     "start": 70,
+     "end": 75,
+     "root": "var",
+     "root_span": [
+      70,
+      73
+     ],
+     "lemma": "var",
+     "pos": "adjective",
+     "vocab_id": "var#1"
+    }
+   ],
+   "translation": "They, as a country, needed the dollars and marks that the tourists would bring.",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "They",
+     "start": 0,
+     "end": 4
+    },
+    {
+     "id": 1,
+     "text": "as",
+     "start": 6,
+     "end": 8
+    },
+    {
+     "id": 2,
+     "text": "a",
+     "start": 9,
+     "end": 10
+    },
+    {
+     "id": 3,
+     "text": "country",
+     "start": 11,
+     "end": 18
+    },
+    {
+     "id": 4,
+     "text": "needed",
+     "start": 20,
+     "end": 26
+    },
+    {
+     "id": 5,
+     "text": "the",
+     "start": 27,
+     "end": 30
+    },
+    {
+     "id": 6,
+     "text": "dollars",
+     "start": 31,
+     "end": 38
+    },
+    {
+     "id": 7,
+     "text": "and",
+     "start": 39,
+     "end": 42
+    },
+    {
+     "id": 8,
+     "text": "marks",
+     "start": 43,
+     "end": 48
+    },
+    {
+     "id": 9,
+     "text": "that",
+     "start": 49,
+     "end": 53
+    },
+    {
+     "id": 10,
+     "text": "the",
+     "start": 54,
+     "end": 57
+    },
+    {
+     "id": 11,
+     "text": "tourists",
+     "start": 58,
+     "end": 66
+    },
+    {
+     "id": 12,
+     "text": "would",
+     "start": 67,
+     "end": 72
+    },
+    {
+     "id": 13,
+     "text": "bring",
+     "start": 73,
+     "end": 78
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      0
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      1,
+      2,
+      3
+     ],
+     "note": "The suffix -ce gives the sense “as a country.”"
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      10,
+      11
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      9,
+      12,
+      13
+     ],
+     "note": "The future participle describes the money that the tourists would bring."
+    },
+    {
+     "tr": [
+      4
+     ],
+     "tgt": [
+      5,
+      6
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      5
+     ],
+     "tgt": [
+      7
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      6
+     ],
+     "tgt": [
+      8
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      7,
+      8
+     ],
+     "tgt": [
+      4
+     ],
+     "note": "İhtiyaçları vardı literally means “they had a need.”"
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "demonstrative_pronouns",
+     "word_ids": [
+      0
+     ],
+     "form": "onların"
+    },
+    {
+     "topic_id": "plural_suffix",
+     "word_ids": [
+      0
+     ],
+     "form": "-lar"
+    },
+    {
+     "topic_id": "genitive_case",
+     "word_ids": [
+      0
+     ],
+     "form": "-ın"
+    },
+    {
+     "topic_id": "suffix_ca",
+     "word_ids": [
+      1
+     ],
+     "form": "-ce"
+    },
+    {
+     "topic_id": "plural_suffix",
+     "word_ids": [
+      2
+     ],
+     "form": "-ler"
+    },
+    {
+     "topic_id": "genitive_case",
+     "word_ids": [
+      2
+     ],
+     "form": "-in"
+    },
+    {
+     "topic_id": "participles",
+     "word_ids": [
+      2,
+      3,
+      4,
+      6
+     ],
+     "form": "-eceği"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      3
+     ],
+     "form": "-i"
+    },
+    {
+     "topic_id": "consonant_changes",
+     "word_ids": [
+      3
+     ],
+     "form": "k → ğ"
+    },
+    {
+     "topic_id": "plural_suffix",
+     "word_ids": [
+      6
+     ],
+     "form": "-lar"
+    },
+    {
+     "topic_id": "dative_case",
+     "word_ids": [
+      6
+     ],
+     "form": "-a"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      7
+     ],
+     "form": "-ları"
+    },
+    {
+     "topic_id": "var_yok_gerek_lazim",
+     "word_ids": [
+      0,
+      7,
+      8
+     ],
+     "form": "var"
+    },
+    {
+     "topic_id": "past_copula",
+     "word_ids": [
+      8
+     ],
+     "form": "-dı"
+    }
+   ],
+   "comments": []
+  }
+ ]
+}

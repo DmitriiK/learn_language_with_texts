@@ -1,0 +1,1219 @@
+{
+ "book": "Ağlama gözlerim",
+ "source_language": "tr",
+ "language": "ru",
+ "model": "gpt-6.1-terra",
+ "paragraph": 6,
+ "sentences": [
+  {
+   "id": "p0006.s01",
+   "paragraph": 6,
+   "section": 0,
+   "text": "Adriyano, şen şakrak, ele avuca sığmayan bir gençti.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Adriyano",
+     "start": 0,
+     "end": 8,
+     "root": "Adriyano",
+     "root_span": [
+      0,
+      8
+     ],
+     "lemma": "Adriyano",
+     "pos": "proper_noun",
+     "vocab_id": "adriyano#name#1"
+    },
+    {
+     "id": 1,
+     "text": "şen",
+     "start": 10,
+     "end": 13,
+     "root": "şen",
+     "root_span": [
+      10,
+      13
+     ],
+     "lemma": "şen",
+     "pos": "adjective",
+     "vocab_id": "şen#1"
+    },
+    {
+     "id": 2,
+     "text": "şakrak",
+     "start": 14,
+     "end": 20,
+     "root": "şakrak",
+     "root_span": [
+      14,
+      20
+     ],
+     "lemma": "şakrak",
+     "pos": "adjective",
+     "vocab_id": "şakrak#1"
+    },
+    {
+     "id": 3,
+     "text": "ele",
+     "start": 22,
+     "end": 25,
+     "root": "el",
+     "root_span": [
+      22,
+      24
+     ],
+     "lemma": "el",
+     "pos": "noun",
+     "vocab_id": "el#1"
+    },
+    {
+     "id": 4,
+     "text": "avuca",
+     "start": 26,
+     "end": 31,
+     "root": "avuc",
+     "root_span": [
+      26,
+      30
+     ],
+     "lemma": "avuç",
+     "pos": "noun",
+     "vocab_id": "avuç#1"
+    },
+    {
+     "id": 5,
+     "text": "sığmayan",
+     "start": 32,
+     "end": 40,
+     "root": "sığ",
+     "root_span": [
+      32,
+      35
+     ],
+     "lemma": "sığmak",
+     "pos": "verb",
+     "vocab_id": "sığmak#1"
+    },
+    {
+     "id": 6,
+     "text": "bir",
+     "start": 41,
+     "end": 44,
+     "root": "bir",
+     "root_span": [
+      41,
+      44
+     ],
+     "lemma": "bir",
+     "pos": "determiner",
+     "vocab_id": "bir#1"
+    },
+    {
+     "id": 7,
+     "text": "gençti",
+     "start": 45,
+     "end": 51,
+     "root": "genç",
+     "root_span": [
+      45,
+      49
+     ],
+     "lemma": "genç",
+     "pos": "noun",
+     "vocab_id": "genç#1"
+    }
+   ],
+   "translation": "Адрияно веселым, радостным непослушным; «в руку, в ладонь не вмещающийся» молодым человеком был",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "Адрияно",
+     "start": 0,
+     "end": 7
+    },
+    {
+     "id": 1,
+     "text": "веселым",
+     "start": 8,
+     "end": 15
+    },
+    {
+     "id": 2,
+     "text": "радостным",
+     "start": 17,
+     "end": 26
+    },
+    {
+     "id": 3,
+     "text": "непослушным",
+     "start": 27,
+     "end": 38
+    },
+    {
+     "id": 4,
+     "text": "в",
+     "start": 41,
+     "end": 42
+    },
+    {
+     "id": 5,
+     "text": "руку",
+     "start": 43,
+     "end": 47
+    },
+    {
+     "id": 6,
+     "text": "в",
+     "start": 49,
+     "end": 50
+    },
+    {
+     "id": 7,
+     "text": "ладонь",
+     "start": 51,
+     "end": 57
+    },
+    {
+     "id": 8,
+     "text": "не",
+     "start": 58,
+     "end": 60
+    },
+    {
+     "id": 9,
+     "text": "вмещающийся",
+     "start": 61,
+     "end": 72
+    },
+    {
+     "id": 10,
+     "text": "молодым",
+     "start": 74,
+     "end": 81
+    },
+    {
+     "id": 11,
+     "text": "человеком",
+     "start": 82,
+     "end": 91
+    },
+    {
+     "id": 12,
+     "text": "был",
+     "start": 92,
+     "end": 95
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      0
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      1
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      2
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      3,
+      4,
+      5
+     ],
+     "tgt": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "note": "Выражение означает «непослушный, неугомонный»."
+    },
+    {
+     "tr": [
+      6
+     ],
+     "tgt": [],
+     "note": null
+    },
+    {
+     "tr": [
+      7
+     ],
+     "tgt": [
+      10,
+      11,
+      12
+     ],
+     "note": "Суффикс -ti передаёт прошедшее время: «был»."
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "reduplication",
+     "word_ids": [
+      1,
+      2
+     ],
+     "form": "şen şakrak"
+    },
+    {
+     "topic_id": "reduplication",
+     "word_ids": [
+      3,
+      4
+     ],
+     "form": "ele avuca"
+    },
+    {
+     "topic_id": "dative_case",
+     "word_ids": [
+      3
+     ],
+     "form": "-e"
+    },
+    {
+     "topic_id": "dative_case",
+     "word_ids": [
+      4
+     ],
+     "form": "-a"
+    },
+    {
+     "topic_id": "consonant_changes",
+     "word_ids": [
+      4
+     ],
+     "form": "ç → c"
+    },
+    {
+     "topic_id": "participles",
+     "word_ids": [
+      5
+     ],
+     "form": "-mayan"
+    },
+    {
+     "topic_id": "past_copula",
+     "word_ids": [
+      7
+     ],
+     "form": "-ti"
+    }
+   ],
+   "comments": [],
+   "book_chunks": [
+    {
+     "word_ids": [
+      0,
+      1,
+      2
+     ],
+     "text": "Адрияно веселым, радостным"
+    },
+    {
+     "word_ids": [
+      3,
+      4,
+      5
+     ],
+     "text": "непослушным; «в руку, в ладонь не вмещающийся»"
+    },
+    {
+     "word_ids": [
+      6,
+      7
+     ],
+     "text": "молодым человеком был"
+    }
+   ]
+  },
+  {
+   "id": "p0006.s02",
+   "paragraph": 6,
+   "section": 0,
+   "text": "Ailesi zaten onu biraz uslanır diye, erken evlendirmişlerdi.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Ailesi",
+     "start": 0,
+     "end": 6,
+     "root": "Aile",
+     "root_span": [
+      0,
+      4
+     ],
+     "lemma": "aile",
+     "pos": "noun",
+     "vocab_id": "aile#1"
+    },
+    {
+     "id": 1,
+     "text": "zaten",
+     "start": 7,
+     "end": 12,
+     "root": "zaten",
+     "root_span": [
+      7,
+      12
+     ],
+     "lemma": "zaten",
+     "pos": "adverb",
+     "vocab_id": "zaten#1"
+    },
+    {
+     "id": 2,
+     "text": "onu",
+     "start": 13,
+     "end": 16,
+     "root": "o",
+     "root_span": [
+      13,
+      14
+     ],
+     "lemma": "o",
+     "pos": "pronoun",
+     "vocab_id": "o#1"
+    },
+    {
+     "id": 3,
+     "text": "biraz",
+     "start": 17,
+     "end": 22,
+     "root": "biraz",
+     "root_span": [
+      17,
+      22
+     ],
+     "lemma": "biraz",
+     "pos": "adverb",
+     "vocab_id": "biraz#1"
+    },
+    {
+     "id": 4,
+     "text": "uslanır",
+     "start": 23,
+     "end": 30,
+     "root": "us",
+     "root_span": [
+      23,
+      25
+     ],
+     "lemma": "uslanmak",
+     "pos": "verb",
+     "vocab_id": "uslanmak#1"
+    },
+    {
+     "id": 5,
+     "text": "diye",
+     "start": 31,
+     "end": 35,
+     "root": "di",
+     "root_span": [
+      31,
+      33
+     ],
+     "lemma": "demek",
+     "pos": "postposition",
+     "vocab_id": "demek#1"
+    },
+    {
+     "id": 6,
+     "text": "erken",
+     "start": 37,
+     "end": 42,
+     "root": "erken",
+     "root_span": [
+      37,
+      42
+     ],
+     "lemma": "erken",
+     "pos": "adverb",
+     "vocab_id": "erken#1"
+    },
+    {
+     "id": 7,
+     "text": "evlendirmişlerdi",
+     "start": 43,
+     "end": 59,
+     "root": "ev",
+     "root_span": [
+      43,
+      45
+     ],
+     "lemma": "evlendirmek",
+     "pos": "verb",
+     "vocab_id": "evlendirmek#1"
+    }
+   ],
+   "translation": "его семья, по сути, его считая, что он немного образумится рано женила",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "его",
+     "start": 0,
+     "end": 3
+    },
+    {
+     "id": 1,
+     "text": "семья",
+     "start": 4,
+     "end": 9
+    },
+    {
+     "id": 2,
+     "text": "по",
+     "start": 11,
+     "end": 13
+    },
+    {
+     "id": 3,
+     "text": "сути",
+     "start": 14,
+     "end": 18
+    },
+    {
+     "id": 4,
+     "text": "его",
+     "start": 20,
+     "end": 23
+    },
+    {
+     "id": 5,
+     "text": "считая",
+     "start": 24,
+     "end": 30
+    },
+    {
+     "id": 6,
+     "text": "что",
+     "start": 32,
+     "end": 35
+    },
+    {
+     "id": 7,
+     "text": "он",
+     "start": 36,
+     "end": 38
+    },
+    {
+     "id": 8,
+     "text": "немного",
+     "start": 39,
+     "end": 46
+    },
+    {
+     "id": 9,
+     "text": "образумится",
+     "start": 47,
+     "end": 58
+    },
+    {
+     "id": 10,
+     "text": "рано",
+     "start": 59,
+     "end": 63
+    },
+    {
+     "id": 11,
+     "text": "женила",
+     "start": 64,
+     "end": 70
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      0,
+      1
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      2,
+      3
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      4
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      8
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      4
+     ],
+     "tgt": [
+      7,
+      9
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      5
+     ],
+     "tgt": [
+      5,
+      6
+     ],
+     "note": "Diye вводит мысль или цель: «считая, что»."
+    },
+    {
+     "tr": [
+      6
+     ],
+     "tgt": [
+      10
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      7
+     ],
+     "tgt": [
+      11
+     ],
+     "note": "Форма множественного числа передана единственным числом по подлежащему «семья»."
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      0
+     ],
+     "form": "-si"
+    },
+    {
+     "topic_id": "demonstrative_pronouns",
+     "word_ids": [
+      2
+     ],
+     "form": "o"
+    },
+    {
+     "topic_id": "accusative_case",
+     "word_ids": [
+      2
+     ],
+     "form": "-nu"
+    },
+    {
+     "topic_id": "indefinite_pronouns_and_adjectives",
+     "word_ids": [
+      3
+     ],
+     "form": "biraz"
+    },
+    {
+     "topic_id": "derivational_suffixes_from_nouns",
+     "word_ids": [
+      4
+     ],
+     "form": "-lan"
+    },
+    {
+     "topic_id": "aorist_tense",
+     "word_ids": [
+      4
+     ],
+     "form": "-ır"
+    },
+    {
+     "topic_id": "derivational_suffixes_from_nouns",
+     "word_ids": [
+      7
+     ],
+     "form": "-len"
+    },
+    {
+     "topic_id": "causative_voice",
+     "word_ids": [
+      7
+     ],
+     "form": "-dir"
+    },
+    {
+     "topic_id": "past_perfect_tense",
+     "word_ids": [
+      7
+     ],
+     "form": "-mişlerdi"
+    }
+   ],
+   "comments": [],
+   "book_chunks": [
+    {
+     "word_ids": [
+      0,
+      1,
+      2
+     ],
+     "text": "его семья, по сути, его"
+    },
+    {
+     "word_ids": [
+      3,
+      4,
+      5
+     ],
+     "text": "считая, что он немного образумится"
+    },
+    {
+     "word_ids": [
+      6,
+      7
+     ],
+     "text": "рано женила"
+    }
+   ]
+  },
+  {
+   "id": "p0006.s03",
+   "paragraph": 6,
+   "section": 0,
+   "text": "Ama Adriyano, değişmemişti.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Ama",
+     "start": 0,
+     "end": 3,
+     "root": "Ama",
+     "root_span": [
+      0,
+      3
+     ],
+     "lemma": "ama",
+     "pos": "conjunction",
+     "vocab_id": "ama#1"
+    },
+    {
+     "id": 1,
+     "text": "Adriyano",
+     "start": 4,
+     "end": 12,
+     "root": "Adriyano",
+     "root_span": [
+      4,
+      12
+     ],
+     "lemma": "Adriyano",
+     "pos": "proper_noun",
+     "vocab_id": "adriyano#name#1"
+    },
+    {
+     "id": 2,
+     "text": "değişmemişti",
+     "start": 14,
+     "end": 26,
+     "root": "değiş",
+     "root_span": [
+      14,
+      19
+     ],
+     "lemma": "değişmek",
+     "pos": "verb",
+     "vocab_id": "değişmek#1"
+    }
+   ],
+   "translation": "но Адрияно не изменился",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "но",
+     "start": 0,
+     "end": 2
+    },
+    {
+     "id": 1,
+     "text": "Адрияно",
+     "start": 3,
+     "end": 10
+    },
+    {
+     "id": 2,
+     "text": "не",
+     "start": 11,
+     "end": 13
+    },
+    {
+     "id": 3,
+     "text": "изменился",
+     "start": 14,
+     "end": 23
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      0
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      1
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      2,
+      3
+     ],
+     "note": null
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "past_perfect_tense",
+     "word_ids": [
+      2
+     ],
+     "form": "-memişti"
+    }
+   ],
+   "comments": [],
+   "book_chunks": [
+    {
+     "word_ids": [
+      0,
+      1,
+      2
+     ],
+     "text": "но Адрияно не изменился"
+    }
+   ]
+  },
+  {
+   "id": "p0006.s04",
+   "paragraph": 6,
+   "section": 0,
+   "text": "İş arkadaşları olan Romen kızlarına da kur yapmaktan geri kalmıyordu.",
+   "words": [
+    {
+     "id": 0,
+     "text": "İş",
+     "start": 0,
+     "end": 2,
+     "root": "İş",
+     "root_span": [
+      0,
+      2
+     ],
+     "lemma": "iş",
+     "pos": "noun",
+     "vocab_id": "iş#1"
+    },
+    {
+     "id": 1,
+     "text": "arkadaşları",
+     "start": 3,
+     "end": 14,
+     "root": "arkadaş",
+     "root_span": [
+      3,
+      10
+     ],
+     "lemma": "arkadaş",
+     "pos": "noun",
+     "vocab_id": "arkadaş#1"
+    },
+    {
+     "id": 2,
+     "text": "olan",
+     "start": 15,
+     "end": 19,
+     "root": "ol",
+     "root_span": [
+      15,
+      17
+     ],
+     "lemma": "olmak",
+     "pos": "verb",
+     "vocab_id": "olmak#1"
+    },
+    {
+     "id": 3,
+     "text": "Romen",
+     "start": 20,
+     "end": 25,
+     "root": "Romen",
+     "root_span": [
+      20,
+      25
+     ],
+     "lemma": "Romen",
+     "pos": "adjective",
+     "vocab_id": "romen#1"
+    },
+    {
+     "id": 4,
+     "text": "kızlarına",
+     "start": 26,
+     "end": 35,
+     "root": "kız",
+     "root_span": [
+      26,
+      29
+     ],
+     "lemma": "kız",
+     "pos": "noun",
+     "vocab_id": "kız#1"
+    },
+    {
+     "id": 5,
+     "text": "da",
+     "start": 36,
+     "end": 38,
+     "root": "da",
+     "root_span": [
+      36,
+      38
+     ],
+     "lemma": "da",
+     "pos": "particle",
+     "vocab_id": "da#1"
+    },
+    {
+     "id": 6,
+     "text": "kur",
+     "start": 39,
+     "end": 42,
+     "root": "kur",
+     "root_span": [
+      39,
+      42
+     ],
+     "lemma": "kur",
+     "pos": "noun",
+     "vocab_id": "kur#1"
+    },
+    {
+     "id": 7,
+     "text": "yapmaktan",
+     "start": 43,
+     "end": 52,
+     "root": "yap",
+     "root_span": [
+      43,
+      46
+     ],
+     "lemma": "yapmak",
+     "pos": "verb",
+     "vocab_id": "yapmak#1"
+    },
+    {
+     "id": 8,
+     "text": "geri",
+     "start": 53,
+     "end": 57,
+     "root": "geri",
+     "root_span": [
+      53,
+      57
+     ],
+     "lemma": "geri",
+     "pos": "adverb",
+     "vocab_id": "geri#1"
+    },
+    {
+     "id": 9,
+     "text": "kalmıyordu",
+     "start": 58,
+     "end": 68,
+     "root": "kal",
+     "root_span": [
+      58,
+      61
+     ],
+     "lemma": "kalmak",
+     "pos": "verb",
+     "vocab_id": "kalmak#1"
+    }
+   ],
+   "translation": "и со своими сотрудницами, румынскими девушками флиртовать не переставал",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "и",
+     "start": 0,
+     "end": 1
+    },
+    {
+     "id": 1,
+     "text": "со",
+     "start": 2,
+     "end": 4
+    },
+    {
+     "id": 2,
+     "text": "своими",
+     "start": 5,
+     "end": 11
+    },
+    {
+     "id": 3,
+     "text": "сотрудницами",
+     "start": 12,
+     "end": 24
+    },
+    {
+     "id": 4,
+     "text": "румынскими",
+     "start": 26,
+     "end": 36
+    },
+    {
+     "id": 5,
+     "text": "девушками",
+     "start": 37,
+     "end": 46
+    },
+    {
+     "id": 6,
+     "text": "флиртовать",
+     "start": 47,
+     "end": 57
+    },
+    {
+     "id": 7,
+     "text": "не",
+     "start": 58,
+     "end": 60
+    },
+    {
+     "id": 8,
+     "text": "переставал",
+     "start": 61,
+     "end": 71
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0,
+      1,
+      2
+     ],
+     "tgt": [
+      2,
+      3
+     ],
+     "note": "İş arkadaşları olan: «которые были коллегами»."
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      4
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      4
+     ],
+     "tgt": [
+      1,
+      5
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      5
+     ],
+     "tgt": [
+      0
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      6,
+      7
+     ],
+     "tgt": [
+      6
+     ],
+     "note": "Kur yapmak — «ухаживать, флиртовать»."
+    },
+    {
+     "tr": [
+      8,
+      9
+     ],
+     "tgt": [
+      7,
+      8
+     ],
+     "note": "Geri kalmamak от действия означает «не переставать»."
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "noun_compounds_izafet",
+     "word_ids": [
+      0,
+      1
+     ],
+     "form": "iş arkadaşları"
+    },
+    {
+     "topic_id": "plural_suffix",
+     "word_ids": [
+      1
+     ],
+     "form": "-lar"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      1
+     ],
+     "form": "-ı"
+    },
+    {
+     "topic_id": "participles",
+     "word_ids": [
+      2
+     ],
+     "form": "-an"
+    },
+    {
+     "topic_id": "plural_suffix",
+     "word_ids": [
+      4
+     ],
+     "form": "-lar"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      4
+     ],
+     "form": "-ı"
+    },
+    {
+     "topic_id": "dative_case",
+     "word_ids": [
+      4
+     ],
+     "form": "-na"
+    },
+    {
+     "topic_id": "verbal_nouns",
+     "word_ids": [
+      7
+     ],
+     "form": "-mak"
+    },
+    {
+     "topic_id": "ablative_case",
+     "word_ids": [
+      7
+     ],
+     "form": "-tan"
+    },
+    {
+     "topic_id": "past_continuous_tense",
+     "word_ids": [
+      9
+     ],
+     "form": "-mıyordu"
+    }
+   ],
+   "comments": [
+    {
+     "word_ids": [
+      6,
+      7,
+      8,
+      9
+     ],
+     "text": "kur — флирт, bir şeyden geri kalmamak — не преминуть /сделать/ что-то: «не остаться позади чего-л.»",
+     "source": "book"
+    }
+   ],
+   "book_chunks": [
+    {
+     "word_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "text": "и со своими сотрудницами, румынскими девушками"
+    },
+    {
+     "word_ids": [
+      6,
+      7,
+      8,
+      9
+     ],
+     "text": "флиртовать не переставал"
+    }
+   ]
+  }
+ ]
+}

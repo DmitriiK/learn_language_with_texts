@@ -1,0 +1,1510 @@
+{
+ "book": "Ağlama gözlerim",
+ "source_language": "tr",
+ "language": "ru",
+ "model": "gpt-6.1-terra",
+ "paragraph": 1,
+ "sentences": [
+  {
+   "id": "p0001.s01",
+   "paragraph": 1,
+   "section": 0,
+   "text": "Adriyano, sarışın, uzun boylu, gözleri yeşil ile mavi arası, çok yakışıklı bir gençti.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Adriyano",
+     "start": 0,
+     "end": 8,
+     "root": "Adriyano",
+     "root_span": [
+      0,
+      8
+     ],
+     "lemma": "Adriyano",
+     "pos": "proper_noun",
+     "vocab_id": "adriyano#name#1"
+    },
+    {
+     "id": 1,
+     "text": "sarışın",
+     "start": 10,
+     "end": 17,
+     "root": "sarı",
+     "root_span": [
+      10,
+      14
+     ],
+     "lemma": "sarışın",
+     "pos": "adjective",
+     "vocab_id": "sarışın#1"
+    },
+    {
+     "id": 2,
+     "text": "uzun",
+     "start": 19,
+     "end": 23,
+     "root": "uzun",
+     "root_span": [
+      19,
+      23
+     ],
+     "lemma": "uzun",
+     "pos": "adjective",
+     "vocab_id": "uzun#1"
+    },
+    {
+     "id": 3,
+     "text": "boylu",
+     "start": 24,
+     "end": 29,
+     "root": "boy",
+     "root_span": [
+      24,
+      27
+     ],
+     "lemma": "boylu",
+     "pos": "adjective",
+     "vocab_id": "boylu#1"
+    },
+    {
+     "id": 4,
+     "text": "gözleri",
+     "start": 31,
+     "end": 38,
+     "root": "göz",
+     "root_span": [
+      31,
+      34
+     ],
+     "lemma": "göz",
+     "pos": "noun",
+     "vocab_id": "göz#1"
+    },
+    {
+     "id": 5,
+     "text": "yeşil",
+     "start": 39,
+     "end": 44,
+     "root": "yeşil",
+     "root_span": [
+      39,
+      44
+     ],
+     "lemma": "yeşil",
+     "pos": "noun",
+     "vocab_id": "yeşil#1"
+    },
+    {
+     "id": 6,
+     "text": "ile",
+     "start": 45,
+     "end": 48,
+     "root": "ile",
+     "root_span": [
+      45,
+      48
+     ],
+     "lemma": "ile",
+     "pos": "conjunction",
+     "vocab_id": "ile#1"
+    },
+    {
+     "id": 7,
+     "text": "mavi",
+     "start": 49,
+     "end": 53,
+     "root": "mavi",
+     "root_span": [
+      49,
+      53
+     ],
+     "lemma": "mavi",
+     "pos": "noun",
+     "vocab_id": "mavi#1"
+    },
+    {
+     "id": 8,
+     "text": "arası",
+     "start": 54,
+     "end": 59,
+     "root": "ara",
+     "root_span": [
+      54,
+      57
+     ],
+     "lemma": "ara",
+     "pos": "noun",
+     "vocab_id": "ara#1"
+    },
+    {
+     "id": 9,
+     "text": "çok",
+     "start": 61,
+     "end": 64,
+     "root": "çok",
+     "root_span": [
+      61,
+      64
+     ],
+     "lemma": "çok",
+     "pos": "adverb",
+     "vocab_id": "çok#1"
+    },
+    {
+     "id": 10,
+     "text": "yakışıklı",
+     "start": 65,
+     "end": 74,
+     "root": "yakış",
+     "root_span": [
+      65,
+      70
+     ],
+     "lemma": "yakışıklı",
+     "pos": "adjective",
+     "vocab_id": "yakışıklı#1"
+    },
+    {
+     "id": 11,
+     "text": "bir",
+     "start": 75,
+     "end": 78,
+     "root": "bir",
+     "root_span": [
+      75,
+      78
+     ],
+     "lemma": "bir",
+     "pos": "determiner",
+     "vocab_id": "bir#1"
+    },
+    {
+     "id": 12,
+     "text": "gençti",
+     "start": 79,
+     "end": 85,
+     "root": "genç",
+     "root_span": [
+      79,
+      83
+     ],
+     "lemma": "genç",
+     "pos": "noun",
+     "vocab_id": "genç#1"
+    }
+   ],
+   "translation": "Адрияно, светловолосый, высокий с зелено-голубыми глазами: «его глаза между зеленым и голубым» был очень красивым молодым человеком",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "Адрияно",
+     "start": 0,
+     "end": 7
+    },
+    {
+     "id": 1,
+     "text": "светловолосый",
+     "start": 9,
+     "end": 22
+    },
+    {
+     "id": 2,
+     "text": "высокий",
+     "start": 24,
+     "end": 31
+    },
+    {
+     "id": 3,
+     "text": "с",
+     "start": 32,
+     "end": 33
+    },
+    {
+     "id": 4,
+     "text": "зелено",
+     "start": 34,
+     "end": 40
+    },
+    {
+     "id": 5,
+     "text": "голубыми",
+     "start": 41,
+     "end": 49
+    },
+    {
+     "id": 6,
+     "text": "глазами",
+     "start": 50,
+     "end": 57
+    },
+    {
+     "id": 7,
+     "text": "его",
+     "start": 60,
+     "end": 63
+    },
+    {
+     "id": 8,
+     "text": "глаза",
+     "start": 64,
+     "end": 69
+    },
+    {
+     "id": 9,
+     "text": "между",
+     "start": 70,
+     "end": 75
+    },
+    {
+     "id": 10,
+     "text": "зеленым",
+     "start": 76,
+     "end": 83
+    },
+    {
+     "id": 11,
+     "text": "и",
+     "start": 84,
+     "end": 85
+    },
+    {
+     "id": 12,
+     "text": "голубым",
+     "start": 86,
+     "end": 93
+    },
+    {
+     "id": 13,
+     "text": "был",
+     "start": 95,
+     "end": 98
+    },
+    {
+     "id": 14,
+     "text": "очень",
+     "start": 99,
+     "end": 104
+    },
+    {
+     "id": 15,
+     "text": "красивым",
+     "start": 105,
+     "end": 113
+    },
+    {
+     "id": 16,
+     "text": "молодым",
+     "start": 114,
+     "end": 121
+    },
+    {
+     "id": 17,
+     "text": "человеком",
+     "start": 122,
+     "end": 131
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      0
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      1
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      2,
+      3
+     ],
+     "tgt": [
+      2
+     ],
+     "note": "Буквально: «длинного роста»."
+    },
+    {
+     "tr": [
+      4
+     ],
+     "tgt": [
+      3,
+      6,
+      7,
+      8
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      5
+     ],
+     "tgt": [
+      4,
+      10
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      6
+     ],
+     "tgt": [
+      11
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      7
+     ],
+     "tgt": [
+      5,
+      12
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      8
+     ],
+     "tgt": [
+      9
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      9
+     ],
+     "tgt": [
+      14
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      10
+     ],
+     "tgt": [
+      15
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      11
+     ],
+     "tgt": [],
+     "note": null
+    },
+    {
+     "tr": [
+      12
+     ],
+     "tgt": [
+      13,
+      16,
+      17
+     ],
+     "note": "Суффикс -ti передаёт прошедшее время сказуемого."
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "suffixes_li_and_siz",
+     "word_ids": [
+      3
+     ],
+     "form": "-lu"
+    },
+    {
+     "topic_id": "plural_suffix",
+     "word_ids": [
+      4
+     ],
+     "form": "-ler"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      4
+     ],
+     "form": "-i"
+    },
+    {
+     "topic_id": "postposition_ile",
+     "word_ids": [
+      5,
+      6,
+      7
+     ],
+     "form": "ile"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      8
+     ],
+     "form": "-sı"
+    },
+    {
+     "topic_id": "past_copula",
+     "word_ids": [
+      12
+     ],
+     "form": "-ti"
+    },
+    {
+     "topic_id": "numerals",
+     "word_ids": [
+      11,
+      12
+     ],
+     "form": "bir"
+    }
+   ],
+   "comments": [
+    {
+     "word_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "text": "boy — рост, boylu — имеющий рост",
+     "source": "book"
+    }
+   ],
+   "book_chunks": [
+    {
+     "word_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "text": "Адрияно, светловолосый, высокий"
+    },
+    {
+     "word_ids": [
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "text": "с зелено-голубыми глазами: «его глаза между зеленым и голубым»"
+    },
+    {
+     "word_ids": [
+      9,
+      10,
+      11,
+      12
+     ],
+     "text": "был очень красивым молодым человеком"
+    }
+   ]
+  },
+  {
+   "id": "p0001.s02",
+   "paragraph": 1,
+   "section": 0,
+   "text": "Üniversite mezunuydu.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Üniversite",
+     "start": 0,
+     "end": 10,
+     "root": "Üniversite",
+     "root_span": [
+      0,
+      10
+     ],
+     "lemma": "üniversite",
+     "pos": "noun",
+     "vocab_id": "üniversite#1"
+    },
+    {
+     "id": 1,
+     "text": "mezunuydu",
+     "start": 11,
+     "end": 20,
+     "root": "mezun",
+     "root_span": [
+      11,
+      16
+     ],
+     "lemma": "mezun",
+     "pos": "noun",
+     "vocab_id": "mezun#1"
+    }
+   ],
+   "translation": "он был выпускником университета",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "он",
+     "start": 0,
+     "end": 2
+    },
+    {
+     "id": 1,
+     "text": "был",
+     "start": 3,
+     "end": 6
+    },
+    {
+     "id": 2,
+     "text": "выпускником",
+     "start": 7,
+     "end": 18
+    },
+    {
+     "id": 3,
+     "text": "университета",
+     "start": 19,
+     "end": 31
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      3
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      0,
+      1,
+      2
+     ],
+     "note": "Суффикс -ydu передаёт прошедшее время сказуемого."
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "noun_compounds_izafet",
+     "word_ids": [
+      0,
+      1
+     ],
+     "form": "-u"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      1
+     ],
+     "form": "-u"
+    },
+    {
+     "topic_id": "past_copula",
+     "word_ids": [
+      1
+     ],
+     "form": "-ydu"
+    }
+   ],
+   "comments": [],
+   "book_chunks": [
+    {
+     "word_ids": [
+      0,
+      1
+     ],
+     "text": "он был выпускником университета"
+    }
+   ]
+  },
+  {
+   "id": "p0001.s03",
+   "paragraph": 1,
+   "section": 0,
+   "text": "Devlet, turizm mevsiminde, ona, iyi İngilizce bildiği için turistik otellerde görev veriyordu.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Devlet",
+     "start": 0,
+     "end": 6,
+     "root": "Devlet",
+     "root_span": [
+      0,
+      6
+     ],
+     "lemma": "devlet",
+     "pos": "noun",
+     "vocab_id": "devlet#1"
+    },
+    {
+     "id": 1,
+     "text": "turizm",
+     "start": 8,
+     "end": 14,
+     "root": "turizm",
+     "root_span": [
+      8,
+      14
+     ],
+     "lemma": "turizm",
+     "pos": "noun",
+     "vocab_id": "turizm#1"
+    },
+    {
+     "id": 2,
+     "text": "mevsiminde",
+     "start": 15,
+     "end": 25,
+     "root": "mevsim",
+     "root_span": [
+      15,
+      21
+     ],
+     "lemma": "mevsim",
+     "pos": "noun",
+     "vocab_id": "mevsim#1"
+    },
+    {
+     "id": 3,
+     "text": "ona",
+     "start": 27,
+     "end": 30,
+     "root": "o",
+     "root_span": [
+      27,
+      28
+     ],
+     "lemma": "o",
+     "pos": "pronoun",
+     "vocab_id": "o#1"
+    },
+    {
+     "id": 4,
+     "text": "iyi",
+     "start": 32,
+     "end": 35,
+     "root": "iyi",
+     "root_span": [
+      32,
+      35
+     ],
+     "lemma": "iyi",
+     "pos": "adverb",
+     "vocab_id": "iyi#1"
+    },
+    {
+     "id": 5,
+     "text": "İngilizce",
+     "start": 36,
+     "end": 45,
+     "root": "İngiliz",
+     "root_span": [
+      36,
+      43
+     ],
+     "lemma": "İngilizce",
+     "pos": "noun",
+     "vocab_id": "ingilizce#1"
+    },
+    {
+     "id": 6,
+     "text": "bildiği",
+     "start": 46,
+     "end": 53,
+     "root": "bil",
+     "root_span": [
+      46,
+      49
+     ],
+     "lemma": "bilmek",
+     "pos": "verb",
+     "vocab_id": "bilmek#1"
+    },
+    {
+     "id": 7,
+     "text": "için",
+     "start": 54,
+     "end": 58,
+     "root": "için",
+     "root_span": [
+      54,
+      58
+     ],
+     "lemma": "için",
+     "pos": "postposition",
+     "vocab_id": "için#1"
+    },
+    {
+     "id": 8,
+     "text": "turistik",
+     "start": 59,
+     "end": 67,
+     "root": "turist",
+     "root_span": [
+      59,
+      65
+     ],
+     "lemma": "turistik",
+     "pos": "adjective",
+     "vocab_id": "turistik#1"
+    },
+    {
+     "id": 9,
+     "text": "otellerde",
+     "start": 68,
+     "end": 77,
+     "root": "otel",
+     "root_span": [
+      68,
+      72
+     ],
+     "lemma": "otel",
+     "pos": "noun",
+     "vocab_id": "otel#1"
+    },
+    {
+     "id": 10,
+     "text": "görev",
+     "start": 78,
+     "end": 83,
+     "root": "görev",
+     "root_span": [
+      78,
+      83
+     ],
+     "lemma": "görev",
+     "pos": "noun",
+     "vocab_id": "görev#1"
+    },
+    {
+     "id": 11,
+     "text": "veriyordu",
+     "start": 84,
+     "end": 93,
+     "root": "ver",
+     "root_span": [
+      84,
+      87
+     ],
+     "lemma": "vermek",
+     "pos": "verb",
+     "vocab_id": "vermek#1"
+    }
+   ],
+   "translation": "государство в туристические сезоны ему поскольку он хорошо знал английский давало работу: «должность, обязанность» в туристических отелях",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "государство",
+     "start": 0,
+     "end": 11
+    },
+    {
+     "id": 1,
+     "text": "в",
+     "start": 12,
+     "end": 13
+    },
+    {
+     "id": 2,
+     "text": "туристические",
+     "start": 14,
+     "end": 27
+    },
+    {
+     "id": 3,
+     "text": "сезоны",
+     "start": 28,
+     "end": 34
+    },
+    {
+     "id": 4,
+     "text": "ему",
+     "start": 35,
+     "end": 38
+    },
+    {
+     "id": 5,
+     "text": "поскольку",
+     "start": 39,
+     "end": 48
+    },
+    {
+     "id": 6,
+     "text": "он",
+     "start": 49,
+     "end": 51
+    },
+    {
+     "id": 7,
+     "text": "хорошо",
+     "start": 52,
+     "end": 58
+    },
+    {
+     "id": 8,
+     "text": "знал",
+     "start": 59,
+     "end": 63
+    },
+    {
+     "id": 9,
+     "text": "английский",
+     "start": 64,
+     "end": 74
+    },
+    {
+     "id": 10,
+     "text": "давало",
+     "start": 75,
+     "end": 81
+    },
+    {
+     "id": 11,
+     "text": "работу",
+     "start": 82,
+     "end": 88
+    },
+    {
+     "id": 12,
+     "text": "должность",
+     "start": 91,
+     "end": 100
+    },
+    {
+     "id": 13,
+     "text": "обязанность",
+     "start": 102,
+     "end": 113
+    },
+    {
+     "id": 14,
+     "text": "в",
+     "start": 115,
+     "end": 116
+    },
+    {
+     "id": 15,
+     "text": "туристических",
+     "start": 117,
+     "end": 130
+    },
+    {
+     "id": 16,
+     "text": "отелях",
+     "start": 131,
+     "end": 137
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      0
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      2
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      1,
+      3
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      4
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      4
+     ],
+     "tgt": [
+      7
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      5
+     ],
+     "tgt": [
+      9
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      6
+     ],
+     "tgt": [
+      6,
+      8
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      7
+     ],
+     "tgt": [
+      5
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      8
+     ],
+     "tgt": [
+      15
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      9
+     ],
+     "tgt": [
+      14,
+      16
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      10
+     ],
+     "tgt": [
+      11,
+      12,
+      13
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      11
+     ],
+     "tgt": [
+      10
+     ],
+     "note": null
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "noun_compounds_izafet",
+     "word_ids": [
+      1,
+      2
+     ],
+     "form": "-i"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      2
+     ],
+     "form": "-i"
+    },
+    {
+     "topic_id": "locative_case",
+     "word_ids": [
+      2
+     ],
+     "form": "-nde"
+    },
+    {
+     "topic_id": "demonstrative_pronouns",
+     "word_ids": [
+      3
+     ],
+     "form": "o"
+    },
+    {
+     "topic_id": "dative_case",
+     "word_ids": [
+      3
+     ],
+     "form": "-na"
+    },
+    {
+     "topic_id": "suffix_ca",
+     "word_ids": [
+      5
+     ],
+     "form": "-ce"
+    },
+    {
+     "topic_id": "converbs_of_reason_and_concession",
+     "word_ids": [
+      6,
+      7
+     ],
+     "form": "-diği için"
+    },
+    {
+     "topic_id": "plural_suffix",
+     "word_ids": [
+      9
+     ],
+     "form": "-ler"
+    },
+    {
+     "topic_id": "locative_case",
+     "word_ids": [
+      9
+     ],
+     "form": "-de"
+    },
+    {
+     "topic_id": "past_continuous_tense",
+     "word_ids": [
+      11
+     ],
+     "form": "-iyordu"
+    }
+   ],
+   "comments": [],
+   "book_chunks": [
+    {
+     "word_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "text": "государство в туристические сезоны ему"
+    },
+    {
+     "word_ids": [
+      4,
+      5,
+      6,
+      7
+     ],
+     "text": "поскольку он хорошо знал английский"
+    },
+    {
+     "word_ids": [
+      8,
+      9,
+      10,
+      11
+     ],
+     "text": "давало работу: «должность, обязанность» в туристических отелях"
+    }
+   ]
+  },
+  {
+   "id": "p0001.s04",
+   "paragraph": 1,
+   "section": 0,
+   "text": "Bu yıl, yine, Mamai'deki bir büyük otelde görevliydi.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Bu",
+     "start": 0,
+     "end": 2,
+     "root": "Bu",
+     "root_span": [
+      0,
+      2
+     ],
+     "lemma": "bu",
+     "pos": "determiner",
+     "vocab_id": "bu#1"
+    },
+    {
+     "id": 1,
+     "text": "yıl",
+     "start": 3,
+     "end": 6,
+     "root": "yıl",
+     "root_span": [
+      3,
+      6
+     ],
+     "lemma": "yıl",
+     "pos": "noun",
+     "vocab_id": "yıl#1"
+    },
+    {
+     "id": 2,
+     "text": "yine",
+     "start": 8,
+     "end": 12,
+     "root": "yine",
+     "root_span": [
+      8,
+      12
+     ],
+     "lemma": "yine",
+     "pos": "adverb",
+     "vocab_id": "yine#1"
+    },
+    {
+     "id": 3,
+     "text": "Mamai'deki",
+     "start": 14,
+     "end": 24,
+     "root": "Mamai",
+     "root_span": [
+      14,
+      19
+     ],
+     "lemma": "Mamai",
+     "pos": "proper_noun",
+     "vocab_id": "mamai#name#1"
+    },
+    {
+     "id": 4,
+     "text": "bir",
+     "start": 25,
+     "end": 28,
+     "root": "bir",
+     "root_span": [
+      25,
+      28
+     ],
+     "lemma": "bir",
+     "pos": "determiner",
+     "vocab_id": "bir#1"
+    },
+    {
+     "id": 5,
+     "text": "büyük",
+     "start": 29,
+     "end": 34,
+     "root": "büyük",
+     "root_span": [
+      29,
+      34
+     ],
+     "lemma": "büyük",
+     "pos": "adjective",
+     "vocab_id": "büyük#1"
+    },
+    {
+     "id": 6,
+     "text": "otelde",
+     "start": 35,
+     "end": 41,
+     "root": "otel",
+     "root_span": [
+      35,
+      39
+     ],
+     "lemma": "otel",
+     "pos": "noun",
+     "vocab_id": "otel#1"
+    },
+    {
+     "id": 7,
+     "text": "görevliydi",
+     "start": 42,
+     "end": 52,
+     "root": "görev",
+     "root_span": [
+      42,
+      47
+     ],
+     "lemma": "görevli",
+     "pos": "noun",
+     "vocab_id": "görevli#1"
+    }
+   ],
+   "translation": "в этом году также он работал в большом отеле в Мамае /курортный город в Румынии/",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "в",
+     "start": 0,
+     "end": 1
+    },
+    {
+     "id": 1,
+     "text": "этом",
+     "start": 2,
+     "end": 6
+    },
+    {
+     "id": 2,
+     "text": "году",
+     "start": 7,
+     "end": 11
+    },
+    {
+     "id": 3,
+     "text": "также",
+     "start": 12,
+     "end": 17
+    },
+    {
+     "id": 4,
+     "text": "он",
+     "start": 18,
+     "end": 20
+    },
+    {
+     "id": 5,
+     "text": "работал",
+     "start": 21,
+     "end": 28
+    },
+    {
+     "id": 6,
+     "text": "в",
+     "start": 29,
+     "end": 30
+    },
+    {
+     "id": 7,
+     "text": "большом",
+     "start": 31,
+     "end": 38
+    },
+    {
+     "id": 8,
+     "text": "отеле",
+     "start": 39,
+     "end": 44
+    },
+    {
+     "id": 9,
+     "text": "в",
+     "start": 45,
+     "end": 46
+    },
+    {
+     "id": 10,
+     "text": "Мамае",
+     "start": 47,
+     "end": 52
+    },
+    {
+     "id": 11,
+     "text": "курортный",
+     "start": 54,
+     "end": 63
+    },
+    {
+     "id": 12,
+     "text": "город",
+     "start": 64,
+     "end": 69
+    },
+    {
+     "id": 13,
+     "text": "в",
+     "start": 70,
+     "end": 71
+    },
+    {
+     "id": 14,
+     "text": "Румынии",
+     "start": 72,
+     "end": 79
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      1
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      0,
+      2
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      3
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      9,
+      10
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      4
+     ],
+     "tgt": [],
+     "note": null
+    },
+    {
+     "tr": [
+      5
+     ],
+     "tgt": [
+      7
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      6
+     ],
+     "tgt": [
+      6,
+      8
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      7
+     ],
+     "tgt": [
+      4,
+      5
+     ],
+     "note": "Буквально: «был служащим»."
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "demonstrative_pronouns",
+     "word_ids": [
+      0,
+      1
+     ],
+     "form": "bu"
+    },
+    {
+     "topic_id": "locative_case",
+     "word_ids": [
+      3
+     ],
+     "form": "-de"
+    },
+    {
+     "topic_id": "numerals",
+     "word_ids": [
+      4,
+      5,
+      6
+     ],
+     "form": "bir"
+    },
+    {
+     "topic_id": "locative_case",
+     "word_ids": [
+      6
+     ],
+     "form": "-de"
+    },
+    {
+     "topic_id": "suffixes_li_and_siz",
+     "word_ids": [
+      7
+     ],
+     "form": "-li"
+    },
+    {
+     "topic_id": "past_copula",
+     "word_ids": [
+      7
+     ],
+     "form": "-ydi"
+    }
+   ],
+   "comments": [
+    {
+     "word_ids": [
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "text": "görevli — работник, сотрудник",
+     "source": "book"
+    }
+   ],
+   "book_chunks": [
+    {
+     "word_ids": [
+      0,
+      1,
+      2
+     ],
+     "text": "в этом году также"
+    },
+    {
+     "word_ids": [
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "text": "он работал в большом отеле в Мамае /курортный город в Румынии/"
+    }
+   ]
+  }
+ ]
+}

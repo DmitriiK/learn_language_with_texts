@@ -1,0 +1,1427 @@
+{
+ "book": "Ağlama gözlerim",
+ "source_language": "tr",
+ "language": "en",
+ "model": "gpt-6.1-terra",
+ "paragraph": 1,
+ "sentences": [
+  {
+   "id": "p0001.s01",
+   "paragraph": 1,
+   "section": 0,
+   "text": "Adriyano, sarışın, uzun boylu, gözleri yeşil ile mavi arası, çok yakışıklı bir gençti.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Adriyano",
+     "start": 0,
+     "end": 8,
+     "root": "Adriyano",
+     "root_span": [
+      0,
+      8
+     ],
+     "lemma": "Adriyano",
+     "pos": "proper_noun",
+     "vocab_id": "adriyano#name#1"
+    },
+    {
+     "id": 1,
+     "text": "sarışın",
+     "start": 10,
+     "end": 17,
+     "root": "sarı",
+     "root_span": [
+      10,
+      14
+     ],
+     "lemma": "sarışın",
+     "pos": "adjective",
+     "vocab_id": "sarışın#1"
+    },
+    {
+     "id": 2,
+     "text": "uzun",
+     "start": 19,
+     "end": 23,
+     "root": "uzun",
+     "root_span": [
+      19,
+      23
+     ],
+     "lemma": "uzun",
+     "pos": "adjective",
+     "vocab_id": "uzun#1"
+    },
+    {
+     "id": 3,
+     "text": "boylu",
+     "start": 24,
+     "end": 29,
+     "root": "boy",
+     "root_span": [
+      24,
+      27
+     ],
+     "lemma": "boylu",
+     "pos": "adjective",
+     "vocab_id": "boylu#1"
+    },
+    {
+     "id": 4,
+     "text": "gözleri",
+     "start": 31,
+     "end": 38,
+     "root": "göz",
+     "root_span": [
+      31,
+      34
+     ],
+     "lemma": "göz",
+     "pos": "noun",
+     "vocab_id": "göz#1"
+    },
+    {
+     "id": 5,
+     "text": "yeşil",
+     "start": 39,
+     "end": 44,
+     "root": "yeşil",
+     "root_span": [
+      39,
+      44
+     ],
+     "lemma": "yeşil",
+     "pos": "noun",
+     "vocab_id": "yeşil#1"
+    },
+    {
+     "id": 6,
+     "text": "ile",
+     "start": 45,
+     "end": 48,
+     "root": "ile",
+     "root_span": [
+      45,
+      48
+     ],
+     "lemma": "ile",
+     "pos": "conjunction",
+     "vocab_id": "ile#1"
+    },
+    {
+     "id": 7,
+     "text": "mavi",
+     "start": 49,
+     "end": 53,
+     "root": "mavi",
+     "root_span": [
+      49,
+      53
+     ],
+     "lemma": "mavi",
+     "pos": "noun",
+     "vocab_id": "mavi#1"
+    },
+    {
+     "id": 8,
+     "text": "arası",
+     "start": 54,
+     "end": 59,
+     "root": "ara",
+     "root_span": [
+      54,
+      57
+     ],
+     "lemma": "ara",
+     "pos": "noun",
+     "vocab_id": "ara#1"
+    },
+    {
+     "id": 9,
+     "text": "çok",
+     "start": 61,
+     "end": 64,
+     "root": "çok",
+     "root_span": [
+      61,
+      64
+     ],
+     "lemma": "çok",
+     "pos": "adverb",
+     "vocab_id": "çok#1"
+    },
+    {
+     "id": 10,
+     "text": "yakışıklı",
+     "start": 65,
+     "end": 74,
+     "root": "yakış",
+     "root_span": [
+      65,
+      70
+     ],
+     "lemma": "yakışıklı",
+     "pos": "adjective",
+     "vocab_id": "yakışıklı#1"
+    },
+    {
+     "id": 11,
+     "text": "bir",
+     "start": 75,
+     "end": 78,
+     "root": "bir",
+     "root_span": [
+      75,
+      78
+     ],
+     "lemma": "bir",
+     "pos": "determiner",
+     "vocab_id": "bir#1"
+    },
+    {
+     "id": 12,
+     "text": "gençti",
+     "start": 79,
+     "end": 85,
+     "root": "genç",
+     "root_span": [
+      79,
+      83
+     ],
+     "lemma": "genç",
+     "pos": "noun",
+     "vocab_id": "genç#1"
+    }
+   ],
+   "translation": "Adriyano was a blond, tall, very handsome young man whose eyes were between green and blue.",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "Adriyano",
+     "start": 0,
+     "end": 8
+    },
+    {
+     "id": 1,
+     "text": "was",
+     "start": 9,
+     "end": 12
+    },
+    {
+     "id": 2,
+     "text": "a",
+     "start": 13,
+     "end": 14
+    },
+    {
+     "id": 3,
+     "text": "blond",
+     "start": 15,
+     "end": 20
+    },
+    {
+     "id": 4,
+     "text": "tall",
+     "start": 22,
+     "end": 26
+    },
+    {
+     "id": 5,
+     "text": "very",
+     "start": 28,
+     "end": 32
+    },
+    {
+     "id": 6,
+     "text": "handsome",
+     "start": 33,
+     "end": 41
+    },
+    {
+     "id": 7,
+     "text": "young",
+     "start": 42,
+     "end": 47
+    },
+    {
+     "id": 8,
+     "text": "man",
+     "start": 48,
+     "end": 51
+    },
+    {
+     "id": 9,
+     "text": "whose",
+     "start": 52,
+     "end": 57
+    },
+    {
+     "id": 10,
+     "text": "eyes",
+     "start": 58,
+     "end": 62
+    },
+    {
+     "id": 11,
+     "text": "were",
+     "start": 63,
+     "end": 67
+    },
+    {
+     "id": 12,
+     "text": "between",
+     "start": 68,
+     "end": 75
+    },
+    {
+     "id": 13,
+     "text": "green",
+     "start": 76,
+     "end": 81
+    },
+    {
+     "id": 14,
+     "text": "and",
+     "start": 82,
+     "end": 85
+    },
+    {
+     "id": 15,
+     "text": "blue",
+     "start": 86,
+     "end": 90
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      0
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      3
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      2,
+      3
+     ],
+     "tgt": [
+      4
+     ],
+     "note": "Literally, 'of tall stature.'"
+    },
+    {
+     "tr": [
+      4
+     ],
+     "tgt": [
+      9,
+      10,
+      11
+     ],
+     "note": "The possessive suffix means 'his'; the relative clause makes this 'whose eyes were.'"
+    },
+    {
+     "tr": [
+      5
+     ],
+     "tgt": [
+      13
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      6
+     ],
+     "tgt": [
+      14
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      7
+     ],
+     "tgt": [
+      15
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      8
+     ],
+     "tgt": [
+      12
+     ],
+     "note": "Arası means 'between' here."
+    },
+    {
+     "tr": [
+      9
+     ],
+     "tgt": [
+      5
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      10
+     ],
+     "tgt": [
+      6
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      11
+     ],
+     "tgt": [
+      2
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      12
+     ],
+     "tgt": [
+      1,
+      7,
+      8
+     ],
+     "note": "The suffix -ti supplies the past-tense 'was.'"
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "suffixes_li_and_siz",
+     "word_ids": [
+      3
+     ],
+     "form": "-lu"
+    },
+    {
+     "topic_id": "plural_suffix",
+     "word_ids": [
+      4
+     ],
+     "form": "-ler"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      4
+     ],
+     "form": "-i"
+    },
+    {
+     "topic_id": "postposition_ile",
+     "word_ids": [
+      5,
+      6,
+      7
+     ],
+     "form": "ile"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      8
+     ],
+     "form": "-sı"
+    },
+    {
+     "topic_id": "past_copula",
+     "word_ids": [
+      12
+     ],
+     "form": "-ti"
+    },
+    {
+     "topic_id": "numerals",
+     "word_ids": [
+      11,
+      12
+     ],
+     "form": "bir"
+    }
+   ],
+   "comments": [
+    {
+     "word_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "text": "boy — height; boylu — having a certain height",
+     "source": "book"
+    },
+    {
+     "word_ids": [
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "text": "The description literally says 'his eyes were between green and blue.'",
+     "source": "model"
+    }
+   ]
+  },
+  {
+   "id": "p0001.s02",
+   "paragraph": 1,
+   "section": 0,
+   "text": "Üniversite mezunuydu.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Üniversite",
+     "start": 0,
+     "end": 10,
+     "root": "Üniversite",
+     "root_span": [
+      0,
+      10
+     ],
+     "lemma": "üniversite",
+     "pos": "noun",
+     "vocab_id": "üniversite#1"
+    },
+    {
+     "id": 1,
+     "text": "mezunuydu",
+     "start": 11,
+     "end": 20,
+     "root": "mezun",
+     "root_span": [
+      11,
+      16
+     ],
+     "lemma": "mezun",
+     "pos": "noun",
+     "vocab_id": "mezun#1"
+    }
+   ],
+   "translation": "He was a university graduate.",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "He",
+     "start": 0,
+     "end": 2
+    },
+    {
+     "id": 1,
+     "text": "was",
+     "start": 3,
+     "end": 6
+    },
+    {
+     "id": 2,
+     "text": "a",
+     "start": 7,
+     "end": 8
+    },
+    {
+     "id": 3,
+     "text": "university",
+     "start": 9,
+     "end": 19
+    },
+    {
+     "id": 4,
+     "text": "graduate",
+     "start": 20,
+     "end": 28
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      3
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      0,
+      1,
+      2,
+      4
+     ],
+     "note": "The suffix marks possession and past tense; the subject 'he' is implied."
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "noun_compounds_izafet",
+     "word_ids": [
+      0,
+      1
+     ],
+     "form": "-u"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      1
+     ],
+     "form": "-u"
+    },
+    {
+     "topic_id": "past_copula",
+     "word_ids": [
+      1
+     ],
+     "form": "-ydu"
+    }
+   ],
+   "comments": []
+  },
+  {
+   "id": "p0001.s03",
+   "paragraph": 1,
+   "section": 0,
+   "text": "Devlet, turizm mevsiminde, ona, iyi İngilizce bildiği için turistik otellerde görev veriyordu.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Devlet",
+     "start": 0,
+     "end": 6,
+     "root": "Devlet",
+     "root_span": [
+      0,
+      6
+     ],
+     "lemma": "devlet",
+     "pos": "noun",
+     "vocab_id": "devlet#1"
+    },
+    {
+     "id": 1,
+     "text": "turizm",
+     "start": 8,
+     "end": 14,
+     "root": "turizm",
+     "root_span": [
+      8,
+      14
+     ],
+     "lemma": "turizm",
+     "pos": "noun",
+     "vocab_id": "turizm#1"
+    },
+    {
+     "id": 2,
+     "text": "mevsiminde",
+     "start": 15,
+     "end": 25,
+     "root": "mevsim",
+     "root_span": [
+      15,
+      21
+     ],
+     "lemma": "mevsim",
+     "pos": "noun",
+     "vocab_id": "mevsim#1"
+    },
+    {
+     "id": 3,
+     "text": "ona",
+     "start": 27,
+     "end": 30,
+     "root": "o",
+     "root_span": [
+      27,
+      28
+     ],
+     "lemma": "o",
+     "pos": "pronoun",
+     "vocab_id": "o#1"
+    },
+    {
+     "id": 4,
+     "text": "iyi",
+     "start": 32,
+     "end": 35,
+     "root": "iyi",
+     "root_span": [
+      32,
+      35
+     ],
+     "lemma": "iyi",
+     "pos": "adverb",
+     "vocab_id": "iyi#1"
+    },
+    {
+     "id": 5,
+     "text": "İngilizce",
+     "start": 36,
+     "end": 45,
+     "root": "İngiliz",
+     "root_span": [
+      36,
+      43
+     ],
+     "lemma": "İngilizce",
+     "pos": "noun",
+     "vocab_id": "ingilizce#1"
+    },
+    {
+     "id": 6,
+     "text": "bildiği",
+     "start": 46,
+     "end": 53,
+     "root": "bil",
+     "root_span": [
+      46,
+      49
+     ],
+     "lemma": "bilmek",
+     "pos": "verb",
+     "vocab_id": "bilmek#1"
+    },
+    {
+     "id": 7,
+     "text": "için",
+     "start": 54,
+     "end": 58,
+     "root": "için",
+     "root_span": [
+      54,
+      58
+     ],
+     "lemma": "için",
+     "pos": "postposition",
+     "vocab_id": "için#1"
+    },
+    {
+     "id": 8,
+     "text": "turistik",
+     "start": 59,
+     "end": 67,
+     "root": "turist",
+     "root_span": [
+      59,
+      65
+     ],
+     "lemma": "turistik",
+     "pos": "adjective",
+     "vocab_id": "turistik#1"
+    },
+    {
+     "id": 9,
+     "text": "otellerde",
+     "start": 68,
+     "end": 77,
+     "root": "otel",
+     "root_span": [
+      68,
+      72
+     ],
+     "lemma": "otel",
+     "pos": "noun",
+     "vocab_id": "otel#1"
+    },
+    {
+     "id": 10,
+     "text": "görev",
+     "start": 78,
+     "end": 83,
+     "root": "görev",
+     "root_span": [
+      78,
+      83
+     ],
+     "lemma": "görev",
+     "pos": "noun",
+     "vocab_id": "görev#1"
+    },
+    {
+     "id": 11,
+     "text": "veriyordu",
+     "start": 84,
+     "end": 93,
+     "root": "ver",
+     "root_span": [
+      84,
+      87
+     ],
+     "lemma": "vermek",
+     "pos": "verb",
+     "vocab_id": "vermek#1"
+    }
+   ],
+   "translation": "During the tourist season, the state gave him work in tourist hotels because he knew English well.",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "During",
+     "start": 0,
+     "end": 6
+    },
+    {
+     "id": 1,
+     "text": "the",
+     "start": 7,
+     "end": 10
+    },
+    {
+     "id": 2,
+     "text": "tourist",
+     "start": 11,
+     "end": 18
+    },
+    {
+     "id": 3,
+     "text": "season",
+     "start": 19,
+     "end": 25
+    },
+    {
+     "id": 4,
+     "text": "the",
+     "start": 27,
+     "end": 30
+    },
+    {
+     "id": 5,
+     "text": "state",
+     "start": 31,
+     "end": 36
+    },
+    {
+     "id": 6,
+     "text": "gave",
+     "start": 37,
+     "end": 41
+    },
+    {
+     "id": 7,
+     "text": "him",
+     "start": 42,
+     "end": 45
+    },
+    {
+     "id": 8,
+     "text": "work",
+     "start": 46,
+     "end": 50
+    },
+    {
+     "id": 9,
+     "text": "in",
+     "start": 51,
+     "end": 53
+    },
+    {
+     "id": 10,
+     "text": "tourist",
+     "start": 54,
+     "end": 61
+    },
+    {
+     "id": 11,
+     "text": "hotels",
+     "start": 62,
+     "end": 68
+    },
+    {
+     "id": 12,
+     "text": "because",
+     "start": 69,
+     "end": 76
+    },
+    {
+     "id": 13,
+     "text": "he",
+     "start": 77,
+     "end": 79
+    },
+    {
+     "id": 14,
+     "text": "knew",
+     "start": 80,
+     "end": 84
+    },
+    {
+     "id": 15,
+     "text": "English",
+     "start": 85,
+     "end": 92
+    },
+    {
+     "id": 16,
+     "text": "well",
+     "start": 93,
+     "end": 97
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      4,
+      5
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      2
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      0,
+      1,
+      3
+     ],
+     "note": "The locative suffix expresses 'during' with a time expression."
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      7
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      4
+     ],
+     "tgt": [
+      16
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      5
+     ],
+     "tgt": [
+      15
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      6
+     ],
+     "tgt": [
+      13,
+      14
+     ],
+     "note": "The subject 'he' is implied by the verbal form."
+    },
+    {
+     "tr": [
+      7
+     ],
+     "tgt": [
+      12
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      8
+     ],
+     "tgt": [
+      10
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      9
+     ],
+     "tgt": [
+      9,
+      11
+     ],
+     "note": "The locative suffix means 'in.'"
+    },
+    {
+     "tr": [
+      10
+     ],
+     "tgt": [
+      8
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      11
+     ],
+     "tgt": [
+      6
+     ],
+     "note": "The past continuous form describes a habitual action here."
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "noun_compounds_izafet",
+     "word_ids": [
+      1,
+      2
+     ],
+     "form": "-i"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      2
+     ],
+     "form": "-i"
+    },
+    {
+     "topic_id": "locative_case",
+     "word_ids": [
+      2
+     ],
+     "form": "-nde"
+    },
+    {
+     "topic_id": "demonstrative_pronouns",
+     "word_ids": [
+      3
+     ],
+     "form": "o"
+    },
+    {
+     "topic_id": "dative_case",
+     "word_ids": [
+      3
+     ],
+     "form": "-na"
+    },
+    {
+     "topic_id": "suffix_ca",
+     "word_ids": [
+      5
+     ],
+     "form": "-ce"
+    },
+    {
+     "topic_id": "converbs_of_reason_and_concession",
+     "word_ids": [
+      6,
+      7
+     ],
+     "form": "-diği için"
+    },
+    {
+     "topic_id": "plural_suffix",
+     "word_ids": [
+      9
+     ],
+     "form": "-ler"
+    },
+    {
+     "topic_id": "locative_case",
+     "word_ids": [
+      9
+     ],
+     "form": "-de"
+    },
+    {
+     "topic_id": "past_continuous_tense",
+     "word_ids": [
+      11
+     ],
+     "form": "-iyordu"
+    }
+   ],
+   "comments": [
+    {
+     "word_ids": [
+      10,
+      11
+     ],
+     "text": "Görev vermek means to assign work or duties.",
+     "source": "model"
+    }
+   ]
+  },
+  {
+   "id": "p0001.s04",
+   "paragraph": 1,
+   "section": 0,
+   "text": "Bu yıl, yine, Mamai'deki bir büyük otelde görevliydi.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Bu",
+     "start": 0,
+     "end": 2,
+     "root": "Bu",
+     "root_span": [
+      0,
+      2
+     ],
+     "lemma": "bu",
+     "pos": "determiner",
+     "vocab_id": "bu#1"
+    },
+    {
+     "id": 1,
+     "text": "yıl",
+     "start": 3,
+     "end": 6,
+     "root": "yıl",
+     "root_span": [
+      3,
+      6
+     ],
+     "lemma": "yıl",
+     "pos": "noun",
+     "vocab_id": "yıl#1"
+    },
+    {
+     "id": 2,
+     "text": "yine",
+     "start": 8,
+     "end": 12,
+     "root": "yine",
+     "root_span": [
+      8,
+      12
+     ],
+     "lemma": "yine",
+     "pos": "adverb",
+     "vocab_id": "yine#1"
+    },
+    {
+     "id": 3,
+     "text": "Mamai'deki",
+     "start": 14,
+     "end": 24,
+     "root": "Mamai",
+     "root_span": [
+      14,
+      19
+     ],
+     "lemma": "Mamai",
+     "pos": "proper_noun",
+     "vocab_id": "mamai#name#1"
+    },
+    {
+     "id": 4,
+     "text": "bir",
+     "start": 25,
+     "end": 28,
+     "root": "bir",
+     "root_span": [
+      25,
+      28
+     ],
+     "lemma": "bir",
+     "pos": "determiner",
+     "vocab_id": "bir#1"
+    },
+    {
+     "id": 5,
+     "text": "büyük",
+     "start": 29,
+     "end": 34,
+     "root": "büyük",
+     "root_span": [
+      29,
+      34
+     ],
+     "lemma": "büyük",
+     "pos": "adjective",
+     "vocab_id": "büyük#1"
+    },
+    {
+     "id": 6,
+     "text": "otelde",
+     "start": 35,
+     "end": 41,
+     "root": "otel",
+     "root_span": [
+      35,
+      39
+     ],
+     "lemma": "otel",
+     "pos": "noun",
+     "vocab_id": "otel#1"
+    },
+    {
+     "id": 7,
+     "text": "görevliydi",
+     "start": 42,
+     "end": 52,
+     "root": "görev",
+     "root_span": [
+      42,
+      47
+     ],
+     "lemma": "görevli",
+     "pos": "noun",
+     "vocab_id": "görevli#1"
+    }
+   ],
+   "translation": "This year, he was again working at a big hotel in Mamaia.",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "This",
+     "start": 0,
+     "end": 4
+    },
+    {
+     "id": 1,
+     "text": "year",
+     "start": 5,
+     "end": 9
+    },
+    {
+     "id": 2,
+     "text": "he",
+     "start": 11,
+     "end": 13
+    },
+    {
+     "id": 3,
+     "text": "was",
+     "start": 14,
+     "end": 17
+    },
+    {
+     "id": 4,
+     "text": "again",
+     "start": 18,
+     "end": 23
+    },
+    {
+     "id": 5,
+     "text": "working",
+     "start": 24,
+     "end": 31
+    },
+    {
+     "id": 6,
+     "text": "at",
+     "start": 32,
+     "end": 34
+    },
+    {
+     "id": 7,
+     "text": "a",
+     "start": 35,
+     "end": 36
+    },
+    {
+     "id": 8,
+     "text": "big",
+     "start": 37,
+     "end": 40
+    },
+    {
+     "id": 9,
+     "text": "hotel",
+     "start": 41,
+     "end": 46
+    },
+    {
+     "id": 10,
+     "text": "in",
+     "start": 47,
+     "end": 49
+    },
+    {
+     "id": 11,
+     "text": "Mamaia",
+     "start": 50,
+     "end": 56
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      0
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      1
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      4
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      10,
+      11
+     ],
+     "note": "The suffix -deki means 'located in.'"
+    },
+    {
+     "tr": [
+      4
+     ],
+     "tgt": [
+      7
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      5
+     ],
+     "tgt": [
+      8
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      6
+     ],
+     "tgt": [
+      6,
+      9
+     ],
+     "note": "The locative suffix means 'at.'"
+    },
+    {
+     "tr": [
+      7
+     ],
+     "tgt": [
+      2,
+      3,
+      5
+     ],
+     "note": "Görevliydi means 'was employed'; the subject 'he' is implied."
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "demonstrative_pronouns",
+     "word_ids": [
+      0,
+      1
+     ],
+     "form": "bu"
+    },
+    {
+     "topic_id": "locative_case",
+     "word_ids": [
+      3
+     ],
+     "form": "-de"
+    },
+    {
+     "topic_id": "numerals",
+     "word_ids": [
+      4,
+      5,
+      6
+     ],
+     "form": "bir"
+    },
+    {
+     "topic_id": "locative_case",
+     "word_ids": [
+      6
+     ],
+     "form": "-de"
+    },
+    {
+     "topic_id": "suffixes_li_and_siz",
+     "word_ids": [
+      7
+     ],
+     "form": "-li"
+    },
+    {
+     "topic_id": "past_copula",
+     "word_ids": [
+      7
+     ],
+     "form": "-ydi"
+    }
+   ],
+   "comments": [
+    {
+     "word_ids": [
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "text": "görevli — worker, employee",
+     "source": "book"
+    },
+    {
+     "word_ids": [
+      3
+     ],
+     "text": "Mamaia is a resort in Romania.",
+     "source": "model"
+    }
+   ]
+  }
+ ]
+}

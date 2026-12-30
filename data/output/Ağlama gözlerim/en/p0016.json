@@ -1,0 +1,442 @@
+{
+ "book": "Ağlama gözlerim",
+ "source_language": "tr",
+ "language": "en",
+ "model": "gpt-6.1-terra",
+ "paragraph": 16,
+ "sentences": [
+  {
+   "id": "p0016.s01",
+   "paragraph": 16,
+   "section": 1,
+   "text": "Yerleştirme işi bitince, kafileyi biraz dinlendirip öğle yemeğine aldılar.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Yerleştirme",
+     "start": 0,
+     "end": 11,
+     "root": "Yer",
+     "root_span": [
+      0,
+      3
+     ],
+     "lemma": "yerleştirmek",
+     "pos": "verb",
+     "vocab_id": "yerleştirmek#1"
+    },
+    {
+     "id": 1,
+     "text": "işi",
+     "start": 12,
+     "end": 15,
+     "root": "iş",
+     "root_span": [
+      12,
+      14
+     ],
+     "lemma": "iş",
+     "pos": "noun",
+     "vocab_id": "iş#1"
+    },
+    {
+     "id": 2,
+     "text": "bitince",
+     "start": 16,
+     "end": 23,
+     "root": "bit",
+     "root_span": [
+      16,
+      19
+     ],
+     "lemma": "bitmek",
+     "pos": "verb",
+     "vocab_id": "bitmek#1"
+    },
+    {
+     "id": 3,
+     "text": "kafileyi",
+     "start": 25,
+     "end": 33,
+     "root": "kafile",
+     "root_span": [
+      25,
+      31
+     ],
+     "lemma": "kafile",
+     "pos": "noun",
+     "vocab_id": "kafile#1"
+    },
+    {
+     "id": 4,
+     "text": "biraz",
+     "start": 34,
+     "end": 39,
+     "root": "biraz",
+     "root_span": [
+      34,
+      39
+     ],
+     "lemma": "biraz",
+     "pos": "adverb",
+     "vocab_id": "biraz#1"
+    },
+    {
+     "id": 5,
+     "text": "dinlendirip",
+     "start": 40,
+     "end": 51,
+     "root": "dinlen",
+     "root_span": [
+      40,
+      46
+     ],
+     "lemma": "dinlendirmek",
+     "pos": "verb",
+     "vocab_id": "dinlendirmek#1"
+    },
+    {
+     "id": 6,
+     "text": "öğle",
+     "start": 52,
+     "end": 56,
+     "root": "öğle",
+     "root_span": [
+      52,
+      56
+     ],
+     "lemma": "öğle",
+     "pos": "noun",
+     "vocab_id": "öğle#1"
+    },
+    {
+     "id": 7,
+     "text": "yemeğine",
+     "start": 57,
+     "end": 65,
+     "root": "yemeğ",
+     "root_span": [
+      57,
+      62
+     ],
+     "lemma": "yemek",
+     "pos": "noun",
+     "vocab_id": "yemek#2"
+    },
+    {
+     "id": 8,
+     "text": "aldılar",
+     "start": 66,
+     "end": 73,
+     "root": "al",
+     "root_span": [
+      66,
+      68
+     ],
+     "lemma": "almak",
+     "pos": "verb",
+     "vocab_id": "almak#1"
+    }
+   ],
+   "translation": "When the placement work was finished, they let the group rest a little and took them to lunch.",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "When",
+     "start": 0,
+     "end": 4
+    },
+    {
+     "id": 1,
+     "text": "the",
+     "start": 5,
+     "end": 8
+    },
+    {
+     "id": 2,
+     "text": "placement",
+     "start": 9,
+     "end": 18
+    },
+    {
+     "id": 3,
+     "text": "work",
+     "start": 19,
+     "end": 23
+    },
+    {
+     "id": 4,
+     "text": "was",
+     "start": 24,
+     "end": 27
+    },
+    {
+     "id": 5,
+     "text": "finished",
+     "start": 28,
+     "end": 36
+    },
+    {
+     "id": 6,
+     "text": "they",
+     "start": 38,
+     "end": 42
+    },
+    {
+     "id": 7,
+     "text": "let",
+     "start": 43,
+     "end": 46
+    },
+    {
+     "id": 8,
+     "text": "the",
+     "start": 47,
+     "end": 50
+    },
+    {
+     "id": 9,
+     "text": "group",
+     "start": 51,
+     "end": 56
+    },
+    {
+     "id": 10,
+     "text": "rest",
+     "start": 57,
+     "end": 61
+    },
+    {
+     "id": 11,
+     "text": "a",
+     "start": 62,
+     "end": 63
+    },
+    {
+     "id": 12,
+     "text": "little",
+     "start": 64,
+     "end": 70
+    },
+    {
+     "id": 13,
+     "text": "and",
+     "start": 71,
+     "end": 74
+    },
+    {
+     "id": 14,
+     "text": "took",
+     "start": 75,
+     "end": 79
+    },
+    {
+     "id": 15,
+     "text": "them",
+     "start": 80,
+     "end": 84
+    },
+    {
+     "id": 16,
+     "text": "to",
+     "start": 85,
+     "end": 87
+    },
+    {
+     "id": 17,
+     "text": "lunch",
+     "start": 88,
+     "end": 93
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      1,
+      2
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      3
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      0,
+      4,
+      5
+     ],
+     "note": "The suffix -ince means 'when' or 'once'."
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      8,
+      9
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      4
+     ],
+     "tgt": [
+      11,
+      12
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      5
+     ],
+     "tgt": [
+      7,
+      10,
+      13
+     ],
+     "note": "The causative means 'let or make someone rest'; -ip connects this action to the next."
+    },
+    {
+     "tr": [
+      6,
+      7
+     ],
+     "tgt": [
+      16,
+      17
+     ],
+     "note": "Öğle yemeğine means 'to lunch'."
+    },
+    {
+     "tr": [
+      8
+     ],
+     "tgt": [
+      6,
+      14,
+      15
+     ],
+     "note": "The subject and object are implicit in Turkish."
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "derivational_suffixes_from_nouns",
+     "word_ids": [
+      0
+     ],
+     "form": "-leş"
+    },
+    {
+     "topic_id": "causative_voice",
+     "word_ids": [
+      0
+     ],
+     "form": "-tir"
+    },
+    {
+     "topic_id": "verbal_nouns",
+     "word_ids": [
+      0
+     ],
+     "form": "-me"
+    },
+    {
+     "topic_id": "noun_compounds_izafet",
+     "word_ids": [
+      0,
+      1
+     ],
+     "form": "-i"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      1
+     ],
+     "form": "-i"
+    },
+    {
+     "topic_id": "converbs_of_time",
+     "word_ids": [
+      2
+     ],
+     "form": "-ince"
+    },
+    {
+     "topic_id": "accusative_case",
+     "word_ids": [
+      3
+     ],
+     "form": "-yi"
+    },
+    {
+     "topic_id": "causative_voice",
+     "word_ids": [
+      5
+     ],
+     "form": "-dir"
+    },
+    {
+     "topic_id": "converbs_of_manner",
+     "word_ids": [
+      5
+     ],
+     "form": "-ip"
+    },
+    {
+     "topic_id": "noun_compounds_izafet",
+     "word_ids": [
+      6,
+      7
+     ],
+     "form": "-i"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      7
+     ],
+     "form": "-i"
+    },
+    {
+     "topic_id": "dative_case",
+     "word_ids": [
+      7
+     ],
+     "form": "-ne"
+    },
+    {
+     "topic_id": "consonant_changes",
+     "word_ids": [
+      7
+     ],
+     "form": "k → ğ"
+    },
+    {
+     "topic_id": "simple_past_tense",
+     "word_ids": [
+      8
+     ],
+     "form": "-dı"
+    }
+   ],
+   "comments": []
+  }
+ ]
+}

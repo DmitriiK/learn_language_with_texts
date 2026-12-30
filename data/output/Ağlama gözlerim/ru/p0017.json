@@ -1,0 +1,1791 @@
+{
+ "book": "Ağlama gözlerim",
+ "source_language": "tr",
+ "language": "ru",
+ "model": "gpt-6.1-terra",
+ "paragraph": 17,
+ "sentences": [
+  {
+   "id": "p0017.s01",
+   "paragraph": 17,
+   "section": 1,
+   "text": "Akşamüstü de, «hoş geldiniz» kokteyli için, lobide toplanan kafileye otel kuralları açıklandı.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Akşamüstü",
+     "start": 0,
+     "end": 9,
+     "root": "Akşam",
+     "root_span": [
+      0,
+      5
+     ],
+     "lemma": "akşamüstü",
+     "pos": "noun",
+     "vocab_id": "akşamüstü#1"
+    },
+    {
+     "id": 1,
+     "text": "de",
+     "start": 10,
+     "end": 12,
+     "root": "de",
+     "root_span": [
+      10,
+      12
+     ],
+     "lemma": "de",
+     "pos": "particle",
+     "vocab_id": "de#1"
+    },
+    {
+     "id": 2,
+     "text": "hoş",
+     "start": 15,
+     "end": 18,
+     "root": "hoş",
+     "root_span": [
+      15,
+      18
+     ],
+     "lemma": "hoş",
+     "pos": "adverb",
+     "vocab_id": "hoş#1"
+    },
+    {
+     "id": 3,
+     "text": "geldiniz",
+     "start": 19,
+     "end": 27,
+     "root": "gel",
+     "root_span": [
+      19,
+      22
+     ],
+     "lemma": "gelmek",
+     "pos": "verb",
+     "vocab_id": "gelmek#3"
+    },
+    {
+     "id": 4,
+     "text": "kokteyli",
+     "start": 29,
+     "end": 37,
+     "root": "kokteyl",
+     "root_span": [
+      29,
+      36
+     ],
+     "lemma": "kokteyl",
+     "pos": "noun",
+     "vocab_id": "kokteyl#1"
+    },
+    {
+     "id": 5,
+     "text": "için",
+     "start": 38,
+     "end": 42,
+     "root": "için",
+     "root_span": [
+      38,
+      42
+     ],
+     "lemma": "için",
+     "pos": "postposition",
+     "vocab_id": "için#2"
+    },
+    {
+     "id": 6,
+     "text": "lobide",
+     "start": 44,
+     "end": 50,
+     "root": "lobi",
+     "root_span": [
+      44,
+      48
+     ],
+     "lemma": "lobi",
+     "pos": "noun",
+     "vocab_id": "lobi#1"
+    },
+    {
+     "id": 7,
+     "text": "toplanan",
+     "start": 51,
+     "end": 59,
+     "root": "top",
+     "root_span": [
+      51,
+      54
+     ],
+     "lemma": "toplanmak",
+     "pos": "verb",
+     "vocab_id": "toplanmak#1"
+    },
+    {
+     "id": 8,
+     "text": "kafileye",
+     "start": 60,
+     "end": 68,
+     "root": "kafile",
+     "root_span": [
+      60,
+      66
+     ],
+     "lemma": "kafile",
+     "pos": "noun",
+     "vocab_id": "kafile#1"
+    },
+    {
+     "id": 9,
+     "text": "otel",
+     "start": 69,
+     "end": 73,
+     "root": "otel",
+     "root_span": [
+      69,
+      73
+     ],
+     "lemma": "otel",
+     "pos": "noun",
+     "vocab_id": "otel#1"
+    },
+    {
+     "id": 10,
+     "text": "kuralları",
+     "start": 74,
+     "end": 83,
+     "root": "kural",
+     "root_span": [
+      74,
+      79
+     ],
+     "lemma": "kural",
+     "pos": "noun",
+     "vocab_id": "kural#1"
+    },
+    {
+     "id": 11,
+     "text": "açıklandı",
+     "start": 84,
+     "end": 93,
+     "root": "açık",
+     "root_span": [
+      84,
+      88
+     ],
+     "lemma": "açıklanmak",
+     "pos": "verb",
+     "vocab_id": "açıklanmak#1"
+    }
+   ],
+   "translation": "а после ужина на приветственный коктейль: «для коктеля «добро пожаловать» собравшейся в холле группе правила отеля были зачитаны",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "а",
+     "start": 0,
+     "end": 1
+    },
+    {
+     "id": 1,
+     "text": "после",
+     "start": 2,
+     "end": 7
+    },
+    {
+     "id": 2,
+     "text": "ужина",
+     "start": 8,
+     "end": 13
+    },
+    {
+     "id": 3,
+     "text": "на",
+     "start": 14,
+     "end": 16
+    },
+    {
+     "id": 4,
+     "text": "приветственный",
+     "start": 17,
+     "end": 31
+    },
+    {
+     "id": 5,
+     "text": "коктейль",
+     "start": 32,
+     "end": 40
+    },
+    {
+     "id": 6,
+     "text": "для",
+     "start": 43,
+     "end": 46
+    },
+    {
+     "id": 7,
+     "text": "коктеля",
+     "start": 47,
+     "end": 54
+    },
+    {
+     "id": 8,
+     "text": "добро",
+     "start": 56,
+     "end": 61
+    },
+    {
+     "id": 9,
+     "text": "пожаловать",
+     "start": 62,
+     "end": 72
+    },
+    {
+     "id": 10,
+     "text": "собравшейся",
+     "start": 74,
+     "end": 85
+    },
+    {
+     "id": 11,
+     "text": "в",
+     "start": 86,
+     "end": 87
+    },
+    {
+     "id": 12,
+     "text": "холле",
+     "start": 88,
+     "end": 93
+    },
+    {
+     "id": 13,
+     "text": "группе",
+     "start": 94,
+     "end": 100
+    },
+    {
+     "id": 14,
+     "text": "правила",
+     "start": 101,
+     "end": 108
+    },
+    {
+     "id": 15,
+     "text": "отеля",
+     "start": 109,
+     "end": 114
+    },
+    {
+     "id": 16,
+     "text": "были",
+     "start": 115,
+     "end": 119
+    },
+    {
+     "id": 17,
+     "text": "зачитаны",
+     "start": 120,
+     "end": 128
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      1,
+      2
+     ],
+     "note": "Akşamüstü — под вечер, а не после ужина."
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      0
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      2,
+      3
+     ],
+     "tgt": [
+      4,
+      8,
+      9
+     ],
+     "note": "Hoş geldiniz — формула приветствия «добро пожаловать»."
+    },
+    {
+     "tr": [
+      4
+     ],
+     "tgt": [
+      5,
+      7
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      5
+     ],
+     "tgt": [
+      3,
+      6
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      6
+     ],
+     "tgt": [
+      11,
+      12
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      7
+     ],
+     "tgt": [
+      10
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      8
+     ],
+     "tgt": [
+      13
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      9
+     ],
+     "tgt": [
+      15
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      10
+     ],
+     "tgt": [
+      14
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      11
+     ],
+     "tgt": [
+      16,
+      17
+     ],
+     "note": null
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "simple_past_tense",
+     "word_ids": [
+      3
+     ],
+     "form": "-di"
+    },
+    {
+     "topic_id": "noun_compounds_izafet",
+     "word_ids": [
+      2,
+      3,
+      4
+     ],
+     "form": "-i"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      4
+     ],
+     "form": "-i"
+    },
+    {
+     "topic_id": "locative_case",
+     "word_ids": [
+      6
+     ],
+     "form": "-de"
+    },
+    {
+     "topic_id": "derivational_suffixes_from_nouns",
+     "word_ids": [
+      7
+     ],
+     "form": "-la"
+    },
+    {
+     "topic_id": "reflexive_voice",
+     "word_ids": [
+      7
+     ],
+     "form": "-n"
+    },
+    {
+     "topic_id": "participles",
+     "word_ids": [
+      7
+     ],
+     "form": "-an"
+    },
+    {
+     "topic_id": "dative_case",
+     "word_ids": [
+      8
+     ],
+     "form": "-ye"
+    },
+    {
+     "topic_id": "noun_compounds_izafet",
+     "word_ids": [
+      9,
+      10
+     ],
+     "form": "-ları"
+    },
+    {
+     "topic_id": "plural_suffix",
+     "word_ids": [
+      10
+     ],
+     "form": "-lar"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      10
+     ],
+     "form": "-ı"
+    },
+    {
+     "topic_id": "derivational_suffixes_from_nouns",
+     "word_ids": [
+      11
+     ],
+     "form": "-la"
+    },
+    {
+     "topic_id": "passive_voice",
+     "word_ids": [
+      11
+     ],
+     "form": "-n"
+    },
+    {
+     "topic_id": "simple_past_tense",
+     "word_ids": [
+      11
+     ],
+     "form": "-dı"
+    }
+   ],
+   "comments": [],
+   "book_chunks": [
+    {
+     "word_ids": [
+      0,
+      1
+     ],
+     "text": "а после ужина"
+    },
+    {
+     "word_ids": [
+      2,
+      3,
+      4,
+      5
+     ],
+     "text": "на приветственный коктейль: «для коктеля «добро пожаловать»"
+    },
+    {
+     "word_ids": [
+      6,
+      7,
+      8
+     ],
+     "text": "собравшейся в холле группе"
+    },
+    {
+     "word_ids": [
+      9,
+      10,
+      11
+     ],
+     "text": "правила отеля были зачитаны"
+    }
+   ]
+  },
+  {
+   "id": "p0017.s02",
+   "paragraph": 17,
+   "section": 1,
+   "text": "Herkesin kadenini kaldırdığı bir sırada, Adriyano, Filiz'in yanına giderek:",
+   "words": [
+    {
+     "id": 0,
+     "text": "Herkesin",
+     "start": 0,
+     "end": 8,
+     "root": "Herkes",
+     "root_span": [
+      0,
+      6
+     ],
+     "lemma": "herkes",
+     "pos": "pronoun",
+     "vocab_id": "herkes#1"
+    },
+    {
+     "id": 1,
+     "text": "kadenini",
+     "start": 9,
+     "end": 17,
+     "root": "kaden",
+     "root_span": [
+      9,
+      14
+     ],
+     "lemma": "kaden",
+     "pos": "noun",
+     "vocab_id": "kaden#1"
+    },
+    {
+     "id": 2,
+     "text": "kaldırdığı",
+     "start": 18,
+     "end": 28,
+     "root": "kal",
+     "root_span": [
+      18,
+      21
+     ],
+     "lemma": "kaldırmak",
+     "pos": "verb",
+     "vocab_id": "kaldırmak#1"
+    },
+    {
+     "id": 3,
+     "text": "bir",
+     "start": 29,
+     "end": 32,
+     "root": "bir",
+     "root_span": [
+      29,
+      32
+     ],
+     "lemma": "bir",
+     "pos": "determiner",
+     "vocab_id": "bir#1"
+    },
+    {
+     "id": 4,
+     "text": "sırada",
+     "start": 33,
+     "end": 39,
+     "root": "sıra",
+     "root_span": [
+      33,
+      37
+     ],
+     "lemma": "sıra",
+     "pos": "noun",
+     "vocab_id": "sıra#1"
+    },
+    {
+     "id": 5,
+     "text": "Adriyano",
+     "start": 41,
+     "end": 49,
+     "root": "Adriyano",
+     "root_span": [
+      41,
+      49
+     ],
+     "lemma": "Adriyano",
+     "pos": "proper_noun",
+     "vocab_id": "adriyano#name#1"
+    },
+    {
+     "id": 6,
+     "text": "Filiz'in",
+     "start": 51,
+     "end": 59,
+     "root": "Filiz",
+     "root_span": [
+      51,
+      56
+     ],
+     "lemma": "Filiz",
+     "pos": "proper_noun",
+     "vocab_id": "filiz#name#1"
+    },
+    {
+     "id": 7,
+     "text": "yanına",
+     "start": 60,
+     "end": 66,
+     "root": "yan",
+     "root_span": [
+      60,
+      63
+     ],
+     "lemma": "yan",
+     "pos": "noun",
+     "vocab_id": "yan#1"
+    },
+    {
+     "id": 8,
+     "text": "giderek",
+     "start": 67,
+     "end": 74,
+     "root": "gid",
+     "root_span": [
+      67,
+      70
+     ],
+     "lemma": "gitmek",
+     "pos": "verb",
+     "vocab_id": "gitmek#1"
+    }
+   ],
+   "translation": "в момент, когда все подняли свои бокалы Адрияно, подойдя к Филиз",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "в",
+     "start": 0,
+     "end": 1
+    },
+    {
+     "id": 1,
+     "text": "момент",
+     "start": 2,
+     "end": 8
+    },
+    {
+     "id": 2,
+     "text": "когда",
+     "start": 10,
+     "end": 15
+    },
+    {
+     "id": 3,
+     "text": "все",
+     "start": 16,
+     "end": 19
+    },
+    {
+     "id": 4,
+     "text": "подняли",
+     "start": 20,
+     "end": 27
+    },
+    {
+     "id": 5,
+     "text": "свои",
+     "start": 28,
+     "end": 32
+    },
+    {
+     "id": 6,
+     "text": "бокалы",
+     "start": 33,
+     "end": 39
+    },
+    {
+     "id": 7,
+     "text": "Адрияно",
+     "start": 40,
+     "end": 47
+    },
+    {
+     "id": 8,
+     "text": "подойдя",
+     "start": 49,
+     "end": 56
+    },
+    {
+     "id": 9,
+     "text": "к",
+     "start": 57,
+     "end": 58
+    },
+    {
+     "id": 10,
+     "text": "Филиз",
+     "start": 59,
+     "end": 64
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      3
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      5,
+      6
+     ],
+     "note": "Притяжательный суффикс передан словом «свои»."
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      4
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      3,
+      4
+     ],
+     "tgt": [
+      0,
+      1,
+      2
+     ],
+     "note": "Bir sırada с предшествующим причастием означает «в тот момент, когда»."
+    },
+    {
+     "tr": [
+      5
+     ],
+     "tgt": [
+      7
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      6
+     ],
+     "tgt": [
+      10
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      7
+     ],
+     "tgt": [
+      9
+     ],
+     "note": "Yanına буквально означает «к стороне», здесь — «к»."
+    },
+    {
+     "tr": [
+      8
+     ],
+     "tgt": [
+      8
+     ],
+     "note": null
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "indefinite_pronouns_and_adjectives",
+     "word_ids": [
+      0
+     ],
+     "form": "herkes"
+    },
+    {
+     "topic_id": "genitive_case",
+     "word_ids": [
+      0
+     ],
+     "form": "-in"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      1
+     ],
+     "form": "-i"
+    },
+    {
+     "topic_id": "accusative_case",
+     "word_ids": [
+      1
+     ],
+     "form": "-ni"
+    },
+    {
+     "topic_id": "causative_voice",
+     "word_ids": [
+      2
+     ],
+     "form": "-dır"
+    },
+    {
+     "topic_id": "participles",
+     "word_ids": [
+      2
+     ],
+     "form": "-dığı"
+    },
+    {
+     "topic_id": "consonant_changes",
+     "word_ids": [
+      2
+     ],
+     "form": "-dığ-"
+    },
+    {
+     "topic_id": "locative_case",
+     "word_ids": [
+      4
+     ],
+     "form": "-da"
+    },
+    {
+     "topic_id": "genitive_case",
+     "word_ids": [
+      6
+     ],
+     "form": "-in"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      7
+     ],
+     "form": "-ı"
+    },
+    {
+     "topic_id": "dative_case",
+     "word_ids": [
+      7
+     ],
+     "form": "-na"
+    },
+    {
+     "topic_id": "postpositions_of_place",
+     "word_ids": [
+      6,
+      7
+     ],
+     "form": "yanına"
+    },
+    {
+     "topic_id": "converbs_of_manner",
+     "word_ids": [
+      8
+     ],
+     "form": "-erek"
+    },
+    {
+     "topic_id": "consonant_changes",
+     "word_ids": [
+      8
+     ],
+     "form": "t → d"
+    }
+   ],
+   "comments": [
+    {
+     "word_ids": [
+      1
+     ],
+     "text": "Kadenini, вероятно, опечатка вместо kadehini — «свой бокал».",
+     "source": "model"
+    }
+   ],
+   "book_chunks": [
+    {
+     "word_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "text": "в момент, когда все подняли свои бокалы"
+    },
+    {
+     "word_ids": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "text": "Адрияно, подойдя к Филиз"
+    }
+   ]
+  },
+  {
+   "id": "p0017.s03",
+   "paragraph": 17,
+   "section": 1,
+   "text": "— Filiz Hanım, Romanya'ya hoş geldiniz.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Filiz",
+     "start": 2,
+     "end": 7,
+     "root": "Filiz",
+     "root_span": [
+      2,
+      7
+     ],
+     "lemma": "Filiz",
+     "pos": "proper_noun",
+     "vocab_id": "filiz#name#1"
+    },
+    {
+     "id": 1,
+     "text": "Hanım",
+     "start": 8,
+     "end": 13,
+     "root": "Hanım",
+     "root_span": [
+      8,
+      13
+     ],
+     "lemma": "hanım",
+     "pos": "noun",
+     "vocab_id": "hanım#1"
+    },
+    {
+     "id": 2,
+     "text": "Romanya'ya",
+     "start": 15,
+     "end": 25,
+     "root": "Romanya",
+     "root_span": [
+      15,
+      22
+     ],
+     "lemma": "Romanya",
+     "pos": "proper_noun",
+     "vocab_id": "romanya#name#1"
+    },
+    {
+     "id": 3,
+     "text": "hoş",
+     "start": 26,
+     "end": 29,
+     "root": "hoş",
+     "root_span": [
+      26,
+      29
+     ],
+     "lemma": "hoş",
+     "pos": "adverb",
+     "vocab_id": "hoş#1"
+    },
+    {
+     "id": 4,
+     "text": "geldiniz",
+     "start": 30,
+     "end": 38,
+     "root": "gel",
+     "root_span": [
+      30,
+      33
+     ],
+     "lemma": "gelmek",
+     "pos": "verb",
+     "vocab_id": "gelmek#3"
+    }
+   ],
+   "translation": "Филиз-ханым, добро пожаловать в Румынию",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "Филиз",
+     "start": 0,
+     "end": 5
+    },
+    {
+     "id": 1,
+     "text": "ханым",
+     "start": 6,
+     "end": 11
+    },
+    {
+     "id": 2,
+     "text": "добро",
+     "start": 13,
+     "end": 18
+    },
+    {
+     "id": 3,
+     "text": "пожаловать",
+     "start": 19,
+     "end": 29
+    },
+    {
+     "id": 4,
+     "text": "в",
+     "start": 30,
+     "end": 31
+    },
+    {
+     "id": 5,
+     "text": "Румынию",
+     "start": 32,
+     "end": 39
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      0
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      1
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      4,
+      5
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      3,
+      4
+     ],
+     "tgt": [
+      2,
+      3
+     ],
+     "note": "Hoş geldiniz — устойчивая формула приветствия."
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "dative_case",
+     "word_ids": [
+      2
+     ],
+     "form": "-ya"
+    },
+    {
+     "topic_id": "simple_past_tense",
+     "word_ids": [
+      4
+     ],
+     "form": "-di"
+    }
+   ],
+   "comments": [],
+   "book_chunks": [
+    {
+     "word_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "text": "Филиз-ханым, добро пожаловать в Румынию"
+    }
+   ]
+  },
+  {
+   "id": "p0017.s04",
+   "paragraph": 17,
+   "section": 1,
+   "text": "Ben bu otelin, sizi ağırlamakla yükümlü memuruyum.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Ben",
+     "start": 0,
+     "end": 3,
+     "root": "Ben",
+     "root_span": [
+      0,
+      3
+     ],
+     "lemma": "ben",
+     "pos": "pronoun",
+     "vocab_id": "ben#1"
+    },
+    {
+     "id": 1,
+     "text": "bu",
+     "start": 4,
+     "end": 6,
+     "root": "bu",
+     "root_span": [
+      4,
+      6
+     ],
+     "lemma": "bu",
+     "pos": "determiner",
+     "vocab_id": "bu#1"
+    },
+    {
+     "id": 2,
+     "text": "otelin",
+     "start": 7,
+     "end": 13,
+     "root": "otel",
+     "root_span": [
+      7,
+      11
+     ],
+     "lemma": "otel",
+     "pos": "noun",
+     "vocab_id": "otel#1"
+    },
+    {
+     "id": 3,
+     "text": "sizi",
+     "start": 15,
+     "end": 19,
+     "root": "siz",
+     "root_span": [
+      15,
+      18
+     ],
+     "lemma": "siz",
+     "pos": "pronoun",
+     "vocab_id": "siz#1"
+    },
+    {
+     "id": 4,
+     "text": "ağırlamakla",
+     "start": 20,
+     "end": 31,
+     "root": "ağır",
+     "root_span": [
+      20,
+      24
+     ],
+     "lemma": "ağırlamak",
+     "pos": "verb",
+     "vocab_id": "ağırlamak#1"
+    },
+    {
+     "id": 5,
+     "text": "yükümlü",
+     "start": 32,
+     "end": 39,
+     "root": "yük",
+     "root_span": [
+      32,
+      35
+     ],
+     "lemma": "yükümlü",
+     "pos": "adjective",
+     "vocab_id": "yükümlü#1"
+    },
+    {
+     "id": 6,
+     "text": "memuruyum",
+     "start": 40,
+     "end": 49,
+     "root": "memur",
+     "root_span": [
+      40,
+      45
+     ],
+     "lemma": "memur",
+     "pos": "noun",
+     "vocab_id": "memur#1"
+    }
+   ],
+   "translation": "я этого отеля служащий, ответственный за то, чтобы вам был оказан хороший прием",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "я",
+     "start": 0,
+     "end": 1
+    },
+    {
+     "id": 1,
+     "text": "этого",
+     "start": 2,
+     "end": 7
+    },
+    {
+     "id": 2,
+     "text": "отеля",
+     "start": 8,
+     "end": 13
+    },
+    {
+     "id": 3,
+     "text": "служащий",
+     "start": 14,
+     "end": 22
+    },
+    {
+     "id": 4,
+     "text": "ответственный",
+     "start": 24,
+     "end": 37
+    },
+    {
+     "id": 5,
+     "text": "за",
+     "start": 38,
+     "end": 40
+    },
+    {
+     "id": 6,
+     "text": "то",
+     "start": 41,
+     "end": 43
+    },
+    {
+     "id": 7,
+     "text": "чтобы",
+     "start": 45,
+     "end": 50
+    },
+    {
+     "id": 8,
+     "text": "вам",
+     "start": 51,
+     "end": 54
+    },
+    {
+     "id": 9,
+     "text": "был",
+     "start": 55,
+     "end": 58
+    },
+    {
+     "id": 10,
+     "text": "оказан",
+     "start": 59,
+     "end": 65
+    },
+    {
+     "id": 11,
+     "text": "хороший",
+     "start": 66,
+     "end": 73
+    },
+    {
+     "id": 12,
+     "text": "прием",
+     "start": 74,
+     "end": 79
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      0
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      1
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      2
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      8
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      4
+     ],
+     "tgt": [
+      6,
+      7,
+      9,
+      10,
+      11,
+      12
+     ],
+     "note": "Активное ağırlamak («принимать гостей») передано пассивным оборотом."
+    },
+    {
+     "tr": [
+      5
+     ],
+     "tgt": [
+      4,
+      5
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      6
+     ],
+     "tgt": [
+      3
+     ],
+     "note": "Суффикс -um обозначает первое лицо: «я служащий»."
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "personal_pronouns_and_to_be_suffixes",
+     "word_ids": [
+      0
+     ],
+     "form": "ben"
+    },
+    {
+     "topic_id": "demonstrative_pronouns",
+     "word_ids": [
+      1
+     ],
+     "form": "bu"
+    },
+    {
+     "topic_id": "genitive_case",
+     "word_ids": [
+      2
+     ],
+     "form": "-in"
+    },
+    {
+     "topic_id": "accusative_case",
+     "word_ids": [
+      3
+     ],
+     "form": "-i"
+    },
+    {
+     "topic_id": "derivational_suffixes_from_nouns",
+     "word_ids": [
+      4
+     ],
+     "form": "-la"
+    },
+    {
+     "topic_id": "verbal_nouns",
+     "word_ids": [
+      4
+     ],
+     "form": "-mak"
+    },
+    {
+     "topic_id": "postposition_ile",
+     "word_ids": [
+      4
+     ],
+     "form": "-la"
+    },
+    {
+     "topic_id": "suffixes_li_and_siz",
+     "word_ids": [
+      5
+     ],
+     "form": "-lü"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      6
+     ],
+     "form": "-u"
+    },
+    {
+     "topic_id": "personal_pronouns_and_to_be_suffixes",
+     "word_ids": [
+      6
+     ],
+     "form": "-yum"
+    }
+   ],
+   "comments": [],
+   "book_chunks": [
+    {
+     "word_ids": [
+      0,
+      1,
+      2
+     ],
+     "text": "я этого отеля"
+    },
+    {
+     "word_ids": [
+      3,
+      4,
+      5,
+      6
+     ],
+     "text": "служащий, ответственный за то, чтобы вам был оказан хороший прием"
+    }
+   ]
+  },
+  {
+   "id": "p0017.s05",
+   "paragraph": 17,
+   "section": 1,
+   "text": "Adım Adriyano, size iyi tatiller dilerim, dedi.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Adım",
+     "start": 0,
+     "end": 4,
+     "root": "Ad",
+     "root_span": [
+      0,
+      2
+     ],
+     "lemma": "ad",
+     "pos": "noun",
+     "vocab_id": "ad#1"
+    },
+    {
+     "id": 1,
+     "text": "Adriyano",
+     "start": 5,
+     "end": 13,
+     "root": "Adriyano",
+     "root_span": [
+      5,
+      13
+     ],
+     "lemma": "Adriyano",
+     "pos": "proper_noun",
+     "vocab_id": "adriyano#name#1"
+    },
+    {
+     "id": 2,
+     "text": "size",
+     "start": 15,
+     "end": 19,
+     "root": "siz",
+     "root_span": [
+      15,
+      18
+     ],
+     "lemma": "siz",
+     "pos": "pronoun",
+     "vocab_id": "siz#1"
+    },
+    {
+     "id": 3,
+     "text": "iyi",
+     "start": 20,
+     "end": 23,
+     "root": "iyi",
+     "root_span": [
+      20,
+      23
+     ],
+     "lemma": "iyi",
+     "pos": "adjective",
+     "vocab_id": "iyi#2"
+    },
+    {
+     "id": 4,
+     "text": "tatiller",
+     "start": 24,
+     "end": 32,
+     "root": "tatil",
+     "root_span": [
+      24,
+      29
+     ],
+     "lemma": "tatil",
+     "pos": "noun",
+     "vocab_id": "tatil#2"
+    },
+    {
+     "id": 5,
+     "text": "dilerim",
+     "start": 33,
+     "end": 40,
+     "root": "dile",
+     "root_span": [
+      33,
+      37
+     ],
+     "lemma": "dilemek",
+     "pos": "verb",
+     "vocab_id": "dilemek#1"
+    },
+    {
+     "id": 6,
+     "text": "dedi",
+     "start": 42,
+     "end": 46,
+     "root": "de",
+     "root_span": [
+      42,
+      44
+     ],
+     "lemma": "demek",
+     "pos": "verb",
+     "vocab_id": "demek#2"
+    }
+   ],
+   "translation": "мое имя Адрияно желаю вам хорошего отдыха: «отдыхов» сказал он",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "мое",
+     "start": 0,
+     "end": 3
+    },
+    {
+     "id": 1,
+     "text": "имя",
+     "start": 4,
+     "end": 7
+    },
+    {
+     "id": 2,
+     "text": "Адрияно",
+     "start": 8,
+     "end": 15
+    },
+    {
+     "id": 3,
+     "text": "желаю",
+     "start": 16,
+     "end": 21
+    },
+    {
+     "id": 4,
+     "text": "вам",
+     "start": 22,
+     "end": 25
+    },
+    {
+     "id": 5,
+     "text": "хорошего",
+     "start": 26,
+     "end": 34
+    },
+    {
+     "id": 6,
+     "text": "отдыха",
+     "start": 35,
+     "end": 41
+    },
+    {
+     "id": 7,
+     "text": "отдыхов",
+     "start": 44,
+     "end": 51
+    },
+    {
+     "id": 8,
+     "text": "сказал",
+     "start": 53,
+     "end": 59
+    },
+    {
+     "id": 9,
+     "text": "он",
+     "start": 60,
+     "end": 62
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      0,
+      1
+     ],
+     "note": "Суффикс -ım означает «моё»."
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      2
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      4
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      5
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      4
+     ],
+     "tgt": [
+      6,
+      7
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      5
+     ],
+     "tgt": [
+      3
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      6
+     ],
+     "tgt": [
+      8,
+      9
+     ],
+     "note": "Лицо «он» выражено формой глагола."
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      0
+     ],
+     "form": "-ım"
+    },
+    {
+     "topic_id": "dative_case",
+     "word_ids": [
+      2
+     ],
+     "form": "-e"
+    },
+    {
+     "topic_id": "plural_suffix",
+     "word_ids": [
+      4
+     ],
+     "form": "-ler"
+    },
+    {
+     "topic_id": "aorist_tense",
+     "word_ids": [
+      5
+     ],
+     "form": "-r"
+    },
+    {
+     "topic_id": "simple_past_tense",
+     "word_ids": [
+      6
+     ],
+     "form": "-di"
+    }
+   ],
+   "comments": [],
+   "book_chunks": [
+    {
+     "word_ids": [
+      0,
+      1
+     ],
+     "text": "мое имя Адрияно"
+    },
+    {
+     "word_ids": [
+      2,
+      3,
+      4,
+      5
+     ],
+     "text": "желаю вам хорошего отдыха: «отдыхов»"
+    },
+    {
+     "word_ids": [
+      6
+     ],
+     "text": "сказал он"
+    }
+   ]
+  }
+ ]
+}

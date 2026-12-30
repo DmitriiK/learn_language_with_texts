@@ -1,0 +1,846 @@
+{
+ "book": "Ağlama gözlerim",
+ "source_language": "tr",
+ "language": "ru",
+ "model": "gpt-6.1-terra",
+ "paragraph": 5,
+ "sentences": [
+  {
+   "id": "p0005.s01",
+   "paragraph": 5,
+   "section": 0,
+   "text": "Zavallı güzel karısı buna önceleri çok üzülüyordu, ama sonunda gene süklüm püklüm kendisine döndüğü için, bir süre sonra bu durumuna alışmıştı.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Zavallı",
+     "start": 0,
+     "end": 7,
+     "root": "Zaval",
+     "root_span": [
+      0,
+      5
+     ],
+     "lemma": "zavallı",
+     "pos": "adjective",
+     "vocab_id": "zavallı#1"
+    },
+    {
+     "id": 1,
+     "text": "güzel",
+     "start": 8,
+     "end": 13,
+     "root": "güzel",
+     "root_span": [
+      8,
+      13
+     ],
+     "lemma": "güzel",
+     "pos": "adjective",
+     "vocab_id": "güzel#1"
+    },
+    {
+     "id": 2,
+     "text": "karısı",
+     "start": 14,
+     "end": 20,
+     "root": "karı",
+     "root_span": [
+      14,
+      18
+     ],
+     "lemma": "karı",
+     "pos": "noun",
+     "vocab_id": "karı#1"
+    },
+    {
+     "id": 3,
+     "text": "buna",
+     "start": 21,
+     "end": 25,
+     "root": "bu",
+     "root_span": [
+      21,
+      23
+     ],
+     "lemma": "bu",
+     "pos": "pronoun",
+     "vocab_id": "bu#2"
+    },
+    {
+     "id": 4,
+     "text": "önceleri",
+     "start": 26,
+     "end": 34,
+     "root": "önce",
+     "root_span": [
+      26,
+      30
+     ],
+     "lemma": "önce",
+     "pos": "adverb",
+     "vocab_id": "önce#1"
+    },
+    {
+     "id": 5,
+     "text": "çok",
+     "start": 35,
+     "end": 38,
+     "root": "çok",
+     "root_span": [
+      35,
+      38
+     ],
+     "lemma": "çok",
+     "pos": "adverb",
+     "vocab_id": "çok#1"
+    },
+    {
+     "id": 6,
+     "text": "üzülüyordu",
+     "start": 39,
+     "end": 49,
+     "root": "üz",
+     "root_span": [
+      39,
+      41
+     ],
+     "lemma": "üzülmek",
+     "pos": "verb",
+     "vocab_id": "üzülmek#1"
+    },
+    {
+     "id": 7,
+     "text": "ama",
+     "start": 51,
+     "end": 54,
+     "root": "ama",
+     "root_span": [
+      51,
+      54
+     ],
+     "lemma": "ama",
+     "pos": "conjunction",
+     "vocab_id": "ama#1"
+    },
+    {
+     "id": 8,
+     "text": "sonunda",
+     "start": 55,
+     "end": 62,
+     "root": "son",
+     "root_span": [
+      55,
+      58
+     ],
+     "lemma": "son",
+     "pos": "noun",
+     "vocab_id": "son#1"
+    },
+    {
+     "id": 9,
+     "text": "gene",
+     "start": 63,
+     "end": 67,
+     "root": "gene",
+     "root_span": [
+      63,
+      67
+     ],
+     "lemma": "gene",
+     "pos": "adverb",
+     "vocab_id": "gene#1"
+    },
+    {
+     "id": 10,
+     "text": "süklüm",
+     "start": 68,
+     "end": 74,
+     "root": "süklüm",
+     "root_span": [
+      68,
+      74
+     ],
+     "lemma": "süklüm",
+     "pos": "adverb",
+     "vocab_id": "süklüm#1"
+    },
+    {
+     "id": 11,
+     "text": "püklüm",
+     "start": 75,
+     "end": 81,
+     "root": "püklüm",
+     "root_span": [
+      75,
+      81
+     ],
+     "lemma": "püklüm",
+     "pos": "adverb",
+     "vocab_id": "püklüm#1"
+    },
+    {
+     "id": 12,
+     "text": "kendisine",
+     "start": 82,
+     "end": 91,
+     "root": "kendi",
+     "root_span": [
+      82,
+      87
+     ],
+     "lemma": "kendi",
+     "pos": "pronoun",
+     "vocab_id": "kendi#1"
+    },
+    {
+     "id": 13,
+     "text": "döndüğü",
+     "start": 92,
+     "end": 99,
+     "root": "dön",
+     "root_span": [
+      92,
+      95
+     ],
+     "lemma": "dönmek",
+     "pos": "verb",
+     "vocab_id": "dönmek#1"
+    },
+    {
+     "id": 14,
+     "text": "için",
+     "start": 100,
+     "end": 104,
+     "root": "için",
+     "root_span": [
+      100,
+      104
+     ],
+     "lemma": "için",
+     "pos": "postposition",
+     "vocab_id": "için#1"
+    },
+    {
+     "id": 15,
+     "text": "bir",
+     "start": 106,
+     "end": 109,
+     "root": "bir",
+     "root_span": [
+      106,
+      109
+     ],
+     "lemma": "bir",
+     "pos": "determiner",
+     "vocab_id": "bir#1"
+    },
+    {
+     "id": 16,
+     "text": "süre",
+     "start": 110,
+     "end": 114,
+     "root": "süre",
+     "root_span": [
+      110,
+      114
+     ],
+     "lemma": "süre",
+     "pos": "noun",
+     "vocab_id": "süre#1"
+    },
+    {
+     "id": 17,
+     "text": "sonra",
+     "start": 115,
+     "end": 120,
+     "root": "sonra",
+     "root_span": [
+      115,
+      120
+     ],
+     "lemma": "sonra",
+     "pos": "postposition",
+     "vocab_id": "sonra#1"
+    },
+    {
+     "id": 18,
+     "text": "bu",
+     "start": 121,
+     "end": 123,
+     "root": "bu",
+     "root_span": [
+      121,
+      123
+     ],
+     "lemma": "bu",
+     "pos": "determiner",
+     "vocab_id": "bu#1"
+    },
+    {
+     "id": 19,
+     "text": "durumuna",
+     "start": 124,
+     "end": 132,
+     "root": "dur",
+     "root_span": [
+      124,
+      127
+     ],
+     "lemma": "durum",
+     "pos": "noun",
+     "vocab_id": "durum#1"
+    },
+    {
+     "id": 20,
+     "text": "alışmıştı",
+     "start": 133,
+     "end": 142,
+     "root": "alış",
+     "root_span": [
+      133,
+      137
+     ],
+     "lemma": "alışmak",
+     "pos": "verb",
+     "vocab_id": "alışmak#1"
+    }
+   ],
+   "translation": "бедная красивая жена этому сначала очень огорчалась однако, поскольку в конце концов он снова виновато возвращался к ней через некоторое время: «после некоторого срока» к этому своему положению привыкла",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "бедная",
+     "start": 0,
+     "end": 6
+    },
+    {
+     "id": 1,
+     "text": "красивая",
+     "start": 7,
+     "end": 15
+    },
+    {
+     "id": 2,
+     "text": "жена",
+     "start": 16,
+     "end": 20
+    },
+    {
+     "id": 3,
+     "text": "этому",
+     "start": 21,
+     "end": 26
+    },
+    {
+     "id": 4,
+     "text": "сначала",
+     "start": 27,
+     "end": 34
+    },
+    {
+     "id": 5,
+     "text": "очень",
+     "start": 35,
+     "end": 40
+    },
+    {
+     "id": 6,
+     "text": "огорчалась",
+     "start": 41,
+     "end": 51
+    },
+    {
+     "id": 7,
+     "text": "однако",
+     "start": 52,
+     "end": 58
+    },
+    {
+     "id": 8,
+     "text": "поскольку",
+     "start": 60,
+     "end": 69
+    },
+    {
+     "id": 9,
+     "text": "в",
+     "start": 70,
+     "end": 71
+    },
+    {
+     "id": 10,
+     "text": "конце",
+     "start": 72,
+     "end": 77
+    },
+    {
+     "id": 11,
+     "text": "концов",
+     "start": 78,
+     "end": 84
+    },
+    {
+     "id": 12,
+     "text": "он",
+     "start": 85,
+     "end": 87
+    },
+    {
+     "id": 13,
+     "text": "снова",
+     "start": 88,
+     "end": 93
+    },
+    {
+     "id": 14,
+     "text": "виновато",
+     "start": 94,
+     "end": 102
+    },
+    {
+     "id": 15,
+     "text": "возвращался",
+     "start": 103,
+     "end": 114
+    },
+    {
+     "id": 16,
+     "text": "к",
+     "start": 115,
+     "end": 116
+    },
+    {
+     "id": 17,
+     "text": "ней",
+     "start": 117,
+     "end": 120
+    },
+    {
+     "id": 18,
+     "text": "через",
+     "start": 121,
+     "end": 126
+    },
+    {
+     "id": 19,
+     "text": "некоторое",
+     "start": 127,
+     "end": 136
+    },
+    {
+     "id": 20,
+     "text": "время",
+     "start": 137,
+     "end": 142
+    },
+    {
+     "id": 21,
+     "text": "после",
+     "start": 145,
+     "end": 150
+    },
+    {
+     "id": 22,
+     "text": "некоторого",
+     "start": 151,
+     "end": 161
+    },
+    {
+     "id": 23,
+     "text": "срока",
+     "start": 162,
+     "end": 167
+    },
+    {
+     "id": 24,
+     "text": "к",
+     "start": 169,
+     "end": 170
+    },
+    {
+     "id": 25,
+     "text": "этому",
+     "start": 171,
+     "end": 176
+    },
+    {
+     "id": 26,
+     "text": "своему",
+     "start": 177,
+     "end": 183
+    },
+    {
+     "id": 27,
+     "text": "положению",
+     "start": 184,
+     "end": 193
+    },
+    {
+     "id": 28,
+     "text": "привыкла",
+     "start": 194,
+     "end": 202
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      0
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      1
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      2
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      3
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      4
+     ],
+     "tgt": [
+      4
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      5
+     ],
+     "tgt": [
+      5
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      6
+     ],
+     "tgt": [
+      6
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      7
+     ],
+     "tgt": [
+      7
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      8
+     ],
+     "tgt": [
+      9,
+      10,
+      11
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      9
+     ],
+     "tgt": [
+      13
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      10,
+      11
+     ],
+     "tgt": [
+      14
+     ],
+     "note": "Парное выражение означает «виновато, понуро»."
+    },
+    {
+     "tr": [
+      12
+     ],
+     "tgt": [
+      16,
+      17
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      13
+     ],
+     "tgt": [
+      12,
+      15
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      14
+     ],
+     "tgt": [
+      8
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      15,
+      16,
+      17
+     ],
+     "tgt": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      18
+     ],
+     "tgt": [
+      25
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      19
+     ],
+     "tgt": [
+      24,
+      26,
+      27
+     ],
+     "note": "Притяжательный суффикс передан словом «своему»."
+    },
+    {
+     "tr": [
+      20
+     ],
+     "tgt": [
+      28
+     ],
+     "note": null
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      2
+     ],
+     "form": "-sı"
+    },
+    {
+     "topic_id": "demonstrative_pronouns",
+     "word_ids": [
+      3
+     ],
+     "form": "bu"
+    },
+    {
+     "topic_id": "dative_case",
+     "word_ids": [
+      3
+     ],
+     "form": "-na"
+    },
+    {
+     "topic_id": "reflexive_voice",
+     "word_ids": [
+      6
+     ],
+     "form": "-ül"
+    },
+    {
+     "topic_id": "past_continuous_tense",
+     "word_ids": [
+      6
+     ],
+     "form": "-üyordu"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      8
+     ],
+     "form": "-u"
+    },
+    {
+     "topic_id": "locative_case",
+     "word_ids": [
+      8
+     ],
+     "form": "-nda"
+    },
+    {
+     "topic_id": "reduplication",
+     "word_ids": [
+      10,
+      11
+     ],
+     "form": "süklüm püklüm"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      12
+     ],
+     "form": "-si"
+    },
+    {
+     "topic_id": "dative_case",
+     "word_ids": [
+      12
+     ],
+     "form": "-ne"
+    },
+    {
+     "topic_id": "converbs_of_reason_and_concession",
+     "word_ids": [
+      13,
+      14
+     ],
+     "form": "-düğü için"
+    },
+    {
+     "topic_id": "demonstrative_pronouns",
+     "word_ids": [
+      18
+     ],
+     "form": "bu"
+    },
+    {
+     "topic_id": "derivational_suffixes_from_verbs",
+     "word_ids": [
+      19
+     ],
+     "form": "-um"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      19
+     ],
+     "form": "-u"
+    },
+    {
+     "topic_id": "dative_case",
+     "word_ids": [
+      19
+     ],
+     "form": "-na"
+    },
+    {
+     "topic_id": "past_perfect_tense",
+     "word_ids": [
+      20
+     ],
+     "form": "-mıştı"
+    }
+   ],
+   "comments": [
+    {
+     "word_ids": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "text": "süklüm püklüm — сконфуженно, виновато",
+     "source": "book"
+    }
+   ],
+   "book_chunks": [
+    {
+     "word_ids": [
+      0,
+      1,
+      2
+     ],
+     "text": "бедная красивая жена"
+    },
+    {
+     "word_ids": [
+      3,
+      4,
+      5,
+      6
+     ],
+     "text": "этому сначала очень огорчалась"
+    },
+    {
+     "word_ids": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "text": "однако, поскольку в конце концов он снова виновато возвращался к ней"
+    },
+    {
+     "word_ids": [
+      15,
+      16,
+      17
+     ],
+     "text": "через некоторое время: «после некоторого срока»"
+    },
+    {
+     "word_ids": [
+      18,
+      19,
+      20
+     ],
+     "text": "к этому своему положению привыкла"
+    }
+   ]
+  }
+ ]
+}

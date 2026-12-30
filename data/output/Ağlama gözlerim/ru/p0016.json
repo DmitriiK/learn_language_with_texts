@@ -1,0 +1,435 @@
+{
+ "book": "Ağlama gözlerim",
+ "source_language": "tr",
+ "language": "ru",
+ "model": "gpt-6.1-terra",
+ "paragraph": 16,
+ "sentences": [
+  {
+   "id": "p0016.s01",
+   "paragraph": 16,
+   "section": 1,
+   "text": "Yerleştirme işi bitince, kafileyi biraz dinlendirip öğle yemeğine aldılar.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Yerleştirme",
+     "start": 0,
+     "end": 11,
+     "root": "Yer",
+     "root_span": [
+      0,
+      3
+     ],
+     "lemma": "yerleştirmek",
+     "pos": "verb",
+     "vocab_id": "yerleştirmek#1"
+    },
+    {
+     "id": 1,
+     "text": "işi",
+     "start": 12,
+     "end": 15,
+     "root": "iş",
+     "root_span": [
+      12,
+      14
+     ],
+     "lemma": "iş",
+     "pos": "noun",
+     "vocab_id": "iş#1"
+    },
+    {
+     "id": 2,
+     "text": "bitince",
+     "start": 16,
+     "end": 23,
+     "root": "bit",
+     "root_span": [
+      16,
+      19
+     ],
+     "lemma": "bitmek",
+     "pos": "verb",
+     "vocab_id": "bitmek#1"
+    },
+    {
+     "id": 3,
+     "text": "kafileyi",
+     "start": 25,
+     "end": 33,
+     "root": "kafile",
+     "root_span": [
+      25,
+      31
+     ],
+     "lemma": "kafile",
+     "pos": "noun",
+     "vocab_id": "kafile#1"
+    },
+    {
+     "id": 4,
+     "text": "biraz",
+     "start": 34,
+     "end": 39,
+     "root": "biraz",
+     "root_span": [
+      34,
+      39
+     ],
+     "lemma": "biraz",
+     "pos": "adverb",
+     "vocab_id": "biraz#1"
+    },
+    {
+     "id": 5,
+     "text": "dinlendirip",
+     "start": 40,
+     "end": 51,
+     "root": "dinlen",
+     "root_span": [
+      40,
+      46
+     ],
+     "lemma": "dinlendirmek",
+     "pos": "verb",
+     "vocab_id": "dinlendirmek#1"
+    },
+    {
+     "id": 6,
+     "text": "öğle",
+     "start": 52,
+     "end": 56,
+     "root": "öğle",
+     "root_span": [
+      52,
+      56
+     ],
+     "lemma": "öğle",
+     "pos": "noun",
+     "vocab_id": "öğle#1"
+    },
+    {
+     "id": 7,
+     "text": "yemeğine",
+     "start": 57,
+     "end": 65,
+     "root": "yemeğ",
+     "root_span": [
+      57,
+      62
+     ],
+     "lemma": "yemek",
+     "pos": "noun",
+     "vocab_id": "yemek#2"
+    },
+    {
+     "id": 8,
+     "text": "aldılar",
+     "start": 66,
+     "end": 73,
+     "root": "al",
+     "root_span": [
+      66,
+      68
+     ],
+     "lemma": "almak",
+     "pos": "verb",
+     "vocab_id": "almak#1"
+    }
+   ],
+   "translation": "по окончании работы по размещению группе дали немного отдохнуть /и/ на обед пригласили: «приняли»",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "по",
+     "start": 0,
+     "end": 2
+    },
+    {
+     "id": 1,
+     "text": "окончании",
+     "start": 3,
+     "end": 12
+    },
+    {
+     "id": 2,
+     "text": "работы",
+     "start": 13,
+     "end": 19
+    },
+    {
+     "id": 3,
+     "text": "по",
+     "start": 20,
+     "end": 22
+    },
+    {
+     "id": 4,
+     "text": "размещению",
+     "start": 23,
+     "end": 33
+    },
+    {
+     "id": 5,
+     "text": "группе",
+     "start": 34,
+     "end": 40
+    },
+    {
+     "id": 6,
+     "text": "дали",
+     "start": 41,
+     "end": 45
+    },
+    {
+     "id": 7,
+     "text": "немного",
+     "start": 46,
+     "end": 53
+    },
+    {
+     "id": 8,
+     "text": "отдохнуть",
+     "start": 54,
+     "end": 63
+    },
+    {
+     "id": 9,
+     "text": "и",
+     "start": 65,
+     "end": 66
+    },
+    {
+     "id": 10,
+     "text": "на",
+     "start": 68,
+     "end": 70
+    },
+    {
+     "id": 11,
+     "text": "обед",
+     "start": 71,
+     "end": 75
+    },
+    {
+     "id": 12,
+     "text": "пригласили",
+     "start": 76,
+     "end": 86
+    },
+    {
+     "id": 13,
+     "text": "приняли",
+     "start": 89,
+     "end": 96
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      3,
+      4
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      2
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      0,
+      1
+     ],
+     "note": "Суффикс -ince выражает время: «когда закончилось»."
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      5
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      4
+     ],
+     "tgt": [
+      7
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      5
+     ],
+     "tgt": [
+      6,
+      8,
+      9
+     ],
+     "note": "Деепричастие на -ip связывает последовательные действия; dinlendirmek — дать отдохнуть."
+    },
+    {
+     "tr": [
+      6,
+      7
+     ],
+     "tgt": [
+      10,
+      11
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      8
+     ],
+     "tgt": [
+      12,
+      13
+     ],
+     "note": "Буквально «приняли»; здесь — пригласили на обед."
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "derivational_suffixes_from_nouns",
+     "word_ids": [
+      0
+     ],
+     "form": "-leş"
+    },
+    {
+     "topic_id": "causative_voice",
+     "word_ids": [
+      0
+     ],
+     "form": "-tir"
+    },
+    {
+     "topic_id": "verbal_nouns",
+     "word_ids": [
+      0
+     ],
+     "form": "-me"
+    },
+    {
+     "topic_id": "noun_compounds_izafet",
+     "word_ids": [
+      0,
+      1
+     ],
+     "form": "-i"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      1
+     ],
+     "form": "-i"
+    },
+    {
+     "topic_id": "converbs_of_time",
+     "word_ids": [
+      2
+     ],
+     "form": "-ince"
+    },
+    {
+     "topic_id": "accusative_case",
+     "word_ids": [
+      3
+     ],
+     "form": "-yi"
+    },
+    {
+     "topic_id": "causative_voice",
+     "word_ids": [
+      5
+     ],
+     "form": "-dir"
+    },
+    {
+     "topic_id": "converbs_of_manner",
+     "word_ids": [
+      5
+     ],
+     "form": "-ip"
+    },
+    {
+     "topic_id": "noun_compounds_izafet",
+     "word_ids": [
+      6,
+      7
+     ],
+     "form": "-i"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      7
+     ],
+     "form": "-i"
+    },
+    {
+     "topic_id": "dative_case",
+     "word_ids": [
+      7
+     ],
+     "form": "-ne"
+    },
+    {
+     "topic_id": "consonant_changes",
+     "word_ids": [
+      7
+     ],
+     "form": "k → ğ"
+    },
+    {
+     "topic_id": "simple_past_tense",
+     "word_ids": [
+      8
+     ],
+     "form": "-dı"
+    }
+   ],
+   "comments": [],
+   "book_chunks": [
+    {
+     "word_ids": [
+      0,
+      1,
+      2
+     ],
+     "text": "по окончании работы по размещению"
+    },
+    {
+     "word_ids": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "text": "группе дали немного отдохнуть /и/ на обед пригласили: «приняли»"
+    }
+   ]
+  }
+ ]
+}

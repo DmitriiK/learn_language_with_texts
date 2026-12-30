@@ -1,0 +1,604 @@
+{
+ "book": "Ağlama gözlerim",
+ "source_language": "tr",
+ "language": "ru",
+ "model": "gpt-6.1-terra",
+ "paragraph": 13,
+ "sentences": [
+  {
+   "id": "p0013.s01",
+   "paragraph": 13,
+   "section": 1,
+   "text": "Adriyano, gelenlerin, odalarına yerleşmesine yardımcı olurken, bir taraftan da kafiledeki kızları incelemekten geri kalmıyordu.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Adriyano",
+     "start": 0,
+     "end": 8,
+     "root": "Adriyano",
+     "root_span": [
+      0,
+      8
+     ],
+     "lemma": "Adriyano",
+     "pos": "proper_noun",
+     "vocab_id": "adriyano#name#1"
+    },
+    {
+     "id": 1,
+     "text": "gelenlerin",
+     "start": 10,
+     "end": 20,
+     "root": "gel",
+     "root_span": [
+      10,
+      13
+     ],
+     "lemma": "gelmek",
+     "pos": "noun",
+     "vocab_id": "gelmek#1"
+    },
+    {
+     "id": 2,
+     "text": "odalarına",
+     "start": 22,
+     "end": 31,
+     "root": "oda",
+     "root_span": [
+      22,
+      25
+     ],
+     "lemma": "oda",
+     "pos": "noun",
+     "vocab_id": "oda#1"
+    },
+    {
+     "id": 3,
+     "text": "yerleşmesine",
+     "start": 32,
+     "end": 44,
+     "root": "yer",
+     "root_span": [
+      32,
+      35
+     ],
+     "lemma": "yerleşmek",
+     "pos": "noun",
+     "vocab_id": "yerleşmek#1"
+    },
+    {
+     "id": 4,
+     "text": "yardımcı",
+     "start": 45,
+     "end": 53,
+     "root": "yardım",
+     "root_span": [
+      45,
+      51
+     ],
+     "lemma": "yardımcı",
+     "pos": "adjective",
+     "vocab_id": "yardımcı#1"
+    },
+    {
+     "id": 5,
+     "text": "olurken",
+     "start": 54,
+     "end": 61,
+     "root": "ol",
+     "root_span": [
+      54,
+      56
+     ],
+     "lemma": "olmak",
+     "pos": "verb",
+     "vocab_id": "olmak#3"
+    },
+    {
+     "id": 6,
+     "text": "bir",
+     "start": 63,
+     "end": 66,
+     "root": "bir",
+     "root_span": [
+      63,
+      66
+     ],
+     "lemma": "bir",
+     "pos": "determiner",
+     "vocab_id": "bir#3"
+    },
+    {
+     "id": 7,
+     "text": "taraftan",
+     "start": 67,
+     "end": 75,
+     "root": "taraf",
+     "root_span": [
+      67,
+      72
+     ],
+     "lemma": "taraf",
+     "pos": "noun",
+     "vocab_id": "taraf#1"
+    },
+    {
+     "id": 8,
+     "text": "da",
+     "start": 76,
+     "end": 78,
+     "root": "da",
+     "root_span": [
+      76,
+      78
+     ],
+     "lemma": "da",
+     "pos": "particle",
+     "vocab_id": "da#1"
+    },
+    {
+     "id": 9,
+     "text": "kafiledeki",
+     "start": 79,
+     "end": 89,
+     "root": "kafile",
+     "root_span": [
+      79,
+      85
+     ],
+     "lemma": "kafile",
+     "pos": "adjective",
+     "vocab_id": "kafile#1"
+    },
+    {
+     "id": 10,
+     "text": "kızları",
+     "start": 90,
+     "end": 97,
+     "root": "kız",
+     "root_span": [
+      90,
+      93
+     ],
+     "lemma": "kız",
+     "pos": "noun",
+     "vocab_id": "kız#1"
+    },
+    {
+     "id": 11,
+     "text": "incelemekten",
+     "start": 98,
+     "end": 110,
+     "root": "ince",
+     "root_span": [
+      98,
+      102
+     ],
+     "lemma": "incelemek",
+     "pos": "noun",
+     "vocab_id": "incelemek#1"
+    },
+    {
+     "id": 12,
+     "text": "geri",
+     "start": 111,
+     "end": 115,
+     "root": "geri",
+     "root_span": [
+      111,
+      115
+     ],
+     "lemma": "geri",
+     "pos": "adverb",
+     "vocab_id": "geri#1"
+    },
+    {
+     "id": 13,
+     "text": "kalmıyordu",
+     "start": 116,
+     "end": 126,
+     "root": "kal",
+     "root_span": [
+      116,
+      119
+     ],
+     "lemma": "kalmak",
+     "pos": "verb",
+     "vocab_id": "kalmak#1"
+    }
+   ],
+   "translation": "Адрияно, будучи помощником в размещении по комнатам прибывших с другой стороны, также не преминул исследовать девушек в группе",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "Адрияно",
+     "start": 0,
+     "end": 7
+    },
+    {
+     "id": 1,
+     "text": "будучи",
+     "start": 9,
+     "end": 15
+    },
+    {
+     "id": 2,
+     "text": "помощником",
+     "start": 16,
+     "end": 26
+    },
+    {
+     "id": 3,
+     "text": "в",
+     "start": 27,
+     "end": 28
+    },
+    {
+     "id": 4,
+     "text": "размещении",
+     "start": 29,
+     "end": 39
+    },
+    {
+     "id": 5,
+     "text": "по",
+     "start": 40,
+     "end": 42
+    },
+    {
+     "id": 6,
+     "text": "комнатам",
+     "start": 43,
+     "end": 51
+    },
+    {
+     "id": 7,
+     "text": "прибывших",
+     "start": 52,
+     "end": 61
+    },
+    {
+     "id": 8,
+     "text": "с",
+     "start": 62,
+     "end": 63
+    },
+    {
+     "id": 9,
+     "text": "другой",
+     "start": 64,
+     "end": 70
+    },
+    {
+     "id": 10,
+     "text": "стороны",
+     "start": 71,
+     "end": 78
+    },
+    {
+     "id": 11,
+     "text": "также",
+     "start": 80,
+     "end": 85
+    },
+    {
+     "id": 12,
+     "text": "не",
+     "start": 86,
+     "end": 88
+    },
+    {
+     "id": 13,
+     "text": "преминул",
+     "start": 89,
+     "end": 97
+    },
+    {
+     "id": 14,
+     "text": "исследовать",
+     "start": 98,
+     "end": 109
+    },
+    {
+     "id": 15,
+     "text": "девушек",
+     "start": 110,
+     "end": 117
+    },
+    {
+     "id": 16,
+     "text": "в",
+     "start": 118,
+     "end": 119
+    },
+    {
+     "id": 17,
+     "text": "группе",
+     "start": 120,
+     "end": 126
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      0
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      7
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      5,
+      6
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      3,
+      4
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      4
+     ],
+     "tgt": [
+      2
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      5
+     ],
+     "tgt": [
+      1
+     ],
+     "note": "Суффикс -ken означает «в то время как»."
+    },
+    {
+     "tr": [
+      6,
+      7
+     ],
+     "tgt": [
+      8,
+      9,
+      10
+     ],
+     "note": "Bir taraftan здесь означает «в то же время»."
+    },
+    {
+     "tr": [
+      8
+     ],
+     "tgt": [
+      11
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      9
+     ],
+     "tgt": [
+      16,
+      17
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      10
+     ],
+     "tgt": [
+      15
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      11
+     ],
+     "tgt": [
+      14
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      12,
+      13
+     ],
+     "tgt": [
+      12,
+      13
+     ],
+     "note": "Geri kalmamak — не упускать возможности, не преминуть."
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "participles",
+     "word_ids": [
+      1
+     ],
+     "form": "-en"
+    },
+    {
+     "topic_id": "plural_suffix",
+     "word_ids": [
+      1
+     ],
+     "form": "-ler"
+    },
+    {
+     "topic_id": "genitive_case",
+     "word_ids": [
+      1
+     ],
+     "form": "-in"
+    },
+    {
+     "topic_id": "plural_suffix",
+     "word_ids": [
+      2
+     ],
+     "form": "-lar"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      2
+     ],
+     "form": "-ı"
+    },
+    {
+     "topic_id": "dative_case",
+     "word_ids": [
+      2
+     ],
+     "form": "-na"
+    },
+    {
+     "topic_id": "derivational_suffixes_from_nouns",
+     "word_ids": [
+      3
+     ],
+     "form": "-leş"
+    },
+    {
+     "topic_id": "verbal_nouns",
+     "word_ids": [
+      3
+     ],
+     "form": "-me"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      3
+     ],
+     "form": "-si"
+    },
+    {
+     "topic_id": "dative_case",
+     "word_ids": [
+      3
+     ],
+     "form": "-ne"
+    },
+    {
+     "topic_id": "converbs_of_time",
+     "word_ids": [
+      5
+     ],
+     "form": "-urken"
+    },
+    {
+     "topic_id": "ablative_case",
+     "word_ids": [
+      7
+     ],
+     "form": "-tan"
+    },
+    {
+     "topic_id": "locative_case",
+     "word_ids": [
+      9
+     ],
+     "form": "-de"
+    },
+    {
+     "topic_id": "plural_suffix",
+     "word_ids": [
+      10
+     ],
+     "form": "-lar"
+    },
+    {
+     "topic_id": "accusative_case",
+     "word_ids": [
+      10
+     ],
+     "form": "-ı"
+    },
+    {
+     "topic_id": "derivational_suffixes_from_nouns",
+     "word_ids": [
+      11
+     ],
+     "form": "-le"
+    },
+    {
+     "topic_id": "verbal_nouns",
+     "word_ids": [
+      11
+     ],
+     "form": "-mek"
+    },
+    {
+     "topic_id": "ablative_case",
+     "word_ids": [
+      11
+     ],
+     "form": "-ten"
+    },
+    {
+     "topic_id": "past_continuous_tense",
+     "word_ids": [
+      13
+     ],
+     "form": "-mıyordu"
+    }
+   ],
+   "comments": [],
+   "book_chunks": [
+    {
+     "word_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "text": "Адрияно, будучи помощником в размещении по комнатам прибывших"
+    },
+    {
+     "word_ids": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ],
+     "text": "с другой стороны, также не преминул исследовать девушек в группе"
+    }
+   ]
+  }
+ ]
+}

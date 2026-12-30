@@ -1,0 +1,2526 @@
+{
+ "book": "Ağlama gözlerim",
+ "source_language": "tr",
+ "language": "ru",
+ "model": "gpt-6.1-terra",
+ "paragraph": 19,
+ "sentences": [
+  {
+   "id": "p0019.s01",
+   "paragraph": 19,
+   "section": 1,
+   "text": "Filiz, bu cüretkâr Romen gencine, kızıp kızmamakta kararsız kaldı.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Filiz",
+     "start": 0,
+     "end": 5,
+     "root": "Filiz",
+     "root_span": [
+      0,
+      5
+     ],
+     "lemma": "Filiz",
+     "pos": "proper_noun",
+     "vocab_id": "filiz#name#1"
+    },
+    {
+     "id": 1,
+     "text": "bu",
+     "start": 7,
+     "end": 9,
+     "root": "bu",
+     "root_span": [
+      7,
+      9
+     ],
+     "lemma": "bu",
+     "pos": "determiner",
+     "vocab_id": "bu#1"
+    },
+    {
+     "id": 2,
+     "text": "cüretkâr",
+     "start": 10,
+     "end": 18,
+     "root": "cüret",
+     "root_span": [
+      10,
+      15
+     ],
+     "lemma": "cüretkâr",
+     "pos": "adjective",
+     "vocab_id": "cüretkâr#1"
+    },
+    {
+     "id": 3,
+     "text": "Romen",
+     "start": 19,
+     "end": 24,
+     "root": "Romen",
+     "root_span": [
+      19,
+      24
+     ],
+     "lemma": "Romen",
+     "pos": "adjective",
+     "vocab_id": "romen#1"
+    },
+    {
+     "id": 4,
+     "text": "gencine",
+     "start": 25,
+     "end": 32,
+     "root": "genc",
+     "root_span": [
+      25,
+      29
+     ],
+     "lemma": "genç",
+     "pos": "noun",
+     "vocab_id": "genç#1"
+    },
+    {
+     "id": 5,
+     "text": "kızıp",
+     "start": 34,
+     "end": 39,
+     "root": "kız",
+     "root_span": [
+      34,
+      37
+     ],
+     "lemma": "kızmak",
+     "pos": "verb",
+     "vocab_id": "kızmak#1"
+    },
+    {
+     "id": 6,
+     "text": "kızmamakta",
+     "start": 40,
+     "end": 50,
+     "root": "kız",
+     "root_span": [
+      40,
+      43
+     ],
+     "lemma": "kızmak",
+     "pos": "verb",
+     "vocab_id": "kızmak#1"
+    },
+    {
+     "id": 7,
+     "text": "kararsız",
+     "start": 51,
+     "end": 59,
+     "root": "karar",
+     "root_span": [
+      51,
+      56
+     ],
+     "lemma": "kararsız",
+     "pos": "adjective",
+     "vocab_id": "kararsız#1"
+    },
+    {
+     "id": 8,
+     "text": "kaldı",
+     "start": 60,
+     "end": 65,
+     "root": "kal",
+     "root_span": [
+      60,
+      63
+     ],
+     "lemma": "kalmak",
+     "pos": "verb",
+     "vocab_id": "kalmak#3"
+    }
+   ],
+   "translation": "на этого легкомысленного румынского юношу сердиться или не сердиться колебалась: «нерешительной осталась»",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "на",
+     "start": 0,
+     "end": 2
+    },
+    {
+     "id": 1,
+     "text": "этого",
+     "start": 3,
+     "end": 8
+    },
+    {
+     "id": 2,
+     "text": "легкомысленного",
+     "start": 9,
+     "end": 24
+    },
+    {
+     "id": 3,
+     "text": "румынского",
+     "start": 25,
+     "end": 35
+    },
+    {
+     "id": 4,
+     "text": "юношу",
+     "start": 36,
+     "end": 41
+    },
+    {
+     "id": 5,
+     "text": "сердиться",
+     "start": 42,
+     "end": 51
+    },
+    {
+     "id": 6,
+     "text": "или",
+     "start": 52,
+     "end": 55
+    },
+    {
+     "id": 7,
+     "text": "не",
+     "start": 56,
+     "end": 58
+    },
+    {
+     "id": 8,
+     "text": "сердиться",
+     "start": 59,
+     "end": 68
+    },
+    {
+     "id": 9,
+     "text": "колебалась",
+     "start": 69,
+     "end": 79
+    },
+    {
+     "id": 10,
+     "text": "нерешительной",
+     "start": 82,
+     "end": 95
+    },
+    {
+     "id": 11,
+     "text": "осталась",
+     "start": 96,
+     "end": 104
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      0,
+      1
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      2
+     ],
+     "note": "Cüretkâr — «дерзкий», «смелый»."
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      3
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      4
+     ],
+     "tgt": [
+      4
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      5
+     ],
+     "tgt": [
+      5
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      6
+     ],
+     "tgt": [
+      6,
+      7,
+      8
+     ],
+     "note": "Противопоставление передано союзом «или»."
+    },
+    {
+     "tr": [
+      7
+     ],
+     "tgt": [
+      10
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      8
+     ],
+     "tgt": [
+      9,
+      11
+     ],
+     "note": null
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "demonstrative_pronouns",
+     "word_ids": [
+      1
+     ],
+     "form": "bu"
+    },
+    {
+     "topic_id": "consonant_changes",
+     "word_ids": [
+      4
+     ],
+     "form": "ç → c"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      4
+     ],
+     "form": "-i"
+    },
+    {
+     "topic_id": "dative_case",
+     "word_ids": [
+      4
+     ],
+     "form": "-ne"
+    },
+    {
+     "topic_id": "converbs_of_manner",
+     "word_ids": [
+      5
+     ],
+     "form": "-ıp"
+    },
+    {
+     "topic_id": "verbal_nouns",
+     "word_ids": [
+      6
+     ],
+     "form": "-mak"
+    },
+    {
+     "topic_id": "locative_case",
+     "word_ids": [
+      6
+     ],
+     "form": "-ta"
+    },
+    {
+     "topic_id": "suffixes_li_and_siz",
+     "word_ids": [
+      7
+     ],
+     "form": "-sız"
+    },
+    {
+     "topic_id": "simple_past_tense",
+     "word_ids": [
+      8
+     ],
+     "form": "-dı"
+    }
+   ],
+   "comments": [],
+   "book_chunks": [
+    {
+     "word_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "text": "на этого легкомысленного румынского юношу"
+    },
+    {
+     "word_ids": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "text": "сердиться или не сердиться колебалась: «нерешительной осталась»"
+    }
+   ]
+  },
+  {
+   "id": "p0019.s02",
+   "paragraph": 19,
+   "section": 1,
+   "text": "Ama gencin teklifinde bir kötülük görmedi.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Ama",
+     "start": 0,
+     "end": 3,
+     "root": "Ama",
+     "root_span": [
+      0,
+      3
+     ],
+     "lemma": "ama",
+     "pos": "conjunction",
+     "vocab_id": "ama#1"
+    },
+    {
+     "id": 1,
+     "text": "gencin",
+     "start": 4,
+     "end": 10,
+     "root": "genc",
+     "root_span": [
+      4,
+      8
+     ],
+     "lemma": "genç",
+     "pos": "noun",
+     "vocab_id": "genç#1"
+    },
+    {
+     "id": 2,
+     "text": "teklifinde",
+     "start": 11,
+     "end": 21,
+     "root": "teklif",
+     "root_span": [
+      11,
+      17
+     ],
+     "lemma": "teklif",
+     "pos": "noun",
+     "vocab_id": "teklif#1"
+    },
+    {
+     "id": 3,
+     "text": "bir",
+     "start": 22,
+     "end": 25,
+     "root": "bir",
+     "root_span": [
+      22,
+      25
+     ],
+     "lemma": "bir",
+     "pos": "determiner",
+     "vocab_id": "bir#1"
+    },
+    {
+     "id": 4,
+     "text": "kötülük",
+     "start": 26,
+     "end": 33,
+     "root": "kötü",
+     "root_span": [
+      26,
+      30
+     ],
+     "lemma": "kötülük",
+     "pos": "noun",
+     "vocab_id": "kötülük#1"
+    },
+    {
+     "id": 5,
+     "text": "görmedi",
+     "start": 34,
+     "end": 41,
+     "root": "gör",
+     "root_span": [
+      34,
+      37
+     ],
+     "lemma": "görmek",
+     "pos": "verb",
+     "vocab_id": "görmek#1"
+    }
+   ],
+   "translation": "но в предложении молодого человека чего-нибудь плохого не увидела",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "но",
+     "start": 0,
+     "end": 2
+    },
+    {
+     "id": 1,
+     "text": "в",
+     "start": 3,
+     "end": 4
+    },
+    {
+     "id": 2,
+     "text": "предложении",
+     "start": 5,
+     "end": 16
+    },
+    {
+     "id": 3,
+     "text": "молодого",
+     "start": 17,
+     "end": 25
+    },
+    {
+     "id": 4,
+     "text": "человека",
+     "start": 26,
+     "end": 34
+    },
+    {
+     "id": 5,
+     "text": "чего",
+     "start": 35,
+     "end": 39
+    },
+    {
+     "id": 6,
+     "text": "нибудь",
+     "start": 40,
+     "end": 46
+    },
+    {
+     "id": 7,
+     "text": "плохого",
+     "start": 47,
+     "end": 54
+    },
+    {
+     "id": 8,
+     "text": "не",
+     "start": 55,
+     "end": 57
+    },
+    {
+     "id": 9,
+     "text": "увидела",
+     "start": 58,
+     "end": 65
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      0
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      3,
+      4
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      1,
+      2
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      5,
+      6
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      4
+     ],
+     "tgt": [
+      7
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      5
+     ],
+     "tgt": [
+      8,
+      9
+     ],
+     "note": null
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "consonant_changes",
+     "word_ids": [
+      1
+     ],
+     "form": "ç → c"
+    },
+    {
+     "topic_id": "genitive_case",
+     "word_ids": [
+      1
+     ],
+     "form": "-in"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      2
+     ],
+     "form": "-i"
+    },
+    {
+     "topic_id": "locative_case",
+     "word_ids": [
+      2
+     ],
+     "form": "-nde"
+    },
+    {
+     "topic_id": "noun_compounds_izafet",
+     "word_ids": [
+      1,
+      2
+     ],
+     "form": "-in ... -i"
+    },
+    {
+     "topic_id": "derivational_suffixes_from_nouns",
+     "word_ids": [
+      4
+     ],
+     "form": "-lük"
+    },
+    {
+     "topic_id": "simple_past_tense",
+     "word_ids": [
+      5
+     ],
+     "form": "-medi"
+    }
+   ],
+   "comments": [],
+   "book_chunks": [
+    {
+     "word_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "text": "но в предложении молодого человека чего-нибудь плохого не увидела"
+    }
+   ]
+  },
+  {
+   "id": "p0019.s03",
+   "paragraph": 19,
+   "section": 1,
+   "text": "— İlginize teşekkür ederim, bay Adriyano.",
+   "words": [
+    {
+     "id": 0,
+     "text": "İlginize",
+     "start": 2,
+     "end": 10,
+     "root": "İlgi",
+     "root_span": [
+      2,
+      6
+     ],
+     "lemma": "ilgi",
+     "pos": "noun",
+     "vocab_id": "ilgi#1"
+    },
+    {
+     "id": 1,
+     "text": "teşekkür",
+     "start": 11,
+     "end": 19,
+     "root": "teşekkür",
+     "root_span": [
+      11,
+      19
+     ],
+     "lemma": "teşekkür",
+     "pos": "noun",
+     "vocab_id": "teşekkür#1"
+    },
+    {
+     "id": 2,
+     "text": "ederim",
+     "start": 20,
+     "end": 26,
+     "root": "ed",
+     "root_span": [
+      20,
+      22
+     ],
+     "lemma": "etmek",
+     "pos": "verb",
+     "vocab_id": "etmek#4"
+    },
+    {
+     "id": 3,
+     "text": "bay",
+     "start": 28,
+     "end": 31,
+     "root": "bay",
+     "root_span": [
+      28,
+      31
+     ],
+     "lemma": "bay",
+     "pos": "noun",
+     "vocab_id": "bay#1"
+    },
+    {
+     "id": 4,
+     "text": "Adriyano",
+     "start": 32,
+     "end": 40,
+     "root": "Adriyano",
+     "root_span": [
+      32,
+      40
+     ],
+     "lemma": "Adriyano",
+     "pos": "proper_noun",
+     "vocab_id": "adriyano#name#1"
+    }
+   ],
+   "translation": "благодарю за ваш интерес господин Адрияно",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "благодарю",
+     "start": 0,
+     "end": 9
+    },
+    {
+     "id": 1,
+     "text": "за",
+     "start": 10,
+     "end": 12
+    },
+    {
+     "id": 2,
+     "text": "ваш",
+     "start": 13,
+     "end": 16
+    },
+    {
+     "id": 3,
+     "text": "интерес",
+     "start": 17,
+     "end": 24
+    },
+    {
+     "id": 4,
+     "text": "господин",
+     "start": 25,
+     "end": 33
+    },
+    {
+     "id": 5,
+     "text": "Адрияно",
+     "start": 34,
+     "end": 41
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      1,
+      2,
+      3
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1,
+      2
+     ],
+     "tgt": [
+      0
+     ],
+     "note": "Teşekkür etmek — «благодарить»."
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      4
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      4
+     ],
+     "tgt": [
+      5
+     ],
+     "note": null
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      0
+     ],
+     "form": "-niz"
+    },
+    {
+     "topic_id": "dative_case",
+     "word_ids": [
+      0
+     ],
+     "form": "-e"
+    },
+    {
+     "topic_id": "aorist_tense",
+     "word_ids": [
+      2
+     ],
+     "form": "-erim"
+    },
+    {
+     "topic_id": "consonant_changes",
+     "word_ids": [
+      2
+     ],
+     "form": "t → d"
+    }
+   ],
+   "comments": [],
+   "book_chunks": [
+    {
+     "word_ids": [
+      0,
+      1,
+      2
+     ],
+     "text": "благодарю за ваш интерес"
+    },
+    {
+     "word_ids": [
+      3,
+      4
+     ],
+     "text": "господин Адрияно"
+    }
+   ]
+  },
+  {
+   "id": "p0019.s04",
+   "paragraph": 19,
+   "section": 1,
+   "text": "Yalnız değilim, arkadaşlarımla beraberim, onlardan ayrılamam.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Yalnız",
+     "start": 0,
+     "end": 6,
+     "root": "Yalnız",
+     "root_span": [
+      0,
+      6
+     ],
+     "lemma": "yalnız",
+     "pos": "adjective",
+     "vocab_id": "yalnız#1"
+    },
+    {
+     "id": 1,
+     "text": "değilim",
+     "start": 7,
+     "end": 14,
+     "root": "değil",
+     "root_span": [
+      7,
+      12
+     ],
+     "lemma": "değil",
+     "pos": "particle",
+     "vocab_id": "değil#1"
+    },
+    {
+     "id": 2,
+     "text": "arkadaşlarımla",
+     "start": 16,
+     "end": 30,
+     "root": "arkadaş",
+     "root_span": [
+      16,
+      23
+     ],
+     "lemma": "arkadaş",
+     "pos": "noun",
+     "vocab_id": "arkadaş#1"
+    },
+    {
+     "id": 3,
+     "text": "beraberim",
+     "start": 31,
+     "end": 40,
+     "root": "beraber",
+     "root_span": [
+      31,
+      38
+     ],
+     "lemma": "beraber",
+     "pos": "adverb",
+     "vocab_id": "beraber#1"
+    },
+    {
+     "id": 4,
+     "text": "onlardan",
+     "start": 42,
+     "end": 50,
+     "root": "on",
+     "root_span": [
+      42,
+      44
+     ],
+     "lemma": "o",
+     "pos": "pronoun",
+     "vocab_id": "o#1"
+    },
+    {
+     "id": 5,
+     "text": "ayrılamam",
+     "start": 51,
+     "end": 60,
+     "root": "ayrı",
+     "root_span": [
+      51,
+      55
+     ],
+     "lemma": "ayrılmak",
+     "pos": "verb",
+     "vocab_id": "ayrılmak#1"
+    }
+   ],
+   "translation": "я не одна я вместе с моими подругами я не могу их покинуть: «от них отделиться»",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "я",
+     "start": 0,
+     "end": 1
+    },
+    {
+     "id": 1,
+     "text": "не",
+     "start": 2,
+     "end": 4
+    },
+    {
+     "id": 2,
+     "text": "одна",
+     "start": 5,
+     "end": 9
+    },
+    {
+     "id": 3,
+     "text": "я",
+     "start": 10,
+     "end": 11
+    },
+    {
+     "id": 4,
+     "text": "вместе",
+     "start": 12,
+     "end": 18
+    },
+    {
+     "id": 5,
+     "text": "с",
+     "start": 19,
+     "end": 20
+    },
+    {
+     "id": 6,
+     "text": "моими",
+     "start": 21,
+     "end": 26
+    },
+    {
+     "id": 7,
+     "text": "подругами",
+     "start": 27,
+     "end": 36
+    },
+    {
+     "id": 8,
+     "text": "я",
+     "start": 37,
+     "end": 38
+    },
+    {
+     "id": 9,
+     "text": "не",
+     "start": 39,
+     "end": 41
+    },
+    {
+     "id": 10,
+     "text": "могу",
+     "start": 42,
+     "end": 46
+    },
+    {
+     "id": 11,
+     "text": "их",
+     "start": 47,
+     "end": 49
+    },
+    {
+     "id": 12,
+     "text": "покинуть",
+     "start": 50,
+     "end": 58
+    },
+    {
+     "id": 13,
+     "text": "от",
+     "start": 61,
+     "end": 63
+    },
+    {
+     "id": 14,
+     "text": "них",
+     "start": 64,
+     "end": 67
+    },
+    {
+     "id": 15,
+     "text": "отделиться",
+     "start": 68,
+     "end": 78
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      2
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      0,
+      1
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      5,
+      6,
+      7
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      3,
+      4
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      4
+     ],
+     "tgt": [
+      11,
+      13,
+      14
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      5
+     ],
+     "tgt": [
+      8,
+      9,
+      10,
+      12,
+      15
+     ],
+     "note": "Суффикс невозможности передан словами «не могу»."
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "negation_with_degil",
+     "word_ids": [
+      0,
+      1
+     ],
+     "form": "değilim"
+    },
+    {
+     "topic_id": "personal_pronouns_and_to_be_suffixes",
+     "word_ids": [
+      1
+     ],
+     "form": "-im"
+    },
+    {
+     "topic_id": "plural_suffix",
+     "word_ids": [
+      2
+     ],
+     "form": "-lar"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      2
+     ],
+     "form": "-ım"
+    },
+    {
+     "topic_id": "postposition_ile",
+     "word_ids": [
+      2,
+      3
+     ],
+     "form": "-la beraber"
+    },
+    {
+     "topic_id": "personal_pronouns_and_to_be_suffixes",
+     "word_ids": [
+      3
+     ],
+     "form": "-im"
+    },
+    {
+     "topic_id": "demonstrative_pronouns",
+     "word_ids": [
+      4
+     ],
+     "form": "onlar"
+    },
+    {
+     "topic_id": "plural_suffix",
+     "word_ids": [
+      4
+     ],
+     "form": "-lar"
+    },
+    {
+     "topic_id": "ablative_case",
+     "word_ids": [
+      4
+     ],
+     "form": "-dan"
+    },
+    {
+     "topic_id": "ability_and_possibility",
+     "word_ids": [
+      5
+     ],
+     "form": "-amam"
+    },
+    {
+     "topic_id": "aorist_tense",
+     "word_ids": [
+      5
+     ],
+     "form": "-mam"
+    }
+   ],
+   "comments": [],
+   "book_chunks": [
+    {
+     "word_ids": [
+      0,
+      1
+     ],
+     "text": "я не одна"
+    },
+    {
+     "word_ids": [
+      2,
+      3
+     ],
+     "text": "я вместе с моими подругами"
+    },
+    {
+     "word_ids": [
+      4,
+      5
+     ],
+     "text": "я не могу их покинуть: «от них отделиться»"
+    }
+   ]
+  },
+  {
+   "id": "p0019.s05",
+   "paragraph": 19,
+   "section": 1,
+   "text": "— Fazla kalabalıkla iyi gezilmez.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Fazla",
+     "start": 2,
+     "end": 7,
+     "root": "Fazla",
+     "root_span": [
+      2,
+      7
+     ],
+     "lemma": "fazla",
+     "pos": "adjective",
+     "vocab_id": "fazla#1"
+    },
+    {
+     "id": 1,
+     "text": "kalabalıkla",
+     "start": 8,
+     "end": 19,
+     "root": "kalabalık",
+     "root_span": [
+      8,
+      17
+     ],
+     "lemma": "kalabalık",
+     "pos": "noun",
+     "vocab_id": "kalabalık#1"
+    },
+    {
+     "id": 2,
+     "text": "iyi",
+     "start": 20,
+     "end": 23,
+     "root": "iyi",
+     "root_span": [
+      20,
+      23
+     ],
+     "lemma": "iyi",
+     "pos": "adverb",
+     "vocab_id": "iyi#1"
+    },
+    {
+     "id": 3,
+     "text": "gezilmez",
+     "start": 24,
+     "end": 32,
+     "root": "gez",
+     "root_span": [
+      24,
+      27
+     ],
+     "lemma": "gezilmek",
+     "pos": "verb",
+     "vocab_id": "gezilmek#1"
+    }
+   ],
+   "translation": "со слишком большой толпой хорошо гулять нельзя: «не гуляется»",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "со",
+     "start": 0,
+     "end": 2
+    },
+    {
+     "id": 1,
+     "text": "слишком",
+     "start": 3,
+     "end": 10
+    },
+    {
+     "id": 2,
+     "text": "большой",
+     "start": 11,
+     "end": 18
+    },
+    {
+     "id": 3,
+     "text": "толпой",
+     "start": 19,
+     "end": 25
+    },
+    {
+     "id": 4,
+     "text": "хорошо",
+     "start": 26,
+     "end": 32
+    },
+    {
+     "id": 5,
+     "text": "гулять",
+     "start": 33,
+     "end": 39
+    },
+    {
+     "id": 6,
+     "text": "нельзя",
+     "start": 40,
+     "end": 46
+    },
+    {
+     "id": 7,
+     "text": "не",
+     "start": 49,
+     "end": 51
+    },
+    {
+     "id": 8,
+     "text": "гуляется",
+     "start": 52,
+     "end": 60
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      1
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      0,
+      2,
+      3
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      4
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "note": "Безличная страдательная форма с отрицанием: «нельзя гулять»."
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "postposition_ile",
+     "word_ids": [
+      1
+     ],
+     "form": "-la"
+    },
+    {
+     "topic_id": "passive_voice",
+     "word_ids": [
+      3
+     ],
+     "form": "-il"
+    },
+    {
+     "topic_id": "aorist_tense",
+     "word_ids": [
+      3
+     ],
+     "form": "-mez"
+    }
+   ],
+   "comments": [],
+   "book_chunks": [
+    {
+     "word_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "text": "со слишком большой толпой хорошо гулять нельзя: «не гуляется»"
+    }
+   ]
+  },
+  {
+   "id": "p0019.s06",
+   "paragraph": 19,
+   "section": 1,
+   "text": "Oda arkadaşınızı da yanınıza alabilirsiniz.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Oda",
+     "start": 0,
+     "end": 3,
+     "root": "Oda",
+     "root_span": [
+      0,
+      3
+     ],
+     "lemma": "oda",
+     "pos": "noun",
+     "vocab_id": "oda#2"
+    },
+    {
+     "id": 1,
+     "text": "arkadaşınızı",
+     "start": 4,
+     "end": 16,
+     "root": "arkadaş",
+     "root_span": [
+      4,
+      11
+     ],
+     "lemma": "arkadaş",
+     "pos": "noun",
+     "vocab_id": "arkadaş#1"
+    },
+    {
+     "id": 2,
+     "text": "da",
+     "start": 17,
+     "end": 19,
+     "root": "da",
+     "root_span": [
+      17,
+      19
+     ],
+     "lemma": "da",
+     "pos": "particle",
+     "vocab_id": "da#1"
+    },
+    {
+     "id": 3,
+     "text": "yanınıza",
+     "start": 20,
+     "end": 28,
+     "root": "yan",
+     "root_span": [
+      20,
+      23
+     ],
+     "lemma": "yan",
+     "pos": "noun",
+     "vocab_id": "yan#1"
+    },
+    {
+     "id": 4,
+     "text": "alabilirsiniz",
+     "start": 29,
+     "end": 42,
+     "root": "al",
+     "root_span": [
+      29,
+      31
+     ],
+     "lemma": "almak",
+     "pos": "verb",
+     "vocab_id": "almak#1"
+    }
+   ],
+   "translation": "вы также сможете брать с собой: «к своей стороне» вашу подругу по комнате",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "вы",
+     "start": 0,
+     "end": 2
+    },
+    {
+     "id": 1,
+     "text": "также",
+     "start": 3,
+     "end": 8
+    },
+    {
+     "id": 2,
+     "text": "сможете",
+     "start": 9,
+     "end": 16
+    },
+    {
+     "id": 3,
+     "text": "брать",
+     "start": 17,
+     "end": 22
+    },
+    {
+     "id": 4,
+     "text": "с",
+     "start": 23,
+     "end": 24
+    },
+    {
+     "id": 5,
+     "text": "собой",
+     "start": 25,
+     "end": 30
+    },
+    {
+     "id": 6,
+     "text": "к",
+     "start": 33,
+     "end": 34
+    },
+    {
+     "id": 7,
+     "text": "своей",
+     "start": 35,
+     "end": 40
+    },
+    {
+     "id": 8,
+     "text": "стороне",
+     "start": 41,
+     "end": 48
+    },
+    {
+     "id": 9,
+     "text": "вашу",
+     "start": 50,
+     "end": 54
+    },
+    {
+     "id": 10,
+     "text": "подругу",
+     "start": 55,
+     "end": 62
+    },
+    {
+     "id": 11,
+     "text": "по",
+     "start": 63,
+     "end": 65
+    },
+    {
+     "id": 12,
+     "text": "комнате",
+     "start": 66,
+     "end": 73
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      11,
+      12
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      9,
+      10
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      1
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      4
+     ],
+     "tgt": [
+      0,
+      2,
+      3
+     ],
+     "note": "Суффикс возможности передан словом «сможете»."
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "noun_compounds_izafet",
+     "word_ids": [
+      0,
+      1
+     ],
+     "form": "-ı"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      1
+     ],
+     "form": "-ınız"
+    },
+    {
+     "topic_id": "accusative_case",
+     "word_ids": [
+      1
+     ],
+     "form": "-ı"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      3
+     ],
+     "form": "-ınız"
+    },
+    {
+     "topic_id": "dative_case",
+     "word_ids": [
+      3
+     ],
+     "form": "-a"
+    },
+    {
+     "topic_id": "ability_and_possibility",
+     "word_ids": [
+      4
+     ],
+     "form": "-abilir"
+    },
+    {
+     "topic_id": "aorist_tense",
+     "word_ids": [
+      4
+     ],
+     "form": "-ir"
+    }
+   ],
+   "comments": [],
+   "book_chunks": [
+    {
+     "word_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "text": "вы также сможете брать с собой: «к своей стороне» вашу подругу по комнате"
+    }
+   ]
+  },
+  {
+   "id": "p0019.s07",
+   "paragraph": 19,
+   "section": 1,
+   "text": "Mesela bu akşam sizi bir dansa götürebilirim.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Mesela",
+     "start": 0,
+     "end": 6,
+     "root": "Mesela",
+     "root_span": [
+      0,
+      6
+     ],
+     "lemma": "mesela",
+     "pos": "adverb",
+     "vocab_id": "mesela#1"
+    },
+    {
+     "id": 1,
+     "text": "bu",
+     "start": 7,
+     "end": 9,
+     "root": "bu",
+     "root_span": [
+      7,
+      9
+     ],
+     "lemma": "bu",
+     "pos": "determiner",
+     "vocab_id": "bu#1"
+    },
+    {
+     "id": 2,
+     "text": "akşam",
+     "start": 10,
+     "end": 15,
+     "root": "akşam",
+     "root_span": [
+      10,
+      15
+     ],
+     "lemma": "akşam",
+     "pos": "noun",
+     "vocab_id": "akşam#1"
+    },
+    {
+     "id": 3,
+     "text": "sizi",
+     "start": 16,
+     "end": 20,
+     "root": "siz",
+     "root_span": [
+      16,
+      19
+     ],
+     "lemma": "siz",
+     "pos": "pronoun",
+     "vocab_id": "siz#1"
+    },
+    {
+     "id": 4,
+     "text": "bir",
+     "start": 21,
+     "end": 24,
+     "root": "bir",
+     "root_span": [
+      21,
+      24
+     ],
+     "lemma": "bir",
+     "pos": "determiner",
+     "vocab_id": "bir#1"
+    },
+    {
+     "id": 5,
+     "text": "dansa",
+     "start": 25,
+     "end": 30,
+     "root": "dans",
+     "root_span": [
+      25,
+      29
+     ],
+     "lemma": "dans",
+     "pos": "noun",
+     "vocab_id": "dans#1"
+    },
+    {
+     "id": 6,
+     "text": "götürebilirim",
+     "start": 31,
+     "end": 44,
+     "root": "götür",
+     "root_span": [
+      31,
+      36
+     ],
+     "lemma": "götürmek",
+     "pos": "verb",
+     "vocab_id": "götürmek#1"
+    }
+   ],
+   "translation": "например, сегодня вечером я могу повести вас на танцы",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "например",
+     "start": 0,
+     "end": 8
+    },
+    {
+     "id": 1,
+     "text": "сегодня",
+     "start": 10,
+     "end": 17
+    },
+    {
+     "id": 2,
+     "text": "вечером",
+     "start": 18,
+     "end": 25
+    },
+    {
+     "id": 3,
+     "text": "я",
+     "start": 26,
+     "end": 27
+    },
+    {
+     "id": 4,
+     "text": "могу",
+     "start": 28,
+     "end": 32
+    },
+    {
+     "id": 5,
+     "text": "повести",
+     "start": 33,
+     "end": 40
+    },
+    {
+     "id": 6,
+     "text": "вас",
+     "start": 41,
+     "end": 44
+    },
+    {
+     "id": 7,
+     "text": "на",
+     "start": 45,
+     "end": 47
+    },
+    {
+     "id": 8,
+     "text": "танцы",
+     "start": 48,
+     "end": 53
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      0
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      1
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      2
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      6
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      4
+     ],
+     "tgt": [],
+     "note": null
+    },
+    {
+     "tr": [
+      5
+     ],
+     "tgt": [
+      7,
+      8
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      6
+     ],
+     "tgt": [
+      3,
+      4,
+      5
+     ],
+     "note": "Суффикс возможности передан словом «могу»."
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "demonstrative_pronouns",
+     "word_ids": [
+      1
+     ],
+     "form": "bu"
+    },
+    {
+     "topic_id": "accusative_case",
+     "word_ids": [
+      3
+     ],
+     "form": "-i"
+    },
+    {
+     "topic_id": "dative_case",
+     "word_ids": [
+      5
+     ],
+     "form": "-a"
+    },
+    {
+     "topic_id": "ability_and_possibility",
+     "word_ids": [
+      6
+     ],
+     "form": "-ebil"
+    },
+    {
+     "topic_id": "aorist_tense",
+     "word_ids": [
+      6
+     ],
+     "form": "-irim"
+    }
+   ],
+   "comments": [],
+   "book_chunks": [
+    {
+     "word_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "text": "например, сегодня вечером я могу повести вас на танцы"
+    }
+   ]
+  },
+  {
+   "id": "p0019.s08",
+   "paragraph": 19,
+   "section": 1,
+   "text": "Benim görevim biraz sonra bitiyor.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Benim",
+     "start": 0,
+     "end": 5,
+     "root": "Ben",
+     "root_span": [
+      0,
+      3
+     ],
+     "lemma": "ben",
+     "pos": "pronoun",
+     "vocab_id": "ben#1"
+    },
+    {
+     "id": 1,
+     "text": "görevim",
+     "start": 6,
+     "end": 13,
+     "root": "gör",
+     "root_span": [
+      6,
+      9
+     ],
+     "lemma": "görev",
+     "pos": "noun",
+     "vocab_id": "görev#1"
+    },
+    {
+     "id": 2,
+     "text": "biraz",
+     "start": 14,
+     "end": 19,
+     "root": "biraz",
+     "root_span": [
+      14,
+      19
+     ],
+     "lemma": "biraz",
+     "pos": "adverb",
+     "vocab_id": "biraz#1"
+    },
+    {
+     "id": 3,
+     "text": "sonra",
+     "start": 20,
+     "end": 25,
+     "root": "sonra",
+     "root_span": [
+      20,
+      25
+     ],
+     "lemma": "sonra",
+     "pos": "adverb",
+     "vocab_id": "sonra#1"
+    },
+    {
+     "id": 4,
+     "text": "bitiyor",
+     "start": 26,
+     "end": 33,
+     "root": "bit",
+     "root_span": [
+      26,
+      29
+     ],
+     "lemma": "bitmek",
+     "pos": "verb",
+     "vocab_id": "bitmek#1"
+    }
+   ],
+   "translation": "моя работа кончается немного позже",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "моя",
+     "start": 0,
+     "end": 3
+    },
+    {
+     "id": 1,
+     "text": "работа",
+     "start": 4,
+     "end": 10
+    },
+    {
+     "id": 2,
+     "text": "кончается",
+     "start": 11,
+     "end": 20
+    },
+    {
+     "id": 3,
+     "text": "немного",
+     "start": 21,
+     "end": 28
+    },
+    {
+     "id": 4,
+     "text": "позже",
+     "start": 29,
+     "end": 34
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      0
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      1
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      3
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      4
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      4
+     ],
+     "tgt": [
+      2
+     ],
+     "note": null
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "genitive_case",
+     "word_ids": [
+      0
+     ],
+     "form": "-im"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      1
+     ],
+     "form": "-im"
+    },
+    {
+     "topic_id": "derivational_suffixes_from_verbs",
+     "word_ids": [
+      1
+     ],
+     "form": "-ev"
+    },
+    {
+     "topic_id": "present_continuous_tense",
+     "word_ids": [
+      4
+     ],
+     "form": "-iyor"
+    }
+   ],
+   "comments": [],
+   "book_chunks": [
+    {
+     "word_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "text": "моя работа кончается немного позже"
+    }
+   ]
+  },
+  {
+   "id": "p0019.s09",
+   "paragraph": 19,
+   "section": 1,
+   "text": "Saat sekizde gelip sizi alabilirim.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Saat",
+     "start": 0,
+     "end": 4,
+     "root": "Saat",
+     "root_span": [
+      0,
+      4
+     ],
+     "lemma": "saat",
+     "pos": "noun",
+     "vocab_id": "saat#1"
+    },
+    {
+     "id": 1,
+     "text": "sekizde",
+     "start": 5,
+     "end": 12,
+     "root": "sekiz",
+     "root_span": [
+      5,
+      10
+     ],
+     "lemma": "sekiz",
+     "pos": "numeral",
+     "vocab_id": "sekiz#1"
+    },
+    {
+     "id": 2,
+     "text": "gelip",
+     "start": 13,
+     "end": 18,
+     "root": "gel",
+     "root_span": [
+      13,
+      16
+     ],
+     "lemma": "gelmek",
+     "pos": "verb",
+     "vocab_id": "gelmek#1"
+    },
+    {
+     "id": 3,
+     "text": "sizi",
+     "start": 19,
+     "end": 23,
+     "root": "siz",
+     "root_span": [
+      19,
+      22
+     ],
+     "lemma": "siz",
+     "pos": "pronoun",
+     "vocab_id": "siz#1"
+    },
+    {
+     "id": 4,
+     "text": "alabilirim",
+     "start": 24,
+     "end": 34,
+     "root": "al",
+     "root_span": [
+      24,
+      26
+     ],
+     "lemma": "almak",
+     "pos": "verb",
+     "vocab_id": "almak#1"
+    }
+   ],
+   "translation": "придя в восемь часов, я смогу вас забрать",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "придя",
+     "start": 0,
+     "end": 5
+    },
+    {
+     "id": 1,
+     "text": "в",
+     "start": 6,
+     "end": 7
+    },
+    {
+     "id": 2,
+     "text": "восемь",
+     "start": 8,
+     "end": 14
+    },
+    {
+     "id": 3,
+     "text": "часов",
+     "start": 15,
+     "end": 20
+    },
+    {
+     "id": 4,
+     "text": "я",
+     "start": 22,
+     "end": 23
+    },
+    {
+     "id": 5,
+     "text": "смогу",
+     "start": 24,
+     "end": 29
+    },
+    {
+     "id": 6,
+     "text": "вас",
+     "start": 30,
+     "end": 33
+    },
+    {
+     "id": 7,
+     "text": "забрать",
+     "start": 34,
+     "end": 41
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      3
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      1,
+      2
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      0
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      6
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      4
+     ],
+     "tgt": [
+      4,
+      5,
+      7
+     ],
+     "note": "Суффикс возможности передан словом «смогу»."
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "telling_time",
+     "word_ids": [
+      0,
+      1
+     ],
+     "form": "saat sekizde"
+    },
+    {
+     "topic_id": "locative_case",
+     "word_ids": [
+      1
+     ],
+     "form": "-de"
+    },
+    {
+     "topic_id": "converbs_of_manner",
+     "word_ids": [
+      2
+     ],
+     "form": "-ip"
+    },
+    {
+     "topic_id": "accusative_case",
+     "word_ids": [
+      3
+     ],
+     "form": "-i"
+    },
+    {
+     "topic_id": "ability_and_possibility",
+     "word_ids": [
+      4
+     ],
+     "form": "-abil"
+    },
+    {
+     "topic_id": "aorist_tense",
+     "word_ids": [
+      4
+     ],
+     "form": "-irim"
+    }
+   ],
+   "comments": [],
+   "book_chunks": [
+    {
+     "word_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "text": "придя в восемь часов, я смогу вас забрать"
+    }
+   ]
+  },
+  {
+   "id": "p0019.s10",
+   "paragraph": 19,
+   "section": 1,
+   "text": "İyi eğlenceler.",
+   "words": [
+    {
+     "id": 0,
+     "text": "İyi",
+     "start": 0,
+     "end": 3,
+     "root": "İyi",
+     "root_span": [
+      0,
+      3
+     ],
+     "lemma": "iyi",
+     "pos": "adjective",
+     "vocab_id": "iyi#2"
+    },
+    {
+     "id": 1,
+     "text": "eğlenceler",
+     "start": 4,
+     "end": 14,
+     "root": "eğlen",
+     "root_span": [
+      4,
+      9
+     ],
+     "lemma": "eğlence",
+     "pos": "noun",
+     "vocab_id": "eğlence#1"
+    }
+   ],
+   "translation": "приятных развлечений",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "приятных",
+     "start": 0,
+     "end": 8
+    },
+    {
+     "id": 1,
+     "text": "развлечений",
+     "start": 9,
+     "end": 20
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      0
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      1
+     ],
+     "note": null
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "plural_suffix",
+     "word_ids": [
+      1
+     ],
+     "form": "-ler"
+    }
+   ],
+   "comments": [],
+   "book_chunks": [
+    {
+     "word_ids": [
+      0,
+      1
+     ],
+     "text": "приятных развлечений"
+    }
+   ]
+  }
+ ]
+}

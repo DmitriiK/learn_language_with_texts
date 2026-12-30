@@ -1,0 +1,6523 @@
+{
+ "book": "Ağlama gözlerim",
+ "source_language": "tr",
+ "language": "en",
+ "entries": [
+  {
+   "id": "bir#1",
+   "lemma": "bir",
+   "sense": 1,
+   "pos": "determiner",
+   "meaning": "a, an; a certain",
+   "expression": null,
+   "count": 14,
+   "lemma_count": 16,
+   "occurrences": [
+    {
+     "paragraph": 1,
+     "sentence_id": "p0001.s01",
+     "word_id": 11,
+     "form": "bir"
+    },
+    {
+     "paragraph": 1,
+     "sentence_id": "p0001.s04",
+     "word_id": 4,
+     "form": "bir"
+    },
+    {
+     "paragraph": 2,
+     "sentence_id": "p0002.s01",
+     "word_id": 8,
+     "form": "bir"
+    },
+    {
+     "paragraph": 3,
+     "sentence_id": "p0003.s02",
+     "word_id": 6,
+     "form": "bir"
+    },
+    {
+     "paragraph": 5,
+     "sentence_id": "p0005.s01",
+     "word_id": 15,
+     "form": "bir"
+    },
+    {
+     "paragraph": 6,
+     "sentence_id": "p0006.s01",
+     "word_id": 6,
+     "form": "bir"
+    },
+    {
+     "paragraph": 7,
+     "sentence_id": "p0007.s02",
+     "word_id": 2,
+     "form": "bir"
+    },
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s03",
+     "word_id": 1,
+     "form": "bir"
+    },
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s03",
+     "word_id": 5,
+     "form": "bir"
+    },
+    {
+     "paragraph": 14,
+     "sentence_id": "p0014.s01",
+     "word_id": 5,
+     "form": "bir"
+    },
+    {
+     "paragraph": 17,
+     "sentence_id": "p0017.s02",
+     "word_id": 3,
+     "form": "bir"
+    },
+    {
+     "paragraph": 18,
+     "sentence_id": "p0018.s04",
+     "word_id": 4,
+     "form": "bir"
+    },
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s02",
+     "word_id": 3,
+     "form": "bir"
+    },
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s07",
+     "word_id": 4,
+     "form": "bir"
+    }
+   ]
+  },
+  {
+   "id": "bir#2",
+   "lemma": "bir",
+   "sense": 2,
+   "pos": "adverb",
+   "meaning": "also, in addition",
+   "expression": "bir de",
+   "count": 1,
+   "lemma_count": 16,
+   "occurrences": [
+    {
+     "paragraph": 8,
+     "sentence_id": "p0008.s03",
+     "word_id": 1,
+     "form": "bir"
+    }
+   ]
+  },
+  {
+   "id": "bir#3",
+   "lemma": "bir",
+   "sense": 3,
+   "pos": "adverb",
+   "meaning": "on one hand; at the same time",
+   "expression": "bir taraftan",
+   "count": 1,
+   "lemma_count": 16,
+   "occurrences": [
+    {
+     "paragraph": 13,
+     "sentence_id": "p0013.s01",
+     "word_id": 6,
+     "form": "bir"
+    }
+   ]
+  },
+  {
+   "id": "adriyano#name#1",
+   "lemma": "Adriyano",
+   "sense": 1,
+   "pos": "proper_noun",
+   "meaning": "Adriano",
+   "expression": null,
+   "count": 14,
+   "lemma_count": 14,
+   "occurrences": [
+    {
+     "paragraph": 1,
+     "sentence_id": "p0001.s01",
+     "word_id": 0,
+     "form": "Adriyano"
+    },
+    {
+     "paragraph": 2,
+     "sentence_id": "p0002.s01",
+     "word_id": 0,
+     "form": "Adriyano"
+    },
+    {
+     "paragraph": 3,
+     "sentence_id": "p0003.s01",
+     "word_id": 1,
+     "form": "Adriyano"
+    },
+    {
+     "paragraph": 4,
+     "sentence_id": "p0004.s01",
+     "word_id": 22,
+     "form": "Adriyano"
+    },
+    {
+     "paragraph": 6,
+     "sentence_id": "p0006.s01",
+     "word_id": 0,
+     "form": "Adriyano"
+    },
+    {
+     "paragraph": 6,
+     "sentence_id": "p0006.s03",
+     "word_id": 1,
+     "form": "Adriyano"
+    },
+    {
+     "paragraph": 8,
+     "sentence_id": "p0008.s01",
+     "word_id": 0,
+     "form": "Adriyano"
+    },
+    {
+     "paragraph": 9,
+     "sentence_id": "p0009.s01",
+     "word_id": 0,
+     "form": "Adriyano"
+    },
+    {
+     "paragraph": 13,
+     "sentence_id": "p0013.s01",
+     "word_id": 0,
+     "form": "Adriyano"
+    },
+    {
+     "paragraph": 15,
+     "sentence_id": "p0015.s01",
+     "word_id": 0,
+     "form": "Adriyano"
+    },
+    {
+     "paragraph": 17,
+     "sentence_id": "p0017.s02",
+     "word_id": 5,
+     "form": "Adriyano"
+    },
+    {
+     "paragraph": 17,
+     "sentence_id": "p0017.s05",
+     "word_id": 1,
+     "form": "Adriyano"
+    },
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s03",
+     "word_id": 4,
+     "form": "Adriyano"
+    },
+    {
+     "paragraph": 20,
+     "sentence_id": "p0020.s01",
+     "word_id": 0,
+     "form": "Adriyano"
+    }
+   ]
+  },
+  {
+   "id": "o#1",
+   "lemma": "o",
+   "sense": 1,
+   "pos": "pronoun",
+   "meaning": "he, she, it; they",
+   "expression": null,
+   "count": 12,
+   "lemma_count": 14,
+   "occurrences": [
+    {
+     "paragraph": 1,
+     "sentence_id": "p0001.s03",
+     "word_id": 3,
+     "form": "ona"
+    },
+    {
+     "paragraph": 2,
+     "sentence_id": "p0002.s04",
+     "word_id": 0,
+     "form": "Ona"
+    },
+    {
+     "paragraph": 3,
+     "sentence_id": "p0003.s02",
+     "word_id": 11,
+     "form": "onlar"
+    },
+    {
+     "paragraph": 4,
+     "sentence_id": "p0004.s01",
+     "word_id": 4,
+     "form": "o"
+    },
+    {
+     "paragraph": 6,
+     "sentence_id": "p0006.s02",
+     "word_id": 2,
+     "form": "onu"
+    },
+    {
+     "paragraph": 7,
+     "sentence_id": "p0007.s01",
+     "word_id": 3,
+     "form": "onu"
+    },
+    {
+     "paragraph": 7,
+     "sentence_id": "p0007.s01",
+     "word_id": 9,
+     "form": "onları"
+    },
+    {
+     "paragraph": 9,
+     "sentence_id": "p0009.s01",
+     "word_id": 1,
+     "form": "onları"
+    },
+    {
+     "paragraph": 9,
+     "sentence_id": "p0009.s04",
+     "word_id": 4,
+     "form": "onların"
+    },
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s07",
+     "word_id": 0,
+     "form": "Onların"
+    },
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s04",
+     "word_id": 4,
+     "form": "onlardan"
+    },
+    {
+     "paragraph": 20,
+     "sentence_id": "p0020.s01",
+     "word_id": 1,
+     "form": "onun"
+    }
+   ]
+  },
+  {
+   "id": "o#2",
+   "lemma": "o",
+   "sense": 2,
+   "pos": "determiner",
+   "meaning": "that",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 14,
+   "occurrences": [
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s01",
+     "word_id": 0,
+     "form": "O"
+    }
+   ]
+  },
+  {
+   "id": "o#3",
+   "lemma": "o",
+   "sense": 3,
+   "pos": "conjunction",
+   "meaning": "in that case; then",
+   "expression": "o halde",
+   "count": 1,
+   "lemma_count": 14,
+   "occurrences": [
+    {
+     "paragraph": 15,
+     "sentence_id": "p0015.s04",
+     "word_id": 0,
+     "form": "O"
+    }
+   ]
+  },
+  {
+   "id": "bu#1",
+   "lemma": "bu",
+   "sense": 1,
+   "pos": "determiner",
+   "meaning": "this, these",
+   "expression": null,
+   "count": 10,
+   "lemma_count": 11,
+   "occurrences": [
+    {
+     "paragraph": 1,
+     "sentence_id": "p0001.s04",
+     "word_id": 0,
+     "form": "Bu"
+    },
+    {
+     "paragraph": 2,
+     "sentence_id": "p0002.s02",
+     "word_id": 1,
+     "form": "bu"
+    },
+    {
+     "paragraph": 5,
+     "sentence_id": "p0005.s01",
+     "word_id": 18,
+     "form": "bu"
+    },
+    {
+     "paragraph": 9,
+     "sentence_id": "p0009.s04",
+     "word_id": 0,
+     "form": "Bu"
+    },
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s02",
+     "word_id": 0,
+     "form": "Bu"
+    },
+    {
+     "paragraph": 15,
+     "sentence_id": "p0015.s01",
+     "word_id": 1,
+     "form": "bu"
+    },
+    {
+     "paragraph": 17,
+     "sentence_id": "p0017.s04",
+     "word_id": 1,
+     "form": "bu"
+    },
+    {
+     "paragraph": 18,
+     "sentence_id": "p0018.s01",
+     "word_id": 6,
+     "form": "bu"
+    },
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s01",
+     "word_id": 1,
+     "form": "bu"
+    },
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s07",
+     "word_id": 1,
+     "form": "bu"
+    }
+   ]
+  },
+  {
+   "id": "bu#2",
+   "lemma": "bu",
+   "sense": 2,
+   "pos": "pronoun",
+   "meaning": "this",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 11,
+   "occurrences": [
+    {
+     "paragraph": 5,
+     "sentence_id": "p0005.s01",
+     "word_id": 3,
+     "form": "buna"
+    }
+   ]
+  },
+  {
+   "id": "kız#1",
+   "lemma": "kız",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "girl, young woman",
+   "expression": null,
+   "count": 10,
+   "lemma_count": 10,
+   "occurrences": [
+    {
+     "paragraph": 2,
+     "sentence_id": "p0002.s01",
+     "word_id": 9,
+     "form": "kızla"
+    },
+    {
+     "paragraph": 3,
+     "sentence_id": "p0003.s02",
+     "word_id": 7,
+     "form": "kıza"
+    },
+    {
+     "paragraph": 6,
+     "sentence_id": "p0006.s04",
+     "word_id": 4,
+     "form": "kızlarına"
+    },
+    {
+     "paragraph": 7,
+     "sentence_id": "p0007.s01",
+     "word_id": 1,
+     "form": "kızları"
+    },
+    {
+     "paragraph": 7,
+     "sentence_id": "p0007.s02",
+     "word_id": 4,
+     "form": "kızın"
+    },
+    {
+     "paragraph": 13,
+     "sentence_id": "p0013.s01",
+     "word_id": 10,
+     "form": "kızları"
+    },
+    {
+     "paragraph": 14,
+     "sentence_id": "p0014.s01",
+     "word_id": 7,
+     "form": "kız"
+    },
+    {
+     "paragraph": 14,
+     "sentence_id": "p0014.s02",
+     "word_id": 6,
+     "form": "kızın"
+    },
+    {
+     "paragraph": 15,
+     "sentence_id": "p0015.s01",
+     "word_id": 5,
+     "form": "kızın"
+    },
+    {
+     "paragraph": 15,
+     "sentence_id": "p0015.s02",
+     "word_id": 0,
+     "form": "Kızın"
+    }
+   ]
+  },
+  {
+   "id": "gelmek#1",
+   "lemma": "gelmek",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "to come, arrive",
+   "expression": null,
+   "count": 6,
+   "lemma_count": 9,
+   "occurrences": [
+    {
+     "paragraph": 4,
+     "sentence_id": "p0004.s01",
+     "word_id": 0,
+     "form": "Gelen"
+    },
+    {
+     "paragraph": 9,
+     "sentence_id": "p0009.s02",
+     "word_id": 1,
+     "form": "gelirken"
+    },
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s01",
+     "word_id": 5,
+     "form": "gelecek"
+    },
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s02",
+     "word_id": 1,
+     "form": "gelenler"
+    },
+    {
+     "paragraph": 13,
+     "sentence_id": "p0013.s01",
+     "word_id": 1,
+     "form": "gelenlerin"
+    },
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s09",
+     "word_id": 2,
+     "form": "gelip"
+    }
+   ]
+  },
+  {
+   "id": "gelmek#2",
+   "lemma": "gelmek",
+   "sense": 2,
+   "pos": "verb",
+   "meaning": "to return to one's former state",
+   "expression": "eski haline gelmek",
+   "count": 1,
+   "lemma_count": 9,
+   "occurrences": [
+    {
+     "paragraph": 4,
+     "sentence_id": "p0004.s01",
+     "word_id": 18,
+     "form": "geliyor"
+    }
+   ]
+  },
+  {
+   "id": "gelmek#3",
+   "lemma": "gelmek",
+   "sense": 3,
+   "pos": "interjection",
+   "meaning": "welcome",
+   "expression": "hoş gelmek",
+   "count": 2,
+   "lemma_count": 9,
+   "occurrences": [
+    {
+     "paragraph": 17,
+     "sentence_id": "p0017.s01",
+     "word_id": 3,
+     "form": "geldiniz"
+    },
+    {
+     "paragraph": 17,
+     "sentence_id": "p0017.s03",
+     "word_id": 4,
+     "form": "geldiniz"
+    }
+   ]
+  },
+  {
+   "id": "otel#1",
+   "lemma": "otel",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "hotel",
+   "expression": null,
+   "count": 9,
+   "lemma_count": 9,
+   "occurrences": [
+    {
+     "paragraph": 1,
+     "sentence_id": "p0001.s03",
+     "word_id": 9,
+     "form": "otellerde"
+    },
+    {
+     "paragraph": 1,
+     "sentence_id": "p0001.s04",
+     "word_id": 6,
+     "form": "otelde"
+    },
+    {
+     "paragraph": 3,
+     "sentence_id": "p0003.s01",
+     "word_id": 2,
+     "form": "otellerde"
+    },
+    {
+     "paragraph": 8,
+     "sentence_id": "p0008.s01",
+     "word_id": 9,
+     "form": "otellerin"
+    },
+    {
+     "paragraph": 8,
+     "sentence_id": "p0008.s02",
+     "word_id": 0,
+     "form": "Otellerinde"
+    },
+    {
+     "paragraph": 9,
+     "sentence_id": "p0009.s02",
+     "word_id": 6,
+     "form": "oteli"
+    },
+    {
+     "paragraph": 17,
+     "sentence_id": "p0017.s01",
+     "word_id": 9,
+     "form": "otel"
+    },
+    {
+     "paragraph": 17,
+     "sentence_id": "p0017.s04",
+     "word_id": 2,
+     "form": "otelin"
+    },
+    {
+     "paragraph": 18,
+     "sentence_id": "p0018.s03",
+     "word_id": 0,
+     "form": "Otele"
+    }
+   ]
+  },
+  {
+   "id": "genç#1",
+   "lemma": "genç",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "young person",
+   "expression": null,
+   "count": 5,
+   "lemma_count": 7,
+   "occurrences": [
+    {
+     "paragraph": 1,
+     "sentence_id": "p0001.s01",
+     "word_id": 12,
+     "form": "gençti"
+    },
+    {
+     "paragraph": 6,
+     "sentence_id": "p0006.s01",
+     "word_id": 7,
+     "form": "gençti"
+    },
+    {
+     "paragraph": 18,
+     "sentence_id": "p0018.s01",
+     "word_id": 9,
+     "form": "gencine"
+    },
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s01",
+     "word_id": 4,
+     "form": "gencine"
+    },
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s02",
+     "word_id": 1,
+     "form": "gencin"
+    }
+   ]
+  },
+  {
+   "id": "genç#2",
+   "lemma": "genç",
+   "sense": 2,
+   "pos": "adjective",
+   "meaning": "young",
+   "expression": null,
+   "count": 2,
+   "lemma_count": 7,
+   "occurrences": [
+    {
+     "paragraph": 14,
+     "sentence_id": "p0014.s01",
+     "word_id": 6,
+     "form": "genç"
+    },
+    {
+     "paragraph": 18,
+     "sentence_id": "p0018.s01",
+     "word_id": 0,
+     "form": "Genç"
+    }
+   ]
+  },
+  {
+   "id": "ama#1",
+   "lemma": "ama",
+   "sense": 1,
+   "pos": "conjunction",
+   "meaning": "but, however",
+   "expression": null,
+   "count": 6,
+   "lemma_count": 6,
+   "occurrences": [
+    {
+     "paragraph": 3,
+     "sentence_id": "p0003.s01",
+     "word_id": 0,
+     "form": "Ama"
+    },
+    {
+     "paragraph": 5,
+     "sentence_id": "p0005.s01",
+     "word_id": 7,
+     "form": "ama"
+    },
+    {
+     "paragraph": 6,
+     "sentence_id": "p0006.s03",
+     "word_id": 0,
+     "form": "Ama"
+    },
+    {
+     "paragraph": 7,
+     "sentence_id": "p0007.s01",
+     "word_id": 6,
+     "form": "ama"
+    },
+    {
+     "paragraph": 9,
+     "sentence_id": "p0009.s03",
+     "word_id": 0,
+     "form": "Ama"
+    },
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s02",
+     "word_id": 0,
+     "form": "Ama"
+    }
+   ]
+  },
+  {
+   "id": "için#1",
+   "lemma": "için",
+   "sense": 1,
+   "pos": "postposition",
+   "meaning": "because of, because",
+   "expression": null,
+   "count": 3,
+   "lemma_count": 6,
+   "occurrences": [
+    {
+     "paragraph": 1,
+     "sentence_id": "p0001.s03",
+     "word_id": 7,
+     "form": "için"
+    },
+    {
+     "paragraph": 5,
+     "sentence_id": "p0005.s01",
+     "word_id": 14,
+     "form": "için"
+    },
+    {
+     "paragraph": 8,
+     "sentence_id": "p0008.s01",
+     "word_id": 5,
+     "form": "için"
+    }
+   ]
+  },
+  {
+   "id": "için#2",
+   "lemma": "için",
+   "sense": 2,
+   "pos": "postposition",
+   "meaning": "for",
+   "expression": null,
+   "count": 3,
+   "lemma_count": 6,
+   "occurrences": [
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s01",
+     "word_id": 8,
+     "form": "için"
+    },
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s05",
+     "word_id": 2,
+     "form": "için"
+    },
+    {
+     "paragraph": 17,
+     "sentence_id": "p0017.s01",
+     "word_id": 5,
+     "form": "için"
+    }
+   ]
+  },
+  {
+   "id": "siz#1",
+   "lemma": "siz",
+   "sense": 1,
+   "pos": "pronoun",
+   "meaning": "you",
+   "expression": null,
+   "count": 6,
+   "lemma_count": 6,
+   "occurrences": [
+    {
+     "paragraph": 17,
+     "sentence_id": "p0017.s04",
+     "word_id": 3,
+     "form": "sizi"
+    },
+    {
+     "paragraph": 17,
+     "sentence_id": "p0017.s05",
+     "word_id": 2,
+     "form": "size"
+    },
+    {
+     "paragraph": 18,
+     "sentence_id": "p0018.s04",
+     "word_id": 0,
+     "form": "Size"
+    },
+    {
+     "paragraph": 18,
+     "sentence_id": "p0018.s05",
+     "word_id": 5,
+     "form": "sizi"
+    },
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s07",
+     "word_id": 3,
+     "form": "sizi"
+    },
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s09",
+     "word_id": 3,
+     "form": "sizi"
+    }
+   ]
+  },
+  {
+   "id": "çok#1",
+   "lemma": "çok",
+   "sense": 1,
+   "pos": "adverb",
+   "meaning": "very, greatly",
+   "expression": null,
+   "count": 5,
+   "lemma_count": 6,
+   "occurrences": [
+    {
+     "paragraph": 1,
+     "sentence_id": "p0001.s01",
+     "word_id": 9,
+     "form": "çok"
+    },
+    {
+     "paragraph": 5,
+     "sentence_id": "p0005.s01",
+     "word_id": 5,
+     "form": "çok"
+    },
+    {
+     "paragraph": 7,
+     "sentence_id": "p0007.s01",
+     "word_id": 4,
+     "form": "çok"
+    },
+    {
+     "paragraph": 8,
+     "sentence_id": "p0008.s01",
+     "word_id": 2,
+     "form": "çok"
+    },
+    {
+     "paragraph": 14,
+     "sentence_id": "p0014.s02",
+     "word_id": 2,
+     "form": "çok"
+    }
+   ]
+  },
+  {
+   "id": "çok#2",
+   "lemma": "çok",
+   "sense": 2,
+   "pos": "pronoun",
+   "meaning": "most",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 6,
+   "occurrences": [
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s03",
+     "word_id": 0,
+     "form": "Çoğu"
+    }
+   ]
+  },
+  {
+   "id": "ad#1",
+   "lemma": "ad",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "name",
+   "expression": null,
+   "count": 5,
+   "lemma_count": 5,
+   "occurrences": [
+    {
+     "paragraph": 15,
+     "sentence_id": "p0015.s01",
+     "word_id": 6,
+     "form": "adını"
+    },
+    {
+     "paragraph": 15,
+     "sentence_id": "p0015.s02",
+     "word_id": 1,
+     "form": "adı"
+    },
+    {
+     "paragraph": 17,
+     "sentence_id": "p0017.s05",
+     "word_id": 0,
+     "form": "Adım"
+    },
+    {
+     "paragraph": 18,
+     "sentence_id": "p0018.s01",
+     "word_id": 2,
+     "form": "adıyla"
+    },
+    {
+     "paragraph": 18,
+     "sentence_id": "p0018.s02",
+     "word_id": 0,
+     "form": "Adımı"
+    }
+   ]
+  },
+  {
+   "id": "bilmek#1",
+   "lemma": "bilmek",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "to know",
+   "expression": null,
+   "count": 4,
+   "lemma_count": 5,
+   "occurrences": [
+    {
+     "paragraph": 1,
+     "sentence_id": "p0001.s03",
+     "word_id": 6,
+     "form": "bildiği"
+    },
+    {
+     "paragraph": 8,
+     "sentence_id": "p0008.s01",
+     "word_id": 4,
+     "form": "bildiği"
+    },
+    {
+     "paragraph": 15,
+     "sentence_id": "p0015.s04",
+     "word_id": 3,
+     "form": "biliyordu"
+    },
+    {
+     "paragraph": 18,
+     "sentence_id": "p0018.s02",
+     "word_id": 2,
+     "form": "biliyorsunuz"
+    }
+   ]
+  },
+  {
+   "id": "bilmek#2",
+   "lemma": "bilmek",
+   "sense": 2,
+   "pos": "verb",
+   "meaning": "to consider, regard",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 5,
+   "occurrences": [
+    {
+     "paragraph": 18,
+     "sentence_id": "p0018.s04",
+     "word_id": 6,
+     "form": "biliyorum"
+    }
+   ]
+  },
+  {
+   "id": "da#1",
+   "lemma": "da",
+   "sense": 1,
+   "pos": "particle",
+   "meaning": "also, too",
+   "expression": null,
+   "count": 5,
+   "lemma_count": 5,
+   "occurrences": [
+    {
+     "paragraph": 4,
+     "sentence_id": "p0004.s01",
+     "word_id": 5,
+     "form": "da"
+    },
+    {
+     "paragraph": 6,
+     "sentence_id": "p0006.s04",
+     "word_id": 5,
+     "form": "da"
+    },
+    {
+     "paragraph": 9,
+     "sentence_id": "p0009.s04",
+     "word_id": 5,
+     "form": "da"
+    },
+    {
+     "paragraph": 13,
+     "sentence_id": "p0013.s01",
+     "word_id": 8,
+     "form": "da"
+    },
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s06",
+     "word_id": 2,
+     "form": "da"
+    }
+   ]
+  },
+  {
+   "id": "iyi#1",
+   "lemma": "iyi",
+   "sense": 1,
+   "pos": "adverb",
+   "meaning": "well",
+   "expression": null,
+   "count": 3,
+   "lemma_count": 5,
+   "occurrences": [
+    {
+     "paragraph": 1,
+     "sentence_id": "p0001.s03",
+     "word_id": 4,
+     "form": "iyi"
+    },
+    {
+     "paragraph": 8,
+     "sentence_id": "p0008.s01",
+     "word_id": 3,
+     "form": "iyi"
+    },
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s05",
+     "word_id": 2,
+     "form": "iyi"
+    }
+   ]
+  },
+  {
+   "id": "iyi#2",
+   "lemma": "iyi",
+   "sense": 2,
+   "pos": "adjective",
+   "meaning": "good, pleasant",
+   "expression": null,
+   "count": 2,
+   "lemma_count": 5,
+   "occurrences": [
+    {
+     "paragraph": 17,
+     "sentence_id": "p0017.s05",
+     "word_id": 3,
+     "form": "iyi"
+    },
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s10",
+     "word_id": 0,
+     "form": "İyi"
+    }
+   ]
+  },
+  {
+   "id": "kalmak#1",
+   "lemma": "kalmak",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "not to neglect or miss an opportunity",
+   "expression": "geri kalmamak",
+   "count": 2,
+   "lemma_count": 5,
+   "occurrences": [
+    {
+     "paragraph": 6,
+     "sentence_id": "p0006.s04",
+     "word_id": 9,
+     "form": "kalmıyordu"
+    },
+    {
+     "paragraph": 13,
+     "sentence_id": "p0013.s01",
+     "word_id": 13,
+     "form": "kalmıyordu"
+    }
+   ]
+  },
+  {
+   "id": "kalmak#2",
+   "lemma": "kalmak",
+   "sense": 2,
+   "pos": "verb",
+   "meaning": "to stay",
+   "expression": null,
+   "count": 2,
+   "lemma_count": 5,
+   "occurrences": [
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s03",
+     "word_id": 10,
+     "form": "kalacaktı"
+    },
+    {
+     "paragraph": 15,
+     "sentence_id": "p0015.s01",
+     "word_id": 8,
+     "form": "kaldığı"
+    }
+   ]
+  },
+  {
+   "id": "kalmak#3",
+   "lemma": "kalmak",
+   "sense": 3,
+   "pos": "verb",
+   "meaning": "to remain in a state",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 5,
+   "occurrences": [
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s01",
+     "word_id": 8,
+     "form": "kaldı"
+    }
+   ]
+  },
+  {
+   "id": "olmak#1",
+   "lemma": "olmak",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "to be",
+   "expression": null,
+   "count": 3,
+   "lemma_count": 5,
+   "occurrences": [
+    {
+     "paragraph": 3,
+     "sentence_id": "p0003.s02",
+     "word_id": 12,
+     "form": "olmadan"
+    },
+    {
+     "paragraph": 6,
+     "sentence_id": "p0006.s04",
+     "word_id": 2,
+     "form": "olan"
+    },
+    {
+     "paragraph": 7,
+     "sentence_id": "p0007.s01",
+     "word_id": 8,
+     "form": "olması"
+    }
+   ]
+  },
+  {
+   "id": "olmak#2",
+   "lemma": "olmak",
+   "sense": 2,
+   "pos": "verb",
+   "meaning": "to become, turn into",
+   "expression": "olup çıkmak",
+   "count": 1,
+   "lemma_count": 5,
+   "occurrences": [
+    {
+     "paragraph": 4,
+     "sentence_id": "p0004.s01",
+     "word_id": 23,
+     "form": "olup"
+    }
+   ]
+  },
+  {
+   "id": "olmak#3",
+   "lemma": "olmak",
+   "sense": 3,
+   "pos": "verb",
+   "meaning": "to help",
+   "expression": "yardımcı olmak",
+   "count": 1,
+   "lemma_count": 5,
+   "occurrences": [
+    {
+     "paragraph": 13,
+     "sentence_id": "p0013.s01",
+     "word_id": 5,
+     "form": "olurken"
+    }
+   ]
+  },
+  {
+   "id": "sonra#1",
+   "lemma": "sonra",
+   "sense": 1,
+   "pos": "postposition",
+   "meaning": "after; later",
+   "expression": null,
+   "count": 4,
+   "lemma_count": 5,
+   "occurrences": [
+    {
+     "paragraph": 3,
+     "sentence_id": "p0003.s01",
+     "word_id": 5,
+     "form": "sonra"
+    },
+    {
+     "paragraph": 5,
+     "sentence_id": "p0005.s01",
+     "word_id": 17,
+     "form": "sonra"
+    },
+    {
+     "paragraph": 7,
+     "sentence_id": "p0007.s02",
+     "word_id": 12,
+     "form": "sonra"
+    },
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s08",
+     "word_id": 3,
+     "form": "sonra"
+    }
+   ]
+  },
+  {
+   "id": "sonra#2",
+   "lemma": "sonra",
+   "sense": 2,
+   "pos": "adverb",
+   "meaning": "then, afterwards",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 5,
+   "occurrences": [
+    {
+     "paragraph": 4,
+     "sentence_id": "p0004.s01",
+     "word_id": 13,
+     "form": "sonra"
+    }
+   ]
+  },
+  {
+   "id": "yıl#1",
+   "lemma": "yıl",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "year",
+   "expression": null,
+   "count": 5,
+   "lemma_count": 5,
+   "occurrences": [
+    {
+     "paragraph": 1,
+     "sentence_id": "p0001.s04",
+     "word_id": 1,
+     "form": "yıl"
+    },
+    {
+     "paragraph": 2,
+     "sentence_id": "p0002.s01",
+     "word_id": 2,
+     "form": "yıl"
+    },
+    {
+     "paragraph": 2,
+     "sentence_id": "p0002.s02",
+     "word_id": 2,
+     "form": "yıl"
+    },
+    {
+     "paragraph": 7,
+     "sentence_id": "p0007.s02",
+     "word_id": 1,
+     "form": "yıl"
+    },
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s02",
+     "word_id": 2,
+     "form": "yılın"
+    }
+   ]
+  },
+  {
+   "id": "filiz#name#1",
+   "lemma": "Filiz",
+   "sense": 1,
+   "pos": "proper_noun",
+   "meaning": "Filiz, a female given name",
+   "expression": null,
+   "count": 4,
+   "lemma_count": 4,
+   "occurrences": [
+    {
+     "paragraph": 15,
+     "sentence_id": "p0015.s02",
+     "word_id": 2,
+     "form": "Filiz'di"
+    },
+    {
+     "paragraph": 17,
+     "sentence_id": "p0017.s02",
+     "word_id": 6,
+     "form": "Filiz'in"
+    },
+    {
+     "paragraph": 17,
+     "sentence_id": "p0017.s03",
+     "word_id": 0,
+     "form": "Filiz"
+    },
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s01",
+     "word_id": 0,
+     "form": "Filiz"
+    }
+   ]
+  },
+  {
+   "id": "arkadaş#1",
+   "lemma": "arkadaş",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "friend, companion",
+   "expression": null,
+   "count": 4,
+   "lemma_count": 4,
+   "occurrences": [
+    {
+     "paragraph": 6,
+     "sentence_id": "p0006.s04",
+     "word_id": 1,
+     "form": "arkadaşları"
+    },
+    {
+     "paragraph": 14,
+     "sentence_id": "p0014.s03",
+     "word_id": 0,
+     "form": "Arkadaşlarıyla"
+    },
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s04",
+     "word_id": 2,
+     "form": "arkadaşlarımla"
+    },
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s06",
+     "word_id": 1,
+     "form": "arkadaşınızı"
+    }
+   ]
+  },
+  {
+   "id": "ben#1",
+   "lemma": "ben",
+   "sense": 1,
+   "pos": "pronoun",
+   "meaning": "I",
+   "expression": null,
+   "count": 4,
+   "lemma_count": 4,
+   "occurrences": [
+    {
+     "paragraph": 17,
+     "sentence_id": "p0017.s04",
+     "word_id": 0,
+     "form": "Ben"
+    },
+    {
+     "paragraph": 18,
+     "sentence_id": "p0018.s03",
+     "word_id": 2,
+     "form": "ben"
+    },
+    {
+     "paragraph": 18,
+     "sentence_id": "p0018.s05",
+     "word_id": 6,
+     "form": "ben"
+    },
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s08",
+     "word_id": 0,
+     "form": "Benim"
+    }
+   ]
+  },
+  {
+   "id": "biraz#1",
+   "lemma": "biraz",
+   "sense": 1,
+   "pos": "adverb",
+   "meaning": "a little, some",
+   "expression": null,
+   "count": 4,
+   "lemma_count": 4,
+   "occurrences": [
+    {
+     "paragraph": 6,
+     "sentence_id": "p0006.s02",
+     "word_id": 3,
+     "form": "biraz"
+    },
+    {
+     "paragraph": 8,
+     "sentence_id": "p0008.s02",
+     "word_id": 4,
+     "form": "biraz"
+    },
+    {
+     "paragraph": 16,
+     "sentence_id": "p0016.s01",
+     "word_id": 4,
+     "form": "biraz"
+    },
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s08",
+     "word_id": 2,
+     "form": "biraz"
+    }
+   ]
+  },
+  {
+   "id": "etmek#1",
+   "lemma": "etmek",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "to torture, torment",
+   "expression": "işkence etmek",
+   "count": 1,
+   "lemma_count": 4,
+   "occurrences": [
+    {
+     "paragraph": 3,
+     "sentence_id": "p0003.s02",
+     "word_id": 20,
+     "form": "ediyordu"
+    }
+   ]
+  },
+  {
+   "id": "etmek#2",
+   "lemma": "etmek",
+   "sense": 2,
+   "pos": "verb",
+   "meaning": "to ruin; make a mess of",
+   "expression": "perişan etmek",
+   "count": 1,
+   "lemma_count": 4,
+   "occurrences": [
+    {
+     "paragraph": 9,
+     "sentence_id": "p0009.s02",
+     "word_id": 8,
+     "form": "ediyorlardı"
+    }
+   ]
+  },
+  {
+   "id": "etmek#3",
+   "lemma": "etmek",
+   "sense": 3,
+   "pos": "verb",
+   "meaning": "to wish, desire",
+   "expression": "arzu etmek",
+   "count": 1,
+   "lemma_count": 4,
+   "occurrences": [
+    {
+     "paragraph": 18,
+     "sentence_id": "p0018.s05",
+     "word_id": 1,
+     "form": "ederseniz"
+    }
+   ]
+  },
+  {
+   "id": "etmek#4",
+   "lemma": "etmek",
+   "sense": 4,
+   "pos": "verb",
+   "meaning": "to thank",
+   "expression": "teşekkür etmek",
+   "count": 1,
+   "lemma_count": 4,
+   "occurrences": [
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s03",
+     "word_id": 2,
+     "form": "ederim"
+    }
+   ]
+  },
+  {
+   "id": "gün#1",
+   "lemma": "gün",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "day",
+   "expression": null,
+   "count": 4,
+   "lemma_count": 4,
+   "occurrences": [
+    {
+     "paragraph": 3,
+     "sentence_id": "p0003.s02",
+     "word_id": 17,
+     "form": "günlerce"
+    },
+    {
+     "paragraph": 4,
+     "sentence_id": "p0004.s01",
+     "word_id": 9,
+     "form": "gün"
+    },
+    {
+     "paragraph": 7,
+     "sentence_id": "p0007.s02",
+     "word_id": 11,
+     "form": "gün"
+    },
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s03",
+     "word_id": 9,
+     "form": "gün"
+    }
+   ]
+  },
+  {
+   "id": "kafile#1",
+   "lemma": "kafile",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "travel group",
+   "expression": null,
+   "count": 4,
+   "lemma_count": 4,
+   "occurrences": [
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s02",
+     "word_id": 4,
+     "form": "kafilesiydi"
+    },
+    {
+     "paragraph": 13,
+     "sentence_id": "p0013.s01",
+     "word_id": 9,
+     "form": "kafiledeki"
+    },
+    {
+     "paragraph": 16,
+     "sentence_id": "p0016.s01",
+     "word_id": 3,
+     "form": "kafileyi"
+    },
+    {
+     "paragraph": 17,
+     "sentence_id": "p0017.s01",
+     "word_id": 8,
+     "form": "kafileye"
+    }
+   ]
+  },
+  {
+   "id": "karı#1",
+   "lemma": "karı",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "wife",
+   "expression": null,
+   "count": 4,
+   "lemma_count": 4,
+   "occurrences": [
+    {
+     "paragraph": 2,
+     "sentence_id": "p0002.s02",
+     "word_id": 0,
+     "form": "Karısı"
+    },
+    {
+     "paragraph": 2,
+     "sentence_id": "p0002.s03",
+     "word_id": 0,
+     "form": "Karısını"
+    },
+    {
+     "paragraph": 4,
+     "sentence_id": "p0004.s01",
+     "word_id": 20,
+     "form": "karısına"
+    },
+    {
+     "paragraph": 5,
+     "sentence_id": "p0005.s01",
+     "word_id": 2,
+     "form": "karısı"
+    }
+   ]
+  },
+  {
+   "id": "kendi#1",
+   "lemma": "kendi",
+   "sense": 1,
+   "pos": "pronoun",
+   "meaning": "self; one's own",
+   "expression": null,
+   "count": 4,
+   "lemma_count": 4,
+   "occurrences": [
+    {
+     "paragraph": 3,
+     "sentence_id": "p0003.s02",
+     "word_id": 18,
+     "form": "kendine"
+    },
+    {
+     "paragraph": 5,
+     "sentence_id": "p0005.s01",
+     "word_id": 12,
+     "form": "kendisine"
+    },
+    {
+     "paragraph": 8,
+     "sentence_id": "p0008.s03",
+     "word_id": 3,
+     "form": "kendi"
+    },
+    {
+     "paragraph": 18,
+     "sentence_id": "p0018.s01",
+     "word_id": 3,
+     "form": "kendisine"
+    }
+   ]
+  },
+  {
+   "id": "romen#1",
+   "lemma": "romen",
+   "sense": 1,
+   "pos": "adjective",
+   "meaning": "Romanian",
+   "expression": null,
+   "count": 4,
+   "lemma_count": 4,
+   "occurrences": [
+    {
+     "paragraph": 6,
+     "sentence_id": "p0006.s04",
+     "word_id": 3,
+     "form": "Romen"
+    },
+    {
+     "paragraph": 7,
+     "sentence_id": "p0007.s01",
+     "word_id": 0,
+     "form": "Romen"
+    },
+    {
+     "paragraph": 18,
+     "sentence_id": "p0018.s01",
+     "word_id": 8,
+     "form": "Romen"
+    },
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s01",
+     "word_id": 3,
+     "form": "Romen"
+    }
+   ]
+  },
+  {
+   "id": "tatil#1",
+   "lemma": "tatil",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "take a vacation",
+   "expression": "tatil yapmak",
+   "count": 1,
+   "lemma_count": 4,
+   "occurrences": [
+    {
+     "paragraph": 9,
+     "sentence_id": "p0009.s04",
+     "word_id": 2,
+     "form": "tatil"
+    }
+   ]
+  },
+  {
+   "id": "tatil#2",
+   "lemma": "tatil",
+   "sense": 2,
+   "pos": "noun",
+   "meaning": "vacation, holiday",
+   "expression": null,
+   "count": 3,
+   "lemma_count": 4,
+   "occurrences": [
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s04",
+     "word_id": 3,
+     "form": "tatilini"
+    },
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s06",
+     "word_id": 0,
+     "form": "Tatilini"
+    },
+    {
+     "paragraph": 17,
+     "sentence_id": "p0017.s05",
+     "word_id": 4,
+     "form": "tatiller"
+    }
+   ]
+  },
+  {
+   "id": "ve#1",
+   "lemma": "ve",
+   "sense": 1,
+   "pos": "conjunction",
+   "meaning": "and",
+   "expression": null,
+   "count": 4,
+   "lemma_count": 4,
+   "occurrences": [
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s07",
+     "word_id": 5,
+     "form": "ve"
+    },
+    {
+     "paragraph": 15,
+     "sentence_id": "p0015.s01",
+     "word_id": 3,
+     "form": "ve"
+    },
+    {
+     "paragraph": 15,
+     "sentence_id": "p0015.s01",
+     "word_id": 7,
+     "form": "ve"
+    },
+    {
+     "paragraph": 20,
+     "sentence_id": "p0020.s01",
+     "word_id": 6,
+     "form": "ve"
+    }
+   ]
+  },
+  {
+   "id": "almak#1",
+   "lemma": "almak",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "take, pick up",
+   "expression": null,
+   "count": 3,
+   "lemma_count": 3,
+   "occurrences": [
+    {
+     "paragraph": 16,
+     "sentence_id": "p0016.s01",
+     "word_id": 8,
+     "form": "aldılar"
+    },
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s06",
+     "word_id": 4,
+     "form": "alabilirsiniz"
+    },
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s09",
+     "word_id": 4,
+     "form": "alabilirim"
+    }
+   ]
+  },
+  {
+   "id": "de#1",
+   "lemma": "de",
+   "sense": 1,
+   "pos": "particle",
+   "meaning": "also, too",
+   "expression": null,
+   "count": 3,
+   "lemma_count": 3,
+   "occurrences": [
+    {
+     "paragraph": 8,
+     "sentence_id": "p0008.s03",
+     "word_id": 2,
+     "form": "de"
+    },
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s04",
+     "word_id": 6,
+     "form": "de"
+    },
+    {
+     "paragraph": 17,
+     "sentence_id": "p0017.s01",
+     "word_id": 1,
+     "form": "de"
+    }
+   ]
+  },
+  {
+   "id": "dönmek#1",
+   "lemma": "dönmek",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "to return",
+   "expression": null,
+   "count": 3,
+   "lemma_count": 3,
+   "occurrences": [
+    {
+     "paragraph": 4,
+     "sentence_id": "p0004.s01",
+     "word_id": 7,
+     "form": "dönüyor"
+    },
+    {
+     "paragraph": 5,
+     "sentence_id": "p0005.s01",
+     "word_id": 13,
+     "form": "döndüğü"
+    },
+    {
+     "paragraph": 7,
+     "sentence_id": "p0007.s02",
+     "word_id": 15,
+     "form": "dönmüştü"
+    }
+   ]
+  },
+  {
+   "id": "geri#1",
+   "lemma": "geri",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "not to neglect or miss an opportunity",
+   "expression": "geri kalmamak",
+   "count": 2,
+   "lemma_count": 3,
+   "occurrences": [
+    {
+     "paragraph": 6,
+     "sentence_id": "p0006.s04",
+     "word_id": 8,
+     "form": "geri"
+    },
+    {
+     "paragraph": 13,
+     "sentence_id": "p0013.s01",
+     "word_id": 12,
+     "form": "geri"
+    }
+   ]
+  },
+  {
+   "id": "geri#2",
+   "lemma": "geri",
+   "sense": 2,
+   "pos": "verb",
+   "meaning": "to refuse, turn away",
+   "expression": "geri çevirmek",
+   "count": 1,
+   "lemma_count": 3,
+   "occurrences": [
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s06",
+     "word_id": 4,
+     "form": "geri"
+    }
+   ]
+  },
+  {
+   "id": "gitmek#1",
+   "lemma": "gitmek",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "to go, leave",
+   "expression": null,
+   "count": 3,
+   "lemma_count": 3,
+   "occurrences": [
+    {
+     "paragraph": 4,
+     "sentence_id": "p0004.s01",
+     "word_id": 3,
+     "form": "gidince"
+    },
+    {
+     "paragraph": 7,
+     "sentence_id": "p0007.s02",
+     "word_id": 9,
+     "form": "gitmiş"
+    },
+    {
+     "paragraph": 17,
+     "sentence_id": "p0017.s02",
+     "word_id": 8,
+     "form": "giderek"
+    }
+   ]
+  },
+  {
+   "id": "güzel#1",
+   "lemma": "güzel",
+   "sense": 1,
+   "pos": "adjective",
+   "meaning": "beautiful",
+   "expression": null,
+   "count": 3,
+   "lemma_count": 3,
+   "occurrences": [
+    {
+     "paragraph": 2,
+     "sentence_id": "p0002.s01",
+     "word_id": 7,
+     "form": "güzel"
+    },
+    {
+     "paragraph": 5,
+     "sentence_id": "p0005.s01",
+     "word_id": 1,
+     "form": "güzel"
+    },
+    {
+     "paragraph": 14,
+     "sentence_id": "p0014.s02",
+     "word_id": 3,
+     "form": "güzel"
+    }
+   ]
+  },
+  {
+   "id": "ingilizce#1",
+   "lemma": "ingilizce",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "English language",
+   "expression": null,
+   "count": 3,
+   "lemma_count": 3,
+   "occurrences": [
+    {
+     "paragraph": 1,
+     "sentence_id": "p0001.s03",
+     "word_id": 5,
+     "form": "İngilizce"
+    },
+    {
+     "paragraph": 15,
+     "sentence_id": "p0015.s04",
+     "word_id": 2,
+     "form": "İngilizce"
+    },
+    {
+     "paragraph": 18,
+     "sentence_id": "p0018.s01",
+     "word_id": 4,
+     "form": "İngilizce"
+    }
+   ]
+  },
+  {
+   "id": "istemek#1",
+   "lemma": "istemek",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "want, wish",
+   "expression": null,
+   "count": 3,
+   "lemma_count": 3,
+   "occurrences": [
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s04",
+     "word_id": 5,
+     "form": "isteyenler"
+    },
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s06",
+     "word_id": 2,
+     "form": "isteyeni"
+    },
+    {
+     "paragraph": 18,
+     "sentence_id": "p0018.s05",
+     "word_id": 3,
+     "form": "istediğiniz"
+    }
+   ]
+  },
+  {
+   "id": "oda#1",
+   "lemma": "oda",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "room",
+   "expression": null,
+   "count": 2,
+   "lemma_count": 3,
+   "occurrences": [
+    {
+     "paragraph": 13,
+     "sentence_id": "p0013.s01",
+     "word_id": 2,
+     "form": "odalarına"
+    },
+    {
+     "paragraph": 15,
+     "sentence_id": "p0015.s01",
+     "word_id": 9,
+     "form": "odayı"
+    }
+   ]
+  },
+  {
+   "id": "oda#2",
+   "lemma": "oda",
+   "sense": 2,
+   "pos": "noun",
+   "meaning": "roommate",
+   "expression": "oda arkadaşı",
+   "count": 1,
+   "lemma_count": 3,
+   "occurrences": [
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s06",
+     "word_id": 0,
+     "form": "Oda"
+    }
+   ]
+  },
+  {
+   "id": "turist#1",
+   "lemma": "turist",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "tourist",
+   "expression": null,
+   "count": 3,
+   "lemma_count": 3,
+   "occurrences": [
+    {
+     "paragraph": 8,
+     "sentence_id": "p0008.s02",
+     "word_id": 6,
+     "form": "turist"
+    },
+    {
+     "paragraph": 8,
+     "sentence_id": "p0008.s03",
+     "word_id": 6,
+     "form": "turistleri"
+    },
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s07",
+     "word_id": 2,
+     "form": "turistlerin"
+    }
+   ]
+  },
+  {
+   "id": "var#1",
+   "lemma": "var",
+   "sense": 1,
+   "pos": "adjective",
+   "meaning": "existing, present; possessed",
+   "expression": null,
+   "count": 3,
+   "lemma_count": 3,
+   "occurrences": [
+    {
+     "paragraph": 8,
+     "sentence_id": "p0008.s02",
+     "word_id": 7,
+     "form": "vardı"
+    },
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s07",
+     "word_id": 8,
+     "form": "vardı"
+    },
+    {
+     "paragraph": 14,
+     "sentence_id": "p0014.s02",
+     "word_id": 5,
+     "form": "vardı"
+    }
+   ]
+  },
+  {
+   "id": "yan#1",
+   "lemma": "yan",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "side, place beside someone",
+   "expression": null,
+   "count": 3,
+   "lemma_count": 3,
+   "occurrences": [
+    {
+     "paragraph": 17,
+     "sentence_id": "p0017.s02",
+     "word_id": 7,
+     "form": "yanına"
+    },
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s06",
+     "word_id": 3,
+     "form": "yanınıza"
+    },
+    {
+     "paragraph": 20,
+     "sentence_id": "p0020.s01",
+     "word_id": 4,
+     "form": "yanlarından"
+    }
+   ]
+  },
+  {
+   "id": "yapmak#1",
+   "lemma": "yapmak",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "to flirt, court",
+   "expression": "kur yapmak",
+   "count": 1,
+   "lemma_count": 3,
+   "occurrences": [
+    {
+     "paragraph": 6,
+     "sentence_id": "p0006.s04",
+     "word_id": 7,
+     "form": "yapmaktan"
+    }
+   ]
+  },
+  {
+   "id": "yapmak#2",
+   "lemma": "yapmak",
+   "sense": 2,
+   "pos": "verb",
+   "meaning": "to take a vacation",
+   "expression": "tatil yapmak",
+   "count": 1,
+   "lemma_count": 3,
+   "occurrences": [
+    {
+     "paragraph": 9,
+     "sentence_id": "p0009.s04",
+     "word_id": 3,
+     "form": "yapmak"
+    }
+   ]
+  },
+  {
+   "id": "yapmak#3",
+   "lemma": "yapmak",
+   "sense": 3,
+   "pos": "verb",
+   "meaning": "to register",
+   "expression": "kayıt yapmak",
+   "count": 1,
+   "lemma_count": 3,
+   "occurrences": [
+    {
+     "paragraph": 18,
+     "sentence_id": "p0018.s03",
+     "word_id": 3,
+     "form": "yaptım"
+    }
+   ]
+  },
+  {
+   "id": "aile#1",
+   "lemma": "aile",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "family",
+   "expression": null,
+   "count": 2,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 2,
+     "sentence_id": "p0002.s01",
+     "word_id": 4,
+     "form": "ailesinin"
+    },
+    {
+     "paragraph": 6,
+     "sentence_id": "p0006.s02",
+     "word_id": 0,
+     "form": "Ailesi"
+    }
+   ]
+  },
+  {
+   "id": "ayrılmak#1",
+   "lemma": "ayrılmak",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "to leave, depart",
+   "expression": null,
+   "count": 2,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s04",
+     "word_id": 5,
+     "form": "ayrılamam"
+    },
+    {
+     "paragraph": 20,
+     "sentence_id": "p0020.s01",
+     "word_id": 5,
+     "form": "ayrıldı"
+    }
+   ]
+  },
+  {
+   "id": "birkaç#1",
+   "lemma": "birkaç",
+   "sense": 1,
+   "pos": "determiner",
+   "meaning": "a few, several",
+   "expression": null,
+   "count": 2,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 3,
+     "sentence_id": "p0003.s02",
+     "word_id": 3,
+     "form": "birkaç"
+    },
+    {
+     "paragraph": 4,
+     "sentence_id": "p0004.s01",
+     "word_id": 8,
+     "form": "birkaç"
+    }
+   ]
+  },
+  {
+   "id": "bitmek#1",
+   "lemma": "bitmek",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "end, finish",
+   "expression": null,
+   "count": 2,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 16,
+     "sentence_id": "p0016.s01",
+     "word_id": 2,
+     "form": "bitince"
+    },
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s08",
+     "word_id": 4,
+     "form": "bitiyor"
+    }
+   ]
+  },
+  {
+   "id": "boylu#1",
+   "lemma": "boylu",
+   "sense": 1,
+   "pos": "adjective",
+   "meaning": "of a specified height",
+   "expression": null,
+   "count": 2,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 1,
+     "sentence_id": "p0001.s01",
+     "word_id": 3,
+     "form": "boylu"
+    },
+    {
+     "paragraph": 14,
+     "sentence_id": "p0014.s01",
+     "word_id": 1,
+     "form": "boylu"
+    }
+   ]
+  },
+  {
+   "id": "demek#1",
+   "lemma": "demek",
+   "sense": 1,
+   "pos": "conjunction",
+   "meaning": "so that, in the hope that",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 6,
+     "sentence_id": "p0006.s02",
+     "word_id": 5,
+     "form": "diye"
+    }
+   ]
+  },
+  {
+   "id": "demek#2",
+   "lemma": "demek",
+   "sense": 2,
+   "pos": "verb",
+   "meaning": "to say",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 17,
+     "sentence_id": "p0017.s05",
+     "word_id": 6,
+     "form": "dedi"
+    }
+   ]
+  },
+  {
+   "id": "değiştirmek#1",
+   "lemma": "değiştirmek",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "to change",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 3,
+     "sentence_id": "p0003.s01",
+     "word_id": 8,
+     "form": "değiştirmişti"
+    }
+   ]
+  },
+  {
+   "id": "değiştirmek#2",
+   "lemma": "değiştirmek",
+   "sense": 2,
+   "pos": "verb",
+   "meaning": "to change one's mind",
+   "expression": "fikir değiştirmek",
+   "count": 1,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s04",
+     "word_id": 2,
+     "form": "değiştirip"
+    }
+   ]
+  },
+  {
+   "id": "durum#1",
+   "lemma": "durum",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "situation, state of affairs",
+   "expression": null,
+   "count": 2,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 5,
+     "sentence_id": "p0005.s01",
+     "word_id": 19,
+     "form": "durumuna"
+    },
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s05",
+     "word_id": 1,
+     "form": "durumlar"
+    }
+   ]
+  },
+  {
+   "id": "ev#1",
+   "lemma": "ev",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "home, house",
+   "expression": null,
+   "count": 2,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 4,
+     "sentence_id": "p0004.s01",
+     "word_id": 6,
+     "form": "evine"
+    },
+    {
+     "paragraph": 7,
+     "sentence_id": "p0007.s02",
+     "word_id": 14,
+     "form": "eve"
+    }
+   ]
+  },
+  {
+   "id": "getirmek#1",
+   "lemma": "getirmek",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "to bring",
+   "expression": null,
+   "count": 2,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 9,
+     "sentence_id": "p0009.s02",
+     "word_id": 5,
+     "form": "getiriyorlar"
+    },
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s07",
+     "word_id": 3,
+     "form": "getireceği"
+    }
+   ]
+  },
+  {
+   "id": "grup#1",
+   "lemma": "grup",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "group",
+   "expression": null,
+   "count": 2,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 4,
+     "sentence_id": "p0004.s01",
+     "word_id": 1,
+     "form": "grup"
+    },
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s03",
+     "word_id": 6,
+     "form": "grup"
+    }
+   ]
+  },
+  {
+   "id": "görev#1",
+   "lemma": "görev",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "duty, job",
+   "expression": null,
+   "count": 2,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 1,
+     "sentence_id": "p0001.s03",
+     "word_id": 10,
+     "form": "görev"
+    },
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s08",
+     "word_id": 1,
+     "form": "görevim"
+    }
+   ]
+  },
+  {
+   "id": "görmek#1",
+   "lemma": "görmek",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "to see",
+   "expression": null,
+   "count": 2,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 18,
+     "sentence_id": "p0018.s05",
+     "word_id": 2,
+     "form": "görmek"
+    },
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s02",
+     "word_id": 5,
+     "form": "görmedi"
+    }
+   ]
+  },
+  {
+   "id": "götürmek#1",
+   "lemma": "götürmek",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "to take someone somewhere",
+   "expression": null,
+   "count": 2,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 18,
+     "sentence_id": "p0018.s05",
+     "word_id": 7,
+     "form": "götürebilirim"
+    },
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s07",
+     "word_id": 6,
+     "form": "götürebilirim"
+    }
+   ]
+  },
+  {
+   "id": "göz#1",
+   "lemma": "göz",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "eye",
+   "expression": null,
+   "count": 2,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 1,
+     "sentence_id": "p0001.s01",
+     "word_id": 4,
+     "form": "gözleri"
+    },
+    {
+     "paragraph": 14,
+     "sentence_id": "p0014.s02",
+     "word_id": 4,
+     "form": "gözleri"
+    }
+   ]
+  },
+  {
+   "id": "hal#1",
+   "lemma": "hal",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "state, condition",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 4,
+     "sentence_id": "p0004.s01",
+     "word_id": 17,
+     "form": "haline"
+    }
+   ]
+  },
+  {
+   "id": "hal#2",
+   "lemma": "hal",
+   "sense": 2,
+   "pos": "conjunction",
+   "meaning": "in that case, then",
+   "expression": "o halde",
+   "count": 1,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 15,
+     "sentence_id": "p0015.s04",
+     "word_id": 1,
+     "form": "halde"
+    }
+   ]
+  },
+  {
+   "id": "hemen#1",
+   "lemma": "hemen",
+   "sense": 1,
+   "pos": "adverb",
+   "meaning": "immediately",
+   "expression": null,
+   "count": 2,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 14,
+     "sentence_id": "p0014.s01",
+     "word_id": 8,
+     "form": "hemen"
+    },
+    {
+     "paragraph": 15,
+     "sentence_id": "p0015.s01",
+     "word_id": 10,
+     "form": "hemen"
+    }
+   ]
+  },
+  {
+   "id": "her#1",
+   "lemma": "her",
+   "sense": 1,
+   "pos": "determiner",
+   "meaning": "each, every",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 3,
+     "sentence_id": "p0003.s02",
+     "word_id": 0,
+     "form": "Her"
+    }
+   ]
+  },
+  {
+   "id": "her#2",
+   "lemma": "her",
+   "sense": 2,
+   "pos": "adverb",
+   "meaning": "always",
+   "expression": "her zaman",
+   "count": 1,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s05",
+     "word_id": 3,
+     "form": "her"
+    }
+   ]
+  },
+  {
+   "id": "hiç#1",
+   "lemma": "hiç",
+   "sense": 1,
+   "pos": "adverb",
+   "meaning": "at all; ever, in negative statements",
+   "expression": null,
+   "count": 2,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 9,
+     "sentence_id": "p0009.s01",
+     "word_id": 2,
+     "form": "hiç"
+    },
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s06",
+     "word_id": 3,
+     "form": "hiç"
+    }
+   ]
+  },
+  {
+   "id": "hoş#1",
+   "lemma": "hoş",
+   "sense": 1,
+   "pos": "interjection",
+   "meaning": "welcome",
+   "expression": "hoş gelmek",
+   "count": 2,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 17,
+     "sentence_id": "p0017.s01",
+     "word_id": 2,
+     "form": "hoş"
+    },
+    {
+     "paragraph": 17,
+     "sentence_id": "p0017.s03",
+     "word_id": 3,
+     "form": "hoş"
+    }
+   ]
+  },
+  {
+   "id": "iki#1",
+   "lemma": "iki",
+   "sense": 1,
+   "pos": "numeral",
+   "meaning": "two",
+   "expression": null,
+   "count": 2,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 2,
+     "sentence_id": "p0002.s01",
+     "word_id": 1,
+     "form": "iki"
+    },
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s01",
+     "word_id": 3,
+     "form": "iki"
+    }
+   ]
+  },
+  {
+   "id": "ile#1",
+   "lemma": "ile",
+   "sense": 1,
+   "pos": "conjunction",
+   "meaning": "and",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 1,
+     "sentence_id": "p0001.s01",
+     "word_id": 6,
+     "form": "ile"
+    }
+   ]
+  },
+  {
+   "id": "ile#2",
+   "lemma": "ile",
+   "sense": 2,
+   "pos": "postposition",
+   "meaning": "by, through, as a result of",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 2,
+     "sentence_id": "p0002.s01",
+     "word_id": 6,
+     "form": "ile"
+    }
+   ]
+  },
+  {
+   "id": "iş#1",
+   "lemma": "iş",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "work, job",
+   "expression": null,
+   "count": 2,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 6,
+     "sentence_id": "p0006.s04",
+     "word_id": 0,
+     "form": "İş"
+    },
+    {
+     "paragraph": 16,
+     "sentence_id": "p0016.s01",
+     "word_id": 1,
+     "form": "işi"
+    }
+   ]
+  },
+  {
+   "id": "kızmak#1",
+   "lemma": "kızmak",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "to get angry",
+   "expression": null,
+   "count": 2,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s01",
+     "word_id": 5,
+     "form": "kızıp"
+    },
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s01",
+     "word_id": 6,
+     "form": "kızmamakta"
+    }
+   ]
+  },
+  {
+   "id": "memleket#1",
+   "lemma": "memleket",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "homeland, home country",
+   "expression": null,
+   "count": 2,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 4,
+     "sentence_id": "p0004.s01",
+     "word_id": 2,
+     "form": "memleketine"
+    },
+    {
+     "paragraph": 18,
+     "sentence_id": "p0018.s04",
+     "word_id": 1,
+     "form": "memleketimin"
+    }
+   ]
+  },
+  {
+   "id": "mevsim#1",
+   "lemma": "mevsim",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "season",
+   "expression": null,
+   "count": 2,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 1,
+     "sentence_id": "p0001.s03",
+     "word_id": 2,
+     "form": "mevsiminde"
+    },
+    {
+     "paragraph": 3,
+     "sentence_id": "p0003.s02",
+     "word_id": 2,
+     "form": "mevsiminde"
+    }
+   ]
+  },
+  {
+   "id": "orta#1",
+   "lemma": "orta",
+   "sense": 1,
+   "pos": "adjective",
+   "meaning": "medium, middle",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 14,
+     "sentence_id": "p0014.s01",
+     "word_id": 0,
+     "form": "Orta"
+    }
+   ]
+  },
+  {
+   "id": "orta#2",
+   "lemma": "orta",
+   "sense": 2,
+   "pos": "verb",
+   "meaning": "disappear",
+   "expression": "ortadan kaybolmak",
+   "count": 1,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 20,
+     "sentence_id": "p0020.s01",
+     "word_id": 7,
+     "form": "ortadan"
+    }
+   ]
+  },
+  {
+   "id": "perişan#1",
+   "lemma": "perişan",
+   "sense": 1,
+   "pos": "adjective",
+   "meaning": "miserable, in a sorry state",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 7,
+     "sentence_id": "p0007.s02",
+     "word_id": 13,
+     "form": "perişan"
+    }
+   ]
+  },
+  {
+   "id": "perişan#2",
+   "lemma": "perişan",
+   "sense": 2,
+   "pos": "verb",
+   "meaning": "to devastate, make a mess of",
+   "expression": "perişan etmek",
+   "count": 1,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 9,
+     "sentence_id": "p0009.s02",
+     "word_id": 7,
+     "form": "perişan"
+    }
+   ]
+  },
+  {
+   "id": "polonyalı#1",
+   "lemma": "polonyalı",
+   "sense": 1,
+   "pos": "adjective",
+   "meaning": "Polish",
+   "expression": null,
+   "count": 2,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 7,
+     "sentence_id": "p0007.s02",
+     "word_id": 3,
+     "form": "Polonyalı"
+    },
+    {
+     "paragraph": 8,
+     "sentence_id": "p0008.s02",
+     "word_id": 5,
+     "form": "Polonyalı"
+    }
+   ]
+  },
+  {
+   "id": "sevmek#1",
+   "lemma": "sevmek",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "to love, like",
+   "expression": null,
+   "count": 2,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 2,
+     "sentence_id": "p0002.s03",
+     "word_id": 1,
+     "form": "seviyordu"
+    },
+    {
+     "paragraph": 9,
+     "sentence_id": "p0009.s01",
+     "word_id": 3,
+     "form": "sevmiyordu"
+    }
+   ]
+  },
+  {
+   "id": "turizm#1",
+   "lemma": "turizm",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "tourism",
+   "expression": null,
+   "count": 2,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 1,
+     "sentence_id": "p0001.s03",
+     "word_id": 1,
+     "form": "turizm"
+    },
+    {
+     "paragraph": 3,
+     "sentence_id": "p0003.s02",
+     "word_id": 1,
+     "form": "turizm"
+    }
+   ]
+  },
+  {
+   "id": "uzatmak#1",
+   "lemma": "uzatmak",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "extend, prolong",
+   "expression": null,
+   "count": 2,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s04",
+     "word_id": 4,
+     "form": "uzatmak"
+    },
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s06",
+     "word_id": 1,
+     "form": "uzatmak"
+    }
+   ]
+  },
+  {
+   "id": "yakışıklı#1",
+   "lemma": "yakışıklı",
+   "sense": 1,
+   "pos": "adjective",
+   "meaning": "handsome",
+   "expression": null,
+   "count": 2,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 1,
+     "sentence_id": "p0001.s01",
+     "word_id": 10,
+     "form": "yakışıklı"
+    },
+    {
+     "paragraph": 18,
+     "sentence_id": "p0018.s01",
+     "word_id": 7,
+     "form": "yakışıklı"
+    }
+   ]
+  },
+  {
+   "id": "yavaş#1",
+   "lemma": "yavaş",
+   "sense": 1,
+   "pos": "adverb",
+   "meaning": "gradually, little by little",
+   "expression": "yavaş yavaş",
+   "count": 2,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 4,
+     "sentence_id": "p0004.s01",
+     "word_id": 14,
+     "form": "yavaş"
+    },
+    {
+     "paragraph": 4,
+     "sentence_id": "p0004.s01",
+     "word_id": 15,
+     "form": "yavaş"
+    }
+   ]
+  },
+  {
+   "id": "yemek#1",
+   "lemma": "yemek",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "to eat",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 4,
+     "sentence_id": "p0004.s01",
+     "word_id": 10,
+     "form": "yemeden"
+    }
+   ]
+  },
+  {
+   "id": "yemek#2",
+   "lemma": "yemek",
+   "sense": 2,
+   "pos": "noun",
+   "meaning": "food, meal",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 16,
+     "sentence_id": "p0016.s01",
+     "word_id": 7,
+     "form": "yemeğine"
+    }
+   ]
+  },
+  {
+   "id": "yer#1",
+   "lemma": "yer",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "place",
+   "expression": null,
+   "count": 2,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s01",
+     "word_id": 9,
+     "form": "yer"
+    },
+    {
+     "paragraph": 18,
+     "sentence_id": "p0018.s05",
+     "word_id": 4,
+     "form": "yerlere"
+    }
+   ]
+  },
+  {
+   "id": "yine#1",
+   "lemma": "yine",
+   "sense": 1,
+   "pos": "adverb",
+   "meaning": "again",
+   "expression": null,
+   "count": 2,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 1,
+     "sentence_id": "p0001.s04",
+     "word_id": 2,
+     "form": "yine"
+    },
+    {
+     "paragraph": 4,
+     "sentence_id": "p0004.s01",
+     "word_id": 19,
+     "form": "yine"
+    }
+   ]
+  },
+  {
+   "id": "âşık#1",
+   "lemma": "âşık",
+   "sense": 1,
+   "pos": "adjective",
+   "meaning": "in love",
+   "expression": null,
+   "count": 2,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 2,
+     "sentence_id": "p0002.s04",
+     "word_id": 1,
+     "form": "âşıktı"
+    },
+    {
+     "paragraph": 4,
+     "sentence_id": "p0004.s01",
+     "word_id": 21,
+     "form": "âşık"
+    }
+   ]
+  },
+  {
+   "id": "önce#1",
+   "lemma": "önce",
+   "sense": 1,
+   "pos": "adverb",
+   "meaning": "before, previously",
+   "expression": null,
+   "count": 2,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 2,
+     "sentence_id": "p0002.s01",
+     "word_id": 3,
+     "form": "önce"
+    },
+    {
+     "paragraph": 5,
+     "sentence_id": "p0005.s01",
+     "word_id": 4,
+     "form": "önceleri"
+    }
+   ]
+  },
+  {
+   "id": "öğretmen#1",
+   "lemma": "öğretmen",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "teacher",
+   "expression": null,
+   "count": 2,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 15,
+     "sentence_id": "p0015.s03",
+     "word_id": 1,
+     "form": "öğretmendi"
+    },
+    {
+     "paragraph": 18,
+     "sentence_id": "p0018.s01",
+     "word_id": 1,
+     "form": "öğretmen"
+    }
+   ]
+  },
+  {
+   "id": "üniversite#1",
+   "lemma": "üniversite",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "university",
+   "expression": null,
+   "count": 2,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 1,
+     "sentence_id": "p0001.s02",
+     "word_id": 0,
+     "form": "Üniversite"
+    },
+    {
+     "paragraph": 2,
+     "sentence_id": "p0002.s02",
+     "word_id": 3,
+     "form": "üniversiteyi"
+    }
+   ]
+  },
+  {
+   "id": "şakrak#1",
+   "lemma": "şakrak",
+   "sense": 1,
+   "pos": "adjective",
+   "meaning": "cheerful and lively",
+   "expression": "şen şakrak",
+   "count": 1,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 6,
+     "sentence_id": "p0006.s01",
+     "word_id": 2,
+     "form": "şakrak"
+    }
+   ]
+  },
+  {
+   "id": "şakrak#2",
+   "lemma": "şakrak",
+   "sense": 2,
+   "pos": "adjective",
+   "meaning": "lively, bubbly",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 15,
+     "sentence_id": "p0015.s01",
+     "word_id": 4,
+     "form": "şakrak"
+    }
+   ]
+  },
+  {
+   "id": "şen#1",
+   "lemma": "şen",
+   "sense": 1,
+   "pos": "adjective",
+   "meaning": "cheerful and lively",
+   "expression": "şen şakrak",
+   "count": 1,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 6,
+     "sentence_id": "p0006.s01",
+     "word_id": 1,
+     "form": "şen"
+    }
+   ]
+  },
+  {
+   "id": "şen#2",
+   "lemma": "şen",
+   "sense": 2,
+   "pos": "adjective",
+   "meaning": "cheerful",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 2,
+   "occurrences": [
+    {
+     "paragraph": 15,
+     "sentence_id": "p0015.s01",
+     "word_id": 2,
+     "form": "şen"
+    }
+   ]
+  },
+  {
+   "id": "10#1",
+   "lemma": "10",
+   "sense": 1,
+   "pos": "numeral",
+   "meaning": "ten",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s03",
+     "word_id": 3,
+     "form": "10"
+    }
+   ]
+  },
+  {
+   "id": "15#1",
+   "lemma": "15",
+   "sense": 1,
+   "pos": "numeral",
+   "meaning": "fifteen",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s03",
+     "word_id": 8,
+     "form": "15"
+    }
+   ]
+  },
+  {
+   "id": "90#1",
+   "lemma": "90",
+   "sense": 1,
+   "pos": "numeral",
+   "meaning": "ninety",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s01",
+     "word_id": 6,
+     "form": "90"
+    }
+   ]
+  },
+  {
+   "id": "mamai#name#1",
+   "lemma": "Mamai",
+   "sense": 1,
+   "pos": "proper_noun",
+   "meaning": "Mamaia",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 1,
+     "sentence_id": "p0001.s04",
+     "word_id": 3,
+     "form": "Mamai'deki"
+    }
+   ]
+  },
+  {
+   "id": "polonya#name#1",
+   "lemma": "Polonya",
+   "sense": 1,
+   "pos": "proper_noun",
+   "meaning": "Poland",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 7,
+     "sentence_id": "p0007.s02",
+     "word_id": 7,
+     "form": "Polonya'ya"
+    }
+   ]
+  },
+  {
+   "id": "romanya#name#1",
+   "lemma": "Romanya",
+   "sense": 1,
+   "pos": "proper_noun",
+   "meaning": "Romania",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 17,
+     "sentence_id": "p0017.s03",
+     "word_id": 2,
+     "form": "Romanya'ya"
+    }
+   ]
+  },
+  {
+   "id": "türkiye#name#1",
+   "lemma": "Türkiye",
+   "sense": 1,
+   "pos": "proper_noun",
+   "meaning": "Turkey",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s01",
+     "word_id": 2,
+     "form": "Türkiye'den"
+    }
+   ]
+  },
+  {
+   "id": "akşam#1",
+   "lemma": "akşam",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "evening",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s07",
+     "word_id": 2,
+     "form": "akşam"
+    }
+   ]
+  },
+  {
+   "id": "akşamüstü#1",
+   "lemma": "akşamüstü",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "late afternoon, early evening",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 17,
+     "sentence_id": "p0017.s01",
+     "word_id": 0,
+     "form": "Akşamüstü"
+    }
+   ]
+  },
+  {
+   "id": "alıkoymak#1",
+   "lemma": "alıkoymak",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "to prevent, keep from",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 7,
+     "sentence_id": "p0007.s01",
+     "word_id": 13,
+     "form": "alıkoyuyordu"
+    }
+   ]
+  },
+  {
+   "id": "alışmak#1",
+   "lemma": "alışmak",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "to get used to",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 5,
+     "sentence_id": "p0005.s01",
+     "word_id": 20,
+     "form": "alışmıştı"
+    }
+   ]
+  },
+  {
+   "id": "ara#1",
+   "lemma": "ara",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "space or interval between",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 1,
+     "sentence_id": "p0001.s01",
+     "word_id": 8,
+     "form": "arası"
+    }
+   ]
+  },
+  {
+   "id": "arzu#1",
+   "lemma": "arzu",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "to wish, desire",
+   "expression": "arzu etmek",
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 18,
+     "sentence_id": "p0018.s05",
+     "word_id": 0,
+     "form": "Arzu"
+    }
+   ]
+  },
+  {
+   "id": "asıl#1",
+   "lemma": "asıl",
+   "sense": 1,
+   "pos": "adverb",
+   "meaning": "actually, in fact",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 7,
+     "sentence_id": "p0007.s01",
+     "word_id": 2,
+     "form": "aslında"
+    }
+   ]
+  },
+  {
+   "id": "avusturyalı#1",
+   "lemma": "avusturyalı",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "Austrian person",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 8,
+     "sentence_id": "p0008.s02",
+     "word_id": 3,
+     "form": "Avusturyalı"
+    }
+   ]
+  },
+  {
+   "id": "avuç#1",
+   "lemma": "avuç",
+   "sense": 1,
+   "pos": "adjective",
+   "meaning": "to be unruly, irrepressible",
+   "expression": "ele avuca sığmamak",
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 6,
+     "sentence_id": "p0006.s01",
+     "word_id": 4,
+     "form": "avuca"
+    }
+   ]
+  },
+  {
+   "id": "az#1",
+   "lemma": "az",
+   "sense": 1,
+   "pos": "adjective",
+   "meaning": "few, small in number",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 8,
+     "sentence_id": "p0008.s02",
+     "word_id": 1,
+     "form": "az"
+    }
+   ]
+  },
+  {
+   "id": "açıklanmak#1",
+   "lemma": "açıklanmak",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "be announced, be explained",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 17,
+     "sentence_id": "p0017.s01",
+     "word_id": 11,
+     "form": "açıklandı"
+    }
+   ]
+  },
+  {
+   "id": "ağırlamak#1",
+   "lemma": "ağırlamak",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "host, welcome",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 17,
+     "sentence_id": "p0017.s04",
+     "word_id": 4,
+     "form": "ağırlamakla"
+    }
+   ]
+  },
+  {
+   "id": "badem#1",
+   "lemma": "badem",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "almond",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 14,
+     "sentence_id": "p0014.s02",
+     "word_id": 0,
+     "form": "Badem"
+    }
+   ]
+  },
+  {
+   "id": "bakakalmak#1",
+   "lemma": "bakakalmak",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "stare, remain looking",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 18,
+     "sentence_id": "p0018.s01",
+     "word_id": 10,
+     "form": "bakakaldı"
+    }
+   ]
+  },
+  {
+   "id": "bay#1",
+   "lemma": "bay",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "Mr., gentleman",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s03",
+     "word_id": 3,
+     "form": "bay"
+    }
+   ]
+  },
+  {
+   "id": "bağırmak#1",
+   "lemma": "bağırmak",
+   "sense": 1,
+   "pos": "adverb",
+   "meaning": "shouting at the top of one's lungs",
+   "expression": "bağıra çağıra",
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 3,
+     "sentence_id": "p0003.s02",
+     "word_id": 14,
+     "form": "bağıra"
+    }
+   ]
+  },
+  {
+   "id": "başlamak#1",
+   "lemma": "başlamak",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "to begin, start",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 3,
+     "sentence_id": "p0003.s01",
+     "word_id": 4,
+     "form": "başladıktan"
+    }
+   ]
+  },
+  {
+   "id": "beklemek#1",
+   "lemma": "beklemek",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "to wait for",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 20,
+     "sentence_id": "p0020.s01",
+     "word_id": 3,
+     "form": "beklemeden"
+    }
+   ]
+  },
+  {
+   "id": "belki#1",
+   "lemma": "belki",
+   "sense": 1,
+   "pos": "adverb",
+   "meaning": "perhaps, maybe",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s04",
+     "word_id": 0,
+     "form": "Belki"
+    }
+   ]
+  },
+  {
+   "id": "beraber#1",
+   "lemma": "beraber",
+   "sense": 1,
+   "pos": "adverb",
+   "meaning": "together",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s04",
+     "word_id": 3,
+     "form": "beraberim"
+    }
+   ]
+  },
+  {
+   "id": "beğenmek#1",
+   "lemma": "beğenmek",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "to like, find attractive",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 7,
+     "sentence_id": "p0007.s01",
+     "word_id": 5,
+     "form": "beğeniyorlardı"
+    }
+   ]
+  },
+  {
+   "id": "bile#1",
+   "lemma": "bile",
+   "sense": 1,
+   "pos": "particle",
+   "meaning": "even",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 9,
+     "sentence_id": "p0009.s02",
+     "word_id": 4,
+     "form": "bile"
+    }
+   ]
+  },
+  {
+   "id": "bitirmek#1",
+   "lemma": "bitirmek",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "to finish, complete",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 2,
+     "sentence_id": "p0002.s02",
+     "word_id": 4,
+     "form": "bitiriyordu"
+    }
+   ]
+  },
+  {
+   "id": "borç#1",
+   "lemma": "borç",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "duty, obligation",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 18,
+     "sentence_id": "p0018.s04",
+     "word_id": 5,
+     "form": "borç"
+    }
+   ]
+  },
+  {
+   "id": "böyle#1",
+   "lemma": "böyle",
+   "sense": 1,
+   "pos": "adjective",
+   "meaning": "such",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s05",
+     "word_id": 0,
+     "form": "Böyle"
+    }
+   ]
+  },
+  {
+   "id": "bütün#1",
+   "lemma": "bütün",
+   "sense": 1,
+   "pos": "determiner",
+   "meaning": "all, whole",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 8,
+     "sentence_id": "p0008.s01",
+     "word_id": 6,
+     "form": "bütün"
+    }
+   ]
+  },
+  {
+   "id": "büyük#1",
+   "lemma": "büyük",
+   "sense": 1,
+   "pos": "adjective",
+   "meaning": "big, large",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 1,
+     "sentence_id": "p0001.s04",
+     "word_id": 5,
+     "form": "büyük"
+    }
+   ]
+  },
+  {
+   "id": "cevap#1",
+   "lemma": "cevap",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "answer, reply",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 20,
+     "sentence_id": "p0020.s01",
+     "word_id": 2,
+     "form": "cevabını"
+    }
+   ]
+  },
+  {
+   "id": "cumartesi#1",
+   "lemma": "cumartesi",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "Saturday",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s01",
+     "word_id": 1,
+     "form": "cumartesi"
+    }
+   ]
+  },
+  {
+   "id": "cüretkâr#1",
+   "lemma": "cüretkâr",
+   "sense": 1,
+   "pos": "adjective",
+   "meaning": "daring, bold",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s01",
+     "word_id": 2,
+     "form": "cüretkâr"
+    }
+   ]
+  },
+  {
+   "id": "dans#1",
+   "lemma": "dans",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "dance; dancing",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s07",
+     "word_id": 5,
+     "form": "dansa"
+    }
+   ]
+  },
+  {
+   "id": "defa#1",
+   "lemma": "defa",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "time, occasion",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 3,
+     "sentence_id": "p0003.s02",
+     "word_id": 4,
+     "form": "defa"
+    }
+   ]
+  },
+  {
+   "id": "devlet#1",
+   "lemma": "devlet",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "state",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 1,
+     "sentence_id": "p0001.s03",
+     "word_id": 0,
+     "form": "Devlet"
+    }
+   ]
+  },
+  {
+   "id": "değil#1",
+   "lemma": "değil",
+   "sense": 1,
+   "pos": "particle",
+   "meaning": "not",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s04",
+     "word_id": 1,
+     "form": "değilim"
+    }
+   ]
+  },
+  {
+   "id": "değişmek#1",
+   "lemma": "değişmek",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "to change",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 6,
+     "sentence_id": "p0006.s03",
+     "word_id": 2,
+     "form": "değişmemişti"
+    }
+   ]
+  },
+  {
+   "id": "dikkat#1",
+   "lemma": "dikkat",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "catch someone's attention",
+   "expression": "dikkatini çekmek",
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 14,
+     "sentence_id": "p0014.s01",
+     "word_id": 9,
+     "form": "dikkatini"
+    }
+   ]
+  },
+  {
+   "id": "dilemek#1",
+   "lemma": "dilemek",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "wish",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 17,
+     "sentence_id": "p0017.s05",
+     "word_id": 5,
+     "form": "dilerim"
+    }
+   ]
+  },
+  {
+   "id": "dinlendirmek#1",
+   "lemma": "dinlendirmek",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "let someone rest",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 16,
+     "sentence_id": "p0016.s01",
+     "word_id": 5,
+     "form": "dinlendirip"
+    }
+   ]
+  },
+  {
+   "id": "dolar#1",
+   "lemma": "dolar",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "dollar",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s07",
+     "word_id": 4,
+     "form": "dolar"
+    }
+   ]
+  },
+  {
+   "id": "el#1",
+   "lemma": "el",
+   "sense": 1,
+   "pos": "adjective",
+   "meaning": "to be unruly, irrepressible",
+   "expression": "ele avuca sığmamak",
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 6,
+     "sentence_id": "p0006.s01",
+     "word_id": 3,
+     "form": "ele"
+    }
+   ]
+  },
+  {
+   "id": "eleman#1",
+   "lemma": "eleman",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "employee, staff member",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 8,
+     "sentence_id": "p0008.s01",
+     "word_id": 11,
+     "form": "elemanıydı"
+    }
+   ]
+  },
+  {
+   "id": "erken#1",
+   "lemma": "erken",
+   "sense": 1,
+   "pos": "adverb",
+   "meaning": "early",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 6,
+     "sentence_id": "p0006.s02",
+     "word_id": 6,
+     "form": "erken"
+    }
+   ]
+  },
+  {
+   "id": "eski#1",
+   "lemma": "eski",
+   "sense": 1,
+   "pos": "adjective",
+   "meaning": "former, previous",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 4,
+     "sentence_id": "p0004.s01",
+     "word_id": 16,
+     "form": "eski"
+    }
+   ]
+  },
+  {
+   "id": "evlendirmek#1",
+   "lemma": "evlendirmek",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "to marry someone off",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 6,
+     "sentence_id": "p0006.s02",
+     "word_id": 7,
+     "form": "evlendirmişlerdi"
+    }
+   ]
+  },
+  {
+   "id": "evlenmek#1",
+   "lemma": "evlenmek",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "to marry",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 2,
+     "sentence_id": "p0002.s01",
+     "word_id": 10,
+     "form": "evlenmişti"
+    }
+   ]
+  },
+  {
+   "id": "evli#1",
+   "lemma": "evli",
+   "sense": 1,
+   "pos": "adjective",
+   "meaning": "married",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 7,
+     "sentence_id": "p0007.s01",
+     "word_id": 7,
+     "form": "evli"
+    }
+   ]
+  },
+  {
+   "id": "eğlence#1",
+   "lemma": "eğlence",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "entertainment, fun",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s10",
+     "word_id": 1,
+     "form": "eğlenceler"
+    }
+   ]
+  },
+  {
+   "id": "fazla#1",
+   "lemma": "fazla",
+   "sense": 1,
+   "pos": "adverb",
+   "meaning": "too, excessively",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s05",
+     "word_id": 0,
+     "form": "Fazla"
+    }
+   ]
+  },
+  {
+   "id": "fikir#1",
+   "lemma": "fikir",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "change one's mind",
+   "expression": "fikir değiştirmek",
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s04",
+     "word_id": 1,
+     "form": "fikir"
+    }
+   ]
+  },
+  {
+   "id": "gene#1",
+   "lemma": "gene",
+   "sense": 1,
+   "pos": "adverb",
+   "meaning": "again",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 5,
+     "sentence_id": "p0005.s01",
+     "word_id": 9,
+     "form": "gene"
+    }
+   ]
+  },
+  {
+   "id": "gezilmek#1",
+   "lemma": "gezilmek",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "to be walked; to go for a walk",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s05",
+     "word_id": 3,
+     "form": "gezilmez"
+    }
+   ]
+  },
+  {
+   "id": "geçmek#1",
+   "lemma": "geçmek",
+   "sense": 1,
+   "pos": "adjective",
+   "meaning": "last, previous",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 7,
+     "sentence_id": "p0007.s02",
+     "word_id": 0,
+     "form": "Geçen"
+    }
+   ]
+  },
+  {
+   "id": "gibi#1",
+   "lemma": "gibi",
+   "sense": 1,
+   "pos": "postposition",
+   "meaning": "like, as",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 14,
+     "sentence_id": "p0014.s02",
+     "word_id": 1,
+     "form": "gibi"
+    }
+   ]
+  },
+  {
+   "id": "girmek#1",
+   "lemma": "girmek",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "to enter into a relationship",
+   "expression": "ilişkiye girmek",
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 7,
+     "sentence_id": "p0007.s01",
+     "word_id": 12,
+     "form": "girmekten"
+    }
+   ]
+  },
+  {
+   "id": "görevli#1",
+   "lemma": "görevli",
+   "sense": 1,
+   "pos": "adjective",
+   "meaning": "employed, on duty",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 1,
+     "sentence_id": "p0001.s04",
+     "word_id": 7,
+     "form": "görevliydi"
+    }
+   ]
+  },
+  {
+   "id": "gözde#1",
+   "lemma": "gözde",
+   "sense": 1,
+   "pos": "adjective",
+   "meaning": "favored, favorite",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 8,
+     "sentence_id": "p0008.s01",
+     "word_id": 10,
+     "form": "gözde"
+    }
+   ]
+  },
+  {
+   "id": "gülüşmek#1",
+   "lemma": "gülüşmek",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "laugh together",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 14,
+     "sentence_id": "p0014.s03",
+     "word_id": 2,
+     "form": "gülüşüyorlardı"
+    }
+   ]
+  },
+  {
+   "id": "güzellik#1",
+   "lemma": "güzellik",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "beauty; attraction",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 18,
+     "sentence_id": "p0018.s04",
+     "word_id": 2,
+     "form": "güzelliklerini"
+    }
+   ]
+  },
+  {
+   "id": "hafta#1",
+   "lemma": "hafta",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "week",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s03",
+     "word_id": 2,
+     "form": "hafta"
+    }
+   ]
+  },
+  {
+   "id": "hak#1",
+   "lemma": "hak",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "right, entitlement",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 9,
+     "sentence_id": "p0009.s04",
+     "word_id": 6,
+     "form": "hakkıydı"
+    }
+   ]
+  },
+  {
+   "id": "hanım#1",
+   "lemma": "hanım",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "Ms, a polite title for a woman",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 17,
+     "sentence_id": "p0017.s03",
+     "word_id": 1,
+     "form": "Hanım"
+    }
+   ]
+  },
+  {
+   "id": "hazırlamak#1",
+   "lemma": "hazırlamak",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "prepare",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s01",
+     "word_id": 10,
+     "form": "hazırlamışlardı"
+    }
+   ]
+  },
+  {
+   "id": "hazırlıklı#1",
+   "lemma": "hazırlıklı",
+   "sense": 1,
+   "pos": "adjective",
+   "meaning": "prepared, ready",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s05",
+     "word_id": 5,
+     "form": "hazırlıklıydılar"
+    }
+   ]
+  },
+  {
+   "id": "herkes#1",
+   "lemma": "herkes",
+   "sense": 1,
+   "pos": "pronoun",
+   "meaning": "everyone",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 17,
+     "sentence_id": "p0017.s02",
+     "word_id": 0,
+     "form": "Herkesin"
+    }
+   ]
+  },
+  {
+   "id": "hitap etmek#1",
+   "lemma": "hitap etmek",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "address someone",
+   "expression": "hitap etmek",
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 18,
+     "sentence_id": "p0018.s01",
+     "word_id": 5,
+     "form": "hitabeden"
+    }
+   ]
+  },
+  {
+   "id": "huy#1",
+   "lemma": "huy",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "temperament, character",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 3,
+     "sentence_id": "p0003.s01",
+     "word_id": 7,
+     "form": "huyunu"
+    }
+   ]
+  },
+  {
+   "id": "ihtiyaç#1",
+   "lemma": "ihtiyaç",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "need",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s07",
+     "word_id": 7,
+     "form": "ihtiyaçları"
+    }
+   ]
+  },
+  {
+   "id": "ilgi#1",
+   "lemma": "ilgi",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "interest, attention",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s03",
+     "word_id": 0,
+     "form": "İlginize"
+    }
+   ]
+  },
+  {
+   "id": "ilişki#1",
+   "lemma": "ilişki",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "relationship",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 7,
+     "sentence_id": "p0007.s01",
+     "word_id": 11,
+     "form": "ilişkiye"
+    }
+   ]
+  },
+  {
+   "id": "ilk#1",
+   "lemma": "ilk",
+   "sense": 1,
+   "pos": "adjective",
+   "meaning": "first",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s02",
+     "word_id": 3,
+     "form": "ilk"
+    }
+   ]
+  },
+  {
+   "id": "incelemek#1",
+   "lemma": "incelemek",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "examine, observe closely",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 13,
+     "sentence_id": "p0013.s01",
+     "word_id": 11,
+     "form": "incelemekten"
+    }
+   ]
+  },
+  {
+   "id": "ise#1",
+   "lemma": "ise",
+   "sense": 1,
+   "pos": "conjunction",
+   "meaning": "whereas, while",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s03",
+     "word_id": 7,
+     "form": "ise"
+    }
+   ]
+  },
+  {
+   "id": "içmek#1",
+   "lemma": "içmek",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "to drink",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 4,
+     "sentence_id": "p0004.s01",
+     "word_id": 11,
+     "form": "içmeden"
+    }
+   ]
+  },
+  {
+   "id": "işkence#1",
+   "lemma": "işkence",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "to torture, torment",
+   "expression": "işkence etmek",
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 3,
+     "sentence_id": "p0003.s02",
+     "word_id": 19,
+     "form": "işkence"
+    }
+   ]
+  },
+  {
+   "id": "kadar#1",
+   "lemma": "kadar",
+   "sense": 1,
+   "pos": "postposition",
+   "meaning": "as far as, up to",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 7,
+     "sentence_id": "p0007.s02",
+     "word_id": 8,
+     "form": "kadar"
+    }
+   ]
+  },
+  {
+   "id": "kaden#1",
+   "lemma": "kaden",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "glass, goblet",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 17,
+     "sentence_id": "p0017.s02",
+     "word_id": 1,
+     "form": "kadenini"
+    }
+   ]
+  },
+  {
+   "id": "kalabalık#1",
+   "lemma": "kalabalık",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "crowd",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s05",
+     "word_id": 1,
+     "form": "kalabalıkla"
+    }
+   ]
+  },
+  {
+   "id": "kaldırmak#1",
+   "lemma": "kaldırmak",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "raise, lift",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 17,
+     "sentence_id": "p0017.s02",
+     "word_id": 2,
+     "form": "kaldırdığı"
+    }
+   ]
+  },
+  {
+   "id": "kararsız#1",
+   "lemma": "kararsız",
+   "sense": 1,
+   "pos": "adjective",
+   "meaning": "undecided, indecisive",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s01",
+     "word_id": 7,
+     "form": "kararsız"
+    }
+   ]
+  },
+  {
+   "id": "katlanmak#1",
+   "lemma": "katlanmak",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "to endure, put up with",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 9,
+     "sentence_id": "p0009.s03",
+     "word_id": 3,
+     "form": "katlanıyordu"
+    }
+   ]
+  },
+  {
+   "id": "kaybolmak#1",
+   "lemma": "kaybolmak",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "to disappear",
+   "expression": "ortadan kaybolmak",
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 20,
+     "sentence_id": "p0020.s01",
+     "word_id": 8,
+     "form": "kayboldu"
+    }
+   ]
+  },
+  {
+   "id": "kayıt#1",
+   "lemma": "kayıt",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "register",
+   "expression": "kayıt yapmak",
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 18,
+     "sentence_id": "p0018.s03",
+     "word_id": 1,
+     "form": "kaydınızı"
+    }
+   ]
+  },
+  {
+   "id": "kesilmek#1",
+   "lemma": "kesilmek",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "to lose one's appetite, stop eating and drinking",
+   "expression": "yemeden içmeden kesilmek",
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 4,
+     "sentence_id": "p0004.s01",
+     "word_id": 12,
+     "form": "kesiliyor"
+    }
+   ]
+  },
+  {
+   "id": "keşfetmek#1",
+   "lemma": "keşfetmek",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "discover, find out",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 15,
+     "sentence_id": "p0015.s01",
+     "word_id": 11,
+     "form": "keşfetti"
+    }
+   ]
+  },
+  {
+   "id": "kişi#1",
+   "lemma": "kişi",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "person",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s01",
+     "word_id": 7,
+     "form": "kişi"
+    }
+   ]
+  },
+  {
+   "id": "kişilik#1",
+   "lemma": "kişilik",
+   "sense": 1,
+   "pos": "adjective",
+   "meaning": "for or consisting of a specified number of people",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s03",
+     "word_id": 4,
+     "form": "kişilik"
+    }
+   ]
+  },
+  {
+   "id": "kokteyl#1",
+   "lemma": "kokteyl",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "cocktail party",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 17,
+     "sentence_id": "p0017.s01",
+     "word_id": 4,
+     "form": "kokteyli"
+    }
+   ]
+  },
+  {
+   "id": "kolej#1",
+   "lemma": "kolej",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "college",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 15,
+     "sentence_id": "p0015.s03",
+     "word_id": 0,
+     "form": "Kolejde"
+    }
+   ]
+  },
+  {
+   "id": "kumral#1",
+   "lemma": "kumral",
+   "sense": 1,
+   "pos": "adjective",
+   "meaning": "brown-haired",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 14,
+     "sentence_id": "p0014.s01",
+     "word_id": 2,
+     "form": "kumral"
+    }
+   ]
+  },
+  {
+   "id": "kur#1",
+   "lemma": "kur",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "to court, flirt",
+   "expression": "kur yapmak",
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 6,
+     "sentence_id": "p0006.s04",
+     "word_id": 6,
+     "form": "kur"
+    }
+   ]
+  },
+  {
+   "id": "kural#1",
+   "lemma": "kural",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "rule",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 17,
+     "sentence_id": "p0017.s01",
+     "word_id": 10,
+     "form": "kuralları"
+    }
+   ]
+  },
+  {
+   "id": "kusur#1",
+   "lemma": "kusur",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "fault, flaw",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 8,
+     "sentence_id": "p0008.s01",
+     "word_id": 7,
+     "form": "kusurlarına"
+    }
+   ]
+  },
+  {
+   "id": "kötülük#1",
+   "lemma": "kötülük",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "evil, something bad",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s02",
+     "word_id": 4,
+     "form": "kötülük"
+    }
+   ]
+  },
+  {
+   "id": "lobi#1",
+   "lemma": "lobi",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "lobby",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 17,
+     "sentence_id": "p0017.s01",
+     "word_id": 6,
+     "form": "lobide"
+    }
+   ]
+  },
+  {
+   "id": "mark#1",
+   "lemma": "mark",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "mark",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s07",
+     "word_id": 6,
+     "form": "marklara"
+    }
+   ]
+  },
+  {
+   "id": "mavi#1",
+   "lemma": "mavi",
+   "sense": 1,
+   "pos": "adjective",
+   "meaning": "blue",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 1,
+     "sentence_id": "p0001.s01",
+     "word_id": 7,
+     "form": "mavi"
+    }
+   ]
+  },
+  {
+   "id": "memur#1",
+   "lemma": "memur",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "employee, official",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 17,
+     "sentence_id": "p0017.s04",
+     "word_id": 6,
+     "form": "memuruyum"
+    }
+   ]
+  },
+  {
+   "id": "mesela#1",
+   "lemma": "mesela",
+   "sense": 1,
+   "pos": "adverb",
+   "meaning": "for example",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s07",
+     "word_id": 0,
+     "form": "Mesela"
+    }
+   ]
+  },
+  {
+   "id": "mezun#1",
+   "lemma": "mezun",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "graduate",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 1,
+     "sentence_id": "p0001.s02",
+     "word_id": 1,
+     "form": "mezunuydu"
+    }
+   ]
+  },
+  {
+   "id": "narin#1",
+   "lemma": "narin",
+   "sense": 1,
+   "pos": "adjective",
+   "meaning": "slender, delicate",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 14,
+     "sentence_id": "p0014.s01",
+     "word_id": 3,
+     "form": "narin"
+    }
+   ]
+  },
+  {
+   "id": "nere#1",
+   "lemma": "nere",
+   "sense": 1,
+   "pos": "pronoun",
+   "meaning": "where, what place",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 18,
+     "sentence_id": "p0018.s02",
+     "word_id": 1,
+     "form": "nereden"
+    }
+   ]
+  },
+  {
+   "id": "oflamak#1",
+   "lemma": "oflamak",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "to sigh and moan",
+   "expression": "oflayıp puflamak",
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 3,
+     "sentence_id": "p0003.s02",
+     "word_id": 9,
+     "form": "oflayıp"
+    }
+   ]
+  },
+  {
+   "id": "on#1",
+   "lemma": "on",
+   "sense": 1,
+   "pos": "numeral",
+   "meaning": "ten",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 7,
+     "sentence_id": "p0007.s02",
+     "word_id": 10,
+     "form": "on"
+    }
+   ]
+  },
+  {
+   "id": "otobüs#1",
+   "lemma": "otobüs",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "bus",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s01",
+     "word_id": 4,
+     "form": "otobüsle"
+    }
+   ]
+  },
+  {
+   "id": "oturak#1",
+   "lemma": "oturak",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "potty",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 9,
+     "sentence_id": "p0009.s02",
+     "word_id": 3,
+     "form": "oturaklarını"
+    }
+   ]
+  },
+  {
+   "id": "peş#1",
+   "lemma": "peş",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "to follow or pursue someone",
+   "expression": "peşine takılmak",
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 7,
+     "sentence_id": "p0007.s02",
+     "word_id": 5,
+     "form": "peşine"
+    }
+   ]
+  },
+  {
+   "id": "puflamak#1",
+   "lemma": "puflamak",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "to sigh and moan",
+   "expression": "oflayıp puflamak",
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 3,
+     "sentence_id": "p0003.s02",
+     "word_id": 10,
+     "form": "puflayarak"
+    }
+   ]
+  },
+  {
+   "id": "püklüm#1",
+   "lemma": "püklüm",
+   "sense": 1,
+   "pos": "adverb",
+   "meaning": "sheepishly, crestfallen",
+   "expression": "süklüm püklüm",
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 5,
+     "sentence_id": "p0005.s01",
+     "word_id": 11,
+     "form": "püklüm"
+    }
+   ]
+  },
+  {
+   "id": "rağmen#1",
+   "lemma": "rağmen",
+   "sense": 1,
+   "pos": "postposition",
+   "meaning": "despite, in spite of",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 8,
+     "sentence_id": "p0008.s01",
+     "word_id": 8,
+     "form": "rağmen"
+    }
+   ]
+  },
+  {
+   "id": "saat#1",
+   "lemma": "saat",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "hour; o'clock",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s09",
+     "word_id": 0,
+     "form": "Saat"
+    }
+   ]
+  },
+  {
+   "id": "samimi#1",
+   "lemma": "samimi",
+   "sense": 1,
+   "pos": "adjective",
+   "meaning": "intimate, close",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 7,
+     "sentence_id": "p0007.s01",
+     "word_id": 10,
+     "form": "samimi"
+    }
+   ]
+  },
+  {
+   "id": "sanki#1",
+   "lemma": "sanki",
+   "sense": 1,
+   "pos": "conjunction",
+   "meaning": "as if",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 3,
+     "sentence_id": "p0003.s01",
+     "word_id": 6,
+     "form": "sanki"
+    }
+   ]
+  },
+  {
+   "id": "sarışın#1",
+   "lemma": "sarışın",
+   "sense": 1,
+   "pos": "adjective",
+   "meaning": "blond",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 1,
+     "sentence_id": "p0001.s01",
+     "word_id": 1,
+     "form": "sarışın"
+    }
+   ]
+  },
+  {
+   "id": "sayı#1",
+   "lemma": "sayı",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "number, quantity",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 8,
+     "sentence_id": "p0008.s02",
+     "word_id": 2,
+     "form": "sayıda"
+    }
+   ]
+  },
+  {
+   "id": "sekiz#1",
+   "lemma": "sekiz",
+   "sense": 1,
+   "pos": "numeral",
+   "meaning": "eight",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s09",
+     "word_id": 1,
+     "form": "sekizde"
+    }
+   ]
+  },
+  {
+   "id": "son#1",
+   "lemma": "son",
+   "sense": 1,
+   "pos": "adverb",
+   "meaning": "eventually, finally",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 5,
+     "sentence_id": "p0005.s01",
+     "word_id": 8,
+     "form": "sonunda"
+    }
+   ]
+  },
+  {
+   "id": "söylemek#1",
+   "lemma": "söylemek",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "to say",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 3,
+     "sentence_id": "p0003.s02",
+     "word_id": 16,
+     "form": "söyleyerek"
+    }
+   ]
+  },
+  {
+   "id": "süklüm#1",
+   "lemma": "süklüm",
+   "sense": 1,
+   "pos": "adverb",
+   "meaning": "sheepishly, crestfallen",
+   "expression": "süklüm püklüm",
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 5,
+     "sentence_id": "p0005.s01",
+     "word_id": 10,
+     "form": "süklüm"
+    }
+   ]
+  },
+  {
+   "id": "süre#1",
+   "lemma": "süre",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "period of time, duration",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 5,
+     "sentence_id": "p0005.s01",
+     "word_id": 16,
+     "form": "süre"
+    }
+   ]
+  },
+  {
+   "id": "sıra#1",
+   "lemma": "sıra",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "at the time when",
+   "expression": "bir sırada",
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 17,
+     "sentence_id": "p0017.s02",
+     "word_id": 4,
+     "form": "sırada"
+    }
+   ]
+  },
+  {
+   "id": "sığmak#1",
+   "lemma": "sığmak",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "to be unruly, irrepressible",
+   "expression": "ele avuca sığmamak",
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 6,
+     "sentence_id": "p0006.s01",
+     "word_id": 5,
+     "form": "sığmayan"
+    }
+   ]
+  },
+  {
+   "id": "tabii#1",
+   "lemma": "tabii",
+   "sense": 1,
+   "pos": "adverb",
+   "meaning": "of course, naturally",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 8,
+     "sentence_id": "p0008.s03",
+     "word_id": 0,
+     "form": "Tabii"
+    }
+   ]
+  },
+  {
+   "id": "takılmak#1",
+   "lemma": "takılmak",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "to follow or pursue someone",
+   "expression": "peşine takılmak",
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 7,
+     "sentence_id": "p0007.s02",
+     "word_id": 6,
+     "form": "takılmış"
+    }
+   ]
+  },
+  {
+   "id": "tanıtmak#1",
+   "lemma": "tanıtmak",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "to introduce, show",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 18,
+     "sentence_id": "p0018.s04",
+     "word_id": 3,
+     "form": "tanıtmayı"
+    }
+   ]
+  },
+  {
+   "id": "taraf#1",
+   "lemma": "taraf",
+   "sense": 1,
+   "pos": "adverb",
+   "meaning": "at the same time",
+   "expression": "bir taraftan",
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 13,
+     "sentence_id": "p0013.s01",
+     "word_id": 7,
+     "form": "taraftan"
+    }
+   ]
+  },
+  {
+   "id": "teklif#1",
+   "lemma": "teklif",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "offer, proposal",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s02",
+     "word_id": 2,
+     "form": "teklifinde"
+    }
+   ]
+  },
+  {
+   "id": "tesis#1",
+   "lemma": "tesis",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "facility",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 9,
+     "sentence_id": "p0009.s04",
+     "word_id": 1,
+     "form": "tesislerde"
+    }
+   ]
+  },
+  {
+   "id": "teşekkür#1",
+   "lemma": "teşekkür",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "to thank",
+   "expression": "teşekkür etmek",
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s03",
+     "word_id": 1,
+     "form": "teşekkür"
+    }
+   ]
+  },
+  {
+   "id": "toplanmak#1",
+   "lemma": "toplanmak",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "gather",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 17,
+     "sentence_id": "p0017.s01",
+     "word_id": 7,
+     "form": "toplanan"
+    }
+   ]
+  },
+  {
+   "id": "turistik#1",
+   "lemma": "turistik",
+   "sense": 1,
+   "pos": "adjective",
+   "meaning": "tourist, touristic",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 1,
+     "sentence_id": "p0001.s03",
+     "word_id": 8,
+     "form": "turistik"
+    }
+   ]
+  },
+  {
+   "id": "tutulmak#1",
+   "lemma": "tutulmak",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "to fall in love",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 3,
+     "sentence_id": "p0003.s02",
+     "word_id": 8,
+     "form": "tutuluyor"
+    }
+   ]
+  },
+  {
+   "id": "uslanmak#1",
+   "lemma": "uslanmak",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "to settle down, mend one's ways",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 6,
+     "sentence_id": "p0006.s02",
+     "word_id": 4,
+     "form": "uslanır"
+    }
+   ]
+  },
+  {
+   "id": "uzun#1",
+   "lemma": "uzun",
+   "sense": 1,
+   "pos": "adjective",
+   "meaning": "tall",
+   "expression": "uzun boylu",
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 1,
+     "sentence_id": "p0001.s01",
+     "word_id": 2,
+     "form": "uzun"
+    }
+   ]
+  },
+  {
+   "id": "vermek#1",
+   "lemma": "vermek",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "to assign a duty or job",
+   "expression": "görev vermek",
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 1,
+     "sentence_id": "p0001.s03",
+     "word_id": 11,
+     "form": "veriyordu"
+    }
+   ]
+  },
+  {
+   "id": "yabancı#1",
+   "lemma": "yabancı",
+   "sense": 1,
+   "pos": "adjective",
+   "meaning": "foreign",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 3,
+     "sentence_id": "p0003.s02",
+     "word_id": 5,
+     "form": "yabancı"
+    }
+   ]
+  },
+  {
+   "id": "yalnız#1",
+   "lemma": "yalnız",
+   "sense": 1,
+   "pos": "adjective",
+   "meaning": "alone",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 19,
+     "sentence_id": "p0019.s04",
+     "word_id": 0,
+     "form": "Yalnız"
+    }
+   ]
+  },
+  {
+   "id": "yapılı#1",
+   "lemma": "yapılı",
+   "sense": 1,
+   "pos": "adjective",
+   "meaning": "built, having a specified build",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 14,
+     "sentence_id": "p0014.s01",
+     "word_id": 4,
+     "form": "yapılı"
+    }
+   ]
+  },
+  {
+   "id": "yardımcı#1",
+   "lemma": "yardımcı",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "help, assist",
+   "expression": "yardımcı olmak",
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 13,
+     "sentence_id": "p0013.s01",
+     "word_id": 4,
+     "form": "yardımcı"
+    }
+   ]
+  },
+  {
+   "id": "yaşamak#1",
+   "lemma": "yaşamak",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "to live",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 3,
+     "sentence_id": "p0003.s02",
+     "word_id": 13,
+     "form": "yaşayamayacağını"
+    }
+   ]
+  },
+  {
+   "id": "yerleşmek#1",
+   "lemma": "yerleşmek",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "settle in, take up residence",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 13,
+     "sentence_id": "p0013.s01",
+     "word_id": 3,
+     "form": "yerleşmesine"
+    }
+   ]
+  },
+  {
+   "id": "yerleştirmek#1",
+   "lemma": "yerleştirmek",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "place, accommodate",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 16,
+     "sentence_id": "p0016.s01",
+     "word_id": 0,
+     "form": "Yerleştirme"
+    }
+   ]
+  },
+  {
+   "id": "yerli#1",
+   "lemma": "yerli",
+   "sense": 1,
+   "pos": "adjective",
+   "meaning": "local, domestic",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 8,
+     "sentence_id": "p0008.s03",
+     "word_id": 5,
+     "form": "yerli"
+    }
+   ]
+  },
+  {
+   "id": "yeşil#1",
+   "lemma": "yeşil",
+   "sense": 1,
+   "pos": "adjective",
+   "meaning": "green",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 1,
+     "sentence_id": "p0001.s01",
+     "word_id": 5,
+     "form": "yeşil"
+    }
+   ]
+  },
+  {
+   "id": "yurttaş#1",
+   "lemma": "yurttaş",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "compatriot, fellow citizen",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 9,
+     "sentence_id": "p0009.s03",
+     "word_id": 1,
+     "form": "yurttaşlarıydı"
+    }
+   ]
+  },
+  {
+   "id": "yükümlü#1",
+   "lemma": "yükümlü",
+   "sense": 1,
+   "pos": "adjective",
+   "meaning": "obliged, responsible",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 17,
+     "sentence_id": "p0017.s04",
+     "word_id": 5,
+     "form": "yükümlü"
+    }
+   ]
+  },
+  {
+   "id": "zaman#1",
+   "lemma": "zaman",
+   "sense": 1,
+   "pos": "adverb",
+   "meaning": "always",
+   "expression": "her zaman",
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s05",
+     "word_id": 4,
+     "form": "zaman"
+    }
+   ]
+  },
+  {
+   "id": "zaten#1",
+   "lemma": "zaten",
+   "sense": 1,
+   "pos": "adverb",
+   "meaning": "already, anyway",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 6,
+     "sentence_id": "p0006.s02",
+     "word_id": 1,
+     "form": "zaten"
+    }
+   ]
+  },
+  {
+   "id": "zavallı#1",
+   "lemma": "zavallı",
+   "sense": 1,
+   "pos": "adjective",
+   "meaning": "poor, unfortunate",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 5,
+     "sentence_id": "p0005.s01",
+     "word_id": 0,
+     "form": "Zavallı"
+    }
+   ]
+  },
+  {
+   "id": "çalışmak#1",
+   "lemma": "çalışmak",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "to work",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 3,
+     "sentence_id": "p0003.s01",
+     "word_id": 3,
+     "form": "çalışmaya"
+    }
+   ]
+  },
+  {
+   "id": "çaresiz#1",
+   "lemma": "çaresiz",
+   "sense": 1,
+   "pos": "adverb",
+   "meaning": "having no choice, helplessly",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 9,
+     "sentence_id": "p0009.s03",
+     "word_id": 2,
+     "form": "çaresiz"
+    }
+   ]
+  },
+  {
+   "id": "çağırmak#1",
+   "lemma": "çağırmak",
+   "sense": 1,
+   "pos": "adverb",
+   "meaning": "shouting at the top of one's lungs",
+   "expression": "bağıra çağıra",
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 3,
+     "sentence_id": "p0003.s02",
+     "word_id": 15,
+     "form": "çağıra"
+    }
+   ]
+  },
+  {
+   "id": "çekmek#1",
+   "lemma": "çekmek",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "catch someone's attention",
+   "expression": "dikkatini çekmek",
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 14,
+     "sentence_id": "p0014.s01",
+     "word_id": 10,
+     "form": "çekti"
+    }
+   ]
+  },
+  {
+   "id": "çevirmek#1",
+   "lemma": "çevirmek",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "turn away, refuse",
+   "expression": "geri çevirmek",
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s06",
+     "word_id": 5,
+     "form": "çevirmezlerdi"
+    }
+   ]
+  },
+  {
+   "id": "çocuk#1",
+   "lemma": "çocuk",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "child",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 9,
+     "sentence_id": "p0009.s02",
+     "word_id": 2,
+     "form": "çocuklarının"
+    }
+   ]
+  },
+  {
+   "id": "çünkü#1",
+   "lemma": "çünkü",
+   "sense": 1,
+   "pos": "conjunction",
+   "meaning": "because",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 9,
+     "sentence_id": "p0009.s02",
+     "word_id": 0,
+     "form": "Çünkü"
+    }
+   ]
+  },
+  {
+   "id": "çıkabilmek#1",
+   "lemma": "çıkabilmek",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "be able to appear or turn up",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s04",
+     "word_id": 7,
+     "form": "çıkabilirdi"
+    }
+   ]
+  },
+  {
+   "id": "çıkmak#1",
+   "lemma": "çıkmak",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "to become, turn into",
+   "expression": "olup çıkmak",
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 4,
+     "sentence_id": "p0004.s01",
+     "word_id": 24,
+     "form": "çıkıyordu"
+    }
+   ]
+  },
+  {
+   "id": "öğle#1",
+   "lemma": "öğle",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "noon",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 16,
+     "sentence_id": "p0016.s01",
+     "word_id": 6,
+     "form": "öğle"
+    }
+   ]
+  },
+  {
+   "id": "ülke#1",
+   "lemma": "ülke",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "country",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 8,
+     "sentence_id": "p0008.s03",
+     "word_id": 4,
+     "form": "ülkelerinin"
+    }
+   ]
+  },
+  {
+   "id": "ülkece#1",
+   "lemma": "ülkece",
+   "sense": 1,
+   "pos": "adverb",
+   "meaning": "as a country",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 10,
+     "sentence_id": "p0010.s07",
+     "word_id": 1,
+     "form": "ülkece"
+    }
+   ]
+  },
+  {
+   "id": "üzülmek#1",
+   "lemma": "üzülmek",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "to be upset, feel sad",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 5,
+     "sentence_id": "p0005.s01",
+     "word_id": 6,
+     "form": "üzülüyordu"
+    }
+   ]
+  },
+  {
+   "id": "ingilizce#name#1",
+   "lemma": "İngilizce",
+   "sense": 1,
+   "pos": "proper_noun",
+   "meaning": "English language",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 8,
+     "sentence_id": "p0008.s01",
+     "word_id": 1,
+     "form": "İngilizceyi"
+    }
+   ]
+  },
+  {
+   "id": "ısrar#1",
+   "lemma": "ısrar",
+   "sense": 1,
+   "pos": "noun",
+   "meaning": "insistence",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 2,
+     "sentence_id": "p0002.s01",
+     "word_id": 5,
+     "form": "ısrarı"
+    }
+   ]
+  },
+  {
+   "id": "şakalaşmak#1",
+   "lemma": "şakalaşmak",
+   "sense": 1,
+   "pos": "verb",
+   "meaning": "joke with one another",
+   "expression": null,
+   "count": 1,
+   "lemma_count": 1,
+   "occurrences": [
+    {
+     "paragraph": 14,
+     "sentence_id": "p0014.s03",
+     "word_id": 1,
+     "form": "şakalaşıyor"
+    }
+   ]
+  }
+ ]
+}

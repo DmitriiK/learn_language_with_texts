@@ -1,0 +1,5271 @@
+{
+ "book": "Ağlama gözlerim",
+ "source_language": "tr",
+ "language": "en",
+ "paragraphs": [
+  {
+   "paragraph": 1,
+   "section": 0,
+   "sentences": 4,
+   "words": 35,
+   "preview": "Adriyano, sarışın, uzun boylu, gözleri yeşil ile mavi arası, çok yakışıklı bir g",
+   "file": "p0001.json"
+  },
+  {
+   "paragraph": 2,
+   "section": 0,
+   "sentences": 4,
+   "words": 20,
+   "preview": "Adriyano, iki yıl önce ailesinin ısrarı ile güzel bir kızla evlenmişti.",
+   "file": "p0002.json"
+  },
+  {
+   "paragraph": 3,
+   "section": 0,
+   "sentences": 2,
+   "words": 30,
+   "preview": "Ama, Adriyano, otellerde çalışmaya başladıktan sonra, sanki huyunu değiştirmişti",
+   "file": "p0003.json"
+  },
+  {
+   "paragraph": 4,
+   "section": 0,
+   "sentences": 1,
+   "words": 25,
+   "preview": "Gelen grup memleketine gidince, o da, evine dönüyor, birkaç gün yemeden içmeden ",
+   "file": "p0004.json"
+  },
+  {
+   "paragraph": 5,
+   "section": 0,
+   "sentences": 1,
+   "words": 21,
+   "preview": "Zavallı güzel karısı buna önceleri çok üzülüyordu, ama sonunda gene süklüm püklü",
+   "file": "p0005.json"
+  },
+  {
+   "paragraph": 6,
+   "section": 0,
+   "sentences": 4,
+   "words": 29,
+   "preview": "Adriyano, şen şakrak, ele avuca sığmayan bir gençti.",
+   "file": "p0006.json"
+  },
+  {
+   "paragraph": 7,
+   "section": 0,
+   "sentences": 2,
+   "words": 30,
+   "preview": "Romen kızları, aslında onu çok beğeniyorlardı ama, evli olması onları, samimi il",
+   "file": "p0007.json"
+  },
+  {
+   "paragraph": 8,
+   "section": 0,
+   "sentences": 3,
+   "words": 27,
+   "preview": "Adriyano, İngilizceyi çok iyi bildiği için, bütün kusurlarına rağmen, otellerin ",
+   "file": "p0008.json"
+  },
+  {
+   "paragraph": 9,
+   "section": 0,
+   "sentences": 4,
+   "words": 24,
+   "preview": "Adriyano onları hiç sevmiyordu.",
+   "file": "p0009.json"
+  },
+  {
+   "paragraph": 10,
+   "section": 1,
+   "sentences": 7,
+   "words": 56,
+   "preview": "O cumartesi, Türkiye'den, iki otobüsle gelecek 90 kişi için yer hazırlamışlardı.",
+   "file": "p0010.json"
+  },
+  {
+   "paragraph": 11,
+   "section": 1,
+   "sentences": 4,
+   "words": 25,
+   "preview": "Kafile öğle saatlerinde bekleniyordu.",
+   "file": null
+  },
+  {
+   "paragraph": 12,
+   "section": 1,
+   "sentences": 7,
+   "words": 54,
+   "preview": "Kafilenin otele gelmesi büyük kargaşalığa neden oldu.",
+   "file": null
+  },
+  {
+   "paragraph": 13,
+   "section": 1,
+   "sentences": 1,
+   "words": 14,
+   "preview": "Adriyano, gelenlerin, odalarına yerleşmesine yardımcı olurken, bir taraftan da k",
+   "file": "p0013.json"
+  },
+  {
+   "paragraph": 14,
+   "section": 1,
+   "sentences": 3,
+   "words": 21,
+   "preview": "Orta boylu, kumral, narin yapılı bir genç kız, hemen dikkatini çekti.",
+   "file": "p0014.json"
+  },
+  {
+   "paragraph": 15,
+   "section": 1,
+   "sentences": 4,
+   "words": 21,
+   "preview": "Adriyano, bu şen ve şakrak kızın adını ve kaldığı odayı hemen keşfetti.",
+   "file": "p0015.json"
+  },
+  {
+   "paragraph": 16,
+   "section": 1,
+   "sentences": 1,
+   "words": 9,
+   "preview": "Yerleştirme işi bitince, kafileyi biraz dinlendirip öğle yemeğine aldılar.",
+   "file": "p0016.json"
+  },
+  {
+   "paragraph": 17,
+   "section": 1,
+   "sentences": 5,
+   "words": 40,
+   "preview": "Akşamüstü de, «hoş geldiniz» kokteyli için, lobide toplanan kafileye otel kurall",
+   "file": "p0017.json"
+  },
+  {
+   "paragraph": 18,
+   "section": 1,
+   "sentences": 5,
+   "words": 33,
+   "preview": "Genç öğretmen, adıyla kendisine İngilizce hitabeden, bu yakışıklı Romen gencine,",
+   "file": "p0018.json"
+  },
+  {
+   "paragraph": 19,
+   "section": 1,
+   "sentences": 10,
+   "words": 54,
+   "preview": "Filiz, bu cüretkâr Romen gencine, kızıp kızmamakta kararsız kaldı.",
+   "file": "p0019.json"
+  },
+  {
+   "paragraph": 20,
+   "section": 1,
+   "sentences": 1,
+   "words": 9,
+   "preview": "Adriyano onun cevabını beklemeden, yanlarından ayrıldı ve ortadan kayboldu.",
+   "file": "p0020.json"
+  },
+  {
+   "paragraph": 21,
+   "section": 1,
+   "sentences": 5,
+   "words": 31,
+   "preview": "Filiz, Adriyano ile konuştuklarını anlatınca, Güler:",
+   "file": null
+  },
+  {
+   "paragraph": 22,
+   "section": 1,
+   "sentences": 6,
+   "words": 36,
+   "preview": "— Biz artık meslek sahibi kızlarız, Filizciğim.",
+   "file": null
+  },
+  {
+   "paragraph": 23,
+   "section": 1,
+   "sentences": 4,
+   "words": 18,
+   "preview": "— Ama sen hiç yanımdan ayrılmayacaksın Güler.",
+   "file": null
+  },
+  {
+   "paragraph": 24,
+   "section": 2,
+   "sentences": 6,
+   "words": 48,
+   "preview": "Kokteylden sonra kafile dağıldı.",
+   "file": null
+  },
+  {
+   "paragraph": 25,
+   "section": 2,
+   "sentences": 2,
+   "words": 22,
+   "preview": "Lobide oturanlar çocukların bu koşuşturmalarından rahatsız oluyorlardı.",
+   "file": null
+  },
+  {
+   "paragraph": 26,
+   "section": 2,
+   "sentences": 3,
+   "words": 45,
+   "preview": "Filiz ile Güler, önce oteli gezdiler.",
+   "file": null
+  },
+  {
+   "paragraph": 27,
+   "section": 2,
+   "sentences": 4,
+   "words": 41,
+   "preview": "Mamai'deki otellerin hemen hemen hepsinin cepheleri denize bakıyordu.",
+   "file": null
+  },
+  {
+   "paragraph": 28,
+   "section": 2,
+   "sentences": 4,
+   "words": 24,
+   "preview": "Her yer cıvıl cıvıl insan doluydu.",
+   "file": null
+  },
+  {
+   "paragraph": 29,
+   "section": 2,
+   "sentences": 4,
+   "words": 32,
+   "preview": "Filiz, Güler’le birlikte otele dönüp, akşam yemeğini yediler.",
+   "file": null
+  },
+  {
+   "paragraph": 30,
+   "section": 2,
+   "sentences": 5,
+   "words": 27,
+   "preview": "Akşamüstü gezerken gördükleri gazinoya gittiler.",
+   "file": null
+  },
+  {
+   "paragraph": 31,
+   "section": 2,
+   "sentences": 2,
+   "words": 11,
+   "preview": "— Biz dansederken, Güler hanımın canı sıkılmasın diye, arkadaşımı çağırdım.",
+   "file": null
+  },
+  {
+   "paragraph": 32,
+   "section": 2,
+   "sentences": 4,
+   "words": 34,
+   "preview": "Filiz söyleyecek söz bulamadı.",
+   "file": null
+  },
+  {
+   "paragraph": 33,
+   "section": 2,
+   "sentences": 5,
+   "words": 35,
+   "preview": "Gece geç vakte kadar eşlerini değiştirerek dansettiler.",
+   "file": null
+  },
+  {
+   "paragraph": 34,
+   "section": 2,
+   "sentences": 3,
+   "words": 15,
+   "preview": "Adriyano çok güzel dansediyordu.",
+   "file": null
+  },
+  {
+   "paragraph": 35,
+   "section": 2,
+   "sentences": 5,
+   "words": 27,
+   "preview": "Geç vakit, kızları otele getirdi.",
+   "file": null
+  },
+  {
+   "paragraph": 36,
+   "section": 3,
+   "sentences": 3,
+   "words": 23,
+   "preview": "Adriyano bütün gece yatağında döndü durdu.",
+   "file": null
+  },
+  {
+   "paragraph": 37,
+   "section": 3,
+   "sentences": 1,
+   "words": 21,
+   "preview": "Filiz ile Güler de, odalarına çıkınca, iki günün yorgunluğunu çıkarabilmek için ",
+   "file": null
+  },
+  {
+   "paragraph": 38,
+   "section": 3,
+   "sentences": 6,
+   "words": 46,
+   "preview": "Güler hemen uyumuştu.",
+   "file": null
+  },
+  {
+   "paragraph": 39,
+   "section": 3,
+   "sentences": 2,
+   "words": 22,
+   "preview": "Ertesi günü iki arkadaş kalktıklarında öğle olmuştu.",
+   "file": null
+  },
+  {
+   "paragraph": 40,
+   "section": 3,
+   "sentences": 4,
+   "words": 32,
+   "preview": "Adriyano işinin başındaydı ama, gözü hep merdivende ve asansör kapısındaydı.",
+   "file": null
+  },
+  {
+   "paragraph": 41,
+   "section": 3,
+   "sentences": 9,
+   "words": 52,
+   "preview": "Filiz ve Güler, arkadaşlarının uyarısıyla hemen giyindiler.",
+   "file": null
+  },
+  {
+   "paragraph": 42,
+   "section": 3,
+   "sentences": 7,
+   "words": 40,
+   "preview": "Sabahtan beri, asık suratla oturan Adriyano onları lobiye inerken görünce, gülüm",
+   "file": null
+  },
+  {
+   "paragraph": 43,
+   "section": 3,
+   "sentences": 5,
+   "words": 18,
+   "preview": "Filiz, hemen lâfa atıldı:",
+   "file": null
+  },
+  {
+   "paragraph": 44,
+   "section": 3,
+   "sentences": 5,
+   "words": 32,
+   "preview": "— Zaten dünyanın kendisi bir tiyatro sahnesi.",
+   "file": null
+  },
+  {
+   "paragraph": 45,
+   "section": 3,
+   "sentences": 8,
+   "words": 34,
+   "preview": "— İltifatlarına teşekkür ederiz.",
+   "file": null
+  },
+  {
+   "paragraph": 46,
+   "section": 3,
+   "sentences": 5,
+   "words": 41,
+   "preview": "Kızlar, Adriyano'dan zor kurtulup, yemek salonuna geçtiler.",
+   "file": null
+  },
+  {
+   "paragraph": 47,
+   "section": 3,
+   "sentences": 5,
+   "words": 26,
+   "preview": "Erol Bey:",
+   "file": null
+  },
+  {
+   "paragraph": 48,
+   "section": 3,
+   "sentences": 3,
+   "words": 17,
+   "preview": "— Bizi de resepsiyondaki Adriyano gazinoya götürdü.",
+   "file": null
+  },
+  {
+   "paragraph": 49,
+   "section": 3,
+   "sentences": 4,
+   "words": 14,
+   "preview": "Erol:",
+   "file": null
+  },
+  {
+   "paragraph": 50,
+   "section": 3,
+   "sentences": 2,
+   "words": 14,
+   "preview": "Filiz:",
+   "file": null
+  },
+  {
+   "paragraph": 51,
+   "section": 3,
+   "sentences": 5,
+   "words": 32,
+   "preview": "Olmazsa, ondan sizi hep beraber bir yere götürmesini rica ederiz.",
+   "file": null
+  },
+  {
+   "paragraph": 52,
+   "section": 3,
+   "sentences": 2,
+   "words": 10,
+   "preview": "Güler:",
+   "file": null
+  },
+  {
+   "paragraph": 53,
+   "section": 3,
+   "sentences": 2,
+   "words": 11,
+   "preview": "Biz çocuk değiliz, kendi başımıza hareket edebiliriz.",
+   "file": null
+  },
+  {
+   "paragraph": 54,
+   "section": 3,
+   "sentences": 2,
+   "words": 11,
+   "preview": "— Onun esas bozulduğu şey bizim Adriyano ile oluşumuz.",
+   "file": null
+  },
+  {
+   "paragraph": 55,
+   "section": 3,
+   "sentences": 4,
+   "words": 19,
+   "preview": "— Neden kıskansın ki?",
+   "file": null
+  },
+  {
+   "paragraph": 56,
+   "section": 3,
+   "sentences": 4,
+   "words": 20,
+   "preview": "— Yabancı bir erkekle gitmemize içerlemiş olacak.",
+   "file": null
+  },
+  {
+   "paragraph": 57,
+   "section": 3,
+   "sentences": 2,
+   "words": 15,
+   "preview": "— Bula bula burada mı buldu müsait zamanı.",
+   "file": null
+  },
+  {
+   "paragraph": 58,
+   "section": 3,
+   "sentences": 3,
+   "words": 14,
+   "preview": "— Sen öyle bil.",
+   "file": null
+  },
+  {
+   "paragraph": 59,
+   "section": 3,
+   "sentences": 5,
+   "words": 24,
+   "preview": "— Çok ilginç doğrusu.",
+   "file": null
+  },
+  {
+   "paragraph": 60,
+   "section": 3,
+   "sentences": 5,
+   "words": 36,
+   "preview": "Arada aşılamayacak engeller pek çok.",
+   "file": null
+  },
+  {
+   "paragraph": 61,
+   "section": 3,
+   "sentences": 7,
+   "words": 35,
+   "preview": "Erol Bey için sözüm yok.",
+   "file": null
+  },
+  {
+   "paragraph": 62,
+   "section": 3,
+   "sentences": 4,
+   "words": 22,
+   "preview": "— Beni düşündüğün için teşekkür ederim canım.",
+   "file": null
+  },
+  {
+   "paragraph": 63,
+   "section": 3,
+   "sentences": 3,
+   "words": 25,
+   "preview": "Yemeklerini bitiren iki arkadaş kolkola dışarı çıktılar.",
+   "file": null
+  },
+  {
+   "paragraph": 64,
+   "section": 3,
+   "sentences": 3,
+   "words": 27,
+   "preview": "Erol ile Cenap, onları zaten göz hapsine almışlardı.",
+   "file": null
+  },
+  {
+   "paragraph": 65,
+   "section": 3,
+   "sentences": 5,
+   "words": 30,
+   "preview": "— Nasıl Romanya güzel değil mi Filiz hanım?",
+   "file": null
+  },
+  {
+   "paragraph": 66,
+   "section": 3,
+   "sentences": 5,
+   "words": 27,
+   "preview": "Erol:",
+   "file": null
+  },
+  {
+   "paragraph": 67,
+   "section": 3,
+   "sentences": 4,
+   "words": 18,
+   "preview": "Filiz:",
+   "file": null
+  },
+  {
+   "paragraph": 68,
+   "section": 3,
+   "sentences": 5,
+   "words": 16,
+   "preview": "Güler:",
+   "file": null
+  },
+  {
+   "paragraph": 69,
+   "section": 3,
+   "sentences": 5,
+   "words": 27,
+   "preview": "Filiz:",
+   "file": null
+  },
+  {
+   "paragraph": 70,
+   "section": 3,
+   "sentences": 3,
+   "words": 9,
+   "preview": "Cenap:",
+   "file": null
+  },
+  {
+   "paragraph": 71,
+   "section": 3,
+   "sentences": 5,
+   "words": 10,
+   "preview": "Filiz:",
+   "file": null
+  },
+  {
+   "paragraph": 72,
+   "section": 3,
+   "sentences": 4,
+   "words": 21,
+   "preview": "— Ben soğuk bir birayı tercih ederim doğrusu.",
+   "file": null
+  },
+  {
+   "paragraph": 73,
+   "section": 3,
+   "sentences": 5,
+   "words": 25,
+   "preview": "Erol:",
+   "file": null
+  },
+  {
+   "paragraph": 74,
+   "section": 3,
+   "sentences": 3,
+   "words": 11,
+   "preview": "Filiz:",
+   "file": null
+  },
+  {
+   "paragraph": 75,
+   "section": 3,
+   "sentences": 4,
+   "words": 25,
+   "preview": "Cenap bir koşu içerideki büfeden kolaları alıp geldi.",
+   "file": null
+  },
+  {
+   "paragraph": 76,
+   "section": 3,
+   "sentences": 3,
+   "words": 15,
+   "preview": "Havuza girmeye hiç niyetleri yoktu.",
+   "file": null
+  },
+  {
+   "paragraph": 77,
+   "section": 3,
+   "sentences": 2,
+   "words": 17,
+   "preview": "Güneş çekilinceye kadar bol bol konuşup sohbet ettiler.",
+   "file": null
+  },
+  {
+   "paragraph": 78,
+   "section": 3,
+   "sentences": 4,
+   "words": 26,
+   "preview": "— Üstünüze kalın birşeyler alın hanımlar, gölde üşüyebilirsiniz.",
+   "file": null
+  },
+  {
+   "paragraph": 79,
+   "section": 3,
+   "sentences": 3,
+   "words": 17,
+   "preview": "İki arkadaş odalarına çıkınca Güler:",
+   "file": null
+  },
+  {
+   "paragraph": 80,
+   "section": 3,
+   "sentences": 4,
+   "words": 27,
+   "preview": "— Ben Cenap Bey'i Romen gençlerine tercih ederim.",
+   "file": null
+  },
+  {
+   "paragraph": 81,
+   "section": 3,
+   "sentences": 5,
+   "words": 34,
+   "preview": "— Ben senin fikrine katılmıyorum canım.",
+   "file": null
+  },
+  {
+   "paragraph": 82,
+   "section": 3,
+   "sentences": 5,
+   "words": 34,
+   "preview": "Burada ona dul bir Romen kadını tanıştırmışlar.",
+   "file": null
+  },
+  {
+   "paragraph": 83,
+   "section": 3,
+   "sentences": 6,
+   "words": 28,
+   "preview": "Türkiye'ye getirdi.",
+   "file": null
+  },
+  {
+   "paragraph": 84,
+   "section": 3,
+   "sentences": 3,
+   "words": 29,
+   "preview": "— Her toplumda istisnalar vardır.",
+   "file": null
+  },
+  {
+   "paragraph": 85,
+   "section": 3,
+   "sentences": 4,
+   "words": 22,
+   "preview": "Senin Adriyano'ya, açıkça, bizimkilerle gideceğimizi, gruptan ayrılamayacağımızı",
+   "file": null
+  },
+  {
+   "paragraph": 86,
+   "section": 3,
+   "sentences": 5,
+   "words": 23,
+   "preview": "Kızlar konuşa konuşa giyindiler.",
+   "file": null
+  },
+  {
+   "paragraph": 87,
+   "section": 3,
+   "sentences": 8,
+   "words": 48,
+   "preview": "Erol ile Cenap onları lobide bekliyordu.",
+   "file": null
+  },
+  {
+   "paragraph": 88,
+   "section": 3,
+   "sentences": 2,
+   "words": 19,
+   "preview": "Erol ile Filiz, Güler ile Cenap, ikişer kişilik bisikletlere yerleştiler.",
+   "file": null
+  },
+  {
+   "paragraph": 89,
+   "section": 3,
+   "sentences": 5,
+   "words": 30,
+   "preview": "— Filiz hanım, sizi epeydir tanıyor ve çok da beğeniyorum.",
+   "file": null
+  },
+  {
+   "paragraph": 90,
+   "section": 3,
+   "sentences": 5,
+   "words": 36,
+   "preview": "Bu geziye de sırf, sizi daha yakından tanıyabilmek ümidiyle katıldım.",
+   "file": null
+  },
+  {
+   "paragraph": 91,
+   "section": 3,
+   "sentences": 5,
+   "words": 32,
+   "preview": "Bizler artık geçici macera peşinde koşacak yaşı geçtik.",
+   "file": null
+  },
+  {
+   "paragraph": 92,
+   "section": 3,
+   "sentences": 5,
+   "words": 47,
+   "preview": "Böylesine güzel bir ortam, insana yalnızlığını daha çok hissettiriyor.",
+   "file": null
+  },
+  {
+   "paragraph": 93,
+   "section": 3,
+   "sentences": 13,
+   "words": 70,
+   "preview": "— Benim için söylediğiniz özgü dolu sözlerinize teşekkür ederim.",
+   "file": null
+  },
+  {
+   "paragraph": 94,
+   "section": 3,
+   "sentences": 5,
+   "words": 31,
+   "preview": "— Çok haklısınız Filiz hanım.",
+   "file": null
+  },
+  {
+   "paragraph": 95,
+   "section": 3,
+   "sentences": 4,
+   "words": 31,
+   "preview": "— İşin içine gönül girince arkasından üzüntünün geleceği muhakkak.",
+   "file": null
+  },
+  {
+   "paragraph": 96,
+   "section": 3,
+   "sentences": 4,
+   "words": 29,
+   "preview": "— Evet, devam Erol Bey.",
+   "file": null
+  },
+  {
+   "paragraph": 97,
+   "section": 3,
+   "sentences": 5,
+   "words": 38,
+   "preview": "— İzniniz olursa bundan sonra size yanlız isminizle hitabetmek istiyorum, kabul ",
+   "file": null
+  },
+  {
+   "paragraph": 98,
+   "section": 3,
+   "sentences": 5,
+   "words": 29,
+   "preview": "Adriyano onların otelden içeriye girişlerini görmüştü.",
+   "file": null
+  },
+  {
+   "paragraph": 99,
+   "section": 3,
+   "sentences": 5,
+   "words": 42,
+   "preview": "— Adriyano dostum, bu akşam hep beraber grupça eğlenmek için, bir yere gitmek is",
+   "file": null
+  },
+  {
+   "paragraph": 100,
+   "section": 3,
+   "sentences": 1,
+   "words": 9,
+   "preview": "Adriyano itiraz edemedi, ama Filiz'e de kötü kötü baktı.",
+   "file": null
+  },
+  {
+   "paragraph": 101,
+   "section": 3,
+   "sentences": 4,
+   "words": 33,
+   "preview": "Filiz, Erol'un bulduğu bu formüle çok sevindi.",
+   "file": null
+  },
+  {
+   "paragraph": 102,
+   "section": 3,
+   "sentences": 3,
+   "words": 13,
+   "preview": "Güler:",
+   "file": null
+  },
+  {
+   "paragraph": 103,
+   "section": 3,
+   "sentences": 5,
+   "words": 53,
+   "preview": "— Evet, arkadaşlık barışı imzaladık.",
+   "file": null
+  },
+  {
+   "paragraph": 104,
+   "section": 3,
+   "sentences": 5,
+   "words": 39,
+   "preview": "— Çok iyi yapmışsın canım.",
+   "file": null
+  },
+  {
+   "paragraph": 105,
+   "section": 3,
+   "sentences": 7,
+   "words": 67,
+   "preview": "— Eğer Adriyano ortaya çıkmamış olsaydı, senin Erol Bey eminim niyetini gene açı",
+   "file": null
+  },
+  {
+   "paragraph": 106,
+   "section": 3,
+   "sentences": 7,
+   "words": 25,
+   "preview": "Filiz:",
+   "file": null
+  },
+  {
+   "paragraph": 107,
+   "section": 3,
+   "sentences": 6,
+   "words": 29,
+   "preview": "İki arkadaş özene bezene giyinip aşağıya indiler.",
+   "file": null
+  },
+  {
+   "paragraph": 108,
+   "section": 3,
+   "sentences": 4,
+   "words": 19,
+   "preview": "— Ben sizinle yalnız kalmayı tercih ederdim.",
+   "file": null
+  },
+  {
+   "paragraph": 109,
+   "section": 3,
+   "sentences": 6,
+   "words": 37,
+   "preview": "Adriyano'nun cevabını beklemeden lokanta kısmına geçtiler.",
+   "file": null
+  },
+  {
+   "paragraph": 110,
+   "section": 3,
+   "sentences": 8,
+   "words": 36,
+   "preview": "Erol:",
+   "file": null
+  },
+  {
+   "paragraph": 111,
+   "section": 3,
+   "sentences": 8,
+   "words": 40,
+   "preview": "— O sarışın yakışıklı Romen gencine dikkat etmeliyiz, Cenap.",
+   "file": null
+  },
+  {
+   "paragraph": 112,
+   "section": 3,
+   "sentences": 6,
+   "words": 31,
+   "preview": "— Ne yapacaksın ki, adamı çekip vuracak değilsin ya.",
+   "file": null
+  },
+  {
+   "paragraph": 113,
+   "section": 3,
+   "sentences": 5,
+   "words": 24,
+   "preview": "— Yok canım, maşa dururken elimi niye yakayım.",
+   "file": null
+  },
+  {
+   "paragraph": 114,
+   "section": 3,
+   "sentences": 6,
+   "words": 25,
+   "preview": "— Bu akşam ona da bir kız arayalım, bizim gruptan.",
+   "file": null
+  },
+  {
+   "paragraph": 115,
+   "section": 3,
+   "sentences": 9,
+   "words": 52,
+   "preview": "İkisi birden bastılar kahkahayı.",
+   "file": null
+  },
+  {
+   "paragraph": 116,
+   "section": 3,
+   "sentences": 4,
+   "words": 33,
+   "preview": "Gelip Filiz'in koluna girerek, kafilenin başına geçti.",
+   "file": null
+  },
+  {
+   "paragraph": 117,
+   "section": 3,
+   "sentences": 4,
+   "words": 22,
+   "preview": "Dans başlayınca hepsi eşleşerek dansa kalktılar.",
+   "file": null
+  },
+  {
+   "paragraph": 118,
+   "section": 3,
+   "sentences": 6,
+   "words": 28,
+   "preview": "Adriyano kendisine tanıştırılan kızı, dansa kaldırdı.",
+   "file": null
+  },
+  {
+   "paragraph": 119,
+   "section": 3,
+   "sentences": 5,
+   "words": 29,
+   "preview": "O zaman Cenap, Erol'un ne tezgâhladığını anladı.",
+   "file": null
+  },
+  {
+   "paragraph": 120,
+   "section": 3,
+   "sentences": 7,
+   "words": 37,
+   "preview": "— Benimle dansetmeye mecbur değilsiniz Bay Adriyano.",
+   "file": null
+  },
+  {
+   "paragraph": 121,
+   "section": 3,
+   "sentences": 5,
+   "words": 24,
+   "preview": "— Bizim gruptakilerin hepsi yalnız İngilizce değil, birkaç lisan bilirler.",
+   "file": null
+  },
+  {
+   "paragraph": 122,
+   "section": 3,
+   "sentences": 6,
+   "words": 32,
+   "preview": "— Ne sandın, çekinme söyle...",
+   "file": null
+  },
+  {
+   "paragraph": 123,
+   "section": 3,
+   "sentences": 9,
+   "words": 46,
+   "preview": "— Özür dilerim, suskunluğum sizi çok rahatsız etmişe benzer.",
+   "file": null
+  },
+  {
+   "paragraph": 124,
+   "section": 3,
+   "sentences": 11,
+   "words": 65,
+   "preview": "Şule dansı ve Adriyano'yu bırakarak masada oturanların yanına döner.",
+   "file": null
+  },
+  {
+   "paragraph": 125,
+   "section": 3,
+   "sentences": 7,
+   "words": 47,
+   "preview": "Silahının geri teptiğini gören Erol'un şaşkın bakışları arasında Adriyano'ya gid",
+   "file": null
+  },
+  {
+   "paragraph": 126,
+   "section": 3,
+   "sentences": 5,
+   "words": 24,
+   "preview": "— Sen bakma ona.",
+   "file": null
+  },
+  {
+   "paragraph": 127,
+   "section": 3,
+   "sentences": 6,
+   "words": 30,
+   "preview": "— Sıkıldınsa gidebilirsin Adriyano.",
+   "file": null
+  },
+  {
+   "paragraph": 128,
+   "section": 3,
+   "sentences": 5,
+   "words": 21,
+   "preview": "— Bak, onlar da.",
+   "file": null
+  },
+  {
+   "paragraph": 129,
+   "section": 3,
+   "sentences": 5,
+   "words": 27,
+   "preview": "— Ama ben yalnız seninle dansedemem ki.",
+   "file": null
+  },
+  {
+   "paragraph": 130,
+   "section": 3,
+   "sentences": 6,
+   "words": 54,
+   "preview": "Gerçekten de Filiz'i yerine bırakır bırakmaz, gruptan yarım ağızla izin isteyip ",
+   "file": null
+  },
+  {
+   "paragraph": 131,
+   "section": 4,
+   "sentences": 8,
+   "words": 55,
+   "preview": "Gece geç vakit eğlenceden dönen grup otele geldiği zaman Adriyano hâlâ terasın k",
+   "file": null
+  },
+  {
+   "paragraph": 132,
+   "section": 4,
+   "sentences": 4,
+   "words": 19,
+   "preview": "— Arkadaşlar, siz gidin.",
+   "file": null
+  },
+  {
+   "paragraph": 133,
+   "section": 4,
+   "sentences": 7,
+   "words": 31,
+   "preview": "Sözünü bitirir bitirmez de karanlıklarda Adriyano ile kayboldu.",
+   "file": null
+  },
+  {
+   "paragraph": 134,
+   "section": 4,
+   "sentences": 7,
+   "words": 58,
+   "preview": "Adriyano onu kolundan tutarak saatlerdir oturduğu karanlık köşesindeki sandalyel",
+   "file": null
+  },
+  {
+   "paragraph": 135,
+   "section": 4,
+   "sentences": 5,
+   "words": 31,
+   "preview": "— Olur, olur, hem de bal gibi olur.",
+   "file": null
+  },
+  {
+   "paragraph": 136,
+   "section": 4,
+   "sentences": 7,
+   "words": 33,
+   "preview": "Elini uzatıp ona sarılmak isteyince Filiz:",
+   "file": null
+  },
+  {
+   "paragraph": 137,
+   "section": 4,
+   "sentences": 5,
+   "words": 29,
+   "preview": "Gitmek için yerinden kalkınca Adriyano:",
+   "file": null
+  },
+  {
+   "paragraph": 138,
+   "section": 4,
+   "sentences": 6,
+   "words": 25,
+   "preview": "— Fazla kalamam.",
+   "file": null
+  },
+  {
+   "paragraph": 139,
+   "section": 4,
+   "sentences": 6,
+   "words": 22,
+   "preview": "— Kusura bakma ama sen iyice saçmalamaya başladın.",
+   "file": null
+  },
+  {
+   "paragraph": 140,
+   "section": 4,
+   "sentences": 5,
+   "words": 20,
+   "preview": "— Ne olur Adriyano, kendine gel.",
+   "file": null
+  },
+  {
+   "paragraph": 141,
+   "section": 4,
+   "sentences": 5,
+   "words": 27,
+   "preview": "— O zaman ben de seninle gelirim.",
+   "file": null
+  },
+  {
+   "paragraph": 142,
+   "section": 4,
+   "sentences": 6,
+   "words": 40,
+   "preview": "— Geliyorum Erol.",
+   "file": null
+  },
+  {
+   "paragraph": 143,
+   "section": 4,
+   "sentences": 4,
+   "words": 25,
+   "preview": "— Haydi Adriyano, sen de git yat.",
+   "file": null
+  },
+  {
+   "paragraph": 144,
+   "section": 4,
+   "sentences": 3,
+   "words": 26,
+   "preview": "Filiz, Adriyano'nun bir taşkınlık yapmasından korkarak, koşa koşa otelin kapısın",
+   "file": null
+  },
+  {
+   "paragraph": 145,
+   "section": 4,
+   "sentences": 5,
+   "words": 18,
+   "preview": "Güler yatmış, fakat uyumamıştı.",
+   "file": null
+  },
+  {
+   "paragraph": 146,
+   "section": 4,
+   "sentences": 7,
+   "words": 35,
+   "preview": "— Aşağıda gördüm onu, gelip beni çağırdı.",
+   "file": null
+  },
+  {
+   "paragraph": 147,
+   "section": 4,
+   "sentences": 5,
+   "words": 34,
+   "preview": "Ağlamaya başlayan Filiz'i teselli etmeye çalışan Güler:",
+   "file": null
+  },
+  {
+   "paragraph": 148,
+   "section": 4,
+   "sentences": 5,
+   "words": 36,
+   "preview": "— Yok, sen ona aldırma, biraz sonra odasına gider yatar.",
+   "file": null
+  },
+  {
+   "paragraph": 149,
+   "section": 4,
+   "sentences": 7,
+   "words": 33,
+   "preview": "Büsbütün duygulanan Filiz tekrar ağlamaya başladı.",
+   "file": null
+  },
+  {
+   "paragraph": 150,
+   "section": 4,
+   "sentences": 2,
+   "words": 18,
+   "preview": "— Evet hep mantıkla hareket ediyoruz zaten.",
+   "file": null
+  },
+  {
+   "paragraph": 151,
+   "section": 4,
+   "sentences": 6,
+   "words": 27,
+   "preview": "Filiz sabaha kadar ağladı.",
+   "file": null
+  },
+  {
+   "paragraph": 152,
+   "section": 4,
+   "sentences": 7,
+   "words": 29,
+   "preview": "— Gitmiş, aşağıda yok.",
+   "file": null
+  },
+  {
+   "paragraph": 153,
+   "section": 4,
+   "sentences": 4,
+   "words": 25,
+   "preview": "Filiz farketmeden, gidip usulca kapının anahtarını alarak, yastığının altına koy",
+   "file": null
+  },
+  {
+   "paragraph": 154,
+   "section": 4,
+   "sentences": 6,
+   "words": 29,
+   "preview": "Olayları balkondan izleyen birisi daha vardı.",
+   "file": null
+  },
+  {
+   "paragraph": 155,
+   "section": 4,
+   "sentences": 7,
+   "words": 53,
+   "preview": "Onun da yatağında için için ağladığını tahmin etti.",
+   "file": null
+  },
+  {
+   "paragraph": 156,
+   "section": 4,
+   "sentences": 8,
+   "words": 44,
+   "preview": "Filiz'i avutmak ona kalıyordu.",
+   "file": null
+  },
+  {
+   "paragraph": 157,
+   "section": 4,
+   "sentences": 6,
+   "words": 41,
+   "preview": "Aşağıda terasın köşesinde açılarıyla başbaşa kalıp kıvranan Adriyano'ya da acıyo",
+   "file": null
+  },
+  {
+   "paragraph": 158,
+   "section": 5,
+   "sentences": 5,
+   "words": 25,
+   "preview": "Sabah kapılarının çalınmasıyla uyandılar.",
+   "file": null
+  },
+  {
+   "paragraph": 159,
+   "section": 5,
+   "sentences": 5,
+   "words": 15,
+   "preview": "— Uykucular, haydi kalkın saat dokuz.",
+   "file": null
+  },
+  {
+   "paragraph": 160,
+   "section": 5,
+   "sentences": 5,
+   "words": 15,
+   "preview": "Güler:",
+   "file": null
+  },
+  {
+   "paragraph": 161,
+   "section": 5,
+   "sentences": 5,
+   "words": 18,
+   "preview": "Gülere:",
+   "file": null
+  },
+  {
+   "paragraph": 162,
+   "section": 5,
+   "sentences": 4,
+   "words": 12,
+   "preview": "— Saçmalama canım.",
+   "file": null
+  },
+  {
+   "paragraph": 163,
+   "section": 5,
+   "sentences": 4,
+   "words": 27,
+   "preview": "— Ayaklarım beni taşımıyor Güler, ne olur beni yalnız bırak.",
+   "file": null
+  },
+  {
+   "paragraph": 164,
+   "section": 5,
+   "sentences": 6,
+   "words": 32,
+   "preview": "Her ihtimale karşı anahtarı da yanına alarak aşağıya koştu.",
+   "file": null
+  },
+  {
+   "paragraph": 165,
+   "section": 5,
+   "sentences": 3,
+   "words": 17,
+   "preview": "Elindeki anahtarla Filiz'in kapısının önüne gelen Erol, seslendi:",
+   "file": null
+  },
+  {
+   "paragraph": 166,
+   "section": 5,
+   "sentences": 4,
+   "words": 27,
+   "preview": "Bir dakika toparlanma payı bırakıp odayı açtı ve içeriye girdi.",
+   "file": null
+  },
+  {
+   "paragraph": 167,
+   "section": 5,
+   "sentences": 4,
+   "words": 25,
+   "preview": "— Haydi Filiz topla kendini, kalk arkadaşlar bizi bekliyorlar.",
+   "file": null
+  },
+  {
+   "paragraph": 168,
+   "section": 5,
+   "sentences": 5,
+   "words": 29,
+   "preview": "Filiz bunu hiç beklemiyordu.",
+   "file": null
+  },
+  {
+   "paragraph": 169,
+   "section": 5,
+   "sentences": 8,
+   "words": 44,
+   "preview": "Erol elindeki anahtarı bırakmadan dışarıya çıktı.",
+   "file": null
+  },
+  {
+   "paragraph": 170,
+   "section": 5,
+   "sentences": 7,
+   "words": 52,
+   "preview": "Erol getirdikleri kahvaltılıklarla ve termostaki çayla karınlarını doyurmalarını",
+   "file": null
+  },
+  {
+   "paragraph": 171,
+   "section": 5,
+   "sentences": 5,
+   "words": 31,
+   "preview": "Otobüsü otoparka bıraktılar.",
+   "file": null
+  },
+  {
+   "paragraph": 172,
+   "section": 6,
+   "sentences": 2,
+   "words": 14,
+   "preview": "Otelden çıkarken Adriyano'nun yerinde olmadığını da gören Filiz, büsbütün perişa",
+   "file": null
+  },
+  {
+   "paragraph": 173,
+   "section": 6,
+   "sentences": 4,
+   "words": 36,
+   "preview": "Erol, çarşıya gidenlere katılmakla beraber, Filiz'i oturtacak bir yer aramaya ba",
+   "file": null
+  },
+  {
+   "paragraph": 174,
+   "section": 6,
+   "sentences": 4,
+   "words": 19,
+   "preview": "— Filiz, iyi görünmüyorsun, istersen seni bir doktora götürelim.",
+   "file": null
+  },
+  {
+   "paragraph": 175,
+   "section": 6,
+   "sentences": 5,
+   "words": 30,
+   "preview": "— Peki sen bilirsin.",
+   "file": null
+  },
+  {
+   "paragraph": 176,
+   "section": 6,
+   "sentences": 5,
+   "words": 42,
+   "preview": "Arkasına yaslanan Filiz gözlerini kapadı.",
+   "file": null
+  },
+  {
+   "paragraph": 177,
+   "section": 6,
+   "sentences": 5,
+   "words": 37,
+   "preview": "Şoför ona otobüsün anahtarını verdi.",
+   "file": null
+  },
+  {
+   "paragraph": 178,
+   "section": 6,
+   "sentences": 5,
+   "words": 36,
+   "preview": "Sonra büyük bir öğürtüyle yerinden fırladı.",
+   "file": null
+  },
+  {
+   "paragraph": 179,
+   "section": 6,
+   "sentences": 4,
+   "words": 29,
+   "preview": "Biraz sonra Filiz'in rengi yavaş yavaş yerine geldi.",
+   "file": null
+  },
+  {
+   "paragraph": 180,
+   "section": 6,
+   "sentences": 4,
+   "words": 22,
+   "preview": "— İlk aldığını miden kabul etmedi canım.",
+   "file": null
+  },
+  {
+   "paragraph": 181,
+   "section": 6,
+   "sentences": 5,
+   "words": 21,
+   "preview": "— Yok istemem.",
+   "file": null
+  },
+  {
+   "paragraph": 182,
+   "section": 6,
+   "sentences": 4,
+   "words": 19,
+   "preview": "Erol onun ellerini tutup dudaklarına götürüp öperek:",
+   "file": null
+  },
+  {
+   "paragraph": 183,
+   "section": 6,
+   "sentences": 5,
+   "words": 28,
+   "preview": "— Oraya kadar gidebileceğimi sanmıyorum.",
+   "file": null
+  },
+  {
+   "paragraph": 184,
+   "section": 6,
+   "sentences": 3,
+   "words": 15,
+   "preview": "— Sana söylemiştim Erol.",
+   "file": null
+  },
+  {
+   "paragraph": 185,
+   "section": 6,
+   "sentences": 8,
+   "words": 36,
+   "preview": "— Sen bana değil kendine üzüntü oldun canim.",
+   "file": null
+  },
+  {
+   "paragraph": 186,
+   "section": 6,
+   "sentences": 6,
+   "words": 38,
+   "preview": "Çok sıcak olan otobüsün penceresini, kapısını açarak serinletmeye çalıştı.",
+   "file": null
+  },
+  {
+   "paragraph": 187,
+   "section": 6,
+   "sentences": 3,
+   "words": 20,
+   "preview": "Eğilip Filiz'in saçlarını öptü.",
+   "file": null
+  },
+  {
+   "paragraph": 188,
+   "section": 6,
+   "sentences": 5,
+   "words": 39,
+   "preview": "Döner dönmez ona yapacağı teklifin geri çevrileceğini bildiği için biraz bekleye",
+   "file": null
+  },
+  {
+   "paragraph": 189,
+   "section": 6,
+   "sentences": 5,
+   "words": 25,
+   "preview": "Ne yapabilirdi?",
+   "file": null
+  },
+  {
+   "paragraph": 190,
+   "section": 6,
+   "sentences": 4,
+   "words": 30,
+   "preview": "Elbette Adriyano'yu, Filiz'in gözünden düşürecek bir şey bulabilirdi.",
+   "file": null
+  },
+  {
+   "paragraph": 191,
+   "section": 7,
+   "sentences": 3,
+   "words": 31,
+   "preview": "Biraz sonra çarşıya dağılanlar, elleri kolları paketlerle dolu olarak otobüse dö",
+   "file": null
+  },
+  {
+   "paragraph": 192,
+   "section": 7,
+   "sentences": 7,
+   "words": 31,
+   "preview": "Otobüsün hareket saati gelince Filiz, motor gürültüsünden uyandı.",
+   "file": null
+  },
+  {
+   "paragraph": 193,
+   "section": 7,
+   "sentences": 6,
+   "words": 37,
+   "preview": "Gelip Güler’le Cenap'ın yanındaki yerlerine oturdular.",
+   "file": null
+  },
+  {
+   "paragraph": 194,
+   "section": 7,
+   "sentences": 5,
+   "words": 45,
+   "preview": "Otele gelince, Erol, Filiz'in koluna girerek, onu doğru lokantaya soktu.",
+   "file": null
+  },
+  {
+   "paragraph": 195,
+   "section": 7,
+   "sentences": 3,
+   "words": 37,
+   "preview": "Garsona da arkadaşını odasına götürüp yatırdıktan sonra gelip yemeğini yiyeceğin",
+   "file": null
+  },
+  {
+   "paragraph": 196,
+   "section": 7,
+   "sentences": 3,
+   "words": 32,
+   "preview": "Garson onun masasını henüz toplamamıştı.",
+   "file": null
+  },
+  {
+   "paragraph": 197,
+   "section": 7,
+   "sentences": 6,
+   "words": 43,
+   "preview": "Adam, aldığı bu güzel teklife hayır demedi.",
+   "file": null
+  },
+  {
+   "paragraph": 198,
+   "section": 8,
+   "sentences": 9,
+   "words": 46,
+   "preview": "Can sıkıntısını dağıtmak için çıkıp biraz lobide oturdu.",
+   "file": null
+  },
+  {
+   "paragraph": 199,
+   "section": 8,
+   "sentences": 6,
+   "words": 28,
+   "preview": "Kapıyı ona açan Cenap:",
+   "file": null
+  },
+  {
+   "paragraph": 200,
+   "section": 8,
+   "sentences": 4,
+   "words": 20,
+   "preview": "— Belki yarına kadar açılır.",
+   "file": null
+  },
+  {
+   "paragraph": 201,
+   "section": 8,
+   "sentences": 5,
+   "words": 28,
+   "preview": "— Tatilin tadı bozuldu Erol.",
+   "file": null
+  },
+  {
+   "paragraph": 202,
+   "section": 8,
+   "sentences": 3,
+   "words": 13,
+   "preview": "— Güler Filiz'e çok bağlı.",
+   "file": null
+  },
+  {
+   "paragraph": 203,
+   "section": 8,
+   "sentences": 5,
+   "words": 24,
+   "preview": "— Geçecek hepsi, geçecek.",
+   "file": null
+  },
+  {
+   "paragraph": 204,
+   "section": 8,
+   "sentences": 4,
+   "words": 18,
+   "preview": "— Sen yat biraz uyu, biz de Güler’le yemek yeriz.",
+   "file": null
+  },
+  {
+   "paragraph": 205,
+   "section": 8,
+   "sentences": 3,
+   "words": 21,
+   "preview": "Erol yatmak için hazırlanırken Cenap odadan çıktı.",
+   "file": null
+  },
+  {
+   "paragraph": 206,
+   "section": 8,
+   "sentences": 2,
+   "words": 14,
+   "preview": "Akşamüstü, saat beş sıralarında odaya gelen Cenap'ın kıpırtılarıyla uyandı.",
+   "file": null
+  },
+  {
+   "paragraph": 207,
+   "section": 8,
+   "sentences": 5,
+   "words": 30,
+   "preview": "— İyiymiş, Güler şimdi yanında.",
+   "file": null
+  },
+  {
+   "paragraph": 208,
+   "section": 8,
+   "sentences": 6,
+   "words": 30,
+   "preview": "Erol biraz dinlenmiş olarak kalktı, giyindi.",
+   "file": null
+  },
+  {
+   "paragraph": 209,
+   "section": 8,
+   "sentences": 7,
+   "words": 41,
+   "preview": "Erol biraz tereddüt ettikten sonra odaya girdi.",
+   "file": null
+  },
+  {
+   "paragraph": 210,
+   "section": 8,
+   "sentences": 9,
+   "words": 51,
+   "preview": "Filiz:",
+   "file": null
+  },
+  {
+   "paragraph": 211,
+   "section": 8,
+   "sentences": 8,
+   "words": 38,
+   "preview": "— Bu kız canımı sıkmaya başladı.",
+   "file": null
+  },
+  {
+   "paragraph": 212,
+   "section": 8,
+   "sentences": 4,
+   "words": 20,
+   "preview": "— Bu gidişle yarın Bükreş'e de gelemezler.",
+   "file": null
+  },
+  {
+   "paragraph": 213,
+   "section": 8,
+   "sentences": 4,
+   "words": 21,
+   "preview": "— O nerede sahi, sabahtan beri ortada yok.",
+   "file": null
+  },
+  {
+   "paragraph": 214,
+   "section": 8,
+   "sentences": 2,
+   "words": 19,
+   "preview": "Güler’le Cenap fazla oyalanmadan, otelden çıkıp çarşıya doğru gittiler.",
+   "file": null
+  },
+  {
+   "paragraph": 215,
+   "section": 8,
+   "sentences": 6,
+   "words": 34,
+   "preview": "— Gerçekten hiç kalkmayacak mısın?",
+   "file": null
+  },
+  {
+   "paragraph": 216,
+   "section": 8,
+   "sentences": 9,
+   "words": 56,
+   "preview": "Erol balkona çıktı ve şezlongları en az rüzgâr alacak şekilde yerleştirdi.",
+   "file": null
+  },
+  {
+   "paragraph": 217,
+   "section": 8,
+   "sentences": 8,
+   "words": 43,
+   "preview": "Güler’le Cenap dönünceye kadar balkonda oturup konuştular.",
+   "file": null
+  },
+  {
+   "paragraph": 218,
+   "section": 9,
+   "sentences": 7,
+   "words": 38,
+   "preview": "Akşam yemek saatine kadar balkonda oturdular.",
+   "file": null
+  },
+  {
+   "paragraph": 219,
+   "section": 9,
+   "sentences": 6,
+   "words": 63,
+   "preview": "Erol balkonda hazırladığı minik masaya sırayla yemekleri koyarak, Filiz'i bir gü",
+   "file": null
+  },
+  {
+   "paragraph": 220,
+   "section": 9,
+   "sentences": 7,
+   "words": 32,
+   "preview": "Bir aralık Erol:",
+   "file": null
+  },
+  {
+   "paragraph": 221,
+   "section": 9,
+   "sentences": 4,
+   "words": 31,
+   "preview": "— Buradan uçak var mı?",
+   "file": null
+  },
+  {
+   "paragraph": 222,
+   "section": 9,
+   "sentences": 6,
+   "words": 35,
+   "preview": "— Vallahi iyi olur.",
+   "file": null
+  },
+  {
+   "paragraph": 223,
+   "section": 9,
+   "sentences": 7,
+   "words": 39,
+   "preview": "— Teşekküre değmez, ben vazifemi yaptım.",
+   "file": null
+  },
+  {
+   "paragraph": 224,
+   "section": 9,
+   "sentences": 7,
+   "words": 48,
+   "preview": "— Biz de buradan onları seyrederiz.",
+   "file": null
+  },
+  {
+   "paragraph": 225,
+   "section": 9,
+   "sentences": 8,
+   "words": 66,
+   "preview": "— Ayrıca biraz ileride, Köstence'den ileride, bir yer daha var.",
+   "file": null
+  },
+  {
+   "paragraph": 226,
+   "section": 9,
+   "sentences": 3,
+   "words": 22,
+   "preview": "— Ben de duydum o doktorun adını.",
+   "file": null
+  },
+  {
+   "paragraph": 227,
+   "section": 9,
+   "sentences": 6,
+   "words": 30,
+   "preview": "— Bana biraz abartıyorlar gibi geliyor.",
+   "file": null
+  },
+  {
+   "paragraph": 228,
+   "section": 9,
+   "sentences": 9,
+   "words": 64,
+   "preview": "— Bizim kıyılarımız ise bunlardan çok daha fazla ama biz bunlar kadar değerlendi",
+   "file": null
+  },
+  {
+   "paragraph": 229,
+   "section": 9,
+   "sentences": 6,
+   "words": 39,
+   "preview": "— İyi fikir, Güler'in itiraz edeceğini sanmıyorum.",
+   "file": null
+  },
+  {
+   "paragraph": 230,
+   "section": 10,
+   "sentences": 5,
+   "words": 35,
+   "preview": "Gece geç saatlere kadar balkonda oturup sohbet ederek vakit öldürdüler.",
+   "file": null
+  },
+  {
+   "paragraph": 231,
+   "section": 10,
+   "sentences": 8,
+   "words": 41,
+   "preview": "Ertesi günü Bükreş'e gidileceği için erken yatılması istendi.",
+   "file": null
+  },
+  {
+   "paragraph": 232,
+   "section": 10,
+   "sentences": 9,
+   "words": 37,
+   "preview": "İki arkadaş odalarında yalnız kalınca Güler:",
+   "file": null
+  },
+  {
+   "paragraph": 233,
+   "section": 10,
+   "sentences": 9,
+   "words": 48,
+   "preview": "— Tabii ki Erol'un.",
+   "file": null
+  },
+  {
+   "paragraph": 234,
+   "section": 10,
+   "sentences": 6,
+   "words": 35,
+   "preview": "— Haksız da değil yani.",
+   "file": null
+  },
+  {
+   "paragraph": 235,
+   "section": 10,
+   "sentences": 7,
+   "words": 45,
+   "preview": "— Ne olacak, sabah onu sızmış olarak yatağında bulmuşlardır.",
+   "file": null
+  },
+  {
+   "paragraph": 236,
+   "section": 10,
+   "sentences": 5,
+   "words": 33,
+   "preview": "Filiz, içi sızlayarak Güler'in sözlerini dinliyor içinden de, «Ya Adriyano'yu iş",
+   "file": null
+  },
+  {
+   "paragraph": 237,
+   "section": 10,
+   "sentences": 9,
+   "words": 61,
+   "preview": "Hepsi demagoji imiş.",
+   "file": null
+  },
+  {
+   "paragraph": 238,
+   "section": 10,
+   "sentences": 7,
+   "words": 37,
+   "preview": "Filiz, bütün gece kâbuslarla boğuştu durdu.",
+   "file": null
+  },
+  {
+   "paragraph": 239,
+   "section": 10,
+   "sentences": 6,
+   "words": 41,
+   "preview": "— Evet, kötü bir düş gördüm.",
+   "file": null
+  },
+  {
+   "paragraph": 240,
+   "section": 10,
+   "sentences": 4,
+   "words": 19,
+   "preview": "— Haydi yat canım, gördün hepsi rüya.",
+   "file": null
+  },
+  {
+   "paragraph": 241,
+   "section": 10,
+   "sentences": 6,
+   "words": 55,
+   "preview": "Filiz çaresiz arkadaşını daha fazla üzmemek için tekrar yattı.",
+   "file": null
+  },
+  {
+   "paragraph": 242,
+   "section": 10,
+   "sentences": 5,
+   "words": 46,
+   "preview": "Güler ise, Adriyano'nun hâlâ otelde biryerlerde olduğunu anlamış ve çok üzülmüşt",
+   "file": null
+  },
+  {
+   "paragraph": 243,
+   "section": 10,
+   "sentences": 6,
+   "words": 62,
+   "preview": "Birbirine uygun olmayan iki insanın yakaladığı bu güzel duygu ne yazık ki, ortad",
+   "file": null
+  },
+  {
+   "paragraph": 244,
+   "section": 10,
+   "sentences": 3,
+   "words": 16,
+   "preview": "Güler daha fazla düşünmek istemedi.",
+   "file": null
+  },
+  {
+   "paragraph": 245,
+   "section": 10,
+   "sentences": 5,
+   "words": 27,
+   "preview": "Sabah erkenden kalkan Erol, haber getirecek garsonla yalnız görüşmek için lokant",
+   "file": null
+  },
+  {
+   "paragraph": 246,
+   "section": 10,
+   "sentences": 8,
+   "words": 53,
+   "preview": "Adriyano için topladığı bilgilen aktarmaya başladı.",
+   "file": null
+  },
+  {
+   "paragraph": 247,
+   "section": 10,
+   "sentences": 5,
+   "words": 22,
+   "preview": "Erol gerisini dinlemedi bile.",
+   "file": null
+  },
+  {
+   "paragraph": 248,
+   "section": 10,
+   "sentences": 5,
+   "words": 37,
+   "preview": "Adriyano'nun evine, karısına bir mesaj gönderecekti.",
+   "file": null
+  },
+  {
+   "paragraph": 249,
+   "section": 10,
+   "sentences": 5,
+   "words": 27,
+   "preview": "Filiz kurtulmuştu.",
+   "file": null
+  },
+  {
+   "paragraph": 250,
+   "section": 10,
+   "sentences": 5,
+   "words": 23,
+   "preview": "Bu iş en geç yarına kadar bitmeliydi.",
+   "file": null
+  },
+  {
+   "paragraph": 251,
+   "section": 10,
+   "sentences": 6,
+   "words": 34,
+   "preview": "Yeniden huzurunun bozulmasını istemiyordu.",
+   "file": null
+  },
+  {
+   "paragraph": 252,
+   "section": 10,
+   "sentences": 8,
+   "words": 38,
+   "preview": "— Ne oldu Erol?",
+   "file": null
+  },
+  {
+   "paragraph": 253,
+   "section": 10,
+   "sentences": 3,
+   "words": 19,
+   "preview": "— Filiz, akşam iyi görünüyordu, gelseniz iyi olur.",
+   "file": null
+  },
+  {
+   "paragraph": 254,
+   "section": 10,
+   "sentences": 5,
+   "words": 19,
+   "preview": "— Siz gidin canım.",
+   "file": null
+  },
+  {
+   "paragraph": 255,
+   "section": 10,
+   "sentences": 7,
+   "words": 35,
+   "preview": "Gidip masalarına oturdular.",
+   "file": null
+  },
+  {
+   "paragraph": 256,
+   "section": 10,
+   "sentences": 3,
+   "words": 20,
+   "preview": "— Bir dakika, arkadaşın annesi gelmiş, gidip onun hatırını sorayım.",
+   "file": null
+  },
+  {
+   "paragraph": 257,
+   "section": 10,
+   "sentences": 1,
+   "words": 16,
+   "preview": "Masadan kalkan Erol, kahvaltı için salona girmekte olan, orta yaşlı çok alımlı b",
+   "file": null
+  },
+  {
+   "paragraph": 258,
+   "section": 10,
+   "sentences": 5,
+   "words": 25,
+   "preview": "— Günaydın teyzeciğim, hoş geldiniz, sizi özledik bayağı.",
+   "file": null
+  },
+  {
+   "paragraph": 259,
+   "section": 10,
+   "sentences": 5,
+   "words": 23,
+   "preview": "— Ben daha önce gitmiştim.",
+   "file": null
+  },
+  {
+   "paragraph": 260,
+   "section": 10,
+   "sentences": 3,
+   "words": 13,
+   "preview": "— Tabii, ama beni meraklandırdınız.",
+   "file": null
+  },
+  {
+   "paragraph": 261,
+   "section": 10,
+   "sentences": 2,
+   "words": 21,
+   "preview": "Olayı olduğu gibi anlattı.",
+   "file": null
+  },
+  {
+   "paragraph": 262,
+   "section": 10,
+   "sentences": 5,
+   "words": 43,
+   "preview": "Kadın, nedenini bile bilmeden buna «peki» dedi.",
+   "file": null
+  },
+  {
+   "paragraph": 263,
+   "section": 10,
+   "sentences": 7,
+   "words": 35,
+   "preview": "Cenap biraz sonra aşağıya gelip onu buldu.",
+   "file": null
+  },
+  {
+   "paragraph": 264,
+   "section": 10,
+   "sentences": 5,
+   "words": 31,
+   "preview": "Onlar lobide oturup beklemeye başladılar.",
+   "file": null
+  },
+  {
+   "paragraph": 265,
+   "section": 10,
+   "sentences": 3,
+   "words": 15,
+   "preview": "— Evet, gitmeye karar verdim.",
+   "file": null
+  },
+  {
+   "paragraph": 266,
+   "section": 10,
+   "sentences": 6,
+   "words": 33,
+   "preview": "— Haydi öyleyse gidin bir güzel karnınızı doyurun.",
+   "file": null
+  },
+  {
+   "paragraph": 267,
+   "section": 10,
+   "sentences": 3,
+   "words": 21,
+   "preview": "— Haklısın ama biraz kendisini unutması, oyalanması lazım.",
+   "file": null
+  },
+  {
+   "paragraph": 268,
+   "section": 10,
+   "sentences": 4,
+   "words": 24,
+   "preview": "Saatleri ilerledikçe gezmeye gidecekler, aşağıda birikmeye başladı.",
+   "file": null
+  },
+  {
+   "paragraph": 269,
+   "section": 10,
+   "sentences": 3,
+   "words": 20,
+   "preview": "Filiz’le Erol, Güler’le Cenap yanyana oturmuşlardı.",
+   "file": null
+  },
+  {
+   "paragraph": 270,
+   "section": 10,
+   "sentences": 5,
+   "words": 16,
+   "preview": "Erol otobüse binince:",
+   "file": null
+  },
+  {
+   "paragraph": 271,
+   "section": 10,
+   "sentences": 6,
+   "words": 35,
+   "preview": "Filiz suskundu.",
+   "file": null
+  },
+  {
+   "paragraph": 272,
+   "section": 10,
+   "sentences": 4,
+   "words": 36,
+   "preview": "Erol da onu rahatsız etmiyor, duygularını incitmemek için susuyordu.",
+   "file": null
+  },
+  {
+   "paragraph": 273,
+   "section": 11,
+   "sentences": 5,
+   "words": 43,
+   "preview": "Filiz gerçekten büyük bir kararsızlık içindeydi.",
+   "file": null
+  },
+  {
+   "paragraph": 274,
+   "section": 11,
+   "sentences": 5,
+   "words": 31,
+   "preview": "Ama değildi işte.",
+   "file": null
+  },
+  {
+   "paragraph": 275,
+   "section": 11,
+   "sentences": 7,
+   "words": 57,
+   "preview": "En çıkar yol Adriyano'yu unutup, tekrar eski günlere dönmesiydi.",
+   "file": null
+  },
+  {
+   "paragraph": 276,
+   "section": 11,
+   "sentences": 2,
+   "words": 21,
+   "preview": "Filiz elini, Erol'un elinden çekmek, istedi.",
+   "file": null
+  },
+  {
+   "paragraph": 277,
+   "section": 11,
+   "sentences": 8,
+   "words": 54,
+   "preview": "Otobüs yemyeşil tarlaların, bahçelerin içinden geçerek düzgün yollarda hizla ile",
+   "file": null
+  },
+  {
+   "paragraph": 278,
+   "section": 11,
+   "sentences": 3,
+   "words": 29,
+   "preview": "İlk mola yerine geldikleri zaman, Erol Filiz'e bir ihtiyacı olup olmadığını sord",
+   "file": null
+  },
+  {
+   "paragraph": 279,
+   "section": 11,
+   "sentences": 5,
+   "words": 29,
+   "preview": "— Farkındayım, kendi kendinle kavga ediyorsun.",
+   "file": null
+  },
+  {
+   "paragraph": 280,
+   "section": 11,
+   "sentences": 5,
+   "words": 36,
+   "preview": "Filiz'i elinden tutarak otobüsten indiren Erol, durak yaptıkları yerdeki küçük k",
+   "file": null
+  },
+  {
+   "paragraph": 281,
+   "section": 11,
+   "sentences": 7,
+   "words": 30,
+   "preview": "— Erol sende hiç çiklet var mı?",
+   "file": null
+  },
+  {
+   "paragraph": 282,
+   "section": 11,
+   "sentences": 5,
+   "words": 44,
+   "preview": "Filiz Erol'un elinden aldığı çikleti çocuğa verirken cebinin çiklet dolu olduğun",
+   "file": null
+  },
+  {
+   "paragraph": 283,
+   "section": 11,
+   "sentences": 5,
+   "words": 22,
+   "preview": "Filiz'i elinden tutarak:",
+   "file": null
+  },
+  {
+   "paragraph": 284,
+   "section": 11,
+   "sentences": 2,
+   "words": 12,
+   "preview": "Elindeki çikleti çocuğa uzatır:",
+   "file": null
+  },
+  {
+   "paragraph": 285,
+   "section": 11,
+   "sentences": 4,
+   "words": 22,
+   "preview": "İkisi de verdikleri çikleti alıp kaçan çocuğu gülerek seyrettiler.",
+   "file": null
+  },
+  {
+   "paragraph": 286,
+   "section": 11,
+   "sentences": 3,
+   "words": 20,
+   "preview": "Onları çağıran korna sesiyle arabalarına dönerken Erol:",
+   "file": null
+  },
+  {
+   "paragraph": 287,
+   "section": 11,
+   "sentences": 4,
+   "words": 32,
+   "preview": "Arabalarına binip yeniden yola çıktılar.",
+   "file": null
+  },
+  {
+   "paragraph": 288,
+   "section": 11,
+   "sentences": 8,
+   "words": 59,
+   "preview": "Bükreş'in varoşlarına geldikleri zaman, uzaktan görünen görkemli şehrin dış görü",
+   "file": null
+  },
+  {
+   "paragraph": 289,
+   "section": 11,
+   "sentences": 3,
+   "words": 15,
+   "preview": "— Baksana Erol, kadınlar duvar örüyor.",
+   "file": null
+  },
+  {
+   "paragraph": 290,
+   "section": 11,
+   "sentences": 3,
+   "words": 29,
+   "preview": "— Evet aslında kadın işi değil, ama ne yapsınlar ellerindeki kadın gücü fazlaysa",
+   "file": null
+  },
+  {
+   "paragraph": 291,
+   "section": 11,
+   "sentences": 4,
+   "words": 20,
+   "preview": "— Burada çalışanların çoğu kadın.",
+   "file": null
+  },
+  {
+   "paragraph": 292,
+   "section": 11,
+   "sentences": 2,
+   "words": 22,
+   "preview": "— Onlar ağır sanayide, madenlerde, denetim ve yönetimde çalışıyorlar.",
+   "file": null
+  },
+  {
+   "paragraph": 293,
+   "section": 11,
+   "sentences": 7,
+   "words": 63,
+   "preview": "— Şu yaşlılara bak Filiz, insanların yaşlandıkları zaman alacakları durumu ne gü",
+   "file": null
+  },
+  {
+   "paragraph": 294,
+   "section": 11,
+   "sentences": 3,
+   "words": 29,
+   "preview": "— Kadınların duvar örmesi bakıyorum seni çok etkilemiş.",
+   "file": null
+  },
+  {
+   "paragraph": 295,
+   "section": 11,
+   "sentences": 7,
+   "words": 39,
+   "preview": "— Ben kendimi çok şanslı sayıyorum şimdi.",
+   "file": null
+  },
+  {
+   "paragraph": 296,
+   "section": 11,
+   "sentences": 4,
+   "words": 25,
+   "preview": "Arabanın büyük meydanda durmasıyla konuşmaları kesildi.",
+   "file": null
+  },
+  {
+   "paragraph": 297,
+   "section": 11,
+   "sentences": 5,
+   "words": 37,
+   "preview": "Filiz’le Erol, gruptan ayrılarak, önce bulundukları meydanı incelediler.",
+   "file": null
+  },
+  {
+   "paragraph": 298,
+   "section": 11,
+   "sentences": 6,
+   "words": 38,
+   "preview": "Alışveriş etmeyi pek düşünmedikleri için dolaşmayı uygun gördüler.",
+   "file": null
+  },
+  {
+   "paragraph": 299,
+   "section": 11,
+   "sentences": 4,
+   "words": 19,
+   "preview": "Hangi mağazaya baksalar Türklerle dolu olduğunu gördüler.",
+   "file": null
+  },
+  {
+   "paragraph": 300,
+   "section": 11,
+   "sentences": 6,
+   "words": 48,
+   "preview": "Filiz'in itiraz etmesine meydan vermeden onu bir mağazaya soktu.",
+   "file": null
+  },
+  {
+   "paragraph": 301,
+   "section": 11,
+   "sentences": 4,
+   "words": 24,
+   "preview": "— Nasıl olsa evimizde müşterek kullanacağız.",
+   "file": null
+  },
+  {
+   "paragraph": 302,
+   "section": 11,
+   "sentences": 3,
+   "words": 24,
+   "preview": "— Evlenmeye ben çoktan kararlıyım da senin kararını bekliyorum.",
+   "file": null
+  },
+  {
+   "paragraph": 303,
+   "section": 11,
+   "sentences": 3,
+   "words": 18,
+   "preview": "Kitapçıları, müzik araçları satan yerleri, spor malzemesi satan yerleri dolaştıl",
+   "file": null
+  },
+  {
+   "paragraph": 304,
+   "section": 11,
+   "sentences": 5,
+   "words": 26,
+   "preview": "Yolları bir kristal mağazasına düşünce kristalleri incelediler.",
+   "file": null
+  },
+  {
+   "paragraph": 305,
+   "section": 11,
+   "sentences": 5,
+   "words": 47,
+   "preview": "— Bu gezilere biraz da eşya almak için geliyor millet.",
+   "file": null
+  },
+  {
+   "paragraph": 306,
+   "section": 11,
+   "sentences": 5,
+   "words": 32,
+   "preview": "— Çok doğru Erol.",
+   "file": null
+  },
+  {
+   "paragraph": 307,
+   "section": 11,
+   "sentences": 2,
+   "words": 12,
+   "preview": "— Ona cimrilik değil, tutumluluk denir canım.",
+   "file": null
+  },
+  {
+   "paragraph": 308,
+   "section": 11,
+   "sentences": 7,
+   "words": 48,
+   "preview": "— Annem buraya gelirken bana, «Sakın kızım oralardan birşeyler alacağım diye ken",
+   "file": null
+  },
+  {
+   "paragraph": 309,
+   "section": 11,
+   "sentences": 6,
+   "words": 34,
+   "preview": "Geze geze, gençlerin çoğunlukta olduğu bir kafeteryaya geldiler.",
+   "file": null
+  },
+  {
+   "paragraph": 310,
+   "section": 11,
+   "sentences": 6,
+   "words": 34,
+   "preview": "— Bu gençlerin arasında kendimi yaşlı buldum, gel biz başka yere gidelim.",
+   "file": null
+  },
+  {
+   "paragraph": 311,
+   "section": 11,
+   "sentences": 5,
+   "words": 31,
+   "preview": "— Yalan da değil hani.",
+   "file": null
+  },
+  {
+   "paragraph": 312,
+   "section": 11,
+   "sentences": 4,
+   "words": 18,
+   "preview": "İkisi de, kendi sözlerine güldüler.",
+   "file": null
+  },
+  {
+   "paragraph": 313,
+   "section": 11,
+   "sentences": 5,
+   "words": 20,
+   "preview": "Filiz:",
+   "file": null
+  },
+  {
+   "paragraph": 314,
+   "section": 11,
+   "sentences": 6,
+   "words": 23,
+   "preview": "— Mağaza mağaza dolaşıyorlardı sanırım.",
+   "file": null
+  },
+  {
+   "paragraph": 315,
+   "section": 11,
+   "sentences": 4,
+   "words": 32,
+   "preview": "— Biz de öyle.",
+   "file": null
+  },
+  {
+   "paragraph": 316,
+   "section": 11,
+   "sentences": 3,
+   "words": 12,
+   "preview": "— Çok iyimsersin bakıyorum.",
+   "file": null
+  },
+  {
+   "paragraph": 317,
+   "section": 11,
+   "sentences": 5,
+   "words": 36,
+   "preview": "— İnsan hayat arkadaşı olarak seçtiği bir hanımı şımartabilir.",
+   "file": null
+  },
+  {
+   "paragraph": 318,
+   "section": 11,
+   "sentences": 5,
+   "words": 44,
+   "preview": "— Benim bu konudaki fikirlerim gayet açık.",
+   "file": null
+  },
+  {
+   "paragraph": 319,
+   "section": 11,
+   "sentences": 5,
+   "words": 50,
+   "preview": "Ben asla böyle bir kadın düşünemiyorum.",
+   "file": null
+  },
+  {
+   "paragraph": 320,
+   "section": 11,
+   "sentences": 7,
+   "words": 50,
+   "preview": "Çünkü zamanlarını değerlendirmeyi biliyorlar.",
+   "file": null
+  },
+  {
+   "paragraph": 321,
+   "section": 11,
+   "sentences": 4,
+   "words": 23,
+   "preview": "— Sanki nişanlıymışız gibi konuşuyorsun Erol.",
+   "file": null
+  },
+  {
+   "paragraph": 322,
+   "section": 11,
+   "sentences": 5,
+   "words": 26,
+   "preview": "Hattâ annem seni gördü bile.",
+   "file": null
+  },
+  {
+   "paragraph": 323,
+   "section": 11,
+   "sentences": 7,
+   "words": 42,
+   "preview": "— Sen karanlıkta göz kırpmışsın, benim haberim yok.",
+   "file": null
+  },
+  {
+   "paragraph": 324,
+   "section": 11,
+   "sentences": 5,
+   "words": 38,
+   "preview": "— Evet ciddiyim, baştan, buraya macera aramaya gelmediğimi söylemiştim.",
+   "file": null
+  },
+  {
+   "paragraph": 325,
+   "section": 11,
+   "sentences": 5,
+   "words": 29,
+   "preview": "Önce gider gitmez aile arasında nişan yaparız.",
+   "file": null
+  },
+  {
+   "paragraph": 326,
+   "section": 11,
+   "sentences": 5,
+   "words": 30,
+   "preview": "Benim şimdiki evim küçük.",
+   "file": null
+  },
+  {
+   "paragraph": 327,
+   "section": 11,
+   "sentences": 5,
+   "words": 27,
+   "preview": "Eşimizle dostumuzla evliliğimizi kutlarız.",
+   "file": null
+  },
+  {
+   "paragraph": 328,
+   "section": 11,
+   "sentences": 7,
+   "words": 43,
+   "preview": "Maddi bakımdan bize ihtiyacı yok.",
+   "file": null
+  },
+  {
+   "paragraph": 329,
+   "section": 11,
+   "sentences": 2,
+   "words": 16,
+   "preview": "— İlahi Erol, demek şimdiden kılıbıklığa talipsin.",
+   "file": null
+  },
+  {
+   "paragraph": 330,
+   "section": 11,
+   "sentences": 6,
+   "words": 53,
+   "preview": "— Arkadaşların sana çok güzel bir diploma hazırlarlar, görürsün.",
+   "file": null
+  },
+  {
+   "paragraph": 331,
+   "section": 11,
+   "sentences": 7,
+   "words": 55,
+   "preview": "— Beni çok bekletme Filiz, benim bütün hayalim bu tatilde evlenmiş olmak.",
+   "file": null
+  },
+  {
+   "paragraph": 332,
+   "section": 11,
+   "sentences": 7,
+   "words": 41,
+   "preview": "— Tamam Erol, seni fazla bekletmeyeceğim.",
+   "file": null
+  },
+  {
+   "paragraph": 333,
+   "section": 11,
+   "sentences": 6,
+   "words": 19,
+   "preview": "— Oh...",
+   "file": null
+  },
+  {
+   "paragraph": 334,
+   "section": 11,
+   "sentences": 3,
+   "words": 22,
+   "preview": "Çalışan kadının evde bir büyüğe her zaman ihtiyacı vardır.",
+   "file": null
+  },
+  {
+   "paragraph": 335,
+   "section": 11,
+   "sentences": 3,
+   "words": 14,
+   "preview": "— Sana minnettarım Filiz.",
+   "file": null
+  },
+  {
+   "paragraph": 336,
+   "section": 11,
+   "sentences": 4,
+   "words": 19,
+   "preview": "— Dur, çayı görmeden paçayı sıvama bakalım.",
+   "file": null
+  },
+  {
+   "paragraph": 337,
+   "section": 11,
+   "sentences": 2,
+   "words": 23,
+   "preview": "Elele tutuşan iki genç otobüsü bıraktıkları meydana gelince, yol arkadaşlarının ",
+   "file": null
+  },
+  {
+   "paragraph": 338,
+   "section": 11,
+   "sentences": 4,
+   "words": 15,
+   "preview": "Erol:",
+   "file": null
+  },
+  {
+   "paragraph": 339,
+   "section": 11,
+   "sentences": 6,
+   "words": 26,
+   "preview": "— Kutular sanırım porselen yemek takımları.",
+   "file": null
+  },
+  {
+   "paragraph": 340,
+   "section": 11,
+   "sentences": 4,
+   "words": 23,
+   "preview": "— Seninle oturur bir liste yaparız.",
+   "file": null
+  },
+  {
+   "paragraph": 341,
+   "section": 11,
+   "sentences": 4,
+   "words": 23,
+   "preview": "— Kıbrıs'a kadar gitmeye gerek yok, İstanbul'da ne ararsan bulursun.",
+   "file": null
+  },
+  {
+   "paragraph": 342,
+   "section": 11,
+   "sentences": 5,
+   "words": 26,
+   "preview": "— İstanbul Ataköy'de.",
+   "file": null
+  },
+  {
+   "paragraph": 343,
+   "section": 11,
+   "sentences": 4,
+   "words": 18,
+   "preview": "— Biraz müsriflik olmayacak mı?",
+   "file": null
+  },
+  {
+   "paragraph": 344,
+   "section": 11,
+   "sentences": 6,
+   "words": 28,
+   "preview": "— Ben masraftan önce senin sağlığını düşünüyorum.",
+   "file": null
+  },
+  {
+   "paragraph": 345,
+   "section": 11,
+   "sentences": 2,
+   "words": 16,
+   "preview": "— Grupla beraber mi otelden ayrılacağız?",
+   "file": null
+  },
+  {
+   "paragraph": 346,
+   "section": 11,
+   "sentences": 7,
+   "words": 34,
+   "preview": "Otobüsün yanına gelince, konuşmalarını kestiler.",
+   "file": null
+  },
+  {
+   "paragraph": 347,
+   "section": 11,
+   "sentences": 7,
+   "words": 31,
+   "preview": "— Bugün epey yorulduk.",
+   "file": null
+  },
+  {
+   "paragraph": 348,
+   "section": 11,
+   "sentences": 11,
+   "words": 67,
+   "preview": "O sırada çalan otobüsün kornası Filiz'i yalanlar gibiydi.",
+   "file": null
+  },
+  {
+   "paragraph": 349,
+   "section": 12,
+   "sentences": 5,
+   "words": 40,
+   "preview": "Erol, müzeyi gezerlerken birçoklarının tamamen Türk mimarisini yansıttığını söyl",
+   "file": null
+  },
+  {
+   "paragraph": 350,
+   "section": 12,
+   "sentences": 4,
+   "words": 26,
+   "preview": "Zamanları az olduğu için fazla gezmediler.",
+   "file": null
+  },
+  {
+   "paragraph": 351,
+   "section": 12,
+   "sentences": 1,
+   "words": 11,
+   "preview": "Yemyeşil bahçelerin, modern caddelerin ve çiçek bahçelerinin içinden geçerek Bük",
+   "file": null
+  },
+  {
+   "paragraph": 352,
+   "section": 12,
+   "sentences": 4,
+   "words": 27,
+   "preview": "Dönüş yolunda, Erol Filiz'in koltuğunu arkaya yatırmış onun uzanmasını istemişti",
+   "file": null
+  },
+  {
+   "paragraph": 353,
+   "section": 12,
+   "sentences": 6,
+   "words": 30,
+   "preview": "— İstersen sen de arkaya Cenap'ın yanına geç, konuşursunuz, canın sıkılmaz.",
+   "file": null
+  },
+  {
+   "paragraph": 354,
+   "section": 12,
+   "sentences": 5,
+   "words": 21,
+   "preview": "Filiz gözlerini kapayıp uyumaya niyetlendi.",
+   "file": null
+  },
+  {
+   "paragraph": 355,
+   "section": 12,
+   "sentences": 8,
+   "words": 44,
+   "preview": "Motorun gürültüsünü dinleye dinleye uyumaya başladı.",
+   "file": null
+  },
+  {
+   "paragraph": 356,
+   "section": 12,
+   "sentences": 7,
+   "words": 36,
+   "preview": "Geziden dönenler otelde büyük bir kargaşalık yarattı.",
+   "file": null
+  },
+  {
+   "paragraph": 357,
+   "section": 12,
+   "sentences": 6,
+   "words": 36,
+   "preview": "Kadın onları güleryüzle karşıladı:",
+   "file": null
+  },
+  {
+   "paragraph": 358,
+   "section": 12,
+   "sentences": 6,
+   "words": 25,
+   "preview": "Erol sordu:",
+   "file": null
+  },
+  {
+   "paragraph": 359,
+   "section": 12,
+   "sentences": 5,
+   "words": 42,
+   "preview": "Bizim otelin resepsiyonunda çalışan Adriyano diye bir genç adam varmış.",
+   "file": null
+  },
+  {
+   "paragraph": 360,
+   "section": 12,
+   "sentences": 10,
+   "words": 35,
+   "preview": "Ben karısına acıdım.",
+   "file": null
+  },
+  {
+   "paragraph": 362,
+   "section": 12,
+   "sentences": 4,
+   "words": 19,
+   "preview": "Filiz ok gibi yerinden fırlayınca, Erol da kalktı.",
+   "file": null
+  },
+  {
+   "paragraph": 363,
+   "section": 12,
+   "sentences": 7,
+   "words": 36,
+   "preview": "Filiz hızla dönünce Adriyano ile burun buruna geldi.",
+   "file": null
+  },
+  {
+   "paragraph": 364,
+   "section": 12,
+   "sentences": 6,
+   "words": 33,
+   "preview": "— Peki görüşelim bakalım.",
+   "file": null
+  },
+  {
+   "paragraph": 365,
+   "section": 12,
+   "sentences": 4,
+   "words": 44,
+   "preview": "Erol'un üzgün bakışları arasında terasın karanlık tarafına doğru yürüdüler.",
+   "file": null
+  },
+  {
+   "paragraph": 366,
+   "section": 12,
+   "sentences": 11,
+   "words": 62,
+   "preview": "En çok Filiz'in sesi duyuluyordu.",
+   "file": null
+  },
+  {
+   "paragraph": 367,
+   "section": 12,
+   "sentences": 3,
+   "words": 21,
+   "preview": "O arada Adriyano'nun yalvaran sesi duyuldu.",
+   "file": null
+  },
+  {
+   "paragraph": 368,
+   "section": 12,
+   "sentences": 5,
+   "words": 20,
+   "preview": "Adriyano onu kucaklamak için ellerini uzatınca:",
+   "file": null
+  },
+  {
+   "paragraph": 369,
+   "section": 12,
+   "sentences": 4,
+   "words": 27,
+   "preview": "— Vur, istediğin kadar vur, ama beni bırakıp gitme.",
+   "file": null
+  },
+  {
+   "paragraph": 370,
+   "section": 12,
+   "sentences": 5,
+   "words": 20,
+   "preview": "— Nişanlanacak mısın?",
+   "file": null
+  },
+  {
+   "paragraph": 371,
+   "section": 12,
+   "sentences": 5,
+   "words": 23,
+   "preview": "— Hayır sana yalan söylemedim.",
+   "file": null
+  },
+  {
+   "paragraph": 372,
+   "section": 12,
+   "sentences": 5,
+   "words": 31,
+   "preview": "— Senin için o kadar basit, ama benim için değil.",
+   "file": null
+  },
+  {
+   "paragraph": 373,
+   "section": 12,
+   "sentences": 6,
+   "words": 26,
+   "preview": "Benden sana hayır yok.",
+   "file": null
+  },
+  {
+   "paragraph": 374,
+   "section": 12,
+   "sentences": 6,
+   "words": 34,
+   "preview": "Erol karanlık köşesinden çıkarak:",
+   "file": null
+  },
+  {
+   "paragraph": 375,
+   "section": 12,
+   "sentences": 6,
+   "words": 29,
+   "preview": "Onların terastan ayrılmasıyla, birisi kendisini havuza attı.",
+   "file": null
+  },
+  {
+   "paragraph": 376,
+   "section": 12,
+   "sentences": 5,
+   "words": 38,
+   "preview": "Filiz itiraz etmeyince beraberce arka kapıdan çıkarak, açık hava tiyatrosuna yön",
+   "file": null
+  },
+  {
+   "paragraph": 377,
+   "section": 12,
+   "sentences": 5,
+   "words": 29,
+   "preview": "Kumsala yanyana oturup, mehtabın suya vuran pırıl pırıl akislerini seyrettiler.",
+   "file": null
+  },
+  {
+   "paragraph": 378,
+   "section": 12,
+   "sentences": 8,
+   "words": 48,
+   "preview": "Aylardır sevdiği kız, nihayet yanındaydı.",
+   "file": null
+  },
+  {
+   "paragraph": 379,
+   "section": 12,
+   "sentences": 4,
+   "words": 22,
+   "preview": "— Bırak artık üzülmeyi Filiz, burada iki gecemiz kaldı.",
+   "file": null
+  },
+  {
+   "paragraph": 380,
+   "section": 12,
+   "sentences": 6,
+   "words": 33,
+   "preview": "Kollarıyla Filiz'i sardı, hiç itiraz görmeyince daha sıkı sarıldı.",
+   "file": null
+  },
+  {
+   "paragraph": 381,
+   "section": 12,
+   "sentences": 8,
+   "words": 61,
+   "preview": "— Hata bende Erol, ona üzülüyorum.",
+   "file": null
+  },
+  {
+   "paragraph": 382,
+   "section": 12,
+   "sentences": 6,
+   "words": 39,
+   "preview": "— O nasıl söz Filiz, ben senin yaptığını hafiflik olarak kabul etmiyorum.",
+   "file": null
+  },
+  {
+   "paragraph": 383,
+   "section": 12,
+   "sentences": 6,
+   "words": 27,
+   "preview": "Olay hepimizin gözleri önünde cereyan etti.",
+   "file": null
+  },
+  {
+   "paragraph": 384,
+   "section": 12,
+   "sentences": 6,
+   "words": 38,
+   "preview": "Erol elinden tutarak Filiz'i yerinden kaldırdı.",
+   "file": null
+  },
+  {
+   "paragraph": 385,
+   "section": 12,
+   "sentences": 7,
+   "words": 31,
+   "preview": "Güler de henüz gelmişti.",
+   "file": null
+  },
+  {
+   "paragraph": 386,
+   "section": 12,
+   "sentences": 6,
+   "words": 25,
+   "preview": "— Ne gördüysem aldım.",
+   "file": null
+  },
+  {
+   "paragraph": 387,
+   "section": 12,
+   "sentences": 6,
+   "words": 30,
+   "preview": "— Siz uçakla mı dönüyorsunuz?",
+   "file": null
+  },
+  {
+   "paragraph": 388,
+   "section": 12,
+   "sentences": 5,
+   "words": 20,
+   "preview": "— Karısı mı dedin?",
+   "file": null
+  },
+  {
+   "paragraph": 389,
+   "section": 12,
+   "sentences": 3,
+   "words": 17,
+   "preview": "— Vay edep vay, hani senin için ölüp bayılıyordu.",
+   "file": null
+  },
+  {
+   "paragraph": 390,
+   "section": 12,
+   "sentences": 3,
+   "words": 21,
+   "preview": "Ondan sonra tüm olayları anlattı.",
+   "file": null
+  },
+  {
+   "paragraph": 391,
+   "section": 12,
+   "sentences": 7,
+   "words": 40,
+   "preview": "İki arkadaş uzun uzun herşeyi konuştular.",
+   "file": null
+  },
+  {
+   "paragraph": 392,
+   "section": 12,
+   "sentences": 5,
+   "words": 36,
+   "preview": "Günlerdir içindeki duyguların kararsızlığı içinde bunalan Filiz kendiliğinden ge",
+   "file": null
+  },
+  {
+   "paragraph": 393,
+   "section": 12,
+   "sentences": 5,
+   "words": 44,
+   "preview": "Bunu hiç unutmayacaktı.",
+   "file": null
+  },
+  {
+   "paragraph": 394,
+   "section": 12,
+   "sentences": 6,
+   "words": 29,
+   "preview": "Ona, tertemiz gelecek sunuyordu.",
+   "file": null
+  },
+  {
+   "paragraph": 395,
+   "section": 12,
+   "sentences": 4,
+   "words": 25,
+   "preview": "Artık Adriyano için ağlamayacaktı.",
+   "file": null
+  },
+  {
+   "paragraph": 396,
+   "section": 13,
+   "sentences": 1,
+   "words": 16,
+   "preview": "Filiz aldığı tüm bu kararlara rağmen bütün gece gözlerinden süzülen yaşlara enge",
+   "file": null
+  },
+  {
+   "paragraph": 397,
+   "section": 13,
+   "sentences": 5,
+   "words": 52,
+   "preview": "Ertesi günü onu biraz soluk gören Erol, geceyi uykusuz geçirdiğini anlamış, duyg",
+   "file": null
+  },
+  {
+   "paragraph": 398,
+   "section": 13,
+   "sentences": 2,
+   "words": 15,
+   "preview": "Neyse bir geceleri kalmıştı.",
+   "file": null
+  },
+  {
+   "paragraph": 399,
+   "section": 13,
+   "sentences": 4,
+   "words": 48,
+   "preview": "Filiz ile Erol son gecelerini yine tiyatroya, deniz kıyısına giderek, sarmaş dol",
+   "file": null
+  },
+  {
+   "paragraph": 400,
+   "section": 14,
+   "sentences": 3,
+   "words": 31,
+   "preview": "Erol saat altıda gelip, onu aldı ve hemen yola çıktılar.",
+   "file": null
+  },
+  {
+   "paragraph": 401,
+   "section": 14,
+   "sentences": 7,
+   "words": 43,
+   "preview": "Saat dokuzda kalkan uçakları, onu beş geçe İstanbul'a indi.",
+   "file": null
+  },
+  {
+   "paragraph": 402,
+   "section": 15,
+   "sentences": 8,
+   "words": 42,
+   "preview": "Erol numarayı çabuk çabuk çevirerek telefonun açılmasını sabırsızlıkla bekledi, ",
+   "file": null
+  },
+  {
+   "paragraph": 403,
+   "section": 15,
+   "sentences": 6,
+   "words": 46,
+   "preview": "Erol'un annesi, telefonda oğlunun sesini duyunca, sevincinden ne yapacağını şaşı",
+   "file": null
+  },
+  {
+   "paragraph": 404,
+   "section": 16,
+   "sentences": 4,
+   "words": 25,
+   "preview": "Otobüsle yola çıkacak kafile öğleye doğru toplanmaya başladı.",
+   "file": null
+  },
+  {
+   "paragraph": 405,
+   "section": 16,
+   "sentences": 6,
+   "words": 48,
+   "preview": "On beş günlüğüne gelenlerin dışında, herkes arabalara bindi.",
+   "file": null
+  },
+  {
+   "paragraph": 406,
+   "section": 16,
+   "sentences": 8,
+   "words": 38,
+   "preview": "— Nerede o, ne olur söyleyin nerede Filiz? diye yalvarmaya başladı.",
+   "file": null
+  },
+  {
+   "paragraph": 407,
+   "section": 16,
+   "sentences": 8,
+   "words": 26,
+   "preview": "İngilizce yapılan bu konuşmayı çoğu anlamıyordu.",
+   "file": null
+  },
+  {
+   "paragraph": 408,
+   "section": 16,
+   "sentences": 5,
+   "words": 20,
+   "preview": "Söylene söylene, arabadan inip, kendini çimenlerin üzerine attı.",
+   "file": null
+  },
+  {
+   "paragraph": 409,
+   "section": 16,
+   "sentences": 3,
+   "words": 20,
+   "preview": "Otobüsler kornalarını çalarak, kalanları selamlayıp, hareket ettiler.",
+   "file": null
+  },
+  {
+   "paragraph": 410,
+   "section": 16,
+   "sentences": 4,
+   "words": 25,
+   "preview": "— Ne yapabilirdi ki, biraz daha konuşsaydı kalkıp aşağıya atacaktım.",
+   "file": null
+  },
+  {
+   "paragraph": 411,
+   "section": 16,
+   "sentences": 4,
+   "words": 21,
+   "preview": "— Üzülme canım, Filiz onu iyi tokatlamış.",
+   "file": null
+  },
+  {
+   "paragraph": 412,
+   "section": 16,
+   "sentences": 5,
+   "words": 25,
+   "preview": "Olayların tümünü Cenap'a aktaran Güler, Marmaris programlarını da söyledi.",
+   "file": null
+  },
+  {
+   "paragraph": 413,
+   "section": 16,
+   "sentences": 8,
+   "words": 35,
+   "preview": "— Yer varsa yine hep beraber kalırız.",
+   "file": null
+  },
+  {
+   "paragraph": 414,
+   "section": 16,
+   "sentences": 8,
+   "words": 39,
+   "preview": "— Sen de uçakla dönmek istediğini söyleseydin, biz de dönerdik.",
+   "file": null
+  },
+  {
+   "paragraph": 415,
+   "section": 16,
+   "sentences": 2,
+   "words": 11,
+   "preview": "— Bulgarların işi hiç belli olmaz.",
+   "file": null
+  },
+  {
+   "paragraph": 416,
+   "section": 16,
+   "sentences": 6,
+   "words": 55,
+   "preview": "Tam o sırada, şoför, bir yerden geçerken, arabayı yavaşlatarak «sağ tarafta çıpl",
+   "file": null
+  },
+  {
+   "paragraph": 417,
+   "section": 16,
+   "sentences": 1,
+   "words": 10,
+   "preview": "Romanya'nın bereketli topraklarını geride bırakan otobüsler peşpeşe, Bulgar sını",
+   "file": null
+  },
+  {
+   "paragraph": 418,
+   "section": 17,
+   "sentences": 5,
+   "words": 46,
+   "preview": "Erol'la Filiz, pasaport ve gümrük işlerini bitirmeden, dövizle satış yapan yerle",
+   "file": null
+  },
+  {
+   "paragraph": 419,
+   "section": 17,
+   "sentences": 2,
+   "words": 12,
+   "preview": "— Gördün mü bak, burada daha iyilerini bulduk.",
+   "file": null
+  },
+  {
+   "paragraph": 420,
+   "section": 17,
+   "sentences": 2,
+   "words": 16,
+   "preview": "Alandan çıkarak bir taksiye bindiler ve Ataköy'de ablasının evine geldiler.",
+   "file": null
+  },
+  {
+   "paragraph": 421,
+   "section": 17,
+   "sentences": 10,
+   "words": 45,
+   "preview": "— Çekinme güzelim, dedi.",
+   "file": null
+  },
+  {
+   "paragraph": 422,
+   "section": 17,
+   "sentences": 3,
+   "words": 16,
+   "preview": "Eve gelince, az olan eşyalarını alıp, asansörle yukarıya çıktılar.",
+   "file": null
+  },
+  {
+   "paragraph": 423,
+   "section": 17,
+   "sentences": 4,
+   "words": 18,
+   "preview": "— Gel güzel kızım, gel.",
+   "file": null
+  },
+  {
+   "paragraph": 424,
+   "section": 17,
+   "sentences": 2,
+   "words": 10,
+   "preview": "— Bana hoşgeldin yok mu anne?",
+   "file": null
+  },
+  {
+   "paragraph": 425,
+   "section": 17,
+   "sentences": 4,
+   "words": 18,
+   "preview": "Annesi ona da sarılarak:",
+   "file": null
+  },
+  {
+   "paragraph": 426,
+   "section": 17,
+   "sentences": 2,
+   "words": 16,
+   "preview": "Erol'un ablası da, koşa koşa gelip, her ikisini de kucakladı, öptü.",
+   "file": null
+  },
+  {
+   "paragraph": 427,
+   "section": 17,
+   "sentences": 9,
+   "words": 46,
+   "preview": "Filiz ellerini yıkamak için banyoya girince Erol usulca ablasına:",
+   "file": null
+  },
+  {
+   "paragraph": 428,
+   "section": 17,
+   "sentences": 4,
+   "words": 19,
+   "preview": "Banyodan çıkan Filiz, sofrada gösterilen yere oturarak kahvaltıya başladı.",
+   "file": null
+  },
+  {
+   "paragraph": 429,
+   "section": 17,
+   "sentences": 3,
+   "words": 19,
+   "preview": "— Sana yatak hazırladım Filiz, yat biraz dinlen canım, yorgun görünüyorsun.",
+   "file": null
+  },
+  {
+   "paragraph": 430,
+   "section": 17,
+   "sentences": 3,
+   "words": 19,
+   "preview": "Filiz, Erol'un annesinden izin isteyerek odasına çekildi.",
+   "file": null
+  },
+  {
+   "paragraph": 431,
+   "section": 17,
+   "sentences": 6,
+   "words": 34,
+   "preview": "Erol, annesi ve ablasıyla yalnız kalınca, annesi:",
+   "file": null
+  },
+  {
+   "paragraph": 432,
+   "section": 17,
+   "sentences": 6,
+   "words": 42,
+   "preview": "Ana oğul, odaya giderken, annesi oğluna sarılarak:",
+   "file": null
+  },
+  {
+   "paragraph": 433,
+   "section": 17,
+   "sentences": 6,
+   "words": 30,
+   "preview": "— Filiz'in bir şartı var anne.",
+   "file": null
+  },
+  {
+   "paragraph": 434,
+   "section": 17,
+   "sentences": 9,
+   "words": 42,
+   "preview": "— Allah gönlüne göre verdi, yavrum.",
+   "file": null
+  },
+  {
+   "paragraph": 435,
+   "section": 18,
+   "sentences": 5,
+   "words": 58,
+   "preview": "Otobüsle gelenler gümrük kapılarında bir hayli bekletildikten ve sıkı arandıktan",
+   "file": null
+  },
+  {
+   "paragraph": 436,
+   "section": 18,
+   "sentences": 7,
+   "words": 59,
+   "preview": "Bu arada yemek yediklerine, bin defa pişman oldular ve hemen yola çıktılar.",
+   "file": null
+  },
+  {
+   "paragraph": 437,
+   "section": 19,
+   "sentences": 5,
+   "words": 19,
+   "preview": "Öte yandan...",
+   "file": null
+  },
+  {
+   "paragraph": 438,
+   "section": 19,
+   "sentences": 5,
+   "words": 21,
+   "preview": "Filiz'in uyuduğu odanın kapısına kulağını dayayarak, içeriyi dinledi.",
+   "file": null
+  },
+  {
+   "paragraph": 439,
+   "section": 19,
+   "sentences": 5,
+   "words": 16,
+   "preview": "Sonra gece uyuyamazlardı.",
+   "file": null
+  },
+  {
+   "paragraph": 440,
+   "section": 19,
+   "sentences": 3,
+   "words": 13,
+   "preview": "Filiz'in bavulu da ortada yoktu.",
+   "file": null
+  },
+  {
+   "paragraph": 441,
+   "section": 19,
+   "sentences": 5,
+   "words": 29,
+   "preview": "Evin her yanını tekrar aradı, balkona çıktı etrafa bakındı.",
+   "file": null
+  },
+  {
+   "paragraph": 442,
+   "section": 19,
+   "sentences": 4,
+   "words": 24,
+   "preview": "Neden sonra, çocukların içeriye dolan sesleriyle fırladı.",
+   "file": null
+  },
+  {
+   "paragraph": 443,
+   "section": 19,
+   "sentences": 5,
+   "words": 26,
+   "preview": "— Hoş bulduk canlarım.",
+   "file": null
+  },
+  {
+   "paragraph": 444,
+   "section": 19,
+   "sentences": 2,
+   "words": 20,
+   "preview": "Erol derin bir nefes alarak, geçirdiği üzüntülü dakikaları unutmak, için yeğenle",
+   "file": null
+  },
+  {
+   "paragraph": 445,
+   "section": 19,
+   "sentences": 4,
+   "words": 30,
+   "preview": "Erol onları ellerinde tutarak, valizinin başına götürdü.",
+   "file": null
+  },
+  {
+   "paragraph": 446,
+   "section": 19,
+   "sentences": 8,
+   "words": 37,
+   "preview": "— Nerelerdesiniz?",
+   "file": null
+  },
+  {
+   "paragraph": 447,
+   "section": 19,
+   "sentences": 5,
+   "words": 24,
+   "preview": "— Nasıl, Filiz burayı beğendin mi?",
+   "file": null
+  },
+  {
+   "paragraph": 448,
+   "section": 19,
+   "sentences": 6,
+   "words": 33,
+   "preview": "— Evet, aslında burası Mamai'den güzel.",
+   "file": null
+  },
+  {
+   "paragraph": 449,
+   "section": 19,
+   "sentences": 4,
+   "words": 18,
+   "preview": "— Evet annen söyledi, zaten oraya kadar yürüdük.",
+   "file": null
+  },
+  {
+   "paragraph": 450,
+   "section": 19,
+   "sentences": 5,
+   "words": 21,
+   "preview": "— Evet, gittikçe büyüyor.",
+   "file": null
+  },
+  {
+   "paragraph": 451,
+   "section": 19,
+   "sentences": 4,
+   "words": 26,
+   "preview": "İkisi elele telefonun bulunduğu yere geçerlerken Erol:",
+   "file": null
+  },
+  {
+   "paragraph": 452,
+   "section": 19,
+   "sentences": 7,
+   "words": 39,
+   "preview": "— Şoke olacaklar.",
+   "file": null
+  },
+  {
+   "paragraph": 453,
+   "section": 19,
+   "sentences": 4,
+   "words": 23,
+   "preview": "Filiz elini tutan Erol'un verdiği güvenle telefonu çevirdi.",
+   "file": null
+  },
+  {
+   "paragraph": 454,
+   "section": 19,
+   "sentences": 4,
+   "words": 9,
+   "preview": "— Alo...",
+   "file": null
+  },
+  {
+   "paragraph": 455,
+   "section": 19,
+   "sentences": 3,
+   "words": 13,
+   "preview": "— Döndük anne, bugün sabah uçakla döndük.",
+   "file": null
+  },
+  {
+   "paragraph": 456,
+   "section": 19,
+   "sentences": 5,
+   "words": 29,
+   "preview": "— Evet, otobüsle gitmiştik ama, ben biraz rahatsızlanınca arkadaşım Erol, beni u",
+   "file": null
+  },
+  {
+   "paragraph": 457,
+   "section": 19,
+   "sentences": 5,
+   "words": 14,
+   "preview": "Erol Samsun'da çalışıyor.",
+   "file": null
+  },
+  {
+   "paragraph": 458,
+   "section": 19,
+   "sentences": 7,
+   "words": 51,
+   "preview": "Şimdi ben, Ataköy'de, Erol'un ablasının evinde, onun annesiyle beraberim.",
+   "file": null
+  },
+  {
+   "paragraph": 459,
+   "section": 19,
+   "sentences": 6,
+   "words": 52,
+   "preview": "— İyi günler efendim, ben Erol.",
+   "file": null
+  },
+  {
+   "paragraph": 460,
+   "section": 19,
+   "sentences": 6,
+   "words": 22,
+   "preview": "— Teşekkür ederim oğlum.",
+   "file": null
+  },
+  {
+   "paragraph": 461,
+   "section": 19,
+   "sentences": 3,
+   "words": 14,
+   "preview": "— Sizin hayır dualarınız mutluluğumuzun temeli olacaktır.",
+   "file": null
+  },
+  {
+   "paragraph": 462,
+   "section": 19,
+   "sentences": 5,
+   "words": 17,
+   "preview": "— Bekliyeceğiz efendim.",
+   "file": null
+  },
+  {
+   "paragraph": 463,
+   "section": 19,
+   "sentences": 2,
+   "words": 16,
+   "preview": "O gün akşama kadar, hem dinlendiler, hem yapılacak işleri konuştular.",
+   "file": null
+  },
+  {
+   "paragraph": 464,
+   "section": 19,
+   "sentences": 6,
+   "words": 45,
+   "preview": "— Çocuklar, siz hiç telâşlanmayın.",
+   "file": null
+  },
+  {
+   "paragraph": 465,
+   "section": 20,
+   "sentences": 5,
+   "words": 43,
+   "preview": "Geç yenen öğle yemeğinden sonra, Erol Filiz'i alıp dolaşmaya çıktı.",
+   "file": null
+  },
+  {
+   "paragraph": 466,
+   "section": 20,
+   "sentences": 6,
+   "words": 28,
+   "preview": "Sahilde, aşağıya doğru yürürken gördükleri bir mobilyacıya girdiler.",
+   "file": null
+  },
+  {
+   "paragraph": 467,
+   "section": 20,
+   "sentences": 3,
+   "words": 29,
+   "preview": "Akşam, eve gelen enişte, kayınbiraderini ve gelini büyük bir coşku ile karşıladı",
+   "file": null
+  },
+  {
+   "paragraph": 468,
+   "section": 20,
+   "sentences": 2,
+   "words": 9,
+   "preview": "Abla merakla sordu:",
+   "file": null
+  },
+  {
+   "paragraph": 469,
+   "section": 20,
+   "sentences": 4,
+   "words": 38,
+   "preview": "— Elbette, kışın Erol geldiği zaman söylemişti.",
+   "file": null
+  },
+  {
+   "paragraph": 470,
+   "section": 20,
+   "sentences": 4,
+   "words": 23,
+   "preview": "Hepsi gülüştüler.",
+   "file": null
+  },
+  {
+   "paragraph": 471,
+   "section": 20,
+   "sentences": 5,
+   "words": 21,
+   "preview": "— Buyurun efendim, ben Erol'un eniştesiyim.",
+   "file": null
+  },
+  {
+   "paragraph": 472,
+   "section": 20,
+   "sentences": 3,
+   "words": 20,
+   "preview": "— Sizin iyi duygularınıza ben de iştirak ediyorum beyefendi.",
+   "file": null
+  },
+  {
+   "paragraph": 473,
+   "section": 20,
+   "sentences": 5,
+   "words": 41,
+   "preview": "— Beyefendi, bu karar hiç de acele alınmış bir karar değil.",
+   "file": null
+  },
+  {
+   "paragraph": 474,
+   "section": 20,
+   "sentences": 4,
+   "words": 38,
+   "preview": "Bu geziden dönmelerini bekledim.",
+   "file": null
+  },
+  {
+   "paragraph": 475,
+   "section": 20,
+   "sentences": 5,
+   "words": 19,
+   "preview": "— Annesi Filiz'in rahatsızlığından bahsetti.",
+   "file": null
+  },
+  {
+   "paragraph": 476,
+   "section": 20,
+   "sentences": 5,
+   "words": 21,
+   "preview": "Telefonu Filiz'e verdi.",
+   "file": null
+  },
+  {
+   "paragraph": 477,
+   "section": 20,
+   "sentences": 6,
+   "words": 33,
+   "preview": "— Biraz midem rahatsızlık verdi baba.",
+   "file": null
+  },
+  {
+   "paragraph": 478,
+   "section": 20,
+   "sentences": 7,
+   "words": 45,
+   "preview": "— Annen güzel bir haber verdi kızım.",
+   "file": null
+  },
+  {
+   "paragraph": 479,
+   "section": 20,
+   "sentences": 5,
+   "words": 24,
+   "preview": "— Sağol, teşekkür ederim baba.",
+   "file": null
+  },
+  {
+   "paragraph": 480,
+   "section": 20,
+   "sentences": 5,
+   "words": 37,
+   "preview": "— Efendim, kızımız da müsbet karar vermiş, ağzından duymak istedim.",
+   "file": null
+  },
+  {
+   "paragraph": 481,
+   "section": 20,
+   "sentences": 6,
+   "words": 30,
+   "preview": "— Tabii efendim.",
+   "file": null
+  },
+  {
+   "paragraph": 482,
+   "section": 20,
+   "sentences": 7,
+   "words": 43,
+   "preview": "— Bu günler çok uzak değil beyefendi.",
+   "file": null
+  },
+  {
+   "paragraph": 483,
+   "section": 20,
+   "sentences": 7,
+   "words": 26,
+   "preview": "— Oldu efendim.",
+   "file": null
+  },
+  {
+   "paragraph": 484,
+   "section": 20,
+   "sentences": 5,
+   "words": 12,
+   "preview": "— Elbette beyefendi.",
+   "file": null
+  },
+  {
+   "paragraph": 485,
+   "section": 20,
+   "sentences": 5,
+   "words": 29,
+   "preview": "Enişte oynayarak, gelip Erol'un karşısına dikildi:",
+   "file": null
+  },
+  {
+   "paragraph": 486,
+   "section": 20,
+   "sentences": 3,
+   "words": 20,
+   "preview": "Küçüklerin birisi evdeki neşeli havayı sezerek babasına:",
+   "file": null
+  },
+  {
+   "paragraph": 487,
+   "section": 20,
+   "sentences": 4,
+   "words": 21,
+   "preview": "— Hayır canım dayın evleniyor, ben o hatayı yapalı çok oldu.",
+   "file": null
+  },
+  {
+   "paragraph": 488,
+   "section": 20,
+   "sentences": 5,
+   "words": 36,
+   "preview": "— Benim dayım kafese girmez, o çok güçlüdür, kafesi kırar parçalar.",
+   "file": null
+  },
+  {
+   "paragraph": 489,
+   "section": 20,
+   "sentences": 4,
+   "words": 20,
+   "preview": "Çocuklar anlamsız sorularını devam ettirir, — Kiminle girecek kafese baba?",
+   "file": null
+  },
+  {
+   "paragraph": 490,
+   "section": 20,
+   "sentences": 2,
+   "words": 23,
+   "preview": "Çocuğun bu sorusunu Filiz'in elini tutup konuşmaları dinlemekte olan Erol cevapl",
+   "file": null
+  },
+  {
+   "paragraph": 491,
+   "section": 20,
+   "sentences": 4,
+   "words": 23,
+   "preview": "Erol'un annesi büyük bir mutlulukla, oğlunu ve gelin adayını izliyordu.",
+   "file": null
+  },
+  {
+   "paragraph": 492,
+   "section": 20,
+   "sentences": 7,
+   "words": 59,
+   "preview": "Uyku zamanı gelince herkes odasına çekildi.",
+   "file": null
+  },
+  {
+   "paragraph": 493,
+   "section": 21,
+   "sentences": 5,
+   "words": 42,
+   "preview": "Pazar günü, aile kahvaltıda iken, kapı çalındı.",
+   "file": null
+  },
+  {
+   "paragraph": 494,
+   "section": 21,
+   "sentences": 5,
+   "words": 30,
+   "preview": "Filiz’le Güler birbirlerine sarılarak hasret giderdiler.",
+   "file": null
+  },
+  {
+   "paragraph": 495,
+   "section": 21,
+   "sentences": 4,
+   "words": 18,
+   "preview": "— Erol, bu ne hız böyle, Allah versin, dedi.",
+   "file": null
+  },
+  {
+   "paragraph": 496,
+   "section": 21,
+   "sentences": 6,
+   "words": 54,
+   "preview": "Dört arkadaş oturup Marmaris gezisinin programını yaptılar.",
+   "file": null
+  },
+  {
+   "paragraph": 497,
+   "section": 21,
+   "sentences": 2,
+   "words": 9,
+   "preview": "Ömür kadındı şu Erol'un ablası.",
+   "file": null
+  },
+  {
+   "paragraph": 498,
+   "section": 21,
+   "sentences": 8,
+   "words": 53,
+   "preview": "Pazartesi ve salı günleri, telâş içinde geçti.",
+   "file": null
+  },
+  {
+   "paragraph": 499,
+   "section": 21,
+   "sentences": 2,
+   "words": 17,
+   "preview": "Güler’le Cenap, salı gecesi otobüsle Marmaris'e hareket ettiler.",
+   "file": null
+  },
+  {
+   "paragraph": 500,
+   "section": 21,
+   "sentences": 6,
+   "words": 38,
+   "preview": "Erol kendi arabasını Samsun'dan getirip İstanbul'a bırakmıştı.",
+   "file": null
+  },
+  {
+   "paragraph": 501,
+   "section": 21,
+   "sentences": 3,
+   "words": 12,
+   "preview": "— Annem mutlaka hazırlık yapmıştır.",
+   "file": null
+  },
+  {
+   "paragraph": 502,
+   "section": 21,
+   "sentences": 4,
+   "words": 24,
+   "preview": "Kafile, nihayet Filiz’lerin Bahçelievler'deki evlerine vasıl oldu.",
+   "file": null
+  },
+  {
+   "paragraph": 503,
+   "section": 21,
+   "sentences": 3,
+   "words": 16,
+   "preview": "— Haydi bakalım, şimdi sıra sende.",
+   "file": null
+  },
+  {
+   "paragraph": 504,
+   "section": 21,
+   "sentences": 3,
+   "words": 21,
+   "preview": "Erol, Filiz'in elini minnetle sıkarak, önce annesiyle, sonra babasıyla ve diğer ",
+   "file": null
+  },
+  {
+   "paragraph": 505,
+   "section": 21,
+   "sentences": 5,
+   "words": 27,
+   "preview": "Erol eşyaları Filiz'in odasına taşıdı.",
+   "file": null
+  },
+  {
+   "paragraph": 506,
+   "section": 21,
+   "sentences": 2,
+   "words": 21,
+   "preview": "Erol, Filiz'i alarak, çiçek ve fotoğraf işini halletmek için dışarıya çıktı.",
+   "file": null
+  },
+  {
+   "paragraph": 507,
+   "section": 21,
+   "sentences": 6,
+   "words": 52,
+   "preview": "Erol Filiz'in ellerini dudaklarına götürüp öperek:",
+   "file": null
+  },
+  {
+   "paragraph": 508,
+   "section": 21,
+   "sentences": 6,
+   "words": 37,
+   "preview": "— Elbette seviyorum Erol.",
+   "file": null
+  },
+  {
+   "paragraph": 509,
+   "section": 21,
+   "sentences": 3,
+   "words": 16,
+   "preview": "— Beni dünyanın en mutlu erkeği yaptın canım.",
+   "file": null
+  },
+  {
+   "paragraph": 510,
+   "section": 21,
+   "sentences": 6,
+   "words": 30,
+   "preview": "İki sevgili sarmaş dolaş bir süre oturdular.",
+   "file": null
+  },
+  {
+   "paragraph": 511,
+   "section": 21,
+   "sentences": 5,
+   "words": 45,
+   "preview": "Arabalarına binip evlerine geldiler.",
+   "file": null
+  },
+  {
+   "paragraph": 512,
+   "section": 21,
+   "sentences": 5,
+   "words": 29,
+   "preview": "İçi, kanayan bir yara gibi sızladı.",
+   "file": null
+  },
+  {
+   "paragraph": 513,
+   "section": 21,
+   "sentences": 5,
+   "words": 19,
+   "preview": "Bir an duraksayan Filiz:",
+   "file": null
+  },
+  {
+   "paragraph": 514,
+   "section": 21,
+   "sentences": 4,
+   "words": 34,
+   "preview": "Biraz sonra odaya giren Erol onu bu şahane kıyafeti içinde görünce, gelip kucakl",
+   "file": null
+  },
+  {
+   "paragraph": 515,
+   "section": 21,
+   "sentences": 4,
+   "words": 24,
+   "preview": "Filiz onun kravatını düzelterek; hemen ekledi:",
+   "file": null
+  },
+  {
+   "paragraph": 516,
+   "section": 21,
+   "sentences": 2,
+   "words": 15,
+   "preview": "İki sevgili elele tutuşarak davetlilerin huzuruna çıktılar.",
+   "file": null
+  },
+  {
+   "paragraph": 517,
+   "section": 21,
+   "sentences": 5,
+   "words": 29,
+   "preview": "Bir aile büyüğü, nişan yüzüklerini, ömür boyu mutluluk dilekleriyle taktı.",
+   "file": null
+  },
+  {
+   "paragraph": 518,
+   "section": 21,
+   "sentences": 4,
+   "words": 16,
+   "preview": "Erkek tarafı, evde misafir edildi.",
+   "file": null
+  },
+  {
+   "paragraph": 519,
+   "section": 21,
+   "sentences": 5,
+   "words": 36,
+   "preview": "Öğleden sonra Erol'un ablası ve eniştesi, annelerini de alarak İstanbul'a döndül",
+   "file": null
+  },
+  {
+   "paragraph": 520,
+   "section": 21,
+   "sentences": 5,
+   "words": 41,
+   "preview": "Cuma günü annesinin, babasının sıkı tembihleri arasında, Marmaris'e doğru yola ç",
+   "file": null
+  },
+  {
+   "paragraph": 521,
+   "section": 21,
+   "sentences": 7,
+   "words": 46,
+   "preview": "Filiz de mutlu görünüyordu.",
+   "file": null
+  },
+  {
+   "paragraph": 522,
+   "section": 22,
+   "sentences": 5,
+   "words": 35,
+   "preview": "Birkaç defa mola verip, dinlenerek, Filiz'i yormadan akşam geç vakit Marmaris'e ",
+   "file": null
+  },
+  {
+   "paragraph": 523,
+   "section": 22,
+   "sentences": 5,
+   "words": 24,
+   "preview": "Evet, yanyana iki oda ayrılmıştı.",
+   "file": null
+  },
+  {
+   "paragraph": 524,
+   "section": 22,
+   "sentences": 6,
+   "words": 27,
+   "preview": "Her taraftan müzik sesi geliyordu.",
+   "file": null
+  },
+  {
+   "paragraph": 525,
+   "section": 22,
+   "sentences": 5,
+   "words": 25,
+   "preview": "Otele dönüp, önce güzel bir yemek yediler.",
+   "file": null
+  },
+  {
+   "paragraph": 526,
+   "section": 22,
+   "sentences": 3,
+   "words": 14,
+   "preview": "— Romanya'ya gittiğine pişman mısın canım?",
+   "file": null
+  },
+  {
+   "paragraph": 527,
+   "section": 22,
+   "sentences": 5,
+   "words": 31,
+   "preview": "— O zaman belki de birbirimizi bulamazdık.",
+   "file": null
+  },
+  {
+   "paragraph": 528,
+   "section": 22,
+   "sentences": 2,
+   "words": 16,
+   "preview": "— Doğru Erol, burada daha güzel günlerimiz olacak.",
+   "file": null
+  },
+  {
+   "paragraph": 529,
+   "section": 22,
+   "sentences": 2,
+   "words": 16,
+   "preview": "Otelin önünde otururken Güler’le Cenap gelip onları buldular.",
+   "file": null
+  },
+  {
+   "paragraph": 530,
+   "section": 22,
+   "sentences": 7,
+   "words": 43,
+   "preview": "On beş gün Marmaris'te çok güzel bir tatil geçirdiler.",
+   "file": null
+  },
+  {
+   "paragraph": 531,
+   "section": 22,
+   "sentences": 5,
+   "words": 32,
+   "preview": "Erol Filiz'den zor ayrıldı.",
+   "file": null
+  },
+  {
+   "paragraph": 532,
+   "section": 22,
+   "sentences": 5,
+   "words": 28,
+   "preview": "Arabada Güler ve Cenap’la yalnız kalan Erol, yol boyu onların projeleriyle ilgil",
+   "file": null
+  },
+  {
+   "paragraph": 533,
+   "section": 22,
+   "sentences": 6,
+   "words": 43,
+   "preview": "O zaman Erol onlara «Hiç olmazsa bir nişan yapın, daha rahat olursunuz.",
+   "file": null
+  },
+  {
+   "paragraph": 534,
+   "section": 22,
+   "sentences": 5,
+   "words": 37,
+   "preview": "Ertesi günü onları alıp, ablasının kuyumcusuna götürdü.",
+   "file": null
+  },
+  {
+   "paragraph": 535,
+   "section": 23,
+   "sentences": 5,
+   "words": 36,
+   "preview": "Erol, İstanbul'daki işlerini iki gün içinde toparlayıp, Samsun'a gitmek üzere yo",
+   "file": null
+  },
+  {
+   "paragraph": 536,
+   "section": 23,
+   "sentences": 5,
+   "words": 22,
+   "preview": "Sabah erkenden Ankara'ya yola çıktı.",
+   "file": null
+  },
+  {
+   "paragraph": 537,
+   "section": 23,
+   "sentences": 5,
+   "words": 41,
+   "preview": "Filiz’le kataloglardan bazı eşyaları seçtiler.",
+   "file": null
+  },
+  {
+   "paragraph": 538,
+   "section": 23,
+   "sentences": 2,
+   "words": 11,
+   "preview": "Nikâh işlemlerine baktılar.",
+   "file": null
+  },
+  {
+   "paragraph": 539,
+   "section": 23,
+   "sentences": 4,
+   "words": 28,
+   "preview": "Evde hep beraber Ağustos'un ikinci yarısında gün alınması kararlaştırıldı.",
+   "file": null
+  },
+  {
+   "paragraph": 540,
+   "section": 23,
+   "sentences": 5,
+   "words": 22,
+   "preview": "Erol, tüm işlerini tamamlayıp, sevgilisinden zorla ayrılarak, Samsun'a gitti.",
+   "file": null
+  },
+  {
+   "paragraph": 541,
+   "section": 23,
+   "sentences": 6,
+   "words": 47,
+   "preview": "Eşya ile beraber Filiz'in de çeyizi gelmişti.",
+   "file": null
+  },
+  {
+   "paragraph": 542,
+   "section": 23,
+   "sentences": 2,
+   "words": 19,
+   "preview": "Filiz, çok güzel bir gelin olmuştu.",
+   "file": null
+  },
+  {
+   "paragraph": 543,
+   "section": 23,
+   "sentences": 4,
+   "words": 35,
+   "preview": "Gençlik Parkı'nın içinde kıyılan nikâhtan sonra, Filiz'in tüm ailesinin katıldığ",
+   "file": null
+  },
+  {
+   "paragraph": 544,
+   "section": 23,
+   "sentences": 8,
+   "words": 39,
+   "preview": "Yeni evliler odalarında yalnız kalınca, Erol bütün sevgisiyle Filiz'i kucakladı.",
+   "file": null
+  },
+  {
+   "paragraph": 545,
+   "section": 23,
+   "sentences": 5,
+   "words": 40,
+   "preview": "Kucakladığı karısını incitmekten korkarcasına taşıyıp yatağın üzerine bıraktı.",
+   "file": null
+  },
+  {
+   "paragraph": 546,
+   "section": 23,
+   "sentences": 5,
+   "words": 27,
+   "preview": "O da kocasına gereken ilgiyi, sevgiyi göstermeliydi.",
+   "file": null
+  },
+  {
+   "paragraph": 547,
+   "section": 23,
+   "sentences": 3,
+   "words": 28,
+   "preview": "Erol Filiz'in direktifleriyle o şahane gelinliği sırtından çıkardı.",
+   "file": null
+  },
+  {
+   "paragraph": 548,
+   "section": 23,
+   "sentences": 4,
+   "words": 21,
+   "preview": "Gelip yarı çıplak haliyle Erol'u soymaya başladı.",
+   "file": null
+  },
+  {
+   "paragraph": 549,
+   "section": 23,
+   "sentences": 5,
+   "words": 35,
+   "preview": "Filiz hemen, yatağın örtülerini açarak, topladı ve yatağın içine girdi.",
+   "file": null
+  },
+  {
+   "paragraph": 550,
+   "section": 23,
+   "sentences": 2,
+   "words": 7,
+   "preview": "Erol sevinçle:",
+   "file": null
+  },
+  {
+   "paragraph": 551,
+   "section": 23,
+   "sentences": 3,
+   "words": 32,
+   "preview": "Yatağın örtüsünü açan Erol, Filiz'in bir venüs heykeli kadar güzel vücudunu görü",
+   "file": null
+  },
+  {
+   "paragraph": 552,
+   "section": 24,
+   "sentences": 4,
+   "words": 33,
+   "preview": "İki günü otelde dinlenerek geçirdiler.",
+   "file": null
+  },
+  {
+   "paragraph": 553,
+   "section": 24,
+   "sentences": 3,
+   "words": 11,
+   "preview": "Gece Samsun'a geldiler.",
+   "file": null
+  },
+  {
+   "paragraph": 554,
+   "section": 24,
+   "sentences": 11,
+   "words": 44,
+   "preview": "Yeni evlerini Filiz çok beğenmişti.",
+   "file": null
+  },
+  {
+   "paragraph": 555,
+   "section": 24,
+   "sentences": 2,
+   "words": 25,
+   "preview": "Erol'la Filiz, arkadaşlarına da bir yemek vererek, evliliklerini onlarla da kutl",
+   "file": null
+  },
+  {
+   "paragraph": 556,
+   "section": 24,
+   "sentences": 5,
+   "words": 31,
+   "preview": "Cenap dönmüş, fakat Güler henüz dönmemişti.",
+   "file": null
+  },
+  {
+   "paragraph": 557,
+   "section": 24,
+   "sentences": 2,
+   "words": 13,
+   "preview": "Erol, bir gün onları bir kenara çekerek:",
+   "file": null
+  },
+  {
+   "paragraph": 558,
+   "section": 24,
+   "sentences": 1,
+   "words": 29,
+   "preview": "Erol, büyük bir beceriyle onların yıldırım nikâh işlemlerini yaptırdı, ihtiyaçla",
+   "file": null
+  },
+  {
+   "paragraph": 559,
+   "section": 24,
+   "sentences": 2,
+   "words": 18,
+   "preview": "Ve okullar açılınca yeni bir düzen kurdular...",
+   "file": null
+  },
+  {
+   "paragraph": 560,
+   "section": 24,
+   "sentences": 5,
+   "words": 40,
+   "preview": "Annesi ise onları büyük bir sevgi ile uğurluyor, yemeklerini yapıyor, gelen günd",
+   "file": null
+  },
+  {
+   "paragraph": 561,
+   "section": 24,
+   "sentences": 5,
+   "words": 41,
+   "preview": "— Anneciğim, sizin hakkınızı nasıl ödeyeceğiz bilmem ki...",
+   "file": null
+  },
+  {
+   "paragraph": 562,
+   "section": 25,
+   "sentences": 5,
+   "words": 24,
+   "preview": "Güler bir gün büyük bir öfkeyle okula geldi.",
+   "file": null
+  },
+  {
+   "paragraph": 563,
+   "section": 25,
+   "sentences": 3,
+   "words": 14,
+   "preview": "— İyi ya, bunda üzülecek ne var.",
+   "file": null
+  },
+  {
+   "paragraph": 564,
+   "section": 25,
+   "sentences": 3,
+   "words": 35,
+   "preview": "— O beni rahat ettirmeye değil, rahatımı bozmaya gelmiş.",
+   "file": null
+  },
+  {
+   "paragraph": 565,
+   "section": 25,
+   "sentences": 3,
+   "words": 27,
+   "preview": "— Üzülme sen, Erol onlara gitmiş haber vermişti, o zaman neden sesleri çıkmamış?",
+   "file": null
+  },
+  {
+   "paragraph": 566,
+   "section": 25,
+   "sentences": 7,
+   "words": 49,
+   "preview": "— Olur mu ama, onların size yardım etmesi gerekirdi.",
+   "file": null
+  },
+  {
+   "paragraph": 567,
+   "section": 25,
+   "sentences": 4,
+   "words": 27,
+   "preview": "— Yok canım, kadının paradan başka düşündüğü şey yok.",
+   "file": null
+  },
+  {
+   "paragraph": 568,
+   "section": 25,
+   "sentences": 5,
+   "words": 24,
+   "preview": "— Cenap ne yaptı, üzülmüştür yazık.",
+   "file": null
+  },
+  {
+   "paragraph": 569,
+   "section": 25,
+   "sentences": 6,
+   "words": 26,
+   "preview": "— Vallahi iyi olur.",
+   "file": null
+  },
+  {
+   "paragraph": 570,
+   "section": 26,
+   "sentences": 4,
+   "words": 25,
+   "preview": "Erol, arabasına atladığı gibi doğru Cenap'ın evine gitti.",
+   "file": null
+  },
+  {
+   "paragraph": 571,
+   "section": 26,
+   "sentences": 3,
+   "words": 18,
+   "preview": "— Para istiyorum, para.",
+   "file": null
+  },
+  {
+   "paragraph": 572,
+   "section": 26,
+   "sentences": 6,
+   "words": 37,
+   "preview": "— Biliyorsunuz ki, Cenap yeni evlendi.",
+   "file": null
+  },
+  {
+   "paragraph": 573,
+   "section": 26,
+   "sentences": 5,
+   "words": 22,
+   "preview": "— Onu okuttuk ya?",
+   "file": null
+  },
+  {
+   "paragraph": 574,
+   "section": 26,
+   "sentences": 5,
+   "words": 28,
+   "preview": "O küçücük bursundan ayırıp, yine size gönderirdi.",
+   "file": null
+  },
+  {
+   "paragraph": 575,
+   "section": 26,
+   "sentences": 5,
+   "words": 44,
+   "preview": "Ayıptır sizin bu yaptığınız.",
+   "file": null
+  },
+  {
+   "paragraph": 576,
+   "section": 26,
+   "sentences": 5,
+   "words": 24,
+   "preview": "Onlar kendilerini toplayıncaya kadar, siz de biraz sıkıntıya girin bakalım.",
+   "file": null
+  },
+  {
+   "paragraph": 577,
+   "section": 26,
+   "sentences": 5,
+   "words": 36,
+   "preview": "— Sen iyi avukat bulmuşsun kendine.",
+   "file": null
+  },
+  {
+   "paragraph": 578,
+   "section": 26,
+   "sentences": 6,
+   "words": 38,
+   "preview": "— Hiçbirşey yapamazsın, çünkü hepsi Güler'in üzerine faturalı.",
+   "file": null
+  },
+  {
+   "paragraph": 579,
+   "section": 26,
+   "sentences": 5,
+   "words": 28,
+   "preview": "Ama değil bize zorluk çıkarsın, biz evlenirken kıyıda köşede nesi varsa, çıkardı",
+   "file": null
+  },
+  {
+   "paragraph": 580,
+   "section": 26,
+   "sentences": 5,
+   "words": 27,
+   "preview": "Ama sonunda sen zararlı çıkacaksın.",
+   "file": null
+  },
+  {
+   "paragraph": 581,
+   "section": 26,
+   "sentences": 5,
+   "words": 35,
+   "preview": "Kadın isteksiz evden söylene söylene çıktı, Cenap kapıyı kapatıp kilitledi.",
+   "file": null
+  },
+  {
+   "paragraph": 582,
+   "section": 26,
+   "sentences": 3,
+   "words": 21,
+   "preview": "— Cenap, belki zoruna gitti annenle konuşma tarzım ama, emin ol, o kadın bunu ha",
+   "file": null
+  },
+  {
+   "paragraph": 583,
+   "section": 26,
+   "sentences": 8,
+   "words": 31,
+   "preview": "— Yapar Erol, ben annemi bilirim.",
+   "file": null
+  },
+  {
+   "paragraph": 584,
+   "section": 26,
+   "sentences": 1,
+   "words": 6,
+   "preview": "— Peki, baban ne diyor bu işlere?",
+   "file": null
+  },
+  {
+   "paragraph": 585,
+   "section": 26,
+   "sentences": 6,
+   "words": 33,
+   "preview": "— Babam annemle uğraşmaktan bıktı artık, onu kendi haline bıraktı.",
+   "file": null
+  },
+  {
+   "paragraph": 586,
+   "section": 26,
+   "sentences": 4,
+   "words": 17,
+   "preview": "— Ne dedin, ayrılmak mı?",
+   "file": null
+  },
+  {
+   "paragraph": 587,
+   "section": 26,
+   "sentences": 5,
+   "words": 31,
+   "preview": "— Dur bakalım, hemen teslim bayrağını çekme, Güler'e de sakın birşey söyleme.",
+   "file": null
+  },
+  {
+   "paragraph": 588,
+   "section": 26,
+   "sentences": 5,
+   "words": 43,
+   "preview": "Akşama, karını al bize gel.",
+   "file": null
+  },
+  {
+   "paragraph": 589,
+   "section": 26,
+   "sentences": 5,
+   "words": 35,
+   "preview": "İki arkadaş tekrar işlerinin başına döndüler.",
+   "file": null
+  },
+  {
+   "paragraph": 590,
+   "section": 26,
+   "sentences": 5,
+   "words": 24,
+   "preview": "— Anneciğim benim, bak sana misafir getirdik.",
+   "file": null
+  },
+  {
+   "paragraph": 591,
+   "section": 26,
+   "sentences": 4,
+   "words": 25,
+   "preview": "Filiz'in, ihtiyar kadının yanağına kondurduğu öpücük, ona bir iksir gibi geldi.",
+   "file": null
+  },
+  {
+   "paragraph": 592,
+   "section": 26,
+   "sentences": 4,
+   "words": 24,
+   "preview": "— Tabii anneciğim.",
+   "file": null
+  },
+  {
+   "paragraph": 593,
+   "section": 26,
+   "sentences": 4,
+   "words": 37,
+   "preview": "Hepsinin gülüşmeleri arasında mutfağa giren çift, kısa süre sonra sofranın hazır",
+   "file": null
+  },
+  {
+   "paragraph": 594,
+   "section": 26,
+   "sentences": 4,
+   "words": 20,
+   "preview": "Bulaşıkları yıkarken tekrar eski konuya geldiler.",
+   "file": null
+  },
+  {
+   "paragraph": 595,
+   "section": 26,
+   "sentences": 6,
+   "words": 34,
+   "preview": "— Merak etme canım, ikisi bir oldu mu, o kadını yola getirirler, dedi.",
+   "file": null
+  },
+  {
+   "paragraph": 596,
+   "section": 26,
+   "sentences": 2,
+   "words": 9,
+   "preview": "— Siz üzerinde durmayın.",
+   "file": null
+  },
+  {
+   "paragraph": 597,
+   "section": 26,
+   "sentences": 6,
+   "words": 30,
+   "preview": "— Gönderemeyiz ki.",
+   "file": null
+  },
+  {
+   "paragraph": 598,
+   "section": 26,
+   "sentences": 6,
+   "words": 31,
+   "preview": "— Deme!",
+   "file": null
+  },
+  {
+   "paragraph": 599,
+   "section": 26,
+   "sentences": 4,
+   "words": 17,
+   "preview": "Kahveleri ellerinde içeriye girerken Filiz:",
+   "file": null
+  },
+  {
+   "paragraph": 600,
+   "section": 26,
+   "sentences": 7,
+   "words": 26,
+   "preview": "— Cenap baba olacak.",
+   "file": null
+  },
+  {
+   "paragraph": 601,
+   "section": 26,
+   "sentences": 5,
+   "words": 28,
+   "preview": "Hemen yerinden kalkan Cenap, karısına sarılarak:",
+   "file": null
+  },
+  {
+   "paragraph": 602,
+   "section": 26,
+   "sentences": 6,
+   "words": 28,
+   "preview": "Bak şimdi biz onlardan öndeyiz.",
+   "file": null
+  },
+  {
+   "paragraph": 603,
+   "section": 26,
+   "sentences": 4,
+   "words": 24,
+   "preview": "Erol da, hemen onayladı:",
+   "file": null
+  },
+  {
+   "paragraph": 604,
+   "section": 26,
+   "sentences": 4,
+   "words": 20,
+   "preview": "— Sizler olmasaydınız, biz ne yapardık acaba, bilemiyorum.",
+   "file": null
+  },
+  {
+   "paragraph": 605,
+   "section": 26,
+   "sentences": 3,
+   "words": 13,
+   "preview": "Dört genç, geç vakte kadar oturdular.",
+   "file": null
+  },
+  {
+   "paragraph": 606,
+   "section": 26,
+   "sentences": 5,
+   "words": 34,
+   "preview": "Onları geçiren Erol’la Filiz, daha önce yatmış olan annelerini yoklayıp, odaları",
+   "file": null
+  },
+  {
+   "paragraph": 607,
+   "section": 26,
+   "sentences": 5,
+   "words": 35,
+   "preview": "— Endişelenmiyorum, acelem de yok zaten.",
+   "file": null
+  },
+  {
+   "paragraph": 608,
+   "section": 26,
+   "sentences": 3,
+   "words": 16,
+   "preview": "Sonra da bugün olanları tüm ayrıntılarıyla Filiz'e anlattı.",
+   "file": null
+  },
+  {
+   "paragraph": 609,
+   "section": 26,
+   "sentences": 5,
+   "words": 29,
+   "preview": "— Gidip Genap'ın babasıyla görüşeceğim.",
+   "file": null
+  },
+  {
+   "paragraph": 610,
+   "section": 26,
+   "sentences": 4,
+   "words": 16,
+   "preview": "— Yapma...",
+   "file": null
+  },
+  {
+   "paragraph": 611,
+   "section": 26,
+   "sentences": 8,
+   "words": 54,
+   "preview": "— Cenap, annesinin çok sabit fikirli olduğunu, kafasına koyduğu şeyi mutlaka yap",
+   "file": null
+  },
+  {
+   "paragraph": 612,
+   "section": 26,
+   "sentences": 1,
+   "words": 11,
+   "preview": "O gece, birbirlerine sarılarak uyuyan çift, güzel gecelerinden birini daha yaşad",
+   "file": null
+  },
+  {
+   "paragraph": 613,
+   "section": 27,
+   "sentences": 5,
+   "words": 33,
+   "preview": "Güler’le Cenap ise, arabalarını almadıkları için yürüyerek evlerine döndüler.",
+   "file": null
+  },
+  {
+   "paragraph": 614,
+   "section": 27,
+   "sentences": 5,
+   "words": 30,
+   "preview": "— Hiçbirşeyi üzüntü etmeni istemiyorum canım, dedi.",
+   "file": null
+  },
+  {
+   "paragraph": 615,
+   "section": 27,
+   "sentences": 7,
+   "words": 41,
+   "preview": "Artık yalnız ikimiz için değil, doğacak çocuğumuz için yaşayacağız.",
+   "file": null
+  },
+  {
+   "paragraph": 616,
+   "section": 27,
+   "sentences": 1,
+   "words": 13,
+   "preview": "Onlar da gecelerinin büyük bir bölümünü yuvalarını koruyabilmek için alacakları ",
+   "file": null
+  },
+  {
+   "paragraph": 617,
+   "section": 28,
+   "sentences": 6,
+   "words": 26,
+   "preview": "Olayların yatışmış olduğu günlerin birinde, Güler, Erol'a acele telefon etti.",
+   "file": null
+  },
+  {
+   "paragraph": 618,
+   "section": 28,
+   "sentences": 2,
+   "words": 9,
+   "preview": "Erol şaşkınlıkla:",
+   "file": null
+  },
+  {
+   "paragraph": 619,
+   "section": 28,
+   "sentences": 6,
+   "words": 30,
+   "preview": "— İstanbul'da Sultanahmet’te ölüsünü bulmuşlar.",
+   "file": null
+  },
+  {
+   "paragraph": 620,
+   "section": 28,
+   "sentences": 6,
+   "words": 32,
+   "preview": "— Oldu Güler.",
+   "file": null
+  },
+  {
+   "paragraph": 621,
+   "section": 28,
+   "sentences": 4,
+   "words": 41,
+   "preview": "Erol arabasına atladığı gibi doğru okula gidip, müdürün odasına çıktı.",
+   "file": null
+  },
+  {
+   "paragraph": 622,
+   "section": 28,
+   "sentences": 4,
+   "words": 19,
+   "preview": "— Anneciğim, biz iki günlüğüne iş için Ankara'ya gidiyoruz.",
+   "file": null
+  },
+  {
+   "paragraph": 623,
+   "section": 28,
+   "sentences": 3,
+   "words": 21,
+   "preview": "Filiz'in alelacele hazırladığı bavullarını alarak, hemen yola çıktılar.",
+   "file": null
+  },
+  {
+   "paragraph": 624,
+   "section": 28,
+   "sentences": 6,
+   "words": 28,
+   "preview": "Başka bir yerde tatile götürmek, dedi.",
+   "file": null
+  },
+  {
+   "paragraph": 625,
+   "section": 28,
+   "sentences": 4,
+   "words": 17,
+   "preview": "— Epeydir seninle tatil yapmadık.",
+   "file": null
+  },
+  {
+   "paragraph": 626,
+   "section": 28,
+   "sentences": 5,
+   "words": 23,
+   "preview": "— Sen bilirsin.",
+   "file": null
+  },
+  {
+   "paragraph": 627,
+   "section": 28,
+   "sentences": 2,
+   "words": 20,
+   "preview": "— O güzel karım benim herşeyim de, onun için hayatım.",
+   "file": null
+  },
+  {
+   "paragraph": 628,
+   "section": 29,
+   "sentences": 5,
+   "words": 25,
+   "preview": "Karadeniz'in o yemyeşil kıyılarını geze geze Trabzon'a geldiler.",
+   "file": null
+  },
+  {
+   "paragraph": 629,
+   "section": 29,
+   "sentences": 4,
+   "words": 31,
+   "preview": "İki günlük tatil işe yaramış, olayı Filiz'in duyması önlenmişti.",
+   "file": null
+  },
+  {
+   "paragraph": 630,
+   "section": 29,
+   "sentences": 2,
+   "words": 10,
+   "preview": "Erol onu görür görmez, hemen kararını verdi.",
+   "file": null
+  },
+  {
+   "paragraph": 631,
+   "section": 29,
+   "sentences": 5,
+   "words": 36,
+   "preview": "— Annen dediğini yaptı Cenap, ama bunu yanına bırakmayacağım.",
+   "file": null
+  },
+  {
+   "paragraph": 632,
+   "section": 29,
+   "sentences": 5,
+   "words": 27,
+   "preview": "Gel senin arabayı satalım.",
+   "file": null
+  },
+  {
+   "paragraph": 633,
+   "section": 29,
+   "sentences": 5,
+   "words": 31,
+   "preview": "Güler'e iki aylık izin alırız.",
+   "file": null
+  },
+  {
+   "paragraph": 634,
+   "section": 29,
+   "sentences": 4,
+   "words": 26,
+   "preview": "Hele bir çocuk doğsun, o zaman, onun anlayacağı dilden konuşuruz.",
+   "file": null
+  },
+  {
+   "paragraph": 635,
+   "section": 29,
+   "sentences": 5,
+   "words": 28,
+   "preview": "— Hiç faydası yok arkadaş, sen ne ile uğraştığını bilmiyorsun.",
+   "file": null
+  },
+  {
+   "paragraph": 636,
+   "section": 29,
+   "sentences": 4,
+   "words": 21,
+   "preview": "— Bütün maaşımı bile versem, gene gözü doymaz.",
+   "file": null
+  },
+  {
+   "paragraph": 637,
+   "section": 30,
+   "sentences": 3,
+   "words": 20,
+   "preview": "Akşam biraraya geldikleri zaman, Erol fikrini Güler'e söyleyince, Güler dayanama",
+   "file": null
+  },
+  {
+   "paragraph": 638,
+   "section": 30,
+   "sentences": 5,
+   "words": 36,
+   "preview": "— Biz de, sonuna kadar uğraşacağız onunla.",
+   "file": null
+  },
+  {
+   "paragraph": 639,
+   "section": 30,
+   "sentences": 5,
+   "words": 27,
+   "preview": "Sana kapı gibi rapor aldık.",
+   "file": null
+  },
+  {
+   "paragraph": 640,
+   "section": 30,
+   "sentences": 6,
+   "words": 19,
+   "preview": "Anlayışlıdır.",
+   "file": null
+  },
+  {
+   "paragraph": 641,
+   "section": 30,
+   "sentences": 5,
+   "words": 36,
+   "preview": "Üç gün sonra, Güler’le Cenap İstanbul'a gittiler.",
+   "file": null
+  },
+  {
+   "paragraph": 642,
+   "section": 30,
+   "sentences": 4,
+   "words": 25,
+   "preview": "Filiz'in, Güler'den ayrılması çok zor olmuştu.",
+   "file": null
+  },
+  {
+   "paragraph": 643,
+   "section": 30,
+   "sentences": 4,
+   "words": 31,
+   "preview": "Bir süre sonra Erol'un tahmini doğru çıktı.",
+   "file": null
+  },
+  {
+   "paragraph": 644,
+   "section": 30,
+   "sentences": 4,
+   "words": 34,
+   "preview": "Güler’le Cenap, sık sık telefon ediyorlardı.",
+   "file": null
+  },
+  {
+   "paragraph": 645,
+   "section": 31,
+   "sentences": 5,
+   "words": 28,
+   "preview": "İki ay, olaysız geçmişti.",
+   "file": null
+  },
+  {
+   "paragraph": 646,
+   "section": 31,
+   "sentences": 6,
+   "words": 23,
+   "preview": "— Bir kızımız oldu ama, Güler komada.",
+   "file": null
+  },
+  {
+   "paragraph": 647,
+   "section": 31,
+   "sentences": 6,
+   "words": 44,
+   "preview": "Uzun süre, birbirlerine ümit vererek, beklediler.",
+   "file": null
+  },
+  {
+   "paragraph": 648,
+   "section": 31,
+   "sentences": 7,
+   "words": 40,
+   "preview": "Erol, hemen kendini toplayarak, Filiz’le ablasına bebeği verip, eve gönderdi.",
+   "file": null
+  },
+  {
+   "paragraph": 649,
+   "section": 31,
+   "sentences": 5,
+   "words": 23,
+   "preview": "— Cenazeyi Samsun'a götürmek istiyoruz.",
+   "file": null
+  },
+  {
+   "paragraph": 650,
+   "section": 31,
+   "sentences": 4,
+   "words": 22,
+   "preview": "Erol ile eniştesi, bütün işleri tamamladıktan sonra, Cenap'ı alıp eve döndüler.",
+   "file": null
+  },
+  {
+   "paragraph": 651,
+   "section": 31,
+   "sentences": 4,
+   "words": 33,
+   "preview": "Erol, telefonun başına geçip Samsun'a acı haberi iletti.",
+   "file": null
+  },
+  {
+   "paragraph": 652,
+   "section": 31,
+   "sentences": 2,
+   "words": 32,
+   "preview": "Ertesi günü, uçağı karşılayan korkunç kalabalık herkesi şaşırttı.",
+   "file": null
+  },
+  {
+   "paragraph": 653,
+   "section": 32,
+   "sentences": 5,
+   "words": 36,
+   "preview": "Filiz, çocuğu kimselere bırakmamış, alıp eve getirmişti.",
+   "file": null
+  },
+  {
+   "paragraph": 654,
+   "section": 32,
+   "sentences": 4,
+   "words": 23,
+   "preview": "Erol'la Filiz'in, bebeği sevişlerini uzaktan seyrediyordu.",
+   "file": null
+  },
+  {
+   "paragraph": 655,
+   "section": 32,
+   "sentences": 5,
+   "words": 72,
+   "preview": "Güler öğretmenin ölüm haberi, Cenap'ın ailesine de ulaşmıştı.",
+   "file": null
+  },
+  {
+   "paragraph": 656,
+   "section": 32,
+   "sentences": 6,
+   "words": 68,
+   "preview": "Bir yıl sonra Filiz’le Erol'un da bir oğulları oldu.",
+   "file": null
+  },
+  {
+   "paragraph": 657,
+   "section": 32,
+   "sentences": 4,
+   "words": 25,
+   "preview": "Cenap ise:",
+   "file": null
+  },
+  {
+   "paragraph": 658,
+   "section": 32,
+   "sentences": 5,
+   "words": 35,
+   "preview": "— Zavallı Bahar'ım benim.",
+   "file": null
+  },
+  {
+   "paragraph": 659,
+   "section": 32,
+   "sentences": 3,
+   "words": 12,
+   "preview": "— Kızımın mutluluğu için yaşayacağım.",
+   "file": null
+  }
+ ]
+}

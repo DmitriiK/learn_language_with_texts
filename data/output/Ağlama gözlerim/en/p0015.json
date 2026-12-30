@@ -1,0 +1,916 @@
+{
+ "book": "Ağlama gözlerim",
+ "source_language": "tr",
+ "language": "en",
+ "model": "gpt-6.1-terra",
+ "paragraph": 15,
+ "sentences": [
+  {
+   "id": "p0015.s01",
+   "paragraph": 15,
+   "section": 1,
+   "text": "Adriyano, bu şen ve şakrak kızın adını ve kaldığı odayı hemen keşfetti.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Adriyano",
+     "start": 0,
+     "end": 8,
+     "root": "Adriyano",
+     "root_span": [
+      0,
+      8
+     ],
+     "lemma": "Adriyano",
+     "pos": "proper_noun",
+     "vocab_id": "adriyano#name#1"
+    },
+    {
+     "id": 1,
+     "text": "bu",
+     "start": 10,
+     "end": 12,
+     "root": "bu",
+     "root_span": [
+      10,
+      12
+     ],
+     "lemma": "bu",
+     "pos": "determiner",
+     "vocab_id": "bu#1"
+    },
+    {
+     "id": 2,
+     "text": "şen",
+     "start": 13,
+     "end": 16,
+     "root": "şen",
+     "root_span": [
+      13,
+      16
+     ],
+     "lemma": "şen",
+     "pos": "adjective",
+     "vocab_id": "şen#2"
+    },
+    {
+     "id": 3,
+     "text": "ve",
+     "start": 17,
+     "end": 19,
+     "root": "ve",
+     "root_span": [
+      17,
+      19
+     ],
+     "lemma": "ve",
+     "pos": "conjunction",
+     "vocab_id": "ve#1"
+    },
+    {
+     "id": 4,
+     "text": "şakrak",
+     "start": 20,
+     "end": 26,
+     "root": "şakrak",
+     "root_span": [
+      20,
+      26
+     ],
+     "lemma": "şakrak",
+     "pos": "adjective",
+     "vocab_id": "şakrak#2"
+    },
+    {
+     "id": 5,
+     "text": "kızın",
+     "start": 27,
+     "end": 32,
+     "root": "kız",
+     "root_span": [
+      27,
+      30
+     ],
+     "lemma": "kız",
+     "pos": "noun",
+     "vocab_id": "kız#1"
+    },
+    {
+     "id": 6,
+     "text": "adını",
+     "start": 33,
+     "end": 38,
+     "root": "ad",
+     "root_span": [
+      33,
+      35
+     ],
+     "lemma": "ad",
+     "pos": "noun",
+     "vocab_id": "ad#1"
+    },
+    {
+     "id": 7,
+     "text": "ve",
+     "start": 39,
+     "end": 41,
+     "root": "ve",
+     "root_span": [
+      39,
+      41
+     ],
+     "lemma": "ve",
+     "pos": "conjunction",
+     "vocab_id": "ve#1"
+    },
+    {
+     "id": 8,
+     "text": "kaldığı",
+     "start": 42,
+     "end": 49,
+     "root": "kal",
+     "root_span": [
+      42,
+      45
+     ],
+     "lemma": "kalmak",
+     "pos": "verb",
+     "vocab_id": "kalmak#2"
+    },
+    {
+     "id": 9,
+     "text": "odayı",
+     "start": 50,
+     "end": 55,
+     "root": "oda",
+     "root_span": [
+      50,
+      53
+     ],
+     "lemma": "oda",
+     "pos": "noun",
+     "vocab_id": "oda#1"
+    },
+    {
+     "id": 10,
+     "text": "hemen",
+     "start": 56,
+     "end": 61,
+     "root": "hemen",
+     "root_span": [
+      56,
+      61
+     ],
+     "lemma": "hemen",
+     "pos": "adverb",
+     "vocab_id": "hemen#1"
+    },
+    {
+     "id": 11,
+     "text": "keşfetti",
+     "start": 62,
+     "end": 70,
+     "root": "keşf",
+     "root_span": [
+      62,
+      66
+     ],
+     "lemma": "keşfetmek",
+     "pos": "verb",
+     "vocab_id": "keşfetmek#1"
+    }
+   ],
+   "translation": "Adriyano immediately discovered the name of this cheerful and lively girl and the room where she was staying.",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "Adriyano",
+     "start": 0,
+     "end": 8
+    },
+    {
+     "id": 1,
+     "text": "immediately",
+     "start": 9,
+     "end": 20
+    },
+    {
+     "id": 2,
+     "text": "discovered",
+     "start": 21,
+     "end": 31
+    },
+    {
+     "id": 3,
+     "text": "the",
+     "start": 32,
+     "end": 35
+    },
+    {
+     "id": 4,
+     "text": "name",
+     "start": 36,
+     "end": 40
+    },
+    {
+     "id": 5,
+     "text": "of",
+     "start": 41,
+     "end": 43
+    },
+    {
+     "id": 6,
+     "text": "this",
+     "start": 44,
+     "end": 48
+    },
+    {
+     "id": 7,
+     "text": "cheerful",
+     "start": 49,
+     "end": 57
+    },
+    {
+     "id": 8,
+     "text": "and",
+     "start": 58,
+     "end": 61
+    },
+    {
+     "id": 9,
+     "text": "lively",
+     "start": 62,
+     "end": 68
+    },
+    {
+     "id": 10,
+     "text": "girl",
+     "start": 69,
+     "end": 73
+    },
+    {
+     "id": 11,
+     "text": "and",
+     "start": 74,
+     "end": 77
+    },
+    {
+     "id": 12,
+     "text": "the",
+     "start": 78,
+     "end": 81
+    },
+    {
+     "id": 13,
+     "text": "room",
+     "start": 82,
+     "end": 86
+    },
+    {
+     "id": 14,
+     "text": "where",
+     "start": 87,
+     "end": 92
+    },
+    {
+     "id": 15,
+     "text": "she",
+     "start": 93,
+     "end": 96
+    },
+    {
+     "id": 16,
+     "text": "was",
+     "start": 97,
+     "end": 100
+    },
+    {
+     "id": 17,
+     "text": "staying",
+     "start": 101,
+     "end": 108
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      0
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      6
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      7
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      8
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      4
+     ],
+     "tgt": [
+      9
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      5
+     ],
+     "tgt": [
+      5,
+      10
+     ],
+     "note": "The possessive suffix is expressed by 'of'."
+    },
+    {
+     "tr": [
+      6
+     ],
+     "tgt": [
+      3,
+      4
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      7
+     ],
+     "tgt": [
+      11
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      8
+     ],
+     "tgt": [
+      14,
+      15,
+      16,
+      17
+     ],
+     "note": "The participle means 'where she was staying'."
+    },
+    {
+     "tr": [
+      9
+     ],
+     "tgt": [
+      12,
+      13
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      10
+     ],
+     "tgt": [
+      1
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      11
+     ],
+     "tgt": [
+      2
+     ],
+     "note": null
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "demonstrative_pronouns",
+     "word_ids": [
+      1
+     ],
+     "form": "bu"
+    },
+    {
+     "topic_id": "genitive_case",
+     "word_ids": [
+      5
+     ],
+     "form": "-ın"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      6
+     ],
+     "form": "-ı"
+    },
+    {
+     "topic_id": "accusative_case",
+     "word_ids": [
+      6
+     ],
+     "form": "-nı"
+    },
+    {
+     "topic_id": "noun_compounds_izafet",
+     "word_ids": [
+      5,
+      6
+     ],
+     "form": "-ın -ı"
+    },
+    {
+     "topic_id": "participles",
+     "word_ids": [
+      8,
+      9
+     ],
+     "form": "-dığı"
+    },
+    {
+     "topic_id": "accusative_case",
+     "word_ids": [
+      9
+     ],
+     "form": "-yı"
+    },
+    {
+     "topic_id": "simple_past_tense",
+     "word_ids": [
+      11
+     ],
+     "form": "-ti"
+    },
+    {
+     "topic_id": "consonant_changes",
+     "word_ids": [
+      11
+     ],
+     "form": "keşif → keşf"
+    }
+   ],
+   "comments": []
+  },
+  {
+   "id": "p0015.s02",
+   "paragraph": 15,
+   "section": 1,
+   "text": "Kızın adı Filiz'di.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Kızın",
+     "start": 0,
+     "end": 5,
+     "root": "Kız",
+     "root_span": [
+      0,
+      3
+     ],
+     "lemma": "kız",
+     "pos": "noun",
+     "vocab_id": "kız#1"
+    },
+    {
+     "id": 1,
+     "text": "adı",
+     "start": 6,
+     "end": 9,
+     "root": "ad",
+     "root_span": [
+      6,
+      8
+     ],
+     "lemma": "ad",
+     "pos": "noun",
+     "vocab_id": "ad#1"
+    },
+    {
+     "id": 2,
+     "text": "Filiz'di",
+     "start": 10,
+     "end": 18,
+     "root": "Filiz",
+     "root_span": [
+      10,
+      15
+     ],
+     "lemma": "Filiz",
+     "pos": "proper_noun",
+     "vocab_id": "filiz#name#1"
+    }
+   ],
+   "translation": "The girl's name was Filiz.",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "The",
+     "start": 0,
+     "end": 3
+    },
+    {
+     "id": 1,
+     "text": "girl's",
+     "start": 4,
+     "end": 10
+    },
+    {
+     "id": 2,
+     "text": "name",
+     "start": 11,
+     "end": 15
+    },
+    {
+     "id": 3,
+     "text": "was",
+     "start": 16,
+     "end": 19
+    },
+    {
+     "id": 4,
+     "text": "Filiz",
+     "start": 20,
+     "end": 25
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      0,
+      1
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      2
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      3,
+      4
+     ],
+     "note": "The suffix -di supplies 'was'."
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "genitive_case",
+     "word_ids": [
+      0
+     ],
+     "form": "-ın"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      1
+     ],
+     "form": "-ı"
+    },
+    {
+     "topic_id": "noun_compounds_izafet",
+     "word_ids": [
+      0,
+      1
+     ],
+     "form": "-ın -ı"
+    },
+    {
+     "topic_id": "past_copula",
+     "word_ids": [
+      2
+     ],
+     "form": "-di"
+    }
+   ],
+   "comments": []
+  },
+  {
+   "id": "p0015.s03",
+   "paragraph": 15,
+   "section": 1,
+   "text": "Kolejde öğretmendi.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Kolejde",
+     "start": 0,
+     "end": 7,
+     "root": "Kolej",
+     "root_span": [
+      0,
+      5
+     ],
+     "lemma": "kolej",
+     "pos": "noun",
+     "vocab_id": "kolej#1"
+    },
+    {
+     "id": 1,
+     "text": "öğretmendi",
+     "start": 8,
+     "end": 18,
+     "root": "öğret",
+     "root_span": [
+      8,
+      13
+     ],
+     "lemma": "öğretmen",
+     "pos": "noun",
+     "vocab_id": "öğretmen#1"
+    }
+   ],
+   "translation": "She was a teacher at the college.",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "She",
+     "start": 0,
+     "end": 3
+    },
+    {
+     "id": 1,
+     "text": "was",
+     "start": 4,
+     "end": 7
+    },
+    {
+     "id": 2,
+     "text": "a",
+     "start": 8,
+     "end": 9
+    },
+    {
+     "id": 3,
+     "text": "teacher",
+     "start": 10,
+     "end": 17
+    },
+    {
+     "id": 4,
+     "text": "at",
+     "start": 18,
+     "end": 20
+    },
+    {
+     "id": 5,
+     "text": "the",
+     "start": 21,
+     "end": 24
+    },
+    {
+     "id": 6,
+     "text": "college",
+     "start": 25,
+     "end": 32
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      4,
+      5,
+      6
+     ],
+     "note": "The suffix -de means 'at'."
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "note": "The subject is implicit, and -di supplies 'was'."
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "locative_case",
+     "word_ids": [
+      0
+     ],
+     "form": "-de"
+    },
+    {
+     "topic_id": "past_copula",
+     "word_ids": [
+      1
+     ],
+     "form": "-di"
+    }
+   ],
+   "comments": []
+  },
+  {
+   "id": "p0015.s04",
+   "paragraph": 15,
+   "section": 1,
+   "text": "O halde, İngilizce biliyordu.",
+   "words": [
+    {
+     "id": 0,
+     "text": "O",
+     "start": 0,
+     "end": 1,
+     "root": "O",
+     "root_span": [
+      0,
+      1
+     ],
+     "lemma": "o",
+     "pos": "determiner",
+     "vocab_id": "o#3"
+    },
+    {
+     "id": 1,
+     "text": "halde",
+     "start": 2,
+     "end": 7,
+     "root": "hal",
+     "root_span": [
+      2,
+      5
+     ],
+     "lemma": "hal",
+     "pos": "noun",
+     "vocab_id": "hal#2"
+    },
+    {
+     "id": 2,
+     "text": "İngilizce",
+     "start": 9,
+     "end": 18,
+     "root": "İngiliz",
+     "root_span": [
+      9,
+      16
+     ],
+     "lemma": "İngilizce",
+     "pos": "noun",
+     "vocab_id": "ingilizce#1"
+    },
+    {
+     "id": 3,
+     "text": "biliyordu",
+     "start": 19,
+     "end": 28,
+     "root": "bil",
+     "root_span": [
+      19,
+      22
+     ],
+     "lemma": "bilmek",
+     "pos": "verb",
+     "vocab_id": "bilmek#1"
+    }
+   ],
+   "translation": "In that case, she knew English.",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "In",
+     "start": 0,
+     "end": 2
+    },
+    {
+     "id": 1,
+     "text": "that",
+     "start": 3,
+     "end": 7
+    },
+    {
+     "id": 2,
+     "text": "case",
+     "start": 8,
+     "end": 12
+    },
+    {
+     "id": 3,
+     "text": "she",
+     "start": 14,
+     "end": 17
+    },
+    {
+     "id": 4,
+     "text": "knew",
+     "start": 18,
+     "end": 22
+    },
+    {
+     "id": 5,
+     "text": "English",
+     "start": 23,
+     "end": 30
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0,
+      1
+     ],
+     "tgt": [
+      0,
+      1,
+      2
+     ],
+     "note": "O halde is a set phrase meaning 'in that case'."
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      5
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      3,
+      4
+     ],
+     "note": "The subject 'she' is implicit in the verb."
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "demonstrative_pronouns",
+     "word_ids": [
+      0
+     ],
+     "form": "o"
+    },
+    {
+     "topic_id": "locative_case",
+     "word_ids": [
+      1
+     ],
+     "form": "-de"
+    },
+    {
+     "topic_id": "suffix_ca",
+     "word_ids": [
+      2
+     ],
+     "form": "-ce"
+    },
+    {
+     "topic_id": "past_continuous_tense",
+     "word_ids": [
+      3
+     ],
+     "form": "-iyordu"
+    }
+   ],
+   "comments": []
+  }
+ ]
+}

@@ -1,0 +1,903 @@
+{
+ "book": "Ağlama gözlerim",
+ "source_language": "tr",
+ "language": "en",
+ "model": "gpt-6.1-terra",
+ "paragraph": 14,
+ "sentences": [
+  {
+   "id": "p0014.s01",
+   "paragraph": 14,
+   "section": 1,
+   "text": "Orta boylu, kumral, narin yapılı bir genç kız, hemen dikkatini çekti.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Orta",
+     "start": 0,
+     "end": 4,
+     "root": "Orta",
+     "root_span": [
+      0,
+      4
+     ],
+     "lemma": "orta",
+     "pos": "adjective",
+     "vocab_id": "orta#1"
+    },
+    {
+     "id": 1,
+     "text": "boylu",
+     "start": 5,
+     "end": 10,
+     "root": "boy",
+     "root_span": [
+      5,
+      8
+     ],
+     "lemma": "boylu",
+     "pos": "adjective",
+     "vocab_id": "boylu#1"
+    },
+    {
+     "id": 2,
+     "text": "kumral",
+     "start": 12,
+     "end": 18,
+     "root": "kumral",
+     "root_span": [
+      12,
+      18
+     ],
+     "lemma": "kumral",
+     "pos": "adjective",
+     "vocab_id": "kumral#1"
+    },
+    {
+     "id": 3,
+     "text": "narin",
+     "start": 20,
+     "end": 25,
+     "root": "narin",
+     "root_span": [
+      20,
+      25
+     ],
+     "lemma": "narin",
+     "pos": "adjective",
+     "vocab_id": "narin#1"
+    },
+    {
+     "id": 4,
+     "text": "yapılı",
+     "start": 26,
+     "end": 32,
+     "root": "yap",
+     "root_span": [
+      26,
+      29
+     ],
+     "lemma": "yapılı",
+     "pos": "adjective",
+     "vocab_id": "yapılı#1"
+    },
+    {
+     "id": 5,
+     "text": "bir",
+     "start": 33,
+     "end": 36,
+     "root": "bir",
+     "root_span": [
+      33,
+      36
+     ],
+     "lemma": "bir",
+     "pos": "determiner",
+     "vocab_id": "bir#1"
+    },
+    {
+     "id": 6,
+     "text": "genç",
+     "start": 37,
+     "end": 41,
+     "root": "genç",
+     "root_span": [
+      37,
+      41
+     ],
+     "lemma": "genç",
+     "pos": "adjective",
+     "vocab_id": "genç#2"
+    },
+    {
+     "id": 7,
+     "text": "kız",
+     "start": 42,
+     "end": 45,
+     "root": "kız",
+     "root_span": [
+      42,
+      45
+     ],
+     "lemma": "kız",
+     "pos": "noun",
+     "vocab_id": "kız#1"
+    },
+    {
+     "id": 8,
+     "text": "hemen",
+     "start": 47,
+     "end": 52,
+     "root": "hemen",
+     "root_span": [
+      47,
+      52
+     ],
+     "lemma": "hemen",
+     "pos": "adverb",
+     "vocab_id": "hemen#1"
+    },
+    {
+     "id": 9,
+     "text": "dikkatini",
+     "start": 53,
+     "end": 62,
+     "root": "dikkat",
+     "root_span": [
+      53,
+      59
+     ],
+     "lemma": "dikkat",
+     "pos": "noun",
+     "vocab_id": "dikkat#1"
+    },
+    {
+     "id": 10,
+     "text": "çekti",
+     "start": 63,
+     "end": 68,
+     "root": "çek",
+     "root_span": [
+      63,
+      66
+     ],
+     "lemma": "çekmek",
+     "pos": "verb",
+     "vocab_id": "çekmek#1"
+    }
+   ],
+   "translation": "A young woman of medium height, with brown hair and a slender build, immediately caught his attention.",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "A",
+     "start": 0,
+     "end": 1
+    },
+    {
+     "id": 1,
+     "text": "young",
+     "start": 2,
+     "end": 7
+    },
+    {
+     "id": 2,
+     "text": "woman",
+     "start": 8,
+     "end": 13
+    },
+    {
+     "id": 3,
+     "text": "of",
+     "start": 14,
+     "end": 16
+    },
+    {
+     "id": 4,
+     "text": "medium",
+     "start": 17,
+     "end": 23
+    },
+    {
+     "id": 5,
+     "text": "height",
+     "start": 24,
+     "end": 30
+    },
+    {
+     "id": 6,
+     "text": "with",
+     "start": 32,
+     "end": 36
+    },
+    {
+     "id": 7,
+     "text": "brown",
+     "start": 37,
+     "end": 42
+    },
+    {
+     "id": 8,
+     "text": "hair",
+     "start": 43,
+     "end": 47
+    },
+    {
+     "id": 9,
+     "text": "and",
+     "start": 48,
+     "end": 51
+    },
+    {
+     "id": 10,
+     "text": "a",
+     "start": 52,
+     "end": 53
+    },
+    {
+     "id": 11,
+     "text": "slender",
+     "start": 54,
+     "end": 61
+    },
+    {
+     "id": 12,
+     "text": "build",
+     "start": 62,
+     "end": 67
+    },
+    {
+     "id": 13,
+     "text": "immediately",
+     "start": 69,
+     "end": 80
+    },
+    {
+     "id": 14,
+     "text": "caught",
+     "start": 81,
+     "end": 87
+    },
+    {
+     "id": 15,
+     "text": "his",
+     "start": 88,
+     "end": 91
+    },
+    {
+     "id": 16,
+     "text": "attention",
+     "start": 92,
+     "end": 101
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      4
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      3,
+      5
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      6,
+      7,
+      8
+     ],
+     "note": "Kumral describes brown hair."
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      11
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      4
+     ],
+     "tgt": [
+      9,
+      10,
+      12
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      5
+     ],
+     "tgt": [
+      0
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      6
+     ],
+     "tgt": [
+      1
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      7
+     ],
+     "tgt": [
+      2
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      8
+     ],
+     "tgt": [
+      13
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      9
+     ],
+     "tgt": [
+      15,
+      16
+     ],
+     "note": "The suffix marks possession; the context supplies 'his'."
+    },
+    {
+     "tr": [
+      10
+     ],
+     "tgt": [
+      14
+     ],
+     "note": null
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "suffixes_li_and_siz",
+     "word_ids": [
+      1
+     ],
+     "form": "-lu"
+    },
+    {
+     "topic_id": "suffixes_li_and_siz",
+     "word_ids": [
+      4
+     ],
+     "form": "-lı"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      9
+     ],
+     "form": "-i"
+    },
+    {
+     "topic_id": "accusative_case",
+     "word_ids": [
+      9
+     ],
+     "form": "-ni"
+    },
+    {
+     "topic_id": "simple_past_tense",
+     "word_ids": [
+      10
+     ],
+     "form": "-ti"
+    }
+   ],
+   "comments": [
+    {
+     "word_ids": [
+      9,
+      10
+     ],
+     "text": "Dikkatini çekmek means 'to catch someone's attention'.",
+     "source": "model"
+    }
+   ]
+  },
+  {
+   "id": "p0014.s02",
+   "paragraph": 14,
+   "section": 1,
+   "text": "Badem gibi çok güzel gözleri vardı kızın.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Badem",
+     "start": 0,
+     "end": 5,
+     "root": "Badem",
+     "root_span": [
+      0,
+      5
+     ],
+     "lemma": "badem",
+     "pos": "noun",
+     "vocab_id": "badem#1"
+    },
+    {
+     "id": 1,
+     "text": "gibi",
+     "start": 6,
+     "end": 10,
+     "root": "gibi",
+     "root_span": [
+      6,
+      10
+     ],
+     "lemma": "gibi",
+     "pos": "postposition",
+     "vocab_id": "gibi#1"
+    },
+    {
+     "id": 2,
+     "text": "çok",
+     "start": 11,
+     "end": 14,
+     "root": "çok",
+     "root_span": [
+      11,
+      14
+     ],
+     "lemma": "çok",
+     "pos": "adverb",
+     "vocab_id": "çok#1"
+    },
+    {
+     "id": 3,
+     "text": "güzel",
+     "start": 15,
+     "end": 20,
+     "root": "güzel",
+     "root_span": [
+      15,
+      20
+     ],
+     "lemma": "güzel",
+     "pos": "adjective",
+     "vocab_id": "güzel#1"
+    },
+    {
+     "id": 4,
+     "text": "gözleri",
+     "start": 21,
+     "end": 28,
+     "root": "göz",
+     "root_span": [
+      21,
+      24
+     ],
+     "lemma": "göz",
+     "pos": "noun",
+     "vocab_id": "göz#1"
+    },
+    {
+     "id": 5,
+     "text": "vardı",
+     "start": 29,
+     "end": 34,
+     "root": "var",
+     "root_span": [
+      29,
+      32
+     ],
+     "lemma": "var",
+     "pos": "adjective",
+     "vocab_id": "var#1"
+    },
+    {
+     "id": 6,
+     "text": "kızın",
+     "start": 35,
+     "end": 40,
+     "root": "kız",
+     "root_span": [
+      35,
+      38
+     ],
+     "lemma": "kız",
+     "pos": "noun",
+     "vocab_id": "kız#1"
+    }
+   ],
+   "translation": "The girl had very beautiful eyes like almonds.",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "The",
+     "start": 0,
+     "end": 3
+    },
+    {
+     "id": 1,
+     "text": "girl",
+     "start": 4,
+     "end": 8
+    },
+    {
+     "id": 2,
+     "text": "had",
+     "start": 9,
+     "end": 12
+    },
+    {
+     "id": 3,
+     "text": "very",
+     "start": 13,
+     "end": 17
+    },
+    {
+     "id": 4,
+     "text": "beautiful",
+     "start": 18,
+     "end": 27
+    },
+    {
+     "id": 5,
+     "text": "eyes",
+     "start": 28,
+     "end": 32
+    },
+    {
+     "id": 6,
+     "text": "like",
+     "start": 33,
+     "end": 37
+    },
+    {
+     "id": 7,
+     "text": "almonds",
+     "start": 38,
+     "end": 45
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      7
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      6
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      3
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      4
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      4
+     ],
+     "tgt": [
+      5
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      5
+     ],
+     "tgt": [
+      2
+     ],
+     "note": "Vardı expresses past existence or possession: 'had' here."
+    },
+    {
+     "tr": [
+      6
+     ],
+     "tgt": [
+      0,
+      1
+     ],
+     "note": "The genitive marks the girl as the possessor of the eyes."
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "plural_suffix",
+     "word_ids": [
+      4
+     ],
+     "form": "-ler"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      4
+     ],
+     "form": "-i"
+    },
+    {
+     "topic_id": "var_yok_gerek_lazim",
+     "word_ids": [
+      4,
+      5,
+      6
+     ],
+     "form": "-ın ... -leri vardı"
+    },
+    {
+     "topic_id": "past_copula",
+     "word_ids": [
+      5
+     ],
+     "form": "-dı"
+    },
+    {
+     "topic_id": "genitive_case",
+     "word_ids": [
+      6
+     ],
+     "form": "-ın"
+    }
+   ],
+   "comments": [
+    {
+     "word_ids": [
+      0,
+      1
+     ],
+     "text": "Badem gibi describes almond-shaped eyes.",
+     "source": "model"
+    }
+   ]
+  },
+  {
+   "id": "p0014.s03",
+   "paragraph": 14,
+   "section": 1,
+   "text": "Arkadaşlarıyla şakalaşıyor gülüşüyorlardı.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Arkadaşlarıyla",
+     "start": 0,
+     "end": 14,
+     "root": "Arkadaş",
+     "root_span": [
+      0,
+      7
+     ],
+     "lemma": "arkadaş",
+     "pos": "noun",
+     "vocab_id": "arkadaş#1"
+    },
+    {
+     "id": 1,
+     "text": "şakalaşıyor",
+     "start": 15,
+     "end": 26,
+     "root": "şaka",
+     "root_span": [
+      15,
+      19
+     ],
+     "lemma": "şakalaşmak",
+     "pos": "verb",
+     "vocab_id": "şakalaşmak#1"
+    },
+    {
+     "id": 2,
+     "text": "gülüşüyorlardı",
+     "start": 27,
+     "end": 41,
+     "root": "gül",
+     "root_span": [
+      27,
+      30
+     ],
+     "lemma": "gülüşmek",
+     "pos": "verb",
+     "vocab_id": "gülüşmek#1"
+    }
+   ],
+   "translation": "She and her friends were joking and laughing together.",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "She",
+     "start": 0,
+     "end": 3
+    },
+    {
+     "id": 1,
+     "text": "and",
+     "start": 4,
+     "end": 7
+    },
+    {
+     "id": 2,
+     "text": "her",
+     "start": 8,
+     "end": 11
+    },
+    {
+     "id": 3,
+     "text": "friends",
+     "start": 12,
+     "end": 19
+    },
+    {
+     "id": 4,
+     "text": "were",
+     "start": 20,
+     "end": 24
+    },
+    {
+     "id": 5,
+     "text": "joking",
+     "start": 25,
+     "end": 31
+    },
+    {
+     "id": 6,
+     "text": "and",
+     "start": 32,
+     "end": 35
+    },
+    {
+     "id": 7,
+     "text": "laughing",
+     "start": 36,
+     "end": 44
+    },
+    {
+     "id": 8,
+     "text": "together",
+     "start": 45,
+     "end": 53
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      1,
+      2,
+      3
+     ],
+     "note": "The suffix -yla means 'with'; English uses 'and' in the subject."
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      5
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      0,
+      4,
+      6,
+      7,
+      8
+     ],
+     "note": "The plural ending supplies the subject and past tense; gülüşmek suggests laughing together."
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "plural_suffix",
+     "word_ids": [
+      0
+     ],
+     "form": "-lar"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      0
+     ],
+     "form": "-ı"
+    },
+    {
+     "topic_id": "postposition_ile",
+     "word_ids": [
+      0
+     ],
+     "form": "-yla"
+    },
+    {
+     "topic_id": "derivational_suffixes_from_nouns",
+     "word_ids": [
+      1
+     ],
+     "form": "-laş"
+    },
+    {
+     "topic_id": "reciprocal_voice",
+     "word_ids": [
+      1
+     ],
+     "form": "-ş"
+    },
+    {
+     "topic_id": "present_continuous_tense",
+     "word_ids": [
+      1
+     ],
+     "form": "-ıyor"
+    },
+    {
+     "topic_id": "reciprocal_voice",
+     "word_ids": [
+      2
+     ],
+     "form": "-üş"
+    },
+    {
+     "topic_id": "past_continuous_tense",
+     "word_ids": [
+      2
+     ],
+     "form": "-üyorlardı"
+    }
+   ],
+   "comments": []
+  }
+ ]
+}

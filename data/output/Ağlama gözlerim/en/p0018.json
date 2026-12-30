@@ -1,0 +1,1554 @@
+{
+ "book": "Ağlama gözlerim",
+ "source_language": "tr",
+ "language": "en",
+ "model": "gpt-6.1-terra",
+ "paragraph": 18,
+ "sentences": [
+  {
+   "id": "p0018.s01",
+   "paragraph": 18,
+   "section": 1,
+   "text": "Genç öğretmen, adıyla kendisine İngilizce hitabeden, bu yakışıklı Romen gencine, bakakaldı.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Genç",
+     "start": 0,
+     "end": 4,
+     "root": "Genç",
+     "root_span": [
+      0,
+      4
+     ],
+     "lemma": "genç",
+     "pos": "adjective",
+     "vocab_id": "genç#2"
+    },
+    {
+     "id": 1,
+     "text": "öğretmen",
+     "start": 5,
+     "end": 13,
+     "root": "öğret",
+     "root_span": [
+      5,
+      10
+     ],
+     "lemma": "öğretmen",
+     "pos": "noun",
+     "vocab_id": "öğretmen#1"
+    },
+    {
+     "id": 2,
+     "text": "adıyla",
+     "start": 15,
+     "end": 21,
+     "root": "ad",
+     "root_span": [
+      15,
+      17
+     ],
+     "lemma": "ad",
+     "pos": "noun",
+     "vocab_id": "ad#1"
+    },
+    {
+     "id": 3,
+     "text": "kendisine",
+     "start": 22,
+     "end": 31,
+     "root": "kendi",
+     "root_span": [
+      22,
+      27
+     ],
+     "lemma": "kendi",
+     "pos": "pronoun",
+     "vocab_id": "kendi#1"
+    },
+    {
+     "id": 4,
+     "text": "İngilizce",
+     "start": 32,
+     "end": 41,
+     "root": "İngiliz",
+     "root_span": [
+      32,
+      39
+     ],
+     "lemma": "İngilizce",
+     "pos": "noun",
+     "vocab_id": "ingilizce#1"
+    },
+    {
+     "id": 5,
+     "text": "hitabeden",
+     "start": 42,
+     "end": 51,
+     "root": "hitab",
+     "root_span": [
+      42,
+      47
+     ],
+     "lemma": "hitap etmek",
+     "pos": "verb",
+     "vocab_id": "hitap etmek#1"
+    },
+    {
+     "id": 6,
+     "text": "bu",
+     "start": 53,
+     "end": 55,
+     "root": "bu",
+     "root_span": [
+      53,
+      55
+     ],
+     "lemma": "bu",
+     "pos": "determiner",
+     "vocab_id": "bu#1"
+    },
+    {
+     "id": 7,
+     "text": "yakışıklı",
+     "start": 56,
+     "end": 65,
+     "root": "yakış",
+     "root_span": [
+      56,
+      61
+     ],
+     "lemma": "yakışıklı",
+     "pos": "adjective",
+     "vocab_id": "yakışıklı#1"
+    },
+    {
+     "id": 8,
+     "text": "Romen",
+     "start": 66,
+     "end": 71,
+     "root": "Romen",
+     "root_span": [
+      66,
+      71
+     ],
+     "lemma": "Romen",
+     "pos": "adjective",
+     "vocab_id": "romen#1"
+    },
+    {
+     "id": 9,
+     "text": "gencine",
+     "start": 72,
+     "end": 79,
+     "root": "genc",
+     "root_span": [
+      72,
+      76
+     ],
+     "lemma": "genç",
+     "pos": "noun",
+     "vocab_id": "genç#1"
+    },
+    {
+     "id": 10,
+     "text": "bakakaldı",
+     "start": 81,
+     "end": 90,
+     "root": "bak",
+     "root_span": [
+      81,
+      84
+     ],
+     "lemma": "bakakalmak",
+     "pos": "verb",
+     "vocab_id": "bakakalmak#1"
+    }
+   ],
+   "translation": "The young teacher stared at this handsome young Romanian man, who had addressed her by name in English.",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "The",
+     "start": 0,
+     "end": 3
+    },
+    {
+     "id": 1,
+     "text": "young",
+     "start": 4,
+     "end": 9
+    },
+    {
+     "id": 2,
+     "text": "teacher",
+     "start": 10,
+     "end": 17
+    },
+    {
+     "id": 3,
+     "text": "stared",
+     "start": 18,
+     "end": 24
+    },
+    {
+     "id": 4,
+     "text": "at",
+     "start": 25,
+     "end": 27
+    },
+    {
+     "id": 5,
+     "text": "this",
+     "start": 28,
+     "end": 32
+    },
+    {
+     "id": 6,
+     "text": "handsome",
+     "start": 33,
+     "end": 41
+    },
+    {
+     "id": 7,
+     "text": "young",
+     "start": 42,
+     "end": 47
+    },
+    {
+     "id": 8,
+     "text": "Romanian",
+     "start": 48,
+     "end": 56
+    },
+    {
+     "id": 9,
+     "text": "man",
+     "start": 57,
+     "end": 60
+    },
+    {
+     "id": 10,
+     "text": "who",
+     "start": 62,
+     "end": 65
+    },
+    {
+     "id": 11,
+     "text": "had",
+     "start": 66,
+     "end": 69
+    },
+    {
+     "id": 12,
+     "text": "addressed",
+     "start": 70,
+     "end": 79
+    },
+    {
+     "id": 13,
+     "text": "her",
+     "start": 80,
+     "end": 83
+    },
+    {
+     "id": 14,
+     "text": "by",
+     "start": 84,
+     "end": 86
+    },
+    {
+     "id": 15,
+     "text": "name",
+     "start": 87,
+     "end": 91
+    },
+    {
+     "id": 16,
+     "text": "in",
+     "start": 92,
+     "end": 94
+    },
+    {
+     "id": 17,
+     "text": "English",
+     "start": 95,
+     "end": 102
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      1
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      0,
+      2
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      14,
+      15
+     ],
+     "note": "The suffix means 'by her name'."
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      13
+     ],
+     "note": "Kendisine refers back to the teacher."
+    },
+    {
+     "tr": [
+      4
+     ],
+     "tgt": [
+      16,
+      17
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      5
+     ],
+     "tgt": [
+      10,
+      11,
+      12
+     ],
+     "note": "The participle describes the young man: 'who had addressed'."
+    },
+    {
+     "tr": [
+      6
+     ],
+     "tgt": [
+      5
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      7
+     ],
+     "tgt": [
+      6
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      8
+     ],
+     "tgt": [
+      8
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      9
+     ],
+     "tgt": [
+      7,
+      9
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      10
+     ],
+     "tgt": [
+      3,
+      4
+     ],
+     "note": "Bakakalmak means to be left staring or to stare in surprise."
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      2
+     ],
+     "form": "-ı"
+    },
+    {
+     "topic_id": "postposition_ile",
+     "word_ids": [
+      2
+     ],
+     "form": "-yla"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      3
+     ],
+     "form": "-si"
+    },
+    {
+     "topic_id": "dative_case",
+     "word_ids": [
+      3
+     ],
+     "form": "-ne"
+    },
+    {
+     "topic_id": "suffix_ca",
+     "word_ids": [
+      4
+     ],
+     "form": "-ce"
+    },
+    {
+     "topic_id": "participles",
+     "word_ids": [
+      5
+     ],
+     "form": "-en"
+    },
+    {
+     "topic_id": "demonstrative_pronouns",
+     "word_ids": [
+      6
+     ],
+     "form": "bu"
+    },
+    {
+     "topic_id": "suffixes_li_and_siz",
+     "word_ids": [
+      7
+     ],
+     "form": "-lı"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      9
+     ],
+     "form": "-i"
+    },
+    {
+     "topic_id": "dative_case",
+     "word_ids": [
+      9
+     ],
+     "form": "-ne"
+    },
+    {
+     "topic_id": "consonant_changes",
+     "word_ids": [
+      9
+     ],
+     "form": "ç → c"
+    },
+    {
+     "topic_id": "simple_past_tense",
+     "word_ids": [
+      10
+     ],
+     "form": "-dı"
+    }
+   ],
+   "comments": [
+    {
+     "word_ids": [
+      10
+     ],
+     "text": "Bakakalmak suggests staring in surprise.",
+     "source": "model"
+    }
+   ]
+  },
+  {
+   "id": "p0018.s02",
+   "paragraph": 18,
+   "section": 1,
+   "text": "— Adımı nereden biliyorsunuz?",
+   "words": [
+    {
+     "id": 0,
+     "text": "Adımı",
+     "start": 2,
+     "end": 7,
+     "root": "Ad",
+     "root_span": [
+      2,
+      4
+     ],
+     "lemma": "ad",
+     "pos": "noun",
+     "vocab_id": "ad#1"
+    },
+    {
+     "id": 1,
+     "text": "nereden",
+     "start": 8,
+     "end": 15,
+     "root": "nere",
+     "root_span": [
+      8,
+      12
+     ],
+     "lemma": "nere",
+     "pos": "pronoun",
+     "vocab_id": "nere#1"
+    },
+    {
+     "id": 2,
+     "text": "biliyorsunuz",
+     "start": 16,
+     "end": 28,
+     "root": "bil",
+     "root_span": [
+      16,
+      19
+     ],
+     "lemma": "bilmek",
+     "pos": "verb",
+     "vocab_id": "bilmek#1"
+    }
+   ],
+   "translation": "How do you know my name?",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "How",
+     "start": 0,
+     "end": 3
+    },
+    {
+     "id": 1,
+     "text": "do",
+     "start": 4,
+     "end": 6
+    },
+    {
+     "id": 2,
+     "text": "you",
+     "start": 7,
+     "end": 10
+    },
+    {
+     "id": 3,
+     "text": "know",
+     "start": 11,
+     "end": 15
+    },
+    {
+     "id": 4,
+     "text": "my",
+     "start": 16,
+     "end": 18
+    },
+    {
+     "id": 5,
+     "text": "name",
+     "start": 19,
+     "end": 23
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      4,
+      5
+     ],
+     "note": "The suffix marks 'my'."
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      0
+     ],
+     "note": "Literally 'from where'; here it asks how the person knows."
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      1,
+      2,
+      3
+     ],
+     "note": null
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      0
+     ],
+     "form": "-ım"
+    },
+    {
+     "topic_id": "accusative_case",
+     "word_ids": [
+      0
+     ],
+     "form": "-ı"
+    },
+    {
+     "topic_id": "question_words",
+     "word_ids": [
+      1
+     ],
+     "form": "nereden"
+    },
+    {
+     "topic_id": "ablative_case",
+     "word_ids": [
+      1
+     ],
+     "form": "-den"
+    },
+    {
+     "topic_id": "present_continuous_tense",
+     "word_ids": [
+      2
+     ],
+     "form": "-iyor"
+    }
+   ],
+   "comments": []
+  },
+  {
+   "id": "p0018.s03",
+   "paragraph": 18,
+   "section": 1,
+   "text": "— Otele kaydınızı ben yaptım.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Otele",
+     "start": 2,
+     "end": 7,
+     "root": "Otel",
+     "root_span": [
+      2,
+      6
+     ],
+     "lemma": "otel",
+     "pos": "noun",
+     "vocab_id": "otel#1"
+    },
+    {
+     "id": 1,
+     "text": "kaydınızı",
+     "start": 8,
+     "end": 17,
+     "root": "kayd",
+     "root_span": [
+      8,
+      12
+     ],
+     "lemma": "kayıt",
+     "pos": "noun",
+     "vocab_id": "kayıt#1"
+    },
+    {
+     "id": 2,
+     "text": "ben",
+     "start": 18,
+     "end": 21,
+     "root": "ben",
+     "root_span": [
+      18,
+      21
+     ],
+     "lemma": "ben",
+     "pos": "pronoun",
+     "vocab_id": "ben#1"
+    },
+    {
+     "id": 3,
+     "text": "yaptım",
+     "start": 22,
+     "end": 28,
+     "root": "yap",
+     "root_span": [
+      22,
+      25
+     ],
+     "lemma": "yapmak",
+     "pos": "verb",
+     "vocab_id": "yapmak#3"
+    }
+   ],
+   "translation": "I registered you at the hotel.",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "I",
+     "start": 0,
+     "end": 1
+    },
+    {
+     "id": 1,
+     "text": "registered",
+     "start": 2,
+     "end": 12
+    },
+    {
+     "id": 2,
+     "text": "you",
+     "start": 13,
+     "end": 16
+    },
+    {
+     "id": 3,
+     "text": "at",
+     "start": 17,
+     "end": 19
+    },
+    {
+     "id": 4,
+     "text": "the",
+     "start": 20,
+     "end": 23
+    },
+    {
+     "id": 5,
+     "text": "hotel",
+     "start": 24,
+     "end": 29
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      3,
+      4,
+      5
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1,
+      3
+     ],
+     "tgt": [
+      1,
+      2
+     ],
+     "note": "Kaydınızı yaptım literally means 'I made your registration'."
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      0
+     ],
+     "note": "The explicit pronoun emphasizes 'I'."
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "dative_case",
+     "word_ids": [
+      0
+     ],
+     "form": "-e"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      1
+     ],
+     "form": "-ınız"
+    },
+    {
+     "topic_id": "accusative_case",
+     "word_ids": [
+      1
+     ],
+     "form": "-ı"
+    },
+    {
+     "topic_id": "consonant_changes",
+     "word_ids": [
+      1
+     ],
+     "form": "kayıt → kayd"
+    },
+    {
+     "topic_id": "personal_pronouns_and_to_be_suffixes",
+     "word_ids": [
+      2
+     ],
+     "form": "ben"
+    },
+    {
+     "topic_id": "simple_past_tense",
+     "word_ids": [
+      3
+     ],
+     "form": "-tı"
+    }
+   ],
+   "comments": []
+  },
+  {
+   "id": "p0018.s04",
+   "paragraph": 18,
+   "section": 1,
+   "text": "Size memleketimin güzelliklerini tanıtmayı bir borç biliyorum.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Size",
+     "start": 0,
+     "end": 4,
+     "root": "Siz",
+     "root_span": [
+      0,
+      3
+     ],
+     "lemma": "siz",
+     "pos": "pronoun",
+     "vocab_id": "siz#1"
+    },
+    {
+     "id": 1,
+     "text": "memleketimin",
+     "start": 5,
+     "end": 17,
+     "root": "memleket",
+     "root_span": [
+      5,
+      13
+     ],
+     "lemma": "memleket",
+     "pos": "noun",
+     "vocab_id": "memleket#1"
+    },
+    {
+     "id": 2,
+     "text": "güzelliklerini",
+     "start": 18,
+     "end": 32,
+     "root": "güzel",
+     "root_span": [
+      18,
+      23
+     ],
+     "lemma": "güzellik",
+     "pos": "noun",
+     "vocab_id": "güzellik#1"
+    },
+    {
+     "id": 3,
+     "text": "tanıtmayı",
+     "start": 33,
+     "end": 42,
+     "root": "tanı",
+     "root_span": [
+      33,
+      37
+     ],
+     "lemma": "tanıtmak",
+     "pos": "verb",
+     "vocab_id": "tanıtmak#1"
+    },
+    {
+     "id": 4,
+     "text": "bir",
+     "start": 43,
+     "end": 46,
+     "root": "bir",
+     "root_span": [
+      43,
+      46
+     ],
+     "lemma": "bir",
+     "pos": "determiner",
+     "vocab_id": "bir#1"
+    },
+    {
+     "id": 5,
+     "text": "borç",
+     "start": 47,
+     "end": 51,
+     "root": "borç",
+     "root_span": [
+      47,
+      51
+     ],
+     "lemma": "borç",
+     "pos": "noun",
+     "vocab_id": "borç#1"
+    },
+    {
+     "id": 6,
+     "text": "biliyorum",
+     "start": 52,
+     "end": 61,
+     "root": "bil",
+     "root_span": [
+      52,
+      55
+     ],
+     "lemma": "bilmek",
+     "pos": "verb",
+     "vocab_id": "bilmek#2"
+    }
+   ],
+   "translation": "I consider it my duty to show you the sights of my country.",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "I",
+     "start": 0,
+     "end": 1
+    },
+    {
+     "id": 1,
+     "text": "consider",
+     "start": 2,
+     "end": 10
+    },
+    {
+     "id": 2,
+     "text": "it",
+     "start": 11,
+     "end": 13
+    },
+    {
+     "id": 3,
+     "text": "my",
+     "start": 14,
+     "end": 16
+    },
+    {
+     "id": 4,
+     "text": "duty",
+     "start": 17,
+     "end": 21
+    },
+    {
+     "id": 5,
+     "text": "to",
+     "start": 22,
+     "end": 24
+    },
+    {
+     "id": 6,
+     "text": "show",
+     "start": 25,
+     "end": 29
+    },
+    {
+     "id": 7,
+     "text": "you",
+     "start": 30,
+     "end": 33
+    },
+    {
+     "id": 8,
+     "text": "the",
+     "start": 34,
+     "end": 37
+    },
+    {
+     "id": 9,
+     "text": "sights",
+     "start": 38,
+     "end": 44
+    },
+    {
+     "id": 10,
+     "text": "of",
+     "start": 45,
+     "end": 47
+    },
+    {
+     "id": 11,
+     "text": "my",
+     "start": 48,
+     "end": 50
+    },
+    {
+     "id": 12,
+     "text": "country",
+     "start": 51,
+     "end": 58
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      7
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      10,
+      11,
+      12
+     ],
+     "note": "The suffix means 'my'."
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      8,
+      9
+     ],
+     "note": "Literally 'its beauties'; here it means the sights."
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      5,
+      6
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      4
+     ],
+     "tgt": [],
+     "note": null
+    },
+    {
+     "tr": [
+      5
+     ],
+     "tgt": [
+      3,
+      4
+     ],
+     "note": "English adds 'my' to express the intended duty."
+    },
+    {
+     "tr": [
+      6
+     ],
+     "tgt": [
+      0,
+      1,
+      2
+     ],
+     "note": null
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "personal_pronouns_and_to_be_suffixes",
+     "word_ids": [
+      0
+     ],
+     "form": "siz"
+    },
+    {
+     "topic_id": "dative_case",
+     "word_ids": [
+      0
+     ],
+     "form": "-e"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      1
+     ],
+     "form": "-im"
+    },
+    {
+     "topic_id": "genitive_case",
+     "word_ids": [
+      1
+     ],
+     "form": "-in"
+    },
+    {
+     "topic_id": "derivational_suffixes_from_nouns",
+     "word_ids": [
+      2
+     ],
+     "form": "-lik"
+    },
+    {
+     "topic_id": "plural_suffix",
+     "word_ids": [
+      2
+     ],
+     "form": "-ler"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      2
+     ],
+     "form": "-i"
+    },
+    {
+     "topic_id": "accusative_case",
+     "word_ids": [
+      2
+     ],
+     "form": "-ni"
+    },
+    {
+     "topic_id": "noun_compounds_izafet",
+     "word_ids": [
+      1,
+      2
+     ],
+     "form": "-in ... -leri"
+    },
+    {
+     "topic_id": "causative_voice",
+     "word_ids": [
+      3
+     ],
+     "form": "-t"
+    },
+    {
+     "topic_id": "verbal_nouns",
+     "word_ids": [
+      3
+     ],
+     "form": "-ma"
+    },
+    {
+     "topic_id": "accusative_case",
+     "word_ids": [
+      3
+     ],
+     "form": "-yı"
+    },
+    {
+     "topic_id": "present_continuous_tense",
+     "word_ids": [
+      6
+     ],
+     "form": "-iyor"
+    }
+   ],
+   "comments": [
+    {
+     "word_ids": [
+      4,
+      5,
+      6
+     ],
+     "text": "Bir borç bilmek means to consider something a duty or obligation.",
+     "source": "model"
+    }
+   ]
+  },
+  {
+   "id": "p0018.s05",
+   "paragraph": 18,
+   "section": 1,
+   "text": "Arzu ederseniz görmek istediğiniz yerlere sizi ben götürebilirim.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Arzu",
+     "start": 0,
+     "end": 4,
+     "root": "Arzu",
+     "root_span": [
+      0,
+      4
+     ],
+     "lemma": "arzu",
+     "pos": "noun",
+     "vocab_id": "arzu#1"
+    },
+    {
+     "id": 1,
+     "text": "ederseniz",
+     "start": 5,
+     "end": 14,
+     "root": "ed",
+     "root_span": [
+      5,
+      7
+     ],
+     "lemma": "etmek",
+     "pos": "verb",
+     "vocab_id": "etmek#3"
+    },
+    {
+     "id": 2,
+     "text": "görmek",
+     "start": 15,
+     "end": 21,
+     "root": "gör",
+     "root_span": [
+      15,
+      18
+     ],
+     "lemma": "görmek",
+     "pos": "verb",
+     "vocab_id": "görmek#1"
+    },
+    {
+     "id": 3,
+     "text": "istediğiniz",
+     "start": 22,
+     "end": 33,
+     "root": "iste",
+     "root_span": [
+      22,
+      26
+     ],
+     "lemma": "istemek",
+     "pos": "verb",
+     "vocab_id": "istemek#1"
+    },
+    {
+     "id": 4,
+     "text": "yerlere",
+     "start": 34,
+     "end": 41,
+     "root": "yer",
+     "root_span": [
+      34,
+      37
+     ],
+     "lemma": "yer",
+     "pos": "noun",
+     "vocab_id": "yer#1"
+    },
+    {
+     "id": 5,
+     "text": "sizi",
+     "start": 42,
+     "end": 46,
+     "root": "siz",
+     "root_span": [
+      42,
+      45
+     ],
+     "lemma": "siz",
+     "pos": "pronoun",
+     "vocab_id": "siz#1"
+    },
+    {
+     "id": 6,
+     "text": "ben",
+     "start": 47,
+     "end": 50,
+     "root": "ben",
+     "root_span": [
+      47,
+      50
+     ],
+     "lemma": "ben",
+     "pos": "pronoun",
+     "vocab_id": "ben#1"
+    },
+    {
+     "id": 7,
+     "text": "götürebilirim",
+     "start": 51,
+     "end": 64,
+     "root": "götür",
+     "root_span": [
+      51,
+      56
+     ],
+     "lemma": "götürmek",
+     "pos": "verb",
+     "vocab_id": "götürmek#1"
+    }
+   ],
+   "translation": "If you wish, I can take you to the places you want to see.",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "If",
+     "start": 0,
+     "end": 2
+    },
+    {
+     "id": 1,
+     "text": "you",
+     "start": 3,
+     "end": 6
+    },
+    {
+     "id": 2,
+     "text": "wish",
+     "start": 7,
+     "end": 11
+    },
+    {
+     "id": 3,
+     "text": "I",
+     "start": 13,
+     "end": 14
+    },
+    {
+     "id": 4,
+     "text": "can",
+     "start": 15,
+     "end": 18
+    },
+    {
+     "id": 5,
+     "text": "take",
+     "start": 19,
+     "end": 23
+    },
+    {
+     "id": 6,
+     "text": "you",
+     "start": 24,
+     "end": 27
+    },
+    {
+     "id": 7,
+     "text": "to",
+     "start": 28,
+     "end": 30
+    },
+    {
+     "id": 8,
+     "text": "the",
+     "start": 31,
+     "end": 34
+    },
+    {
+     "id": 9,
+     "text": "places",
+     "start": 35,
+     "end": 41
+    },
+    {
+     "id": 10,
+     "text": "you",
+     "start": 42,
+     "end": 45
+    },
+    {
+     "id": 11,
+     "text": "want",
+     "start": 46,
+     "end": 50
+    },
+    {
+     "id": 12,
+     "text": "to",
+     "start": 51,
+     "end": 53
+    },
+    {
+     "id": 13,
+     "text": "see",
+     "start": 54,
+     "end": 57
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0,
+      1
+     ],
+     "tgt": [
+      0,
+      1,
+      2
+     ],
+     "note": "Arzu etmek means 'to wish'; the suffix adds 'if'."
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      12,
+      13
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      10,
+      11
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      4
+     ],
+     "tgt": [
+      7,
+      8,
+      9
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      5
+     ],
+     "tgt": [
+      6
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      6
+     ],
+     "tgt": [
+      3
+     ],
+     "note": "The explicit pronoun emphasizes 'I'."
+    },
+    {
+     "tr": [
+      7
+     ],
+     "tgt": [
+      4,
+      5
+     ],
+     "note": "The suffix expresses ability: 'can take'."
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "aorist_tense",
+     "word_ids": [
+      1
+     ],
+     "form": "-er"
+    },
+    {
+     "topic_id": "real_conditional",
+     "word_ids": [
+      1
+     ],
+     "form": "-se"
+    },
+    {
+     "topic_id": "verbal_nouns",
+     "word_ids": [
+      2
+     ],
+     "form": "-mek"
+    },
+    {
+     "topic_id": "participles",
+     "word_ids": [
+      3
+     ],
+     "form": "-diğiniz"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      3
+     ],
+     "form": "-iniz"
+    },
+    {
+     "topic_id": "plural_suffix",
+     "word_ids": [
+      4
+     ],
+     "form": "-ler"
+    },
+    {
+     "topic_id": "dative_case",
+     "word_ids": [
+      4
+     ],
+     "form": "-e"
+    },
+    {
+     "topic_id": "personal_pronouns_and_to_be_suffixes",
+     "word_ids": [
+      5
+     ],
+     "form": "siz"
+    },
+    {
+     "topic_id": "accusative_case",
+     "word_ids": [
+      5
+     ],
+     "form": "-i"
+    },
+    {
+     "topic_id": "personal_pronouns_and_to_be_suffixes",
+     "word_ids": [
+      6
+     ],
+     "form": "ben"
+    },
+    {
+     "topic_id": "ability_and_possibility",
+     "word_ids": [
+      7
+     ],
+     "form": "-ebil"
+    },
+    {
+     "topic_id": "aorist_tense",
+     "word_ids": [
+      7
+     ],
+     "form": "-ir"
+    }
+   ],
+   "comments": []
+  }
+ ]
+}

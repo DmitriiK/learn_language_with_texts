@@ -1,0 +1,1187 @@
+{
+ "book": "Ağlama gözlerim",
+ "source_language": "tr",
+ "language": "ru",
+ "model": "gpt-6.1-terra",
+ "paragraph": 9,
+ "sentences": [
+  {
+   "id": "p0009.s01",
+   "paragraph": 9,
+   "section": 0,
+   "text": "Adriyano onları hiç sevmiyordu.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Adriyano",
+     "start": 0,
+     "end": 8,
+     "root": "Adriyano",
+     "root_span": [
+      0,
+      8
+     ],
+     "lemma": "Adriyano",
+     "pos": "proper_noun",
+     "vocab_id": "adriyano#name#1"
+    },
+    {
+     "id": 1,
+     "text": "onları",
+     "start": 9,
+     "end": 15,
+     "root": "on",
+     "root_span": [
+      9,
+      11
+     ],
+     "lemma": "o",
+     "pos": "pronoun",
+     "vocab_id": "o#1"
+    },
+    {
+     "id": 2,
+     "text": "hiç",
+     "start": 16,
+     "end": 19,
+     "root": "hiç",
+     "root_span": [
+      16,
+      19
+     ],
+     "lemma": "hiç",
+     "pos": "adverb",
+     "vocab_id": "hiç#1"
+    },
+    {
+     "id": 3,
+     "text": "sevmiyordu",
+     "start": 20,
+     "end": 30,
+     "root": "sev",
+     "root_span": [
+      20,
+      23
+     ],
+     "lemma": "sevmek",
+     "pos": "verb",
+     "vocab_id": "sevmek#1"
+    }
+   ],
+   "translation": "Адрияно совсем их не любил",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "Адрияно",
+     "start": 0,
+     "end": 7
+    },
+    {
+     "id": 1,
+     "text": "совсем",
+     "start": 8,
+     "end": 14
+    },
+    {
+     "id": 2,
+     "text": "их",
+     "start": 15,
+     "end": 17
+    },
+    {
+     "id": 3,
+     "text": "не",
+     "start": 18,
+     "end": 20
+    },
+    {
+     "id": 4,
+     "text": "любил",
+     "start": 21,
+     "end": 26
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      0
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      2
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      1
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      3,
+      4
+     ],
+     "note": null
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "demonstrative_pronouns",
+     "word_ids": [
+      1
+     ],
+     "form": "onları"
+    },
+    {
+     "topic_id": "plural_suffix",
+     "word_ids": [
+      1
+     ],
+     "form": "-lar"
+    },
+    {
+     "topic_id": "accusative_case",
+     "word_ids": [
+      1
+     ],
+     "form": "-ı"
+    },
+    {
+     "topic_id": "past_continuous_tense",
+     "word_ids": [
+      3
+     ],
+     "form": "-miyordu"
+    }
+   ],
+   "comments": [],
+   "book_chunks": [
+    {
+     "word_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "text": "Адрияно совсем их не любил"
+    }
+   ]
+  },
+  {
+   "id": "p0009.s02",
+   "paragraph": 9,
+   "section": 0,
+   "text": "Çünkü gelirken, çocuklarının oturaklarını bile getiriyorlar, oteli perişan ediyorlardı.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Çünkü",
+     "start": 0,
+     "end": 5,
+     "root": "Çünkü",
+     "root_span": [
+      0,
+      5
+     ],
+     "lemma": "çünkü",
+     "pos": "conjunction",
+     "vocab_id": "çünkü#1"
+    },
+    {
+     "id": 1,
+     "text": "gelirken",
+     "start": 6,
+     "end": 14,
+     "root": "gel",
+     "root_span": [
+      6,
+      9
+     ],
+     "lemma": "gelmek",
+     "pos": "verb",
+     "vocab_id": "gelmek#1"
+    },
+    {
+     "id": 2,
+     "text": "çocuklarının",
+     "start": 16,
+     "end": 28,
+     "root": "çocuk",
+     "root_span": [
+      16,
+      21
+     ],
+     "lemma": "çocuk",
+     "pos": "noun",
+     "vocab_id": "çocuk#1"
+    },
+    {
+     "id": 3,
+     "text": "oturaklarını",
+     "start": 29,
+     "end": 41,
+     "root": "otur",
+     "root_span": [
+      29,
+      33
+     ],
+     "lemma": "oturak",
+     "pos": "noun",
+     "vocab_id": "oturak#1"
+    },
+    {
+     "id": 4,
+     "text": "bile",
+     "start": 42,
+     "end": 46,
+     "root": "bile",
+     "root_span": [
+      42,
+      46
+     ],
+     "lemma": "bile",
+     "pos": "particle",
+     "vocab_id": "bile#1"
+    },
+    {
+     "id": 5,
+     "text": "getiriyorlar",
+     "start": 47,
+     "end": 59,
+     "root": "getir",
+     "root_span": [
+      47,
+      52
+     ],
+     "lemma": "getirmek",
+     "pos": "verb",
+     "vocab_id": "getirmek#1"
+    },
+    {
+     "id": 6,
+     "text": "oteli",
+     "start": 61,
+     "end": 66,
+     "root": "otel",
+     "root_span": [
+      61,
+      65
+     ],
+     "lemma": "otel",
+     "pos": "noun",
+     "vocab_id": "otel#1"
+    },
+    {
+     "id": 7,
+     "text": "perişan",
+     "start": 67,
+     "end": 74,
+     "root": "perişan",
+     "root_span": [
+      67,
+      74
+     ],
+     "lemma": "perişan",
+     "pos": "adjective",
+     "vocab_id": "perişan#2"
+    },
+    {
+     "id": 8,
+     "text": "ediyorlardı",
+     "start": 75,
+     "end": 86,
+     "root": "ed",
+     "root_span": [
+      75,
+      77
+     ],
+     "lemma": "etmek",
+     "pos": "verb",
+     "vocab_id": "etmek#2"
+    }
+   ],
+   "translation": "потому что, приезжая они привозили с собой даже ночные горшки своих детей приводили отель в беспорядок",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "потому",
+     "start": 0,
+     "end": 6
+    },
+    {
+     "id": 1,
+     "text": "что",
+     "start": 7,
+     "end": 10
+    },
+    {
+     "id": 2,
+     "text": "приезжая",
+     "start": 12,
+     "end": 20
+    },
+    {
+     "id": 3,
+     "text": "они",
+     "start": 21,
+     "end": 24
+    },
+    {
+     "id": 4,
+     "text": "привозили",
+     "start": 25,
+     "end": 34
+    },
+    {
+     "id": 5,
+     "text": "с",
+     "start": 35,
+     "end": 36
+    },
+    {
+     "id": 6,
+     "text": "собой",
+     "start": 37,
+     "end": 42
+    },
+    {
+     "id": 7,
+     "text": "даже",
+     "start": 43,
+     "end": 47
+    },
+    {
+     "id": 8,
+     "text": "ночные",
+     "start": 48,
+     "end": 54
+    },
+    {
+     "id": 9,
+     "text": "горшки",
+     "start": 55,
+     "end": 61
+    },
+    {
+     "id": 10,
+     "text": "своих",
+     "start": 62,
+     "end": 67
+    },
+    {
+     "id": 11,
+     "text": "детей",
+     "start": 68,
+     "end": 73
+    },
+    {
+     "id": 12,
+     "text": "приводили",
+     "start": 74,
+     "end": 83
+    },
+    {
+     "id": 13,
+     "text": "отель",
+     "start": 84,
+     "end": 89
+    },
+    {
+     "id": 14,
+     "text": "в",
+     "start": 90,
+     "end": 91
+    },
+    {
+     "id": 15,
+     "text": "беспорядок",
+     "start": 92,
+     "end": 102
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      0,
+      1
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      2
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      10,
+      11
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      8,
+      9
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      4
+     ],
+     "tgt": [
+      7
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      5
+     ],
+     "tgt": [
+      3,
+      4,
+      5,
+      6
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      6
+     ],
+     "tgt": [
+      13
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      7,
+      8
+     ],
+     "tgt": [
+      12,
+      14,
+      15
+     ],
+     "note": "Perişan etmek — приводить в беспорядок."
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "converbs_of_time",
+     "word_ids": [
+      1
+     ],
+     "form": "-irken"
+    },
+    {
+     "topic_id": "plural_suffix",
+     "word_ids": [
+      2
+     ],
+     "form": "-lar"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      2
+     ],
+     "form": "-ı"
+    },
+    {
+     "topic_id": "genitive_case",
+     "word_ids": [
+      2
+     ],
+     "form": "-nın"
+    },
+    {
+     "topic_id": "plural_suffix",
+     "word_ids": [
+      3
+     ],
+     "form": "-lar"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      3
+     ],
+     "form": "-ı"
+    },
+    {
+     "topic_id": "accusative_case",
+     "word_ids": [
+      3
+     ],
+     "form": "-nı"
+    },
+    {
+     "topic_id": "derivational_suffixes_from_verbs",
+     "word_ids": [
+      3
+     ],
+     "form": "-ak"
+    },
+    {
+     "topic_id": "present_continuous_tense",
+     "word_ids": [
+      5
+     ],
+     "form": "-iyorlar"
+    },
+    {
+     "topic_id": "accusative_case",
+     "word_ids": [
+      6
+     ],
+     "form": "-i"
+    },
+    {
+     "topic_id": "past_continuous_tense",
+     "word_ids": [
+      8
+     ],
+     "form": "-iyorlardı"
+    },
+    {
+     "topic_id": "consonant_changes",
+     "word_ids": [
+      8
+     ],
+     "form": "t → d"
+    }
+   ],
+   "comments": [],
+   "book_chunks": [
+    {
+     "word_ids": [
+      0,
+      1
+     ],
+     "text": "потому что, приезжая"
+    },
+    {
+     "word_ids": [
+      2,
+      3,
+      4,
+      5
+     ],
+     "text": "они привозили с собой даже ночные горшки своих детей"
+    },
+    {
+     "word_ids": [
+      6,
+      7,
+      8
+     ],
+     "text": "приводили отель в беспорядок"
+    }
+   ]
+  },
+  {
+   "id": "p0009.s03",
+   "paragraph": 9,
+   "section": 0,
+   "text": "Ama yurttaşlarıydı, çaresiz katlanıyordu.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Ama",
+     "start": 0,
+     "end": 3,
+     "root": "Ama",
+     "root_span": [
+      0,
+      3
+     ],
+     "lemma": "ama",
+     "pos": "conjunction",
+     "vocab_id": "ama#1"
+    },
+    {
+     "id": 1,
+     "text": "yurttaşlarıydı",
+     "start": 4,
+     "end": 18,
+     "root": "yurt",
+     "root_span": [
+      4,
+      8
+     ],
+     "lemma": "yurttaş",
+     "pos": "noun",
+     "vocab_id": "yurttaş#1"
+    },
+    {
+     "id": 2,
+     "text": "çaresiz",
+     "start": 20,
+     "end": 27,
+     "root": "çare",
+     "root_span": [
+      20,
+      24
+     ],
+     "lemma": "çaresiz",
+     "pos": "adverb",
+     "vocab_id": "çaresiz#1"
+    },
+    {
+     "id": 3,
+     "text": "katlanıyordu",
+     "start": 28,
+     "end": 40,
+     "root": "kat",
+     "root_span": [
+      28,
+      31
+     ],
+     "lemma": "katlanmak",
+     "pos": "verb",
+     "vocab_id": "katlanmak#1"
+    }
+   ],
+   "translation": "но они были его соотечественниками он волей-неволей терпел",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "но",
+     "start": 0,
+     "end": 2
+    },
+    {
+     "id": 1,
+     "text": "они",
+     "start": 3,
+     "end": 6
+    },
+    {
+     "id": 2,
+     "text": "были",
+     "start": 7,
+     "end": 11
+    },
+    {
+     "id": 3,
+     "text": "его",
+     "start": 12,
+     "end": 15
+    },
+    {
+     "id": 4,
+     "text": "соотечественниками",
+     "start": 16,
+     "end": 34
+    },
+    {
+     "id": 5,
+     "text": "он",
+     "start": 35,
+     "end": 37
+    },
+    {
+     "id": 6,
+     "text": "волей",
+     "start": 38,
+     "end": 43
+    },
+    {
+     "id": 7,
+     "text": "неволей",
+     "start": 44,
+     "end": 51
+    },
+    {
+     "id": 8,
+     "text": "терпел",
+     "start": 52,
+     "end": 58
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      0
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "note": "Суффиксы выражают принадлежность и прошедшее время: «были его соотечественниками»."
+    },
+    {
+     "tr": [
+      2
+     ],
+     "tgt": [
+      6,
+      7
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      3
+     ],
+     "tgt": [
+      5,
+      8
+     ],
+     "note": null
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "plural_suffix",
+     "word_ids": [
+      1
+     ],
+     "form": "-lar"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      1
+     ],
+     "form": "-ı"
+    },
+    {
+     "topic_id": "past_copula",
+     "word_ids": [
+      1
+     ],
+     "form": "-ydı"
+    },
+    {
+     "topic_id": "suffixes_li_and_siz",
+     "word_ids": [
+      2
+     ],
+     "form": "-siz"
+    },
+    {
+     "topic_id": "derivational_suffixes_from_nouns",
+     "word_ids": [
+      3
+     ],
+     "form": "-lan"
+    },
+    {
+     "topic_id": "past_continuous_tense",
+     "word_ids": [
+      3
+     ],
+     "form": "-ıyordu"
+    }
+   ],
+   "comments": [
+    {
+     "word_ids": [
+      2,
+      3
+     ],
+     "text": "katlanmak — покориться, примириться, терпеть",
+     "source": "book"
+    }
+   ],
+   "book_chunks": [
+    {
+     "word_ids": [
+      0,
+      1
+     ],
+     "text": "но они были его соотечественниками"
+    },
+    {
+     "word_ids": [
+      2,
+      3
+     ],
+     "text": "он волей-неволей терпел"
+    }
+   ]
+  },
+  {
+   "id": "p0009.s04",
+   "paragraph": 9,
+   "section": 0,
+   "text": "Bu tesislerde tatil yapmak onların da hakkıydı.",
+   "words": [
+    {
+     "id": 0,
+     "text": "Bu",
+     "start": 0,
+     "end": 2,
+     "root": "Bu",
+     "root_span": [
+      0,
+      2
+     ],
+     "lemma": "bu",
+     "pos": "determiner",
+     "vocab_id": "bu#1"
+    },
+    {
+     "id": 1,
+     "text": "tesislerde",
+     "start": 3,
+     "end": 13,
+     "root": "tesis",
+     "root_span": [
+      3,
+      8
+     ],
+     "lemma": "tesis",
+     "pos": "noun",
+     "vocab_id": "tesis#1"
+    },
+    {
+     "id": 2,
+     "text": "tatil",
+     "start": 14,
+     "end": 19,
+     "root": "tatil",
+     "root_span": [
+      14,
+      19
+     ],
+     "lemma": "tatil",
+     "pos": "noun",
+     "vocab_id": "tatil#1"
+    },
+    {
+     "id": 3,
+     "text": "yapmak",
+     "start": 20,
+     "end": 26,
+     "root": "yap",
+     "root_span": [
+      20,
+      23
+     ],
+     "lemma": "yapmak",
+     "pos": "verb",
+     "vocab_id": "yapmak#2"
+    },
+    {
+     "id": 4,
+     "text": "onların",
+     "start": 27,
+     "end": 34,
+     "root": "on",
+     "root_span": [
+      27,
+      29
+     ],
+     "lemma": "o",
+     "pos": "pronoun",
+     "vocab_id": "o#1"
+    },
+    {
+     "id": 5,
+     "text": "da",
+     "start": 35,
+     "end": 37,
+     "root": "da",
+     "root_span": [
+      35,
+      37
+     ],
+     "lemma": "da",
+     "pos": "particle",
+     "vocab_id": "da#1"
+    },
+    {
+     "id": 6,
+     "text": "hakkıydı",
+     "start": 38,
+     "end": 46,
+     "root": "hakk",
+     "root_span": [
+      38,
+      42
+     ],
+     "lemma": "hak",
+     "pos": "noun",
+     "vocab_id": "hak#1"
+    }
+   ],
+   "translation": "у них также было право отдыхать в этих гостиницах",
+   "translation_words": [
+    {
+     "id": 0,
+     "text": "у",
+     "start": 0,
+     "end": 1
+    },
+    {
+     "id": 1,
+     "text": "них",
+     "start": 2,
+     "end": 5
+    },
+    {
+     "id": 2,
+     "text": "также",
+     "start": 6,
+     "end": 11
+    },
+    {
+     "id": 3,
+     "text": "было",
+     "start": 12,
+     "end": 16
+    },
+    {
+     "id": 4,
+     "text": "право",
+     "start": 17,
+     "end": 22
+    },
+    {
+     "id": 5,
+     "text": "отдыхать",
+     "start": 23,
+     "end": 31
+    },
+    {
+     "id": 6,
+     "text": "в",
+     "start": 32,
+     "end": 33
+    },
+    {
+     "id": 7,
+     "text": "этих",
+     "start": 34,
+     "end": 38
+    },
+    {
+     "id": 8,
+     "text": "гостиницах",
+     "start": 39,
+     "end": 49
+    }
+   ],
+   "alignment": [
+    {
+     "tr": [
+      0
+     ],
+     "tgt": [
+      7
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      1
+     ],
+     "tgt": [
+      6,
+      8
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      2,
+      3
+     ],
+     "tgt": [
+      5
+     ],
+     "note": "Tatil yapmak — проводить отпуск, отдыхать."
+    },
+    {
+     "tr": [
+      4
+     ],
+     "tgt": [
+      0,
+      1
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      5
+     ],
+     "tgt": [
+      2
+     ],
+     "note": null
+    },
+    {
+     "tr": [
+      6
+     ],
+     "tgt": [
+      3,
+      4
+     ],
+     "note": "Суффикс -ydı передаёт прошедшее время: «было право»."
+    }
+   ],
+   "grammar": [
+    {
+     "topic_id": "demonstrative_pronouns",
+     "word_ids": [
+      0
+     ],
+     "form": "Bu"
+    },
+    {
+     "topic_id": "plural_suffix",
+     "word_ids": [
+      1
+     ],
+     "form": "-ler"
+    },
+    {
+     "topic_id": "locative_case",
+     "word_ids": [
+      1
+     ],
+     "form": "-de"
+    },
+    {
+     "topic_id": "verbal_nouns",
+     "word_ids": [
+      3
+     ],
+     "form": "-mak"
+    },
+    {
+     "topic_id": "demonstrative_pronouns",
+     "word_ids": [
+      4
+     ],
+     "form": "onların"
+    },
+    {
+     "topic_id": "plural_suffix",
+     "word_ids": [
+      4
+     ],
+     "form": "-lar"
+    },
+    {
+     "topic_id": "genitive_case",
+     "word_ids": [
+      4
+     ],
+     "form": "-ın"
+    },
+    {
+     "topic_id": "possessive_suffixes",
+     "word_ids": [
+      6
+     ],
+     "form": "-ı"
+    },
+    {
+     "topic_id": "past_copula",
+     "word_ids": [
+      6
+     ],
+     "form": "-ydı"
+    },
+    {
+     "topic_id": "consonant_changes",
+     "word_ids": [
+      6
+     ],
+     "form": "k → kk"
+    }
+   ],
+   "comments": [
+    {
+     "word_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "text": "tesis",
+     "source": "book"
+    },
+    {
+     "word_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "text": "— сооружение",
+     "source": "book"
+    }
+   ],
+   "book_chunks": [
+    {
+     "word_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "text": "у них также было право отдыхать в этих гостиницах"
+    }
+   ]
+  }
+ ]
+}
