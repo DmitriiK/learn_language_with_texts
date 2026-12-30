@@ -12,3 +12,4 @@ errors.log
 src/users.json
 src/auth/.users.json
 
+data/output/.cache/*.json
