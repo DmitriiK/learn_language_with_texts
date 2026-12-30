@@ -88,45 +88,86 @@ function setSpeed(speed) {
   audio.defaultPlaybackRate = audio.playbackRate = speed; // loading a new file resets to the default
 }
 
-/** Reading cursor: mark the Turkish word being spoken. */
-function moveCursor() {
+// Reading cursor: one word of the open paragraph. The last position in every book is remembered.
+let cursor = null; // {sentence, word}
+let view = null;   // the open paragraph: {slug, paragraph, bar, onSentence}
+let positions = {};
+try { positions = JSON.parse(localStorage.getItem("positions")) || {}; } catch {}
+
+function setCursor(sentence, word, scroll = false) {
+  const newSentence = cursor?.sentence !== sentence;
+  cursor = { sentence, word };
+  positions[view.slug] = { paragraph: view.paragraph, sentence, word };
+  try { localStorage.setItem("positions", JSON.stringify(positions)); } catch {}
+  paintCursor(scroll);
+  if (newSentence) view.onSentence();
+}
+
+function paintCursor(scroll) {
+  app.querySelectorAll(".word.cursor, .sentence.current").forEach((n) => n.classList.remove("cursor", "current"));
+  const sentence = app.querySelector(`.sentence[data-id="${cursor.sentence}"]`);
+  if (!sentence) return;
+  const word = sentence.querySelector(`.word[data-side="source"][data-id="${cursor.word}"]`);
+  sentence.classList.add("current");
+  word?.classList.add("cursor");
+  if (scroll) keepVisible(sentence, word);
+}
+
+/** Scroll when the current sentence nears the bottom of the window or is hidden by the sticky bar. */
+function keepVisible(sentence, word) {
+  const top = view.bar.getBoundingClientRect().bottom;
+  const room = window.innerHeight - top;
+  let box = sentence.getBoundingClientRect();
+  if (word && box.height > room * 0.6) box = word.getBoundingClientRect(); // long sentence: follow the word
+  if (box.top >= top && box.bottom <= top + room * 0.8) return;
+  const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  window.scrollBy({ top: box.top - view.bar.offsetHeight - 24, behavior: calm ? "auto" : "smooth" });
+}
+
+/** The word at the current audio time, or null before the first one. */
+function spokenWord() {
   const now = audio.currentTime * 1000;
   let current = null;
-  if (now > 0 && !audio.ended) {
-    for (const item of timeline) {
-      if (item.start > now) break;
-      current = item;
-    }
+  for (const item of timeline) {
+    if (item.start > now) break;
+    current = item;
   }
-  const span = current && app.querySelector(
-    `.sentence[data-id="${current.sentence}"] .word[data-side="source"][data-id="${current.word}"]`);
-  app.querySelectorAll(".word.spoken").forEach((w) => w !== span && w.classList.remove("spoken"));
-  span?.classList.add("spoken");
+  return current;
+}
+
+function followAudio() {
+  const item = spokenWord();
+  if (!item || !view || (item.sentence === cursor?.sentence && item.word === cursor.word)) return;
+  setCursor(item.sentence, item.word, true);
 }
 
 function follow() {
-  moveCursor();
+  followAudio();
   if (!audio.paused) requestAnimationFrame(follow);
 }
-/** Move the audio to a word: playback continues from there, or starts there on the next play. */
-function seek(sentenceId, wordId) {
-  const item = timeline.find((t) => t.sentence === sentenceId && t.word === wordId);
+
+/** Move the audio to the cursor: playback continues from there, or starts there on the next play. */
+function seekToCursor() {
+  const item = timeline.find((t) => t.sentence === cursor.sentence && t.word === cursor.word)
+    || timeline.find((t) => t.sentence === cursor.sentence);
   if (!item) return;
-  audio.currentTime = (item.start + 1) / 1000; // just inside the word, so the cursor lands on it
-  moveCursor();
+  const seek = () => { audio.currentTime = (item.start + 1) / 1000; }; // just inside the word
+  if (audio.readyState > 0) seek();
+  else audio.addEventListener("loadedmetadata", () => { if (timeline.includes(item)) seekToCursor(); }, { once: true });
 }
 audio.addEventListener("play", follow);
-for (const event of ["pause", "seeked", "ended"]) audio.addEventListener(event, moveCursor);
+for (const event of ["pause", "seeked", "ended"]) audio.addEventListener(event, followAudio);
 
 async function voiceover(book, slug, paragraph) {
   timeline = [];
   if (!book.audio?.includes(paragraph)) return null;
   const base = `data/${slug}/audio/p${String(paragraph).padStart(4, "0")}`;
   const timings = await getJSON(`${base}.json`);
-  timeline = timings.sentences.flatMap((s) => s.words.map(([word, start, end]) =>
-    ({ sentence: s.id, word, start, end })));
   const src = await getAudioURL(`${base}.mp3`);
   if (audio.getAttribute("src") !== src) audio.setAttribute("src", src);
+  // Set together with the source, so the old audio is never matched against the new words.
+  timeline = timings.sentences.flatMap((s) => s.words.map(([word, start, end]) =>
+    ({ sentence: s.id, word, start, end })));
   setSpeed(settings.speed || 1);
   return el("div", { className: "voiceover" }, audio,
     el("select", { "aria-label": "Speed", onchange: (e) => { setSpeed(Number(e.target.value)); save(); } },
@@ -135,7 +176,7 @@ async function voiceover(book, slug, paragraph) {
 
 /** Sentence text as DOM, one clickable span per word; roots are marked inside source words. */
 function renderText(text, words, side) {
-  const out = el("p", { className: `text ${side}`, lang: side === "source" ? "tr" : settings.native });
+  const out = el("span", { className: `text ${side}`, lang: side === "source" ? "tr" : settings.native });
   let position = 0;
   for (const word of words) {
     out.append(text.slice(position, word.start));
@@ -146,8 +187,8 @@ function renderText(text, words, side) {
     if (side === "source" && settings.show && word.root) {
       span.append(el("b", { className: "root" }, surface.slice(0, word.root.length)), surface.slice(word.root.length));
     } else span.textContent = surface;
-    // Turkish words are always clickable when there is audio; translations only show the mapping.
-    if (settings.show || (side === "source" && timeline.length)) { span.tabIndex = 0; span.setAttribute("role", "button"); }
+    span.tabIndex = 0;
+    span.setAttribute("role", "button");
     out.append(span);
     position = word.end;
   }
@@ -156,17 +197,17 @@ function renderText(text, words, side) {
 }
 
 /** Highlight the clicked word and everything mapped to it, on both sides. */
-function select(card, sentence, span, note) {
+function select(block, sentence, span, note) {
   const wasSelected = span.classList.contains("picked");
   document.querySelectorAll(".word.hit, .word.picked").forEach((w) => w.classList.remove("hit", "picked"));
-  document.querySelectorAll(".note").forEach((n) => { n.textContent = ""; });
+  note.textContent = "";
   if (wasSelected) return;
   const side = span.dataset.side === "source" ? "tr" : "tgt";
   const id = Number(span.dataset.id);
   span.classList.add("picked");
   for (const group of sentence.alignment.filter((g) => g[side].includes(id))) {
     for (const [name, ids] of [["source", group.tr], ["native", group.tgt]]) {
-      for (const i of ids) card.querySelector(`.word[data-side="${name}"][data-id="${i}"]`)?.classList.add("hit");
+      for (const i of ids) block.querySelector(`.word[data-side="${name}"][data-id="${i}"]`)?.classList.add("hit");
     }
     if (group.note) note.textContent = group.note;
   }
@@ -226,47 +267,72 @@ async function showTopic(language, id) {
       el("a", { href: url, target: "_blank", rel: "noopener" }, `[${i + 1}] `))));
 }
 
-function sentenceCard(sentence, rules) {
-  const note = el("p", { className: "note", "aria-live": "polite" });
-  const source = renderText(sentence.text, sentence.words, "source");
-  const native = renderText(sentence.translation, sentence.translation_words, "native");
-  if (!sentence.translation) native.textContent = "No separate translation: see the neighbouring sentence.";
-  const ordered = settings.side === "source" ? [source, native] : [native, source];
-  const card = el("article", { className: "sentence" }, ...(settings.show ? ordered : ordered.slice(0, 1)));
+/** The book's glosses have no closing punctuation (it stands outside their brackets): take it from the Turkish. */
+function closingMark(text, translation) {
+  if (!translation || /[.!?…:]["”»’')]*$/.test(translation)) return "";
+  return text.match(/([.!?…:]+)["”»’')]*$/)?.[1] ?? "";
+}
 
-  card.dataset.id = sentence.id;
+/** Glosses also start in lower case, being written mid-sentence in the book: follow the Turkish sentence. */
+function matchCapital(text, translation) {
+  if (!/^[^\p{L}\p{N}]*\p{Lu}/u.test(text)) return translation;
+  return translation.replace(/^[^\p{L}\p{N}]*\p{Ll}/u, (start) => start.toUpperCase()); // same length: word offsets hold
+}
 
-  const pick = (event) => {
-    const span = event.target.closest('.word[role="button"]');
-    if (!span || (event.type === "keydown" && !["Enter", " "].includes(event.key))) return;
-    event.preventDefault();
-    if (span.dataset.side === "source") seek(sentence.id, Number(span.dataset.id));
-    if (settings.show) select(card, sentence, span, note);
-  };
-  card.addEventListener("click", pick);
-  card.addEventListener("keydown", pick);
-  if (settings.show) card.append(note);
-
-  const extras = el("div", { className: "extras" });
-  const panel = (label, build) => {
-    let content = null;
-    const button = el("button", {
-      type: "button", className: "small", "aria-expanded": "false",
-      onclick: () => {
-        if (content) { content.remove(); content = null; }
-        else { content = build(); card.append(content); }
-        button.setAttribute("aria-expanded", String(!!content));
-      },
-    }, label);
-    extras.append(button);
-  };
-  if (sentence.grammar.length) panel(`Grammar (${sentence.grammar.length})`, () => grammarList(sentence, rules));
-  if (settings.show && sentence.comments.length) {
-    panel(`Notes (${sentence.comments.length})`,
-      () => el("ul", { className: "comments" }, ...sentence.comments.map((c) => el("li", {}, c.text))));
+/** The paragraph, one sentence per line, with its translation on the next line when translations are on. */
+function renderParagraph(sentences, note) {
+  const out = el("div", { className: "reading" });
+  for (const sentence of sentences) {
+    const source = renderText(sentence.text, sentence.words, "source");
+    const native = renderText(matchCapital(sentence.text, sentence.translation), sentence.translation_words, "native");
+    native.append(closingMark(sentence.text, sentence.translation));
+    if (!sentence.translation) {
+      native.textContent = "[…]";
+      native.title = "No separate translation: see the neighbouring sentence.";
+    }
+    const ordered = settings.side === "source" ? [source, native] : [native, source];
+    const block = el("span", { className: "sentence" }, ordered[0], ...(settings.show ? [" ", ordered[1]] : []));
+    block.dataset.id = sentence.id;
+    const pick = (event) => {
+      const span = event.target.closest(".word");
+      if (event.type === "keydown" && (!span || !["Enter", " "].includes(event.key))) return;
+      event.preventDefault();
+      if (span?.dataset.side === "source") setCursor(sentence.id, Number(span.dataset.id));
+      else if (cursor.sentence !== sentence.id) setCursor(sentence.id, sentence.words[0]?.id ?? 0);
+      else if (!span) return;
+      if (span?.dataset.side === "source" || spokenWord()?.sentence !== sentence.id) seekToCursor();
+      if (span && settings.show) select(block, sentence, span, note);
+    };
+    block.addEventListener("click", pick);
+    block.addEventListener("keydown", pick);
+    out.append(block, " ");
   }
-  card.append(extras);
-  return card;
+  return out;
+}
+
+/** Sticky bar: the player and one grammar button that always refers to the sentence under the cursor. */
+function readingBar(player, sentences, rules) {
+  const button = el("button", { type: "button", className: "small", onclick: () => {
+    settings.grammar = !settings.grammar;
+    save();
+    update();
+  } });
+  const quote = el("span", { className: "quote", lang: "tr" });
+  const panel = el("div", { className: "panel" });
+  function update() {
+    const sentence = sentences.find((s) => s.id === cursor.sentence);
+    const comments = settings.show ? sentence.comments : [];
+    button.textContent = `Grammar (${sentence.grammar.length})` + (comments.length ? ` · Notes (${comments.length})` : "");
+    button.setAttribute("aria-expanded", String(!!settings.grammar));
+    quote.textContent = quote.title = sentence.text;
+    panel.hidden = !settings.grammar;
+    panel.scrollTop = 0;
+    panel.replaceChildren(
+      sentence.grammar.length ? grammarList(sentence, rules) : el("p", { className: "muted" }, "No grammar topics for this sentence."),
+      ...(comments.length ? [el("ul", { className: "comments" }, ...comments.map((c) => el("li", {}, c.text)))] : []));
+  }
+  const bar = el("div", { className: "bar" }, player, el("div", { className: "reference" }, button, quote), panel);
+  return { bar, update };
 }
 
 /** One button showing the reading direction; clicking swaps which language comes first. */
@@ -288,7 +354,9 @@ async function showBook(slug, wanted) {
   const [index, rules] = await Promise.all([
     getJSON(`${base}/index.json`), getJSON(`data/grammar/${settings.native}/index.json`)]);
   const ready = index.paragraphs.filter((p) => p.file);
-  const at = Math.max(0, ready.findIndex((p) => p.paragraph === wanted));
+  const saved = positions[slug];
+  const target = wanted || saved?.paragraph; // a book opened without a paragraph resumes where it was left
+  const at = Math.max(0, ready.findIndex((p) => p.paragraph === target));
   const entry = ready[at];
   const data = await getJSON(`${base}/${entry.file}`);
   const player = await voiceover(book, slug, entry.paragraph);
@@ -301,6 +369,14 @@ async function showBook(slug, wanted) {
       ...ready.map((p, i) => el("option", { value: i, selected: i === at }, `${p.paragraph}. ${p.preview}`))),
     el("button", { type: "button", disabled: at === ready.length - 1, onclick: () => go(at + 1) }, "Next →"));
 
+  const sentences = data.sentences;
+  const start = (saved?.paragraph === entry.paragraph && sentences.find((s) => s.id === saved.sentence)) || sentences[0];
+  const word = start.id === saved?.sentence ? saved.word : start.words[0]?.id ?? 0;
+  const note = el("p", { className: "note", "aria-live": "polite" });
+  const { bar, update } = readingBar(player, sentences, rules);
+  view = { slug, paragraph: entry.paragraph, bar, onSentence: update };
+  cursor = null;
+
   const blocks = [
     el("p", {}, el("a", { href: "#" }, "← All texts")),
     el("h2", {}, book.title),
@@ -309,13 +385,16 @@ async function showBook(slug, wanted) {
       el("button", { type: "button", className: "primary", "aria-pressed": String(settings.show),
         onclick: () => change("show", !settings.show) },
         settings.show ? "Hide translation and roots" : "Show translation and roots")),
-    settings.show && el("p", { className: "muted" }, "Click a word in either language to see what it maps to. A Turkish word also moves the audio there."),
+    settings.show && el("p", { className: "muted" }, "Click a word in either language to see what it maps to. A Turkish word also moves the reading cursor there."),
     nav(),
-    player,
-    ...data.sentences.map((s) => sentenceCard(s, rules)),
+    bar,
+    renderParagraph(sentences, note),
+    note,
     nav()];
   app.replaceChildren(...blocks.filter(Boolean));
-  moveCursor();
+  setCursor(start.id, word, start !== sentences[0] || word !== start.words[0]?.id);
+  const spoken = spokenWord();
+  if (audio.paused && (spoken?.sentence !== start.id || spoken.word !== word)) seekToCursor();
 }
 
 async function route() {
